@@ -1,0 +1,490 @@
+{
+  "status": "experimental",
+  "extrinsics_file": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/config/camera/imx500_extrinsics_sessao_controlada.json",
+  "train_points": [
+    "centro",
+    "esquerda",
+    "direita",
+    "superior",
+    "inferior"
+  ],
+  "validation_points": [
+    "esquerda_fundo",
+    "direita_fundo",
+    "esquerda_frente",
+    "direita_frente"
+  ],
+  "models": {
+    "rigido_atual": {
+      "train": {
+        "rms_xy_cm": 0.856941351398047,
+        "mean_xy_cm": 0.777902774247849,
+        "max_xy_cm": 1.4043891923168705
+      },
+      "validation": {
+        "rms_xy_cm": 3.3084353697077606,
+        "mean_xy_cm": 2.9421707894177556,
+        "max_xy_cm": 5.206747232252075
+      },
+      "points": {
+        "centro": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            24.903463835373003,
+            29.580045525233256
+          ],
+          "dx_cm": -0.09653616462699688,
+          "dy_cm": -0.41995447476674386,
+          "error_xy_cm": 0.430907173249068
+        },
+        "esquerda": {
+          "group": "train",
+          "expected_xy_cm": [
+            15.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            14.175090252733325,
+            29.525469012309824
+          ],
+          "dx_cm": -0.8249097472666751,
+          "dy_cm": -0.47453098769017643,
+          "error_xy_cm": 0.9516594713519034
+        },
+        "direita": {
+          "group": "train",
+          "expected_xy_cm": [
+            35.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            35.52167024949624,
+            30.137380695827552
+          ],
+          "dx_cm": 0.5216702494962391,
+          "dy_cm": 0.1373806958275523,
+          "error_xy_cm": 0.5394564901783375
+        },
+        "superior": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            25.505843672957578,
+            41.31012639925513
+          ],
+          "dx_cm": 0.5058436729575781,
+          "dy_cm": 1.3101263992551324,
+          "error_xy_cm": 1.4043891923168705
+        },
+        "inferior": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            24.89393198943985,
+            19.44697836737419
+          ],
+          "dx_cm": -0.10606801056015058,
+          "dy_cm": -0.5530216326258106,
+          "error_xy_cm": 0.5631015441430659
+        },
+        "esquerda_fundo": {
+          "group": "validation",
+          "expected_xy_cm": [
+            15.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            14.48197496949878,
+            38.394954527368206
+          ],
+          "dx_cm": -0.5180250305012208,
+          "dy_cm": -1.6050454726317938,
+          "error_xy_cm": 1.6865707519821422
+        },
+        "direita_fundo": {
+          "group": "validation",
+          "expected_xy_cm": [
+            35.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            36.27056537085369,
+            39.29743769867316
+          ],
+          "dx_cm": 1.2705653708536886,
+          "dy_cm": -0.7025623013268429,
+          "error_xy_cm": 1.4518712576734347
+        },
+        "esquerda_frente": {
+          "group": "validation",
+          "expected_xy_cm": [
+            15.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            14.707092244725384,
+            16.58905942031105
+          ],
+          "dx_cm": -0.29290775527461577,
+          "dy_cm": -3.410940579688951,
+          "error_xy_cm": 3.42349391576337
+        },
+        "direita_frente": {
+          "group": "validation",
+          "expected_xy_cm": [
+            35.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            36.87671327870802,
+            15.143235232164765
+          ],
+          "dx_cm": 1.8767132787080172,
+          "dy_cm": -4.8567647678352355,
+          "error_xy_cm": 5.206747232252075
+        }
+      }
+    },
+    "similaridade_2d": {
+      "train": {
+        "rms_xy_cm": 0.4329321871268887,
+        "mean_xy_cm": 0.41272817193204786,
+        "max_xy_cm": 0.6455045691156096
+      },
+      "validation": {
+        "rms_xy_cm": 2.6464239974628825,
+        "mean_xy_cm": 2.5043910658210478,
+        "max_xy_cm": 3.8449774840344397
+      },
+      "points": {
+        "centro": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            24.910844158000526,
+            29.612151622721466
+          ],
+          "dx_cm": -0.08915584199947446,
+          "dy_cm": -0.3878483772785337,
+          "error_xy_cm": 0.39796372689006104
+        },
+        "esquerda": {
+          "group": "train",
+          "expected_xy_cm": [
+            15.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            15.002669498887919,
+            29.561747559312845
+          ],
+          "dx_cm": 0.0026694988879185644,
+          "dy_cm": -0.43825244068715463,
+          "error_xy_cm": 0.4382605708851306
+        },
+        "direita": {
+          "group": "train",
+          "expected_xy_cm": [
+            35.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            34.71727408022896,
+            30.12687775258428
+          ],
+          "dx_cm": -0.282725919771039,
+          "dy_cm": 0.12687775258428147,
+          "error_xy_cm": 0.3098901576546408
+        },
+        "superior": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            25.467171228077007,
+            40.445451672357564
+          ],
+          "dx_cm": 0.4671712280770066,
+          "dy_cm": 0.44545167235756367,
+          "error_xy_cm": 0.6455045691156096
+        },
+        "inferior": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            24.902041034805578,
+            20.25377139302384
+          ],
+          "dx_cm": -0.09795896519442238,
+          "dy_cm": 0.25377139302383966,
+          "error_xy_cm": 0.2720218351147976
+        },
+        "esquerda_fundo": {
+          "group": "validation",
+          "expected_xy_cm": [
+            15.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            15.28609245675776,
+            37.75314870159532
+          ],
+          "dx_cm": 0.2860924567577605,
+          "dy_cm": -2.2468512984046782,
+          "error_xy_cm": 2.2649921966656925
+        },
+        "direita_fundo": {
+          "group": "validation",
+          "expected_xy_cm": [
+            35.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            35.40891513901667,
+            38.58663579256212
+          ],
+          "dx_cm": 0.40891513901667054,
+          "dy_cm": -1.4133642074378798,
+          "error_xy_cm": 1.4713293220022257
+        },
+        "esquerda_frente": {
+          "group": "validation",
+          "expected_xy_cm": [
+            15.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            15.4939992065132,
+            17.614344282197827
+          ],
+          "dx_cm": 0.49399920651319995,
+          "dy_cm": -2.385655717802173,
+          "error_xy_cm": 2.436265260581834
+        },
+        "direita_frente": {
+          "group": "validation",
+          "expected_xy_cm": [
+            35.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            35.968722205205594,
+            16.27905534280965
+          ],
+          "dx_cm": 0.9687222052055944,
+          "dy_cm": -3.7209446571903513,
+          "error_xy_cm": 3.8449774840344397
+        }
+      }
+    },
+    "afim_2d": {
+      "train": {
+        "rms_xy_cm": 0.32559103745930534,
+        "mean_xy_cm": 0.31270751985014106,
+        "max_xy_cm": 0.4069354238429681
+      },
+      "validation": {
+        "rms_xy_cm": 2.7156444262740487,
+        "mean_xy_cm": 2.5426131910107617,
+        "max_xy_cm": 4.185987912809291
+      },
+      "points": {
+        "centro": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            24.920912123042697,
+            29.618942816736038
+          ],
+          "dx_cm": -0.07908787695730268,
+          "dy_cm": -0.38105718326396243,
+          "error_xy_cm": 0.38917794027755287
+        },
+        "esquerda": {
+          "group": "train",
+          "expected_xy_cm": [
+            15.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            14.867824707802034,
+            29.859718394185954
+          ],
+          "dx_cm": -0.13217529219796553,
+          "dy_cm": -0.14028160581404592,
+          "error_xy_cm": 0.19274137282219644
+        },
+        "direita": {
+          "group": "train",
+          "expected_xy_cm": [
+            35.0,
+            30.0
+          ],
+          "estimated_xy_cm": [
+            34.8571214236925,
+            29.840474411295645
+          ],
+          "dx_cm": -0.14287857630750267,
+          "dy_cm": -0.15952558870435496,
+          "error_xy_cm": 0.21415578679813882
+        },
+        "superior": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            25.167448881286244,
+            40.31928145002751
+          ],
+          "dx_cm": 0.16744888128624424,
+          "dy_cm": 0.3192814500275105,
+          "error_xy_cm": 0.3605270755098491
+        },
+        "inferior": {
+          "group": "train",
+          "expected_xy_cm": [
+            25.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            25.18669286417657,
+            20.3615829277549
+          ],
+          "dx_cm": 0.18669286417657105,
+          "dy_cm": 0.361582927754899,
+          "error_xy_cm": 0.4069354238429681
+        },
+        "esquerda_fundo": {
+          "group": "validation",
+          "expected_xy_cm": [
+            15.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            14.91497779015382,
+            37.95460867814886
+          ],
+          "dx_cm": -0.08502220984617992,
+          "dy_cm": -2.0453913218511417,
+          "error_xy_cm": 2.047157647977089
+        },
+        "direita_fundo": {
+          "group": "validation",
+          "expected_xy_cm": [
+            35.0,
+            40.0
+          ],
+          "estimated_xy_cm": [
+            35.31064641266363,
+            38.188857901543976
+          ],
+          "dx_cm": 0.3106464126636297,
+          "dy_cm": -1.811142098456024,
+          "error_xy_cm": 1.8375899690900777
+        },
+        "esquerda_frente": {
+          "group": "validation",
+          "expected_xy_cm": [
+            15.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            15.717128101703333,
+            18.026541171140487
+          ],
+          "dx_cm": 0.7171281017033326,
+          "dy_cm": -1.9734588288595134,
+          "error_xy_cm": 2.0997172341665884
+        },
+        "direita_frente": {
+          "group": "validation",
+          "expected_xy_cm": [
+            35.0,
+            20.0
+          ],
+          "estimated_xy_cm": [
+            36.533560449141206,
+            16.105043369302386
+          ],
+          "dx_cm": 1.5335604491412056,
+          "dy_cm": -3.8949566306976138,
+          "error_xy_cm": 4.185987912809291
+        }
+      }
+    }
+  },
+  "differentials": {
+    "similaridade_2d": {
+      "direita_frente_erro_anterior_cm": 5.206747232252075,
+      "direita_frente_erro_novo_cm": 3.8449774840344397,
+      "direita_frente_reducao_cm": 1.3617697482176356,
+      "direita_frente_reducao_percent": 26.153943863117572,
+      "rms_validacao_reducao_cm": 0.6620113722448782,
+      "rms_validacao_reducao_percent": 20.009802165286203
+    },
+    "afim_2d": {
+      "direita_frente_erro_anterior_cm": 5.206747232252075,
+      "direita_frente_erro_novo_cm": 4.185987912809291,
+      "direita_frente_reducao_cm": 1.0207593194427842,
+      "direita_frente_reducao_percent": 19.604549134244703,
+      "rms_validacao_reducao_cm": 0.592790943433712,
+      "rms_validacao_reducao_percent": 17.917561541668384
+    }
+  },
+  "best_on_current_validation": "similaridade_2d",
+  "similarity_parameters": {
+    "scale": 0.9235486239168359,
+    "rotation_row_vectors": [
+      [
+        0.9999999999999998,
+        2.0735704638371362e-16
+      ],
+      [
+        -8.191792905981421e-17,
+        0.9999999999999998
+      ]
+    ],
+    "translation_cm": [
+      1.911284402079108,
+      2.2935412824949317
+    ]
+  },
+  "affine_parameters_row_vectors": [
+    [
+      0.9371939690534096,
+      -0.027090493792745883
+    ],
+    [
+      -0.027110639392467654,
+      0.9136047326217651
+    ],
+    [
+      2.3834699554388012,
+      3.269120366165711
+    ]
+  ],
+  "warning": "Modelos 2D válidos apenas para a altura fixa do marcador (7,3 cm). Não usar para navegação antes de nova validação independente."
+}

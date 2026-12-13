@@ -1,0 +1,3515 @@
+{
+  "experiment": "EXP66V_R2_1_SUPERVISED_INDEPENDENT_SEGMENT",
+  "maximum": 5,
+  "caps": {
+    "0": 3,
+    "1": 0
+  },
+  "previous_sha256": "7a431dd837a7ee556cdda970350b3bd51198cd6e8ecaf400ca91875c71d9d943",
+  "r1_sha256": "6360f6978183ffd97507f8d3e0a71ddcb51df77d1a509aa8fa188103a70acb6c",
+  "result": "INDEPENDENT_CAPS_VERIFIED",
+  "error": null,
+  "source_sha256": "0e1936b8e7e8c46948e1341727c38eb4f2f54347ed2c9b14f26056654ccd5884",
+  "review_sha256": "5f38770e05ee5a8439bffaf353c3f99682e0102363d1cf0cc5e9ea6dc12e36db",
+  "bench_sha256": "257bc8692170dc2a57f928b7db9cfec1c7c3671f52e6ec71bd4e9a783569f7a4",
+  "script_sha256": "a6a4c5b6007c0e4286e16f2ab6426403d967dfcc5ab0421f73e2ed446f2fd70b",
+  "sources": {
+    "scripts/validar_feedback_m4_session_v422.py": "ae1c5abc870a622c1a5c1e8062eac12e46ced32fc22ef90bd56e1f2b51c6b346",
+    "scripts/validar_corredor_m4_cde_v422.py": "28095ed0d1f9dc1b1106b4c0ab92936cd8b2426fa801922da8d64c20d13f702c",
+    "scripts/validar_politica_marcadores_v422.py": "a7bd1129290d9e1d84fba75ba7fec590de8c91d6fc820240193b88259513be26",
+    "scripts/observar_m4_v422.py": "19bead449c3416c8ff1562ef85952275fc6a60090f81e5a247cd2d05d0c08b6d",
+    "scripts/recuperar_calibracao_v422.py": "b3786c1a32c8e04f8c47dc25457f5ee6c8058c9814134ae025be62c96dfbeeb5",
+    "scripts/simular_exp61g_v422.py": "bd52e952ff19990e11ef22dfba2c08e74862c99353b4df94ba7c2ccf80048be0",
+    "src/navigation/localization_v422.py": "41084fdea132151c16dd413922fe9cdc801d200ccaf6af894697180de9c2327e",
+    "src/navigation/conservative_supervisor_v422.py": "91974e04ceefa58ea86c4c64d3b2786a2d4aadc3cc720904786830f489a0b7e6",
+    "config/geometry_v422_100x130.json": "a9734fab4c98574344cc7c2e18d51826192f26d13bcef81048963598dd5215c5",
+    "scripts/validar_autorizacao_integrada_v422.py": "a9117de9effc56bd3cc05a14a1d57187953f14f9b1043ffd300ec2388c724275",
+    "scripts/validar_ipc_m4_v422.py": "15377997af860bf714a847b6025a7f2098235275d0adee957bc82a116634d7f2",
+    "scripts/validar_sequencia_live_v422.py": "31b30a89bf838d35e2dfad992c7b7653ea0411c332824bbac0888d747582a8ca",
+    "scripts/run_cooperative_physical_trial_v421.py": "9236a41eb92418009bbac1d364207d738b93534ffc7b1968b4d97ca67dd30735",
+    "scripts/run_cooperative_two_pulse_trial_v42105.py": "7022c31bdfa26cafbdf23544c93af9389d615074d91761b2572c87137b399587",
+    "src/execution/thymio_physical.py": "70e658051032d575da954fc2d1dffdd66467844df6ceef21d8254cdc086d8fd4",
+    "src/execution/thymio_cooperative_telemetry_v421.py": "4c55360dcdf64b3e2bc372fce1e72033ec5033485b971b591fdcbea235b02110",
+    "src/navigation/physical_feedback_v421.py": "0d6d80b98ccb95594abb522d0ea7da01a0f476c5ebb05d755efbf06e5d6173d6",
+    "src/execution/cooperative_mission_transport_v421.py": "afa645c5444ca311f248b2b2c7c09baa02ed46bfae1197457f53accf7c798845",
+    "config/robots/physical_geometry_v42105.json": "d28dfbe558f3786ffc17f030830cc5b808d757e9847b4f3acb229fe2f47cb8bf",
+    "config/robots/motion_model_thymio_v409.json": "11e460c5dfc95b3a0d35b9facad9c6891acefe1c1d247c3cd7b436e9c78cb72c",
+    "config/robots/motion_model_keyestudio_v407.json": "aa14c50d41824cbac1d2bb685e930f07fa370d2ac5d3718e516703a5e03fb42e",
+    "src/navigation/geometry_safety_v42105.py": "3c0dbcc215a4cd0a5d6c3eb21cc403f94ee519178ff55d63a5ece576afdc3f54",
+    "src/navigation/conservative_supervisor_v42105.py": "69c8caf81ad1793c0a664ff7a12cd046f92062f41a22fde08a257c1d4593ea02",
+    "src/navigation/experimental_motion_model.py": "7a2fd81cffccef3b72c8503934d0ae95005a771b0533fc3fa3362713c46d9141",
+    "src/navigation/incremental_controller.py": "34a0098db3251e72c4ae161396dcf939a127d8a9fe4821448b7819514faf247e",
+    "scripts/planner_exp65f_physical_candidate.py": "98a713d756c75adadec6bcc7b7e87e78515bc7c8f1fca60fa0af890fed8756dc",
+    "scripts/execution_exp65f_candidate_v422.py": "a9813dbdd9da97c6d0ec3c7b3c7f67d0dacb34fe573775dc4bd9eb63087d7997",
+    "src/navigation/physical_feedback_exp65f_v422.py": "76399ade53af8a186eb622c50cd5b8f2d1865b0a7cedd89e5e4e95b0a85ef23d",
+    "scripts/run_cooperative_two_pulse_trial_v422.py": "9d5fe96c3137c1ae66ebcb4ee255aa00a39f35964cba8a345ba7917e428d5d55",
+    "scripts/planner_exp65e_simulated.py": "5403d48de38c11aa8944700d6dccb00e1a676a4354dd3b84f8c79fd261130b0a",
+    "scripts/producer_m4_extended_v422.py": "42d967d0a15853893ce41da059d3fe81211cf525e5e4c7a4009cde268f5648cd",
+    "scripts/run_exp65f_physical_preflight_v422.py": "690b9a5a73f66b95f27bc30234d76a9a2f9faba362c85a9d16956059e0e465da",
+    "scripts/mission_budget_exp66_v422.py": "72b9db56426068e679edee806e7a9fb7dc0ae1cef87a55452d31ac4f0f5a1793",
+    "scripts/run_exp66a2_forward_candidate_v422.py": "5cd97204b7349c7a4b503b1278284e665e1fb783ac6262ba5774664385e65f21",
+    "scripts/planner_exp66_generalized_candidate_v422.py": "1f4404e424d78686a71a1de32c0d30d309021b4e35f226fb3c7b291367c596f0",
+    "scripts/execution_exp66_generalized_candidate_v422.py": "788d5ea4023787812b507881dd6d445a1a9473e6200be85ec33049147a72db1c",
+    "scripts/rotation_envelope_exp66_r2_v422.py": "a458b6a3ebd2cfc8e95ee7b9f909a68c5a45ce43cd0de3f90a24c44fbaa31bf3",
+    "scripts/run_exp66g_coordinator_candidate_v422.py": "f0c9c3dea02c049a39d8192b12c0e64bd6abab02ae82560e272250bb23624995",
+    "scripts/run_exp66g_forward_single_v422.py": "905b60fea8fcaf505bcacbcf0ab206633cacb039eb93bab2ecaf3ae69eb785ba",
+    "scripts/planner_exp66_generalized_r3_v422.py": "4778a62c38af06bd7bc36ebcd360575f8f897b7192146303ab5c0a29e79f9f55",
+    "scripts/rotation_envelope_exp66_r3_v422.py": "90162a4358eb12462ce1e06e9e0776887071a85987f6c5cade135b8424bb821a",
+    "scripts/planner_exp66_hysteresis_v422.py": "3496e8665164a1d6cc087d54b1183ab6ff9420feb0994e23b3d9ca682c09e8f9",
+    "scripts/run_exp66l_r2_coordinator_v422.py": "0654b108cd91b88ae34156def408e00b8aeb9f34b8f865177c4b00b83e452f35",
+    "scripts/producer_m4_exp66l_r2_v422.py": "1ea928482c45996eeffabe46b8f15be7403cdd4a3855d910b746fdbad688444a",
+    "scripts/planner_exp66l_r2_v422.py": "603f0b850471f2769b2847ca83723714529911f8b816249c4a7e0d9a29cde4c2",
+    "scripts/run_exp66l_r1_coordinator_v422.py": "a50df165e899d772585a33770f63bd4dc37757733ebc166b6568f63c85eb6495",
+    "scripts/planner_exp66k_v422.py": "c4f6b31f818987a90ee8cc242b14ca57ddcb713e6885999a55c114cfe7502c07",
+    "scripts/run_exp66j_offline.py": "4a77a34f5e6d23c7aeae56bd3159685f5ccadf79227d1712a6d12cde518554a9",
+    "scripts/run_exp66k_coordinator_v422.py": "46b6ec329612a23a9f20868e311547e868dc5b36eba260cdb2e37f2ca2cd0155",
+    "scripts/run_exp66h_coordinator_v422.py": "fe02657f4bd74155b93af272e627964062067de0514502abcfd34a07d982e5f6"
+  },
+  "rows": [
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.51999477100484,
+          "y_cm": 49.263600144081394,
+          "robot_heading_deg": 93.06076123322316,
+          "marker_size_max_error_percent": 4.167321045512717,
+          "marker_sides_cm": [
+            9.722746133442929,
+            9.793866700208438,
+            9.709323547575252,
+            9.583267895448728
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.69133054078607,
+          "y_cm": 52.208614981236,
+          "robot_heading_deg": 91.79862527361922,
+          "marker_size_max_error_percent": 6.38239153086364,
+          "marker_sides_cm": [
+            10.935723231871597,
+            10.269903488907827,
+            11.170151110740681,
+            10.29923977822263
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.94782123130469,
+          "maximum_px": 99.41257349061576,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.15024861140864,
+          "maximum_px": 101.77869528912176,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.46103888091889,
+          "maximum_px": 103.41113797055145,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.21637924624372948,
+          "maximum_px": 0.548230636061758,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 1,
+      "sensor_timestamp_ns": 35961494239000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 358.758704
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.519688096848657,
+          "y_cm": 49.267480493407206,
+          "robot_heading_deg": 93.02836328383614,
+          "marker_size_max_error_percent": 4.188936254335274,
+          "marker_sides_cm": [
+            9.727033328003985,
+            9.791303907549871,
+            9.709363665236614,
+            9.581106374566472
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.6928900764176,
+          "y_cm": 52.20748719360398,
+          "robot_heading_deg": 91.80473928891001,
+          "marker_size_max_error_percent": 6.454671790075928,
+          "marker_sides_cm": [
+            10.939692318485484,
+            10.265312922956525,
+            11.177740537957972,
+            10.295603977403712
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.97588403831149,
+          "maximum_px": 99.63193756882718,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.17802245261325,
+          "maximum_px": 101.98737683264078,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.48867363029503,
+          "maximum_px": 103.61686344949426,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.21572006343503158,
+          "maximum_px": 0.46360909519821564,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 2,
+      "sensor_timestamp_ns": 35961794288000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 332.850684
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.523698404946995,
+          "y_cm": 49.264957059646925,
+          "robot_heading_deg": 93.0856397317039,
+          "marker_size_max_error_percent": 4.117783950611487,
+          "marker_sides_cm": [
+            9.721600296600496,
+            9.800601740406126,
+            9.704111981899128,
+            9.588221604938852
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68869788104612,
+          "y_cm": 52.21032918138634,
+          "robot_heading_deg": 91.79984079431415,
+          "marker_size_max_error_percent": 6.321316119453013,
+          "marker_sides_cm": [
+            10.940599024726685,
+            10.271154386451782,
+            11.163738192542565,
+            10.291802995901916
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.98463416737073,
+          "maximum_px": 99.5263294041395,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.18743491916325,
+          "maximum_px": 101.89211643430578,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.49829219792254,
+          "maximum_px": 103.52444441876385,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.26044854325770533,
+          "maximum_px": 0.4670931948971882,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 3,
+      "sensor_timestamp_ns": 35962994453000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 326.366965
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.522476567999064,
+          "y_cm": 49.26330868061199,
+          "robot_heading_deg": 93.08808143003779,
+          "marker_size_max_error_percent": 4.14349781998995,
+          "marker_sides_cm": [
+            9.721593218248803,
+            9.79680977921497,
+            9.70975915545765,
+            9.585650218001005
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68861023171502,
+          "y_cm": 52.206147241266144,
+          "robot_heading_deg": 91.80305197314391,
+          "marker_size_max_error_percent": 6.363985016743401,
+          "marker_sides_cm": [
+            10.939079138741736,
+            10.268128911129645,
+            11.168218426758058,
+            10.29520046301675
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.96646054648251,
+          "maximum_px": 99.47657201718694,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.16946384700985,
+          "maximum_px": 101.84178744922818,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.48037541687306,
+          "maximum_px": 103.47397024983951,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.25446524524553654,
+          "maximum_px": 0.4855812411985118,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 4,
+      "sensor_timestamp_ns": 35963294501000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 335.360581
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.486440763090496,
+          "y_cm": 50.71573122685141,
+          "robot_heading_deg": 92.94353377438773,
+          "marker_size_max_error_percent": 4.4087465163286215,
+          "marker_sides_cm": [
+            9.725203517310788,
+            9.77348881990139,
+            9.722156199475531,
+            9.559125348367138
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.69194550006866,
+          "y_cm": 52.208450682131286,
+          "robot_heading_deg": 91.8189262421148,
+          "marker_size_max_error_percent": 6.441070785190672,
+          "marker_sides_cm": [
+            10.93558765074692,
+            10.27037274468865,
+            11.176312432445021,
+            10.297457647717597
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.9843566860632,
+          "maximum_px": 99.4672322100435,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.18811935802472,
+          "maximum_px": 101.83183273084013,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.49900986674864,
+          "maximum_px": 103.46385014666836,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.2791700756988154,
+          "maximum_px": 0.5878128650476877,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 5,
+      "sensor_timestamp_ns": 35965994884000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 339.018347
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.48826582411998,
+          "y_cm": 50.713391778116026,
+          "robot_heading_deg": 92.95548785759587,
+          "marker_size_max_error_percent": 4.4174903694762735,
+          "marker_sides_cm": [
+            9.723856508044614,
+            9.776546194056408,
+            9.72457892733393,
+            9.558250963052373
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68877455641763,
+          "y_cm": 52.20678387584906,
+          "robot_heading_deg": 91.81954073833418,
+          "marker_size_max_error_percent": 6.4626426560417505,
+          "marker_sides_cm": [
+            10.948381867223338,
+            10.267225849643975,
+            11.178577478884383,
+            10.298544670712893
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.97226254007184,
+          "maximum_px": 99.57168461871488,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.17567003950984,
+          "maximum_px": 101.93425302964161,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.48647208474135,
+          "maximum_px": 103.56569554151429,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.26117109410057465,
+          "maximum_px": 0.5938199815164753,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 6,
+      "sensor_timestamp_ns": 35966294933000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 337.554455
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.48915687397195,
+          "y_cm": 50.717336882931704,
+          "robot_heading_deg": 92.93704846591334,
+          "marker_size_max_error_percent": 4.348282354196953,
+          "marker_sides_cm": [
+            9.724905414039611,
+            9.79051705759738,
+            9.715939297813284,
+            9.565171764580304
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.6843780714295,
+          "y_cm": 52.20970309436435,
+          "robot_heading_deg": 91.81878018706658,
+          "marker_size_max_error_percent": 6.402145004419535,
+          "marker_sides_cm": [
+            10.956016870728458,
+            10.274042446263886,
+            11.172225225464052,
+            10.299178961738654
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.96350184845726,
+          "maximum_px": 99.56778801662232,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.16696303349698,
+          "maximum_px": 101.93318986601965,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.47779242279384,
+          "maximum_px": 103.56540445212798,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.28930961578783465,
+          "maximum_px": 0.6508728476926589,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 7,
+      "sensor_timestamp_ns": 35968495242000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 335.889723
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.486947299047344,
+          "y_cm": 50.71841372859755,
+          "robot_heading_deg": 92.94414797812789,
+          "marker_size_max_error_percent": 4.383243696956218,
+          "marker_sides_cm": [
+            9.726739854918293,
+            9.782812686725691,
+            9.713523090465955,
+            9.561675630304379
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68738243359334,
+          "y_cm": 52.20596687134596,
+          "robot_heading_deg": 91.81792372983534,
+          "marker_size_max_error_percent": 6.432250816677709,
+          "marker_sides_cm": [
+            10.948795978085895,
+            10.269568115011955,
+            11.17538633575116,
+            10.300483766140681
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.96875693166444,
+          "maximum_px": 99.53653584355234,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.17267454154796,
+          "maximum_px": 101.90116368476973,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.48363163427445,
+          "maximum_px": 103.53317413470039,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.29370584991643006,
+          "maximum_px": 0.6800547138987487,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 8,
+      "sensor_timestamp_ns": 35968795289000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 325.01208
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.4522379710001,
+          "y_cm": 52.18667533055218,
+          "robot_heading_deg": 92.90662739920441,
+          "marker_size_max_error_percent": 4.7118271897828246,
+          "marker_sides_cm": [
+            9.73355298428506,
+            9.75746288284524,
+            9.718742620615881,
+            9.528817281021718
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68947716628288,
+          "y_cm": 52.2058802246332,
+          "robot_heading_deg": 91.81982366279715,
+          "marker_size_max_error_percent": 6.300538811703582,
+          "marker_sides_cm": [
+            10.930144024684838,
+            10.269916729001842,
+            11.161556575228875,
+            10.299236073687009
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.94485616096335,
+          "maximum_px": 99.34905344074494,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.1493594328432,
+          "maximum_px": 101.7142138596962,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.46020465554331,
+          "maximum_px": 103.34640822385016,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.326779960554787,
+          "maximum_px": 0.6616636573148552,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 9,
+      "sensor_timestamp_ns": 35971495673000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 327.935834
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.451931487996415,
+          "y_cm": 52.18688226370607,
+          "robot_heading_deg": 92.90251093439258,
+          "marker_size_max_error_percent": 4.654205937897338,
+          "marker_sides_cm": [
+            9.729774779668846,
+            9.761067406737405,
+            9.720949069017383,
+            9.534579406210266
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.69176360985159,
+          "y_cm": 52.20720969644754,
+          "robot_heading_deg": 91.81020209118145,
+          "marker_size_max_error_percent": 6.398988999908006,
+          "marker_sides_cm": [
+            10.931969805536163,
+            10.269760980557324,
+            11.171893844990342,
+            10.297046225227295
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.96300032187244,
+          "maximum_px": 99.3040754327567,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.16735548114367,
+          "maximum_px": 101.67089810239871,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.47826705957404,
+          "maximum_px": 103.30355397983149,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.3279987702604284,
+          "maximum_px": 0.6418923867051244,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 10,
+      "sensor_timestamp_ns": 35971795721000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 333.122102
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.450072782802405,
+          "y_cm": 52.188009723826426,
+          "robot_heading_deg": 92.92202059354861,
+          "marker_size_max_error_percent": 4.659064450182216,
+          "marker_sides_cm": [
+            9.732125729496298,
+            9.761173688251349,
+            9.719015931298726,
+            9.534093554981778
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68927033685874,
+          "y_cm": 52.204725035263415,
+          "robot_heading_deg": 91.81493596585011,
+          "marker_size_max_error_percent": 6.492642795273551,
+          "marker_sides_cm": [
+            10.944526446311395,
+            10.268219020413973,
+            11.181727493503722,
+            10.301194561196322
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.89960109477894,
+          "maximum_px": 99.35862843206884,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.10418792616086,
+          "maximum_px": 101.72482796375166,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.41501371785961,
+          "maximum_px": 103.35730301051436,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.30040289134278736,
+          "maximum_px": 0.5889900066785138,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 11,
+      "sensor_timestamp_ns": 35973996032000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 346.412085
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.455565698204733,
+          "y_cm": 52.18246991339849,
+          "robot_heading_deg": 92.93501012166092,
+          "marker_size_max_error_percent": 4.81084148303953,
+          "marker_sides_cm": [
+            9.727101656787536,
+            9.762821294944441,
+            9.72214376030695,
+            9.518915851696047
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68990018632594,
+          "y_cm": 52.20391366771303,
+          "robot_heading_deg": 91.81882079890113,
+          "marker_size_max_error_percent": 6.481014467275847,
+          "marker_sides_cm": [
+            10.938611257302703,
+            10.267801678718948,
+            11.180506519063965,
+            10.300269679507432
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.91108138262456,
+          "maximum_px": 99.37678174250767,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.1154030060212,
+          "maximum_px": 101.73929943476685,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.42593602400447,
+          "maximum_px": 103.3707687199012,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.3403938455565626,
+          "maximum_px": 0.6185844914079324,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 12,
+      "sensor_timestamp_ns": 35974296076000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 375.246389
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.40790667780386,
+          "y_cm": 53.679172561167455,
+          "robot_heading_deg": 92.9752936777927,
+          "marker_size_max_error_percent": 4.728313671674056,
+          "marker_sides_cm": [
+            9.722785611811952,
+            9.752276663126784,
+            9.708554160662509,
+            9.527168632832595
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.69067437831887,
+          "y_cm": 52.20424243324139,
+          "robot_heading_deg": 91.82075151111519,
+          "marker_size_max_error_percent": 6.4086769523029385,
+          "marker_sides_cm": [
+            10.927829897211678,
+            10.265309781207735,
+            11.172911079991808,
+            10.292735793014915
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.94434793364162,
+          "maximum_px": 99.40344011204753,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.14928685801007,
+          "maximum_px": 101.77070199301193,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.46007585740625,
+          "maximum_px": 103.40345663657344,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.36176431925509694,
+          "maximum_px": 0.7964774752661765,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 13,
+      "sensor_timestamp_ns": 35977096474000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 336.462782
+    },
+    {
+      "robots": {
+        "0": {
+          "x_cm": 22.404949573071445,
+          "y_cm": 53.681353420883774,
+          "robot_heading_deg": 92.95127016098348,
+          "marker_size_max_error_percent": 4.767540145300819,
+          "marker_sides_cm": [
+            9.727623327242423,
+            9.743159061640235,
+            9.711805648892168,
+            9.523245985469918
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68978925021622,
+          "y_cm": 52.20441997845181,
+          "robot_heading_deg": 91.8077688505,
+          "marker_size_max_error_percent": 6.400494514981392,
+          "marker_sides_cm": [
+            10.9301895333127,
+            10.263396144201444,
+            11.172051924073047,
+            10.291261898130529
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "geometry_quality": {
+        "ORIGINAL": {
+          "rms_px": 88.94491088902852,
+          "maximum_px": 99.31873102521047,
+          "pass": false
+        },
+        "A01": {
+          "rms_px": 92.15030959506797,
+          "maximum_px": 101.68853683161765,
+          "pass": false
+        },
+        "E00": {
+          "rms_px": 93.46117891832272,
+          "maximum_px": 103.32200055229296,
+          "pass": false
+        },
+        "SESSION_RECOVERED": {
+          "rms_px": 0.3689378162641175,
+          "maximum_px": 0.7488956156340514,
+          "pass": true
+        }
+      },
+      "historical_baseline_alert": true,
+      "experimental_geometry_pass": true,
+      "marker_size_pass": false,
+      "inside_arena": true,
+      "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+      "frame_id": 14,
+      "sensor_timestamp_ns": 35977396526000,
+      "localization_valid": false,
+      "navigation_authorized": false,
+      "physical_commands_sent": 0,
+      "dimensional_policy": {
+        "0": {
+          "historical_pass": true,
+          "candidate_pass": true,
+          "warning": false,
+          "status": "PASS"
+        },
+        "1": {
+          "historical_pass": false,
+          "candidate_pass": true,
+          "warning": true,
+          "status": "WARN"
+        }
+      },
+      "feedback_checks_pass": true,
+      "sensor_age_ms": 329.89521
+    }
+  ],
+  "actions": [
+    {
+      "robot_id": "0",
+      "action": "FORWARD",
+      "before": {
+        "robots": {
+          "0": {
+            "x_cm": 22.522476567999064,
+            "y_cm": 49.26330868061199,
+            "robot_heading_deg": 93.08808143003779,
+            "marker_size_max_error_percent": 4.14349781998995,
+            "marker_sides_cm": [
+              9.721593218248803,
+              9.79680977921497,
+              9.70975915545765,
+              9.585650218001005
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.68861023171502,
+            "y_cm": 52.206147241266144,
+            "robot_heading_deg": 91.80305197314391,
+            "marker_size_max_error_percent": 6.363985016743401,
+            "marker_sides_cm": [
+              10.939079138741736,
+              10.268128911129645,
+              11.168218426758058,
+              10.29520046301675
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.96646054648251,
+            "maximum_px": 99.47657201718694,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.16946384700985,
+            "maximum_px": 101.84178744922818,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.48037541687306,
+            "maximum_px": 103.47397024983951,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.25446524524553654,
+            "maximum_px": 0.4855812411985118,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 4,
+        "sensor_timestamp_ns": 35963294501000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 335.360581
+      },
+      "decision": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "endpoint": {
+          "x_cm": 22.49703600981168,
+          "y_cm": 50.688046671558176,
+          "robot_heading_deg": 92.65304089904029
+        },
+        "amplified_endpoint": {
+          "x_cm": 22.496018387484185,
+          "y_cm": 50.74503619119602,
+          "robot_heading_deg": 92.65304089904029
+        },
+        "margin_cm": 1.5414457411952176
+      },
+      "result": "PASS",
+      "movement": {
+        "sequence": 11353,
+        "command": 5,
+        "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+        "ack_persisted": true,
+        "done_persisted": true,
+        "ack_received": true,
+        "done_received": true,
+        "ack_snapshot_while_active": true,
+        "ack_to_done_s": 0.504369371,
+        "dispatch_ns": 35963672968284,
+        "done_snapshot_ns": 35964363368472,
+        "session": 697,
+        "snapshots": [
+          {
+            "received_ns": 35963718203578,
+            "data": [
+              5,
+              11353,
+              0,
+              0,
+              0,
+              0,
+              697
+            ],
+            "phase": "PENDING"
+          },
+          {
+            "received_ns": 35963788839867,
+            "data": [
+              0,
+              11353,
+              11353,
+              1,
+              11353,
+              0,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35963859295157,
+            "data": [
+              0,
+              11353,
+              11353,
+              1,
+              11353,
+              0,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35963989214635,
+            "data": [
+              0,
+              11353,
+              11353,
+              1,
+              11353,
+              0,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35964060863609,
+            "data": [
+              0,
+              11353,
+              11353,
+              1,
+              11353,
+              0,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35964131472917,
+            "data": [
+              0,
+              11353,
+              11353,
+              1,
+              11353,
+              0,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35964222252448,
+            "data": [
+              0,
+              11353,
+              11353,
+              1,
+              11353,
+              0,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35964292965904,
+            "data": [
+              0,
+              11353,
+              11353,
+              0,
+              11353,
+              11353,
+              697
+            ],
+            "phase": "DONE"
+          },
+          {
+            "received_ns": 35964363368472,
+            "data": [
+              0,
+              11353,
+              11353,
+              0,
+              11353,
+              11353,
+              697
+            ],
+            "phase": "DONE"
+          }
+        ],
+        "events": [
+          {
+            "event_id": 100,
+            "args": [
+              11353
+            ],
+            "received_ns": 35963753389824
+          },
+          {
+            "event_id": 101,
+            "args": [
+              11353
+            ],
+            "received_ns": 35964257759195
+          }
+        ],
+        "final_state": {
+          "left_target": 0,
+          "right_target": 0,
+          "left_speed": 0,
+          "right_speed": 0,
+          "timer_period": [
+            0,
+            50
+          ],
+          "button_center": 0
+        }
+      },
+      "after1": {
+        "robots": {
+          "0": {
+            "x_cm": 22.486440763090496,
+            "y_cm": 50.71573122685141,
+            "robot_heading_deg": 92.94353377438773,
+            "marker_size_max_error_percent": 4.4087465163286215,
+            "marker_sides_cm": [
+              9.725203517310788,
+              9.77348881990139,
+              9.722156199475531,
+              9.559125348367138
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.69194550006866,
+            "y_cm": 52.208450682131286,
+            "robot_heading_deg": 91.8189262421148,
+            "marker_size_max_error_percent": 6.441070785190672,
+            "marker_sides_cm": [
+              10.93558765074692,
+              10.27037274468865,
+              11.176312432445021,
+              10.297457647717597
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.9843566860632,
+            "maximum_px": 99.4672322100435,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.18811935802472,
+            "maximum_px": 101.83183273084013,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.49900986674864,
+            "maximum_px": 103.46385014666836,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.2791700756988154,
+            "maximum_px": 0.5878128650476877,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 5,
+        "sensor_timestamp_ns": 35965994884000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 339.018347
+      },
+      "after2": {
+        "robots": {
+          "0": {
+            "x_cm": 22.48826582411998,
+            "y_cm": 50.713391778116026,
+            "robot_heading_deg": 92.95548785759587,
+            "marker_size_max_error_percent": 4.4174903694762735,
+            "marker_sides_cm": [
+              9.723856508044614,
+              9.776546194056408,
+              9.72457892733393,
+              9.558250963052373
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.68877455641763,
+            "y_cm": 52.20678387584906,
+            "robot_heading_deg": 91.81954073833418,
+            "marker_size_max_error_percent": 6.4626426560417505,
+            "marker_sides_cm": [
+              10.948381867223338,
+              10.267225849643975,
+              11.178577478884383,
+              10.298544670712893
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.97226254007184,
+            "maximum_px": 99.57168461871488,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.17567003950984,
+            "maximum_px": 101.93425302964161,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.48647208474135,
+            "maximum_px": 103.56569554151429,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.26117109410057465,
+            "maximum_px": 0.5938199815164753,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 6,
+        "sensor_timestamp_ns": 35966294933000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 337.554455
+      },
+      "motion_metrics": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "after1": {
+          "robot_id": "0",
+          "longitudinal_cm": 1.4522547690814758,
+          "lateral_cm": -0.04226011997277586,
+          "rotation_deg": -0.144547655650058,
+          "action": "FORWARD",
+          "physical_motion_authorized": false
+        },
+        "after2": {
+          "robot_id": "0",
+          "longitudinal_cm": 1.4498203994225924,
+          "lateral_cm": -0.04395650215575995,
+          "rotation_deg": -0.1325935724419196,
+          "action": "FORWARD",
+          "physical_motion_authorized": false
+        },
+        "post_stop_stability": {
+          "0": {
+            "displacement_cm": 0.002967131299224434,
+            "rotation_deg": 0.0119540832081384
+          },
+          "1": {
+            "displacement_cm": 0.003582335386372436,
+            "rotation_deg": 0.0006144962193843639
+          }
+        },
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      }
+    },
+    {
+      "robot_id": "0",
+      "action": "FORWARD",
+      "before": {
+        "robots": {
+          "0": {
+            "x_cm": 22.486947299047344,
+            "y_cm": 50.71841372859755,
+            "robot_heading_deg": 92.94414797812789,
+            "marker_size_max_error_percent": 4.383243696956218,
+            "marker_sides_cm": [
+              9.726739854918293,
+              9.782812686725691,
+              9.713523090465955,
+              9.561675630304379
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.68738243359334,
+            "y_cm": 52.20596687134596,
+            "robot_heading_deg": 91.81792372983534,
+            "marker_size_max_error_percent": 6.432250816677709,
+            "marker_sides_cm": [
+              10.948795978085895,
+              10.269568115011955,
+              11.17538633575116,
+              10.300483766140681
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.96875693166444,
+            "maximum_px": 99.53653584355234,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.17267454154796,
+            "maximum_px": 101.90116368476973,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.48363163427445,
+            "maximum_px": 103.53317413470039,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.29370584991643006,
+            "maximum_px": 0.6800547138987487,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 8,
+        "sensor_timestamp_ns": 35968795289000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 325.01208
+      },
+      "decision": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "endpoint": {
+          "x_cm": 22.465085919684622,
+          "y_cm": 52.14321113347257,
+          "robot_heading_deg": 92.50910744713039
+        },
+        "amplified_endpoint": {
+          "x_cm": 22.464211464510115,
+          "y_cm": 52.20020302966757,
+          "robot_heading_deg": 92.50910744713039
+        },
+        "margin_cm": 1.5396850807281617
+      },
+      "result": "PASS",
+      "movement": {
+        "sequence": 11354,
+        "command": 5,
+        "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+        "ack_persisted": true,
+        "done_persisted": true,
+        "ack_received": false,
+        "done_received": true,
+        "ack_snapshot_while_active": true,
+        "ack_to_done_s": null,
+        "dispatch_ns": 35969161868710,
+        "done_snapshot_ns": 35969817391615,
+        "session": 697,
+        "snapshots": [
+          {
+            "received_ns": 35969219708048,
+            "data": [
+              0,
+              11354,
+              11354,
+              1,
+              11354,
+              11353,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35969293138243,
+            "data": [
+              0,
+              11354,
+              11354,
+              1,
+              11354,
+              11353,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35969397149800,
+            "data": [
+              0,
+              11354,
+              11354,
+              1,
+              11354,
+              11353,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35969528140388,
+            "data": [
+              0,
+              11354,
+              11354,
+              1,
+              11354,
+              11353,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35969605720394,
+            "data": [
+              0,
+              11354,
+              11354,
+              1,
+              11354,
+              11353,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35969676219869,
+            "data": [
+              0,
+              11354,
+              11354,
+              1,
+              11354,
+              11353,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35969746615807,
+            "data": [
+              0,
+              11354,
+              11354,
+              0,
+              11354,
+              11354,
+              697
+            ],
+            "phase": "DONE"
+          },
+          {
+            "received_ns": 35969817391615,
+            "data": [
+              0,
+              11354,
+              11354,
+              0,
+              11354,
+              11354,
+              697
+            ],
+            "phase": "DONE"
+          }
+        ],
+        "events": [
+          {
+            "event_id": 101,
+            "args": [
+              11354
+            ],
+            "received_ns": 35969701348514
+          }
+        ],
+        "final_state": {
+          "left_target": 0,
+          "right_target": 0,
+          "left_speed": 0,
+          "right_speed": 0,
+          "timer_period": [
+            0,
+            50
+          ],
+          "button_center": 0
+        }
+      },
+      "after1": {
+        "robots": {
+          "0": {
+            "x_cm": 22.4522379710001,
+            "y_cm": 52.18667533055218,
+            "robot_heading_deg": 92.90662739920441,
+            "marker_size_max_error_percent": 4.7118271897828246,
+            "marker_sides_cm": [
+              9.73355298428506,
+              9.75746288284524,
+              9.718742620615881,
+              9.528817281021718
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.68947716628288,
+            "y_cm": 52.2058802246332,
+            "robot_heading_deg": 91.81982366279715,
+            "marker_size_max_error_percent": 6.300538811703582,
+            "marker_sides_cm": [
+              10.930144024684838,
+              10.269916729001842,
+              11.161556575228875,
+              10.299236073687009
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.94485616096335,
+            "maximum_px": 99.34905344074494,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.1493594328432,
+            "maximum_px": 101.7142138596962,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.46020465554331,
+            "maximum_px": 103.34640822385016,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.326779960554787,
+            "maximum_px": 0.6616636573148552,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 9,
+        "sensor_timestamp_ns": 35971495673000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 327.935834
+      },
+      "after2": {
+        "robots": {
+          "0": {
+            "x_cm": 22.451931487996415,
+            "y_cm": 52.18688226370607,
+            "robot_heading_deg": 92.90251093439258,
+            "marker_size_max_error_percent": 4.654205937897338,
+            "marker_sides_cm": [
+              9.729774779668846,
+              9.761067406737405,
+              9.720949069017383,
+              9.534579406210266
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.69176360985159,
+            "y_cm": 52.20720969644754,
+            "robot_heading_deg": 91.81020209118145,
+            "marker_size_max_error_percent": 6.398988999908006,
+            "marker_sides_cm": [
+              10.931969805536163,
+              10.269760980557324,
+              11.171893844990342,
+              10.297046225227295
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.96300032187244,
+            "maximum_px": 99.3040754327567,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.16735548114367,
+            "maximum_px": 101.67089810239871,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.47826705957404,
+            "maximum_px": 103.30355397983149,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.3279987702604284,
+            "maximum_px": 0.6418923867051244,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 10,
+        "sensor_timestamp_ns": 35971795721000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 333.122102
+      },
+      "motion_metrics": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "after1": {
+          "robot_id": "0",
+          "longitudinal_cm": 1.468106367040571,
+          "lateral_cm": -0.04075002187489372,
+          "rotation_deg": -0.03752057892347693,
+          "action": "FORWARD",
+          "physical_motion_authorized": false
+        },
+        "after2": {
+          "robot_id": "0",
+          "longitudinal_cm": 1.468328768781518,
+          "lateral_cm": -0.04045457200207313,
+          "rotation_deg": -0.041637043735306634,
+          "action": "FORWARD",
+          "physical_motion_authorized": false
+        },
+        "post_stop_stability": {
+          "0": {
+            "displacement_cm": 0.0003698015166625039,
+            "rotation_deg": 0.004116464811829701
+          },
+          "1": {
+            "displacement_cm": 0.002644866631423345,
+            "rotation_deg": 0.009621571615696212
+          }
+        },
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      }
+    },
+    {
+      "robot_id": "0",
+      "action": "FORWARD",
+      "before": {
+        "robots": {
+          "0": {
+            "x_cm": 22.455565698204733,
+            "y_cm": 52.18246991339849,
+            "robot_heading_deg": 92.93501012166092,
+            "marker_size_max_error_percent": 4.81084148303953,
+            "marker_sides_cm": [
+              9.727101656787536,
+              9.762821294944441,
+              9.72214376030695,
+              9.518915851696047
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.68990018632594,
+            "y_cm": 52.20391366771303,
+            "robot_heading_deg": 91.81882079890113,
+            "marker_size_max_error_percent": 6.481014467275847,
+            "marker_sides_cm": [
+              10.938611257302703,
+              10.267801678718948,
+              11.180506519063965,
+              10.300269679507432
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.91108138262456,
+            "maximum_px": 99.37678174250767,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.1154030060212,
+            "maximum_px": 101.73929943476685,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.42593602400447,
+            "maximum_px": 103.3707687199012,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.3403938455565626,
+            "maximum_px": 0.6185844914079324,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 12,
+        "sensor_timestamp_ns": 35974296076000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 375.246389
+      },
+      "decision": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "endpoint": {
+          "x_cm": 22.4339315539048,
+          "y_cm": 53.60727078673015,
+          "robot_heading_deg": 92.49996959066343
+        },
+        "amplified_endpoint": {
+          "x_cm": 22.433066188132802,
+          "y_cm": 53.664262821663414,
+          "robot_heading_deg": 92.49996959066343
+        },
+        "margin_cm": 1.0461876380121595
+      },
+      "result": "PASS",
+      "movement": {
+        "sequence": 11355,
+        "command": 5,
+        "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+        "ack_persisted": true,
+        "done_persisted": true,
+        "ack_received": true,
+        "done_received": true,
+        "ack_snapshot_while_active": true,
+        "ack_to_done_s": 0.507624258,
+        "dispatch_ns": 35974713453685,
+        "done_snapshot_ns": 35975427045892,
+        "session": 697,
+        "snapshots": [
+          {
+            "received_ns": 35974757120406,
+            "data": [
+              5,
+              11355,
+              11354,
+              0,
+              11354,
+              11354,
+              697
+            ],
+            "phase": "PENDING"
+          },
+          {
+            "received_ns": 35974827671955,
+            "data": [
+              0,
+              11355,
+              11355,
+              1,
+              11355,
+              11354,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35974898354634,
+            "data": [
+              0,
+              11355,
+              11355,
+              1,
+              11355,
+              11354,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35975020614193,
+            "data": [
+              0,
+              11355,
+              11355,
+              1,
+              11355,
+              11354,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35975089808485,
+            "data": [
+              0,
+              11355,
+              11355,
+              1,
+              11355,
+              11354,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35975160318163,
+            "data": [
+              0,
+              11355,
+              11355,
+              1,
+              11355,
+              11354,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35975252217657,
+            "data": [
+              0,
+              11355,
+              11355,
+              1,
+              11355,
+              11354,
+              697
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 35975352452476,
+            "data": [
+              0,
+              11355,
+              11355,
+              0,
+              11355,
+              11355,
+              697
+            ],
+            "phase": "DONE"
+          },
+          {
+            "received_ns": 35975427045892,
+            "data": [
+              0,
+              11355,
+              11355,
+              0,
+              11355,
+              11355,
+              697
+            ],
+            "phase": "DONE"
+          }
+        ],
+        "events": [
+          {
+            "event_id": 100,
+            "args": [
+              11355
+            ],
+            "received_ns": 35974792538486
+          },
+          {
+            "event_id": 101,
+            "args": [
+              11355
+            ],
+            "received_ns": 35975300162744
+          }
+        ],
+        "final_state": {
+          "left_target": 0,
+          "right_target": 0,
+          "left_speed": 0,
+          "right_speed": 0,
+          "timer_period": [
+            0,
+            50
+          ],
+          "button_center": 0
+        }
+      },
+      "after1": {
+        "robots": {
+          "0": {
+            "x_cm": 22.40790667780386,
+            "y_cm": 53.679172561167455,
+            "robot_heading_deg": 92.9752936777927,
+            "marker_size_max_error_percent": 4.728313671674056,
+            "marker_sides_cm": [
+              9.722785611811952,
+              9.752276663126784,
+              9.708554160662509,
+              9.527168632832595
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.69067437831887,
+            "y_cm": 52.20424243324139,
+            "robot_heading_deg": 91.82075151111519,
+            "marker_size_max_error_percent": 6.4086769523029385,
+            "marker_sides_cm": [
+              10.927829897211678,
+              10.265309781207735,
+              11.172911079991808,
+              10.292735793014915
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.94434793364162,
+            "maximum_px": 99.40344011204753,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.14928685801007,
+            "maximum_px": 101.77070199301193,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.46007585740625,
+            "maximum_px": 103.40345663657344,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.36176431925509694,
+            "maximum_px": 0.7964774752661765,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 13,
+        "sensor_timestamp_ns": 35977096474000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 336.462782
+      },
+      "after2": {
+        "robots": {
+          "0": {
+            "x_cm": 22.404949573071445,
+            "y_cm": 53.681353420883774,
+            "robot_heading_deg": 92.95127016098348,
+            "marker_size_max_error_percent": 4.767540145300819,
+            "marker_sides_cm": [
+              9.727623327242423,
+              9.743159061640235,
+              9.711805648892168,
+              9.523245985469918
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          },
+          "1": {
+            "x_cm": 72.68978925021622,
+            "y_cm": 52.20441997845181,
+            "robot_heading_deg": 91.8077688505,
+            "marker_size_max_error_percent": 6.400494514981392,
+            "marker_sides_cm": [
+              10.9301895333127,
+              10.263396144201444,
+              11.172051924073047,
+              10.291261898130529
+            ],
+            "inside_arena": true,
+            "position_reference": "marker_center",
+            "model": "M4_DIRECT_RAW_HEIGHT"
+          }
+        },
+        "geometry_quality": {
+          "ORIGINAL": {
+            "rms_px": 88.94491088902852,
+            "maximum_px": 99.31873102521047,
+            "pass": false
+          },
+          "A01": {
+            "rms_px": 92.15030959506797,
+            "maximum_px": 101.68853683161765,
+            "pass": false
+          },
+          "E00": {
+            "rms_px": 93.46117891832272,
+            "maximum_px": 103.32200055229296,
+            "pass": false
+          },
+          "SESSION_RECOVERED": {
+            "rms_px": 0.3689378162641175,
+            "maximum_px": 0.7488956156340514,
+            "pass": true
+          }
+        },
+        "historical_baseline_alert": true,
+        "experimental_geometry_pass": true,
+        "marker_size_pass": false,
+        "inside_arena": true,
+        "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+        "frame_id": 14,
+        "sensor_timestamp_ns": 35977396526000,
+        "localization_valid": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "dimensional_policy": {
+          "0": {
+            "historical_pass": true,
+            "candidate_pass": true,
+            "warning": false,
+            "status": "PASS"
+          },
+          "1": {
+            "historical_pass": false,
+            "candidate_pass": true,
+            "warning": true,
+            "status": "WARN"
+          }
+        },
+        "feedback_checks_pass": true,
+        "sensor_age_ms": 329.89521
+      },
+      "motion_metrics": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "after1": {
+          "robot_id": "0",
+          "longitudinal_cm": 1.4971796514245637,
+          "lateral_cm": -0.02903944600740175,
+          "rotation_deg": 0.040283556131782916,
+          "action": "FORWARD",
+          "physical_motion_authorized": false
+        },
+        "after2": {
+          "robot_id": "0",
+          "longitudinal_cm": 1.499509063607312,
+          "lateral_cm": -0.026197887212724667,
+          "rotation_deg": 0.01626003932256026,
+          "action": "FORWARD",
+          "physical_motion_authorized": false
+        },
+        "post_stop_stability": {
+          "0": {
+            "displacement_cm": 0.00367431864442151,
+            "rotation_deg": 0.024023516809222656
+          },
+          "1": {
+            "displacement_cm": 0.0009027591372275602,
+            "rotation_deg": 0.012982660615193709
+          }
+        },
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      }
+    }
+  ],
+  "blocks": [],
+  "attempts": {
+    "0": 3,
+    "1": 0
+  },
+  "verified": {
+    "0": 3,
+    "1": 0
+  },
+  "physical_commands_sent": 3,
+  "navigation_authorized": false,
+  "mission_goal_verified": false,
+  "continuous_bounds_certified": false,
+  "cleanup_completed": true,
+  "startup": {
+    "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+    "fit": [
+      {
+        "valid": true,
+        "scaler_crop": "(8, 16, 4056, 3040)",
+        "detected_ids": [
+          10,
+          11,
+          1,
+          0,
+          12,
+          13
+        ],
+        "marker_corners_px": {
+          "10": [
+            [
+              352.937744140625,
+              2447.74169921875
+            ],
+            [
+              660.35986328125,
+              2449.00146484375
+            ],
+            [
+              572.1448974609375,
+              2739.668701171875
+            ],
+            [
+              246.54849243164062,
+              2749.619140625
+            ]
+          ],
+          "11": [
+            [
+              3543.625732421875,
+              2544.23388671875
+            ],
+            [
+              3831.45849609375,
+              2532.89990234375
+            ],
+            [
+              3970.466796875,
+              2833.021484375
+            ],
+            [
+              3664.792724609375,
+              2843.18798828125
+            ]
+          ],
+          "1": [
+            [
+              2734.383056640625,
+              1112.4661865234375
+            ],
+            [
+              2767.196533203125,
+              1272.6785888671875
+            ],
+            [
+              2525.031005859375,
+              1256.0313720703125
+            ],
+            [
+              2504.998779296875,
+              1093.972900390625
+            ]
+          ],
+          "0": [
+            [
+              1621.1864013671875,
+              1476.4912109375
+            ],
+            [
+              1404.43017578125,
+              1486.9984130859375
+            ],
+            [
+              1430.415771484375,
+              1340.549560546875
+            ],
+            [
+              1636.597412109375,
+              1334.6529541015625
+            ]
+          ],
+          "12": [
+            [
+              3049.20361328125,
+              654.7929077148438
+            ],
+            [
+              2889.686279296875,
+              651.7695922851562
+            ],
+            [
+              2866.494873046875,
+              565.6497192382812
+            ],
+            [
+              3019.003662109375,
+              571.2710571289062
+            ]
+          ],
+          "13": [
+            [
+              1334.380126953125,
+              591.6437377929688
+            ],
+            [
+              1172.5108642578125,
+              583.4888305664062
+            ],
+            [
+              1201.2119140625,
+              506.96051025390625
+            ],
+            [
+              1356.578857421875,
+              511.8804626464844
+            ]
+          ]
+        },
+        "sensor_timestamp_ns": 35941791416000
+      },
+      {
+        "valid": true,
+        "scaler_crop": "(8, 16, 4056, 3040)",
+        "detected_ids": [
+          10,
+          11,
+          1,
+          0,
+          12,
+          13
+        ],
+        "marker_corners_px": {
+          "10": [
+            [
+              352.7719421386719,
+              2447.79345703125
+            ],
+            [
+              660.2987670898438,
+              2448.8671875
+            ],
+            [
+              572.177734375,
+              2739.671142578125
+            ],
+            [
+              246.5605926513672,
+              2749.633056640625
+            ]
+          ],
+          "11": [
+            [
+              3543.624755859375,
+              2544.23974609375
+            ],
+            [
+              3831.44921875,
+              2532.8779296875
+            ],
+            [
+              3970.40380859375,
+              2832.976806640625
+            ],
+            [
+              3664.719970703125,
+              2843.12939453125
+            ]
+          ],
+          "1": [
+            [
+              2734.413818359375,
+              1112.4993896484375
+            ],
+            [
+              2767.235595703125,
+              1272.6378173828125
+            ],
+            [
+              2525.152099609375,
+              1256.1456298828125
+            ],
+            [
+              2504.974609375,
+              1093.9361572265625
+            ]
+          ],
+          "0": [
+            [
+              1621.220703125,
+              1476.515380859375
+            ],
+            [
+              1404.5009765625,
+              1486.9405517578125
+            ],
+            [
+              1430.44580078125,
+              1340.5799560546875
+            ],
+            [
+              1636.5919189453125,
+              1334.626220703125
+            ]
+          ],
+          "12": [
+            [
+              3049.27099609375,
+              654.8583984375
+            ],
+            [
+              2889.6474609375,
+              651.7063598632812
+            ],
+            [
+              2866.457275390625,
+              565.748291015625
+            ],
+            [
+              3018.908935546875,
+              571.2499389648438
+            ]
+          ],
+          "13": [
+            [
+              1334.37890625,
+              591.5982666015625
+            ],
+            [
+              1172.467529296875,
+              583.552734375
+            ],
+            [
+              1201.2132568359375,
+              507.0412292480469
+            ],
+            [
+              1356.5816650390625,
+              511.87921142578125
+            ]
+          ]
+        },
+        "sensor_timestamp_ns": 35942091463000
+      },
+      {
+        "valid": true,
+        "scaler_crop": "(8, 16, 4056, 3040)",
+        "detected_ids": [
+          10,
+          11,
+          1,
+          0,
+          12,
+          13
+        ],
+        "marker_corners_px": {
+          "10": [
+            [
+              352.76580810546875,
+              2447.831787109375
+            ],
+            [
+              660.3642578125,
+              2448.97998046875
+            ],
+            [
+              572.1658325195312,
+              2739.5888671875
+            ],
+            [
+              246.4927978515625,
+              2749.593994140625
+            ]
+          ],
+          "11": [
+            [
+              3543.644287109375,
+              2544.23876953125
+            ],
+            [
+              3831.44677734375,
+              2532.88427734375
+            ],
+            [
+              3970.54150390625,
+              2833.09130859375
+            ],
+            [
+              3664.75,
+              2843.17529296875
+            ]
+          ],
+          "1": [
+            [
+              2734.3984375,
+              1112.488037109375
+            ],
+            [
+              2767.214111328125,
+              1272.650634765625
+            ],
+            [
+              2525.146484375,
+              1256.1346435546875
+            ],
+            [
+              2504.933837890625,
+              1093.9481201171875
+            ]
+          ],
+          "0": [
+            [
+              1621.2274169921875,
+              1476.4554443359375
+            ],
+            [
+              1404.408935546875,
+              1486.974365234375
+            ],
+            [
+              1430.4559326171875,
+              1340.577392578125
+            ],
+            [
+              1636.6275634765625,
+              1334.60986328125
+            ]
+          ],
+          "12": [
+            [
+              3049.291259765625,
+              654.8989868164062
+            ],
+            [
+              2889.697021484375,
+              651.804443359375
+            ],
+            [
+              2866.46044921875,
+              565.7322998046875
+            ],
+            [
+              3018.8984375,
+              571.268798828125
+            ]
+          ],
+          "13": [
+            [
+              1334.3604736328125,
+              591.5571899414062
+            ],
+            [
+              1172.548095703125,
+              583.5684814453125
+            ],
+            [
+              1201.27783203125,
+              506.932861328125
+            ],
+            [
+              1356.624267578125,
+              511.85064697265625
+            ]
+          ]
+        },
+        "sensor_timestamp_ns": 35942391505000
+      },
+      {
+        "valid": true,
+        "scaler_crop": "(8, 16, 4056, 3040)",
+        "detected_ids": [
+          10,
+          11,
+          1,
+          0,
+          12,
+          13
+        ],
+        "marker_corners_px": {
+          "10": [
+            [
+              352.7205505371094,
+              2447.82958984375
+            ],
+            [
+              660.3450927734375,
+              2449.1181640625
+            ],
+            [
+              572.14990234375,
+              2739.620849609375
+            ],
+            [
+              246.39508056640625,
+              2749.614501953125
+            ]
+          ],
+          "11": [
+            [
+              3543.677001953125,
+              2544.221923828125
+            ],
+            [
+              3831.41455078125,
+              2532.904541015625
+            ],
+            [
+              3970.52099609375,
+              2833.0634765625
+            ],
+            [
+              3664.73583984375,
+              2843.175048828125
+            ]
+          ],
+          "1": [
+            [
+              2734.40380859375,
+              1112.4637451171875
+            ],
+            [
+              2767.220947265625,
+              1272.656982421875
+            ],
+            [
+              2525.17626953125,
+              1256.17138671875
+            ],
+            [
+              2505.0087890625,
+              1093.964111328125
+            ]
+          ],
+          "0": [
+            [
+              1621.177734375,
+              1476.46240234375
+            ],
+            [
+              1404.4600830078125,
+              1486.9715576171875
+            ],
+            [
+              1430.4393310546875,
+              1340.614501953125
+            ],
+            [
+              1636.6060791015625,
+              1334.6361083984375
+            ]
+          ],
+          "12": [
+            [
+              3049.319091796875,
+              654.8621826171875
+            ],
+            [
+              2889.712158203125,
+              651.8599243164062
+            ],
+            [
+              2866.572265625,
+              565.7501220703125
+            ],
+            [
+              3018.898193359375,
+              571.2823486328125
+            ]
+          ],
+          "13": [
+            [
+              1334.3834228515625,
+              591.5776977539062
+            ],
+            [
+              1172.450439453125,
+              583.5359497070312
+            ],
+            [
+              1201.2698974609375,
+              506.8721618652344
+            ],
+            [
+              1356.7027587890625,
+              511.85919189453125
+            ]
+          ]
+        },
+        "sensor_timestamp_ns": 35942691549000
+      },
+      {
+        "valid": true,
+        "scaler_crop": "(8, 16, 4056, 3040)",
+        "detected_ids": [
+          10,
+          11,
+          1,
+          0,
+          12,
+          13
+        ],
+        "marker_corners_px": {
+          "10": [
+            [
+              352.7425537109375,
+              2447.8310546875
+            ],
+            [
+              660.3444213867188,
+              2449.07275390625
+            ],
+            [
+              572.149658203125,
+              2739.619873046875
+            ],
+            [
+              246.34971618652344,
+              2749.586669921875
+            ]
+          ],
+          "11": [
+            [
+              3543.690185546875,
+              2544.2099609375
+            ],
+            [
+              3831.439697265625,
+              2532.856689453125
+            ],
+            [
+              3970.51123046875,
+              2833.17236328125
+            ],
+            [
+              3664.843994140625,
+              2843.20947265625
+            ]
+          ],
+          "1": [
+            [
+              2734.397216796875,
+              1112.510009765625
+            ],
+            [
+              2767.23046875,
+              1272.683837890625
+            ],
+            [
+              2525.1484375,
+              1256.180908203125
+            ],
+            [
+              2504.975830078125,
+              1093.986572265625
+            ]
+          ],
+          "0": [
+            [
+              1621.2708740234375,
+              1476.456298828125
+            ],
+            [
+              1404.4051513671875,
+              1486.983642578125
+            ],
+            [
+              1430.4483642578125,
+              1340.6351318359375
+            ],
+            [
+              1636.6363525390625,
+              1334.6336669921875
+            ]
+          ],
+          "12": [
+            [
+              3049.3203125,
+              654.8411865234375
+            ],
+            [
+              2889.616455078125,
+              651.6903076171875
+            ],
+            [
+              2866.537109375,
+              565.6463012695312
+            ],
+            [
+              3019.033203125,
+              571.3241577148438
+            ]
+          ],
+          "13": [
+            [
+              1334.3544921875,
+              591.6131591796875
+            ],
+            [
+              1172.3427734375,
+              583.4042358398438
+            ],
+            [
+              1201.2479248046875,
+              506.90728759765625
+            ],
+            [
+              1356.667236328125,
+              511.802734375
+            ]
+          ]
+        },
+        "sensor_timestamp_ns": 35942991591000
+      }
+    ],
+    "fit_quality": [
+      {
+        "rms_px": 0.06347087044135571,
+        "maximum_px": 0.16303406947053953,
+        "pass": true
+      },
+      {
+        "rms_px": 0.07056218879906391,
+        "maximum_px": 0.1473557785683299,
+        "pass": true
+      },
+      {
+        "rms_px": 0.04519418634355012,
+        "maximum_px": 0.10245372672677994,
+        "pass": true
+      },
+      {
+        "rms_px": 0.06139096042954811,
+        "maximum_px": 0.11028484927289109,
+        "pass": true
+      },
+      {
+        "rms_px": 0.07877568675919666,
+        "maximum_px": 0.1608642652230023,
+        "pass": true
+      }
+    ],
+    "homography": [
+      [
+        0.08577378075957326,
+        0.029188262054285534,
+        -134.13749600658323
+      ],
+      [
+        0.002670350591980955,
+        -0.09372545459021574,
+        224.2347300358071
+      ],
+      [
+        -2.7351986104342062e-05,
+        0.0005871244208982996,
+        1.0
+      ]
+    ],
+    "reference_px": [
+      [
+        [
+          352.7877197265625,
+          2447.805517578125
+        ],
+        [
+          660.34248046875,
+          2449.00791015625
+        ],
+        [
+          572.1576049804687,
+          2739.63388671875
+        ],
+        [
+          246.4693359375,
+          2749.60947265625
+        ]
+      ],
+      [
+        [
+          3543.652392578125,
+          2544.228857421875
+        ],
+        [
+          3831.441748046875,
+          2532.88466796875
+        ],
+        [
+          3970.4888671875,
+          2833.065087890625
+        ],
+        [
+          3664.768505859375,
+          2843.175439453125
+        ]
+      ],
+      [
+        [
+          3049.2810546875,
+          654.850732421875
+        ],
+        [
+          2889.671875,
+          651.7661254882812
+        ],
+        [
+          2866.50439453125,
+          565.7053466796875
+        ],
+        [
+          3018.948486328125,
+          571.2792602539063
+        ]
+      ],
+      [
+        [
+          1334.371484375,
+          591.5980102539063
+        ],
+        [
+          1172.4639404296875,
+          583.5100463867187
+        ],
+        [
+          1201.2441650390624,
+          506.94281005859375
+        ],
+        [
+          1356.63095703125,
+          511.8544494628906
+        ]
+      ]
+    ],
+    "navigation_authorized": false,
+    "live_marker_limits": {
+      "0": 6.0,
+      "1": 12.0
+    }
+  },
+  "initial_observation": {
+    "robots": {
+      "0": {
+        "x_cm": 22.519688096848657,
+        "y_cm": 49.267480493407206,
+        "robot_heading_deg": 93.02836328383614,
+        "marker_size_max_error_percent": 4.188936254335274,
+        "marker_sides_cm": [
+          9.727033328003985,
+          9.791303907549871,
+          9.709363665236614,
+          9.581106374566472
+        ],
+        "inside_arena": true,
+        "position_reference": "marker_center",
+        "model": "M4_DIRECT_RAW_HEIGHT"
+      },
+      "1": {
+        "x_cm": 72.6928900764176,
+        "y_cm": 52.20748719360398,
+        "robot_heading_deg": 91.80473928891001,
+        "marker_size_max_error_percent": 6.454671790075928,
+        "marker_sides_cm": [
+          10.939692318485484,
+          10.265312922956525,
+          11.177740537957972,
+          10.295603977403712
+        ],
+        "inside_arena": true,
+        "position_reference": "marker_center",
+        "model": "M4_DIRECT_RAW_HEIGHT"
+      }
+    },
+    "geometry_quality": {
+      "ORIGINAL": {
+        "rms_px": 88.97588403831149,
+        "maximum_px": 99.63193756882718,
+        "pass": false
+      },
+      "A01": {
+        "rms_px": 92.17802245261325,
+        "maximum_px": 101.98737683264078,
+        "pass": false
+      },
+      "E00": {
+        "rms_px": 93.48867363029503,
+        "maximum_px": 103.61686344949426,
+        "pass": false
+      },
+      "SESSION_RECOVERED": {
+        "rms_px": 0.21572006343503158,
+        "maximum_px": 0.46360909519821564,
+        "pass": true
+      }
+    },
+    "historical_baseline_alert": true,
+    "experimental_geometry_pass": true,
+    "marker_size_pass": false,
+    "inside_arena": true,
+    "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+    "frame_id": 2,
+    "sensor_timestamp_ns": 35961794288000,
+    "localization_valid": false,
+    "navigation_authorized": false,
+    "physical_commands_sent": 0,
+    "dimensional_policy": {
+      "0": {
+        "historical_pass": true,
+        "candidate_pass": true,
+        "warning": false,
+        "status": "PASS"
+      },
+      "1": {
+        "historical_pass": false,
+        "candidate_pass": true,
+        "warning": true,
+        "status": "WARN"
+      }
+    },
+    "feedback_checks_pass": true,
+    "sensor_age_ms": 332.850684
+  },
+  "remote_final": {
+    "trial_completed": true,
+    "completed_pulses": 0,
+    "physical_move_attempts": 0,
+    "mission_goal_verified": false
+  },
+  "final_observation": {
+    "robots": {
+      "0": {
+        "x_cm": 22.404949573071445,
+        "y_cm": 53.681353420883774,
+        "robot_heading_deg": 92.95127016098348,
+        "marker_size_max_error_percent": 4.767540145300819,
+        "marker_sides_cm": [
+          9.727623327242423,
+          9.743159061640235,
+          9.711805648892168,
+          9.523245985469918
+        ],
+        "inside_arena": true,
+        "position_reference": "marker_center",
+        "model": "M4_DIRECT_RAW_HEIGHT"
+      },
+      "1": {
+        "x_cm": 72.68978925021622,
+        "y_cm": 52.20441997845181,
+        "robot_heading_deg": 91.8077688505,
+        "marker_size_max_error_percent": 6.400494514981392,
+        "marker_sides_cm": [
+          10.9301895333127,
+          10.263396144201444,
+          11.172051924073047,
+          10.291261898130529
+        ],
+        "inside_arena": true,
+        "position_reference": "marker_center",
+        "model": "M4_DIRECT_RAW_HEIGHT"
+      }
+    },
+    "geometry_quality": {
+      "ORIGINAL": {
+        "rms_px": 88.94491088902852,
+        "maximum_px": 99.31873102521047,
+        "pass": false
+      },
+      "A01": {
+        "rms_px": 92.15030959506797,
+        "maximum_px": 101.68853683161765,
+        "pass": false
+      },
+      "E00": {
+        "rms_px": 93.46117891832272,
+        "maximum_px": 103.32200055229296,
+        "pass": false
+      },
+      "SESSION_RECOVERED": {
+        "rms_px": 0.3689378162641175,
+        "maximum_px": 0.7488956156340514,
+        "pass": true
+      }
+    },
+    "historical_baseline_alert": true,
+    "experimental_geometry_pass": true,
+    "marker_size_pass": false,
+    "inside_arena": true,
+    "session": "exp64_exp66v_r2_1_execute_20261213_173814_786059",
+    "frame_id": 14,
+    "sensor_timestamp_ns": 35977396526000,
+    "localization_valid": false,
+    "navigation_authorized": false,
+    "physical_commands_sent": 0,
+    "dimensional_policy": {
+      "0": {
+        "historical_pass": true,
+        "candidate_pass": true,
+        "warning": false,
+        "status": "PASS"
+      },
+      "1": {
+        "historical_pass": false,
+        "candidate_pass": true,
+        "warning": true,
+        "status": "WARN"
+      }
+    },
+    "feedback_checks_pass": true,
+    "sensor_age_ms": 329.89521
+  },
+  "estimated_gaps_cm": {
+    "0": {
+      "RAW_CONTACT_HYPOTHESIS": 19.25165213475085,
+      "CORRECTED_CENTER_HYPOTHESIS": 23.259696836500513
+    },
+    "1": {
+      "RAW_CONTACT_HYPOTHESIS": 21.21372685496858,
+      "CORRECTED_CENTER_HYPOTHESIS": 24.681798373542552
+    }
+  },
+  "staging_goals_estimated": {
+    "0": false,
+    "1": false
+  }
+}

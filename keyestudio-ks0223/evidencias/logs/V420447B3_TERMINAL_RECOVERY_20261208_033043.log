@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 9 items
+
+tests/test_autonomous_terminal_states.py::test_completed_mission_survives_late_heartbeat PASSED [ 11%]
+tests/test_autonomous_terminal_states.py::test_timeout_revokes_active_action PASSED [ 22%]
+tests/test_autonomous_terminal_states.py::test_no_active_command_after_revocation PASSED [ 33%]
+tests/test_autonomous_terminal_states.py::test_no_simulated_action_after_revocation PASSED [ 44%]
+tests/test_autonomous_terminal_states.py::test_completed_and_fault_are_mutually_exclusive PASSED [ 55%]
+tests/test_autonomous_terminal_states.py::test_revoked_command_traceability PASSED [ 66%]
+tests/test_autonomous_terminal_states.py::test_completion_history_preserved_after_fault PASSED [ 77%]
+tests/test_autonomous_terminal_states.py::test_heartbeat_immediately_after_completion PASSED [ 88%]
+tests/test_autonomous_terminal_states.py::test_verified_action_not_reported_as_revoked PASSED [100%]
+
+============================== 9 passed in 1.03s ===============================

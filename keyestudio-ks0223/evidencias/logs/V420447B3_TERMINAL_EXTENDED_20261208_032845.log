@@ -1,0 +1,58 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 9 items
+
+tests/test_autonomous_terminal_states.py::test_completed_mission_survives_late_heartbeat PASSED [ 11%]
+tests/test_autonomous_terminal_states.py::test_timeout_revokes_active_action PASSED [ 22%]
+tests/test_autonomous_terminal_states.py::test_no_active_command_after_revocation FAILED [ 33%]
+tests/test_autonomous_terminal_states.py::test_no_simulated_action_after_revocation FAILED [ 44%]
+tests/test_autonomous_terminal_states.py::test_completed_and_fault_are_mutually_exclusive FAILED [ 55%]
+tests/test_autonomous_terminal_states.py::test_revoked_command_traceability FAILED [ 66%]
+tests/test_autonomous_terminal_states.py::test_completion_history_preserved_after_fault FAILED [ 77%]
+tests/test_autonomous_terminal_states.py::test_heartbeat_immediately_after_completion PASSED [ 88%]
+tests/test_autonomous_terminal_states.py::test_verified_action_not_reported_as_revoked FAILED [100%]
+
+=================================== FAILURES ===================================
+___________________ test_no_active_command_after_revocation ____________________
+tests/test_autonomous_terminal_states.py:101: in test_no_active_command_after_revocation
+    assert state["active_command"] is None
+E   AssertionError: assert 'cmd-1' is None
+__________________ test_no_simulated_action_after_revocation ___________________
+tests/test_autonomous_terminal_states.py:122: in test_no_simulated_action_after_revocation
+    state = mission.coordinator.status()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+_______________ test_completed_and_fault_are_mutually_exclusive ________________
+tests/test_autonomous_terminal_states.py:148: in test_completed_and_fault_are_mutually_exclusive
+    assert not (
+E   AssertionError: assert not (True and 'LATE_TEST_FAILURE' is not None)
+______________________ test_revoked_command_traceability _______________________
+tests/test_autonomous_terminal_states.py:174: in test_revoked_command_traceability
+    assert state["active_command"] is None
+E   AssertionError: assert 'cmd-1' is None
+________________ test_completion_history_preserved_after_fault _________________
+tests/test_autonomous_terminal_states.py:202: in test_completion_history_preserved_after_fault
+    assert state["fault_reason"] is None
+E   AssertionError: assert 'FIRST_LATE_FAULT' is None
+_________________ test_verified_action_not_reported_as_revoked _________________
+tests/test_autonomous_terminal_states.py:265: in test_verified_action_not_reported_as_revoked
+    assert state["revoked_command"] is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'revoked_command'
+=========================== short test summary info ============================
+FAILED tests/test_autonomous_terminal_states.py::test_no_active_command_after_revocation - AssertionError: assert 'cmd-1' is None
+FAILED tests/test_autonomous_terminal_states.py::test_no_simulated_action_after_revocation - AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+FAILED tests/test_autonomous_terminal_states.py::test_completed_and_fault_are_mutually_exclusive - AssertionError: assert not (True and 'LATE_TEST_FAILURE' is not None)
+FAILED tests/test_autonomous_terminal_states.py::test_revoked_command_traceability - AssertionError: assert 'cmd-1' is None
+FAILED tests/test_autonomous_terminal_states.py::test_completion_history_preserved_after_fault - AssertionError: assert 'FIRST_LATE_FAULT' is None
+FAILED tests/test_autonomous_terminal_states.py::test_verified_action_not_reported_as_revoked - KeyError: 'revoked_command'
+========================= 6 failed, 3 passed in 0.95s ==========================

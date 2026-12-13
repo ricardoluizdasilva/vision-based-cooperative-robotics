@@ -1,0 +1,36 @@
+=================================================================
+EXP38 - PHYSICAL INCREMENTAL BENCH
+PHYSICAL GPIO: ENABLED
+WHEELS MUST BE SUSPENDED
+MAXIMUM PULSES: 3
+LOCAL AUTHORIZATION PER PULSE
+AUTONOMOUS NAVIGATION: DISABLED
+=================================================================
+[REQUIRED] Stable support
+[REQUIRED] All four wheels suspended
+[REQUIRED] Immediate motor power cutoff accessible
+[REQUIRED] Battery protection verified
+[REQUIRED] Batteries sufficiently charged
+[REQUIRED] USB-C power disconnected
+[REQUIRED] No concurrent motor controllers
+[REQUIRED] No contact with rotating wheels
+[REQUIRED] Thymio powered off
+[REQUIRED] Operator physically present
+Type ENABLE THREE BENCH PULSES: 
+PULSE 1/3: FORWARD
+Type EXECUTE 1 FORWARD: 2026-12-07 12:09:50,172 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"af23145ee96d40e3b1d9f48e20e26e29","left":30,"right":30,"duration_ms":100,"accepted_ns":489293963331,"pwm_first_on_ns":489315955478,"pwm_all_on_ns":489316063458,"cancel_requested_ns":489394059159,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":489394300398,"stop_completed_ns":489394773024,"stop_confirmed_ns":489395260390,"activation_latency_ms":21.992147,"pwm_setup_ms":0.10798,"pwm_active_interval_ms":78.34492,"cancel_to_pwm_zero_ms":0.241239,"cancel_to_stop_ms":0.713865,"cancel_to_confirmed_ms":1.201231,"total_execution_ms":101.297059}
+Verify direction and complete mechanical stop. Type VERIFIED: PULSE 1/3: PASS 105.823 ms
+
+PULSE 2/3: TURN_LEFT
+Type EXECUTE 2 TURN_LEFT: 2026-12-07 12:10:10,218 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"d73e21af0cf24a30802324c437427006","left":-30,"right":30,"duration_ms":100,"accepted_ns":509340737119,"pwm_first_on_ns":509362525291,"pwm_all_on_ns":509362563550,"cancel_requested_ns":509440616673,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":509440887893,"stop_completed_ns":509441369630,"stop_confirmed_ns":509441861127,"activation_latency_ms":21.788172,"pwm_setup_ms":0.038259,"pwm_active_interval_ms":78.362602,"cancel_to_pwm_zero_ms":0.27122,"cancel_to_stop_ms":0.752957,"cancel_to_confirmed_ms":1.244454,"total_execution_ms":101.124008}
+Verify direction and complete mechanical stop. Type VERIFIED: PULSE 2/3: PASS 105.623 ms
+
+PULSE 3/3: TURN_RIGHT
+Type EXECUTE 3 TURN_RIGHT: 2026-12-07 12:10:26,581 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"3a8577959e704805ae51e5e3af8f5d69","left":30,"right":-30,"duration_ms":100,"accepted_ns":525702043405,"pwm_first_on_ns":525723436047,"pwm_all_on_ns":525723479879,"cancel_requested_ns":525802787561,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":525803030089,"stop_completed_ns":525803514644,"stop_confirmed_ns":525803976497,"activation_latency_ms":21.392642,"pwm_setup_ms":0.043832,"pwm_active_interval_ms":79.594042,"cancel_to_pwm_zero_ms":0.242528,"cancel_to_stop_ms":0.727083,"cancel_to_confirmed_ms":1.188936,"total_execution_ms":101.933092}
+Verify direction and complete mechanical stop. Type VERIFIED: PULSE 3/3: PASS 106.495 ms
+=================================================================
+RESULT: PASS
+COMPLETED PULSES: 3
+PHYSICAL MOVE ATTEMPTS: 3
+NAVIGATION AUTHORIZED: FALSE
+REPORT: /home/madrlds/projetos/robotica/keyestudio/evidencias/EXP38_INCREMENTAL_BENCH_20261207_121031_225483.json

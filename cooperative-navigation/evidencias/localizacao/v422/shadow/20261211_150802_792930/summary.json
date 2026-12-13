@@ -1,0 +1,78 @@
+{
+  "experiment": "V422_LIVE_SHADOW",
+  "opencv": "4.10.0",
+  "requested_frames": 60,
+  "warmup": [
+    {
+      "sensor_timestamp_ns": 11327806334000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 11328606449000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 11329406562000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 11330206677000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 11331006791000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    }
+  ],
+  "summary": {
+    "frames": 60,
+    "estimates": 60,
+    "fresh_frames": 60,
+    "experimental_geometry_pass_frames": 0,
+    "historical_alert_frames": 60,
+    "marker_size_pass_frames": 0,
+    "inside_arena_frames": 60,
+    "fps": 3.307295154575329,
+    "robots": {
+      "0": {
+        "mean_xy_cm": [
+          23.64619103604191,
+          27.794766236158505
+        ],
+        "position_temporal_rms_cm": 0.002778385655541341,
+        "position_temporal_max_cm": 0.00519507736879722,
+        "mean_heading_deg": 88.39812144255026,
+        "heading_temporal_max_deg": 0.024001789586378663,
+        "marker_size_max_error_percent": 3.340604146608994,
+        "marker_size_failed_frames": 0
+      },
+      "1": {
+        "mean_xy_cm": [
+          71.03757733904955,
+          39.74888342895993
+        ],
+        "position_temporal_rms_cm": 0.003515735987655737,
+        "position_temporal_max_cm": 0.008254875887769545,
+        "mean_heading_deg": 90.53885652391214,
+        "heading_temporal_max_deg": 0.015316036204296779,
+        "marker_size_max_error_percent": 9.447058758573522,
+        "marker_size_failed_frames": 60
+      }
+    },
+    "sensor_age_ms": {
+      "median": 330.274524,
+      "p95": 334.52866045,
+      "max": 446.998692
+    },
+    "processing_ms": {
+      "median": 220.837274,
+      "p95": 224.34105184999999,
+      "max": 330.178713
+    },
+    "observation_complete": true
+  },
+  "error": null,
+  "localization_valid": false,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0
+}

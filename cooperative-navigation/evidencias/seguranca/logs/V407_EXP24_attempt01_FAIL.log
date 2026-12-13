@@ -1,0 +1,46 @@
+test_01_initial_disarmed (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_02_valid_arm (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_03_disarmed_motion_rejected (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_04_invalid_localization (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_05_stale_perception (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_06_future_timestamp (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_07_missing_reference (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_08_missing_robot (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_09_invalid_coordinates (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_10_invalid_heading (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_11_unsafe_boundary (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_12_robot_collision (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_13_valid_motion (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_14_excessive_duration (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_15_excessive_step (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_16_unsafe_obstacle_goal (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_17_concurrent_motion (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_18_communication_loss (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_19_localization_loss (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_20_timed_motion_stop (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_21_stop_confirmation (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_22_stop_timeout (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_23_repeated_frame_rejected (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_24_session_changed (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_25_no_automatic_rearm (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_26_manual_reset (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_27_reset_without_stop_rejected (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_28_mission_completion (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+test_29_second_robot_after_stop (tests.safety.test_supervisor.SafetySupervisorTests) ... FAIL
+test_30_physical_mode_rejected (tests.safety.test_supervisor.SafetySupervisorTests) ... ok
+
+======================================================================
+FAIL: test_29_second_robot_after_stop (tests.safety.test_supervisor.SafetySupervisorTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dados/projetos/robotica/cooperative-navigation/tests/safety/test_supervisor.py", line 536, in test_29_second_robot_after_stop
+    self.assertEqual(
+AssertionError: 'FAULT' != 'EXECUTING_KEYESTUDIO'
+- FAULT
++ EXECUTING_KEYESTUDIO
+
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.008s
+
+FAILED (failures=1)

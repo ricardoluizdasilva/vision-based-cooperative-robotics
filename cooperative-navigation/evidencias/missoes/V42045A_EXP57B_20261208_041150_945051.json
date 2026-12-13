@@ -1,0 +1,682 @@
+{
+  "version": "V420.4.5a",
+  "experiment": "EXP57B",
+  "mode": "INDEPENDENT_LIVE_DECISIONS_READ_ONLY",
+  "source_mission": "/dados/projetos/robotica/cooperative-navigation/evidencias/missoes/V420_MISSION_20261208_040932_811244.json",
+  "session": "20261208_041135",
+  "trials": 10,
+  "summary": {
+    "planning_ms": {
+      "minimum": 46.904395,
+      "mean": 47.5446221,
+      "median": 47.113812,
+      "maximum": 51.950736
+    },
+    "observation_wait_ms": {
+      "minimum": 0.142445,
+      "mean": 222.4112603,
+      "median": 249.2615235,
+      "maximum": 270.607838
+    },
+    "total_decision_ms": {
+      "minimum": 52.135551,
+      "mean": 269.9875251,
+      "median": 296.43557599999997,
+      "maximum": 317.752715
+    },
+    "sensor_age_at_observation_ms": {
+      "minimum": 332.083027,
+      "mean": 348.9355891,
+      "median": 347.4295615,
+      "maximum": 391.325447
+    },
+    "sensor_age_at_decision_ms": {
+      "minimum": 379.224293,
+      "mean": 396.5050612,
+      "median": 394.591475,
+      "maximum": 443.311868
+    },
+    "remaining_freshness_ms": {
+      "minimum": 56.688131999999996,
+      "mean": 103.4949388,
+      "median": 105.408525,
+      "maximum": 120.77570700000001
+    }
+  },
+  "samples": [
+    {
+      "trial": 1,
+      "metrics": {
+        "observation_wait_ms": 0.142445,
+        "sensor_age_at_observation_ms": 391.325447,
+        "planning_ms": 51.950736,
+        "total_decision_ms": 52.135551,
+        "sensor_age_at_decision_ms": 443.311868,
+        "remaining_freshness_ms": 56.688131999999996
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.09363436639471,
+          "y_cm": 43.568591323527606,
+          "heading_deg": 86.69004578450858
+        },
+        "thymio_position_cm": [
+          80.88318969044747,
+          30.723506379844984
+        ],
+        "session": "20261208_041135",
+        "frame_id": 36,
+        "sensor_timestamp_ns": 59523752345000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.81100803814839,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.09363436639471,
+              43.568591323527606
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "3237917110104ba9876cff792aeb2170",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.120860444341034,
+            "y_cm": 43.64472322531008,
+            "heading_deg": 85.17375793802218
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 2,
+      "metrics": {
+        "observation_wait_ms": 206.207643,
+        "sensor_age_at_observation_ms": 349.886419,
+        "planning_ms": 46.958729,
+        "total_decision_ms": 253.205206,
+        "sensor_age_at_decision_ms": 396.87213,
+        "remaining_freshness_ms": 103.12786999999997
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.098222108636282,
+          "y_cm": 43.5723424176231,
+          "heading_deg": 86.69565455637871
+        },
+        "thymio_position_cm": [
+          80.88161267311445,
+          30.722620442132246
+        ],
+        "session": "20261208_041135",
+        "frame_id": 37,
+        "sensor_timestamp_ns": 59524052394000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.80510927626267,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.098222108636282,
+              43.5723424176231
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "26e9621903b24165aac9d8198588ea9c",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.125440733783353,
+            "y_cm": 43.64847698424339,
+            "heading_deg": 85.1793667098923
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 3,
+      "metrics": {
+        "observation_wait_ms": 253.158983,
+        "sensor_age_at_observation_ms": 350.089335,
+        "planning_ms": 47.03634,
+        "total_decision_ms": 300.222545,
+        "sensor_age_at_decision_ms": 397.147398,
+        "remaining_freshness_ms": 102.85260199999999
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.096015396054764,
+          "y_cm": 43.571870465780925,
+          "heading_deg": 86.69535183992116
+        },
+        "thymio_position_cm": [
+          80.8811569656525,
+          30.7225102799408
+        ],
+        "session": "20261208_041135",
+        "frame_id": 38,
+        "sensor_timestamp_ns": 59524352430000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.80700826772783,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.096015396054764,
+              43.571870465780925
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "162b81fce06548129c29c10379dcd715",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.12323442345074,
+            "y_cm": 43.6480048885933,
+            "heading_deg": 85.17906399343475
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 4,
+      "metrics": {
+        "observation_wait_ms": 249.86483,
+        "sensor_age_at_observation_ms": 347.063599,
+        "planning_ms": 47.112914,
+        "total_decision_ms": 297.007393,
+        "sensor_age_at_decision_ms": 394.200846,
+        "remaining_freshness_ms": 105.79915399999999
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.096494192410827,
+          "y_cm": 43.565819242009205,
+          "heading_deg": 86.63246168231467
+        },
+        "thymio_position_cm": [
+          80.87874486563183,
+          30.723095314032626
+        ],
+        "session": "20261208_041135",
+        "frame_id": 39,
+        "sensor_timestamp_ns": 59524652475000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.810930255114464,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.096494192410827,
+              43.565819242009205
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "bd4b384cbf454a49a2a2a38284c9f8ba",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.123796771605104,
+            "y_cm": 43.641923742261795,
+            "heading_deg": 85.11617383582826
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 5,
+      "metrics": {
+        "observation_wait_ms": 246.258103,
+        "sensor_age_at_observation_ms": 340.506635,
+        "planning_ms": 46.904395,
+        "total_decision_ms": 293.191128,
+        "sensor_age_at_decision_ms": 387.434011,
+        "remaining_freshness_ms": 112.565989
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.096142636042448,
+          "y_cm": 43.56746015166713,
+          "heading_deg": 86.66229381181904
+        },
+        "thymio_position_cm": [
+          80.88022881097031,
+          30.724237313883428
+        ],
+        "session": "20261208_041135",
+        "frame_id": 40,
+        "sensor_timestamp_ns": 59524952517000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.810024078454056,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.096142636042448,
+              43.56746015166713
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "461af6b455a14fa5b02808462bc1c627",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.123405586292584,
+            "y_cm": 43.64357885720666,
+            "heading_deg": 85.14600596533263
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 6,
+      "metrics": {
+        "observation_wait_ms": 248.647513,
+        "sensor_age_at_observation_ms": 336.133396,
+        "planning_ms": 46.918136,
+        "total_decision_ms": 295.594409,
+        "sensor_age_at_decision_ms": 383.073884,
+        "remaining_freshness_ms": 116.92611599999998
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.095366156859246,
+          "y_cm": 43.56480763059215,
+          "heading_deg": 86.6470054501342
+        },
+        "thymio_position_cm": [
+          80.87969525133869,
+          30.721759526317463
+        ],
+        "session": "20261208_041135",
+        "frame_id": 41,
+        "sensor_timestamp_ns": 59525252561000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.81244352413112,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.095366156859246,
+              43.56480763059215
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "4ba9bd151c964dffb0d327abd3f4d42b",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.12264941706395,
+            "y_cm": 43.640919058787645,
+            "heading_deg": 85.1307176036478
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 7,
+      "metrics": {
+        "observation_wait_ms": 248.9627,
+        "sensor_age_at_observation_ms": 332.083027,
+        "planning_ms": 47.115711,
+        "total_decision_ms": 296.110335,
+        "sensor_age_at_decision_ms": 379.224293,
+        "remaining_freshness_ms": 120.77570700000001
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.09433052262509,
+          "y_cm": 43.56618406242536,
+          "heading_deg": 86.65880628785328
+        },
+        "thymio_position_cm": [
+          80.88049925136055,
+          30.722317460376892
+        ],
+        "session": "20261208_041135",
+        "frame_id": 42,
+        "sensor_timestamp_ns": 59525552604000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.812209245076204,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.09433052262509,
+              43.56618406242536
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "8754e7a9e2a743bf9202ffbca34c184f",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.12159810607715,
+            "y_cm": 43.64230110836147,
+            "heading_deg": 85.14251844136687
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 8,
+      "metrics": {
+        "observation_wait_ms": 270.607838,
+        "sensor_age_at_observation_ms": 349.885631,
+        "planning_ms": 47.11471,
+        "total_decision_ms": 317.752715,
+        "sensor_age_at_decision_ms": 397.022416,
+        "remaining_freshness_ms": 102.97758399999998
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.095225998838487,
+          "y_cm": 43.56790354156298,
+          "heading_deg": 86.67373961800229
+        },
+        "thymio_position_cm": [
+          80.88199330137574,
+          30.720718730846663
+        ],
+        "session": "20261208_041135",
+        "frame_id": 43,
+        "sensor_timestamp_ns": 59525852658000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.810362510762694,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.095225998838487,
+              43.56790354156298
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "beba94b7118942ca9557ce8fc4cfc9bc",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.122473742539025,
+            "y_cm": 43.64402769182152,
+            "heading_deg": 85.15745177151588
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 9,
+      "metrics": {
+        "observation_wait_ms": 250.702201,
+        "sensor_age_at_observation_ms": 347.795524,
+        "planning_ms": 47.160691,
+        "total_decision_ms": 297.895152,
+        "sensor_age_at_decision_ms": 394.982104,
+        "remaining_freshness_ms": 105.01789600000001
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.091507717828236,
+          "y_cm": 43.568600789415434,
+          "heading_deg": 86.69665994381
+        },
+        "thymio_position_cm": [
+          80.88105701069028,
+          30.721142014361867
+        ],
+        "session": "20261208_041135",
+        "frame_id": 44,
+        "sensor_timestamp_ns": 59526152693000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.81251116442264,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.091507717828236,
+              43.568600789415434
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "06e984807ec3420f93e0c89f3ce45971",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.118725007013442,
+            "y_cm": 43.64473583363795,
+            "heading_deg": 85.1803720973236
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    },
+    {
+      "trial": 10,
+      "metrics": {
+        "observation_wait_ms": 249.560347,
+        "sensor_age_at_observation_ms": 344.586878,
+        "planning_ms": 47.173859,
+        "total_decision_ms": 296.760817,
+        "sensor_age_at_decision_ms": 391.781662,
+        "remaining_freshness_ms": 108.21833800000002
+      },
+      "observation_and_decision": {
+        "version": "V420.3",
+        "pose": {
+          "x_cm": 30.093092512583343,
+          "y_cm": 43.56470950766542,
+          "heading_deg": 86.65660834139976
+        },
+        "thymio_position_cm": [
+          80.88314666187661,
+          30.72200443218444
+        ],
+        "session": "20261208_041135",
+        "frame_id": 45,
+        "sensor_timestamp_ns": 59526452743000,
+        "after_stop_ns": null,
+        "decision": {
+          "status": "NAVIGATING",
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.814126643199884,
+          "goal_cm": [
+            61.19628873331595,
+            74.4235636400042
+          ],
+          "path_cm": [
+            [
+              30.093092512583343,
+              43.56470950766542
+            ],
+            [
+              61.19628873331595,
+              74.4235636400042
+            ]
+          ],
+          "command": {
+            "command_id": "196813065d7d465388bd178ebaf050d2",
+            "robot_id": "1",
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+          },
+          "predicted_pose": {
+            "x_cm": 30.12036301597197,
+            "y_cm": 43.640825507522784,
+            "heading_deg": 85.14032049491335
+          },
+          "navigation_authorized": false
+        },
+        "physical_commands_sent": 0,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false
+      },
+      "result": "PASS"
+    }
+  ],
+  "physical_commands_sent": 0,
+  "physical_motion_authorized": false,
+  "navigation_authorized": false,
+  "result": "PASS"
+}

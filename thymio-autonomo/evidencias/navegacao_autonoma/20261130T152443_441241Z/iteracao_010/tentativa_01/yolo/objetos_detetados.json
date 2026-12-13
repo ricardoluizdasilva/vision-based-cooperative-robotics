@@ -1,0 +1,101 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T152443_441241Z/iteracao_010/tentativa_01/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1600,
+    "processing_time_s": 4.361799189999147,
+    "total_objects": 4,
+    "target_class": "bottle",
+    "target_detected": true,
+    "target_count": 1,
+    "objects": [
+        {
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.9210404753684998,
+            "bounding_box_px": [
+                1469.5437622070312,
+                1344.9555969238281,
+                1618.0587768554688,
+                1752.5518188476562
+            ],
+            "center_px": [
+                1543.80126953125,
+                1548.7537078857422
+            ],
+            "ground_reference_px": [
+                1543.80126953125,
+                1752.5518188476562
+            ],
+            "is_target": true
+        },
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.8605132102966309,
+            "bounding_box_px": [
+                1960.920166015625,
+                2146.391845703125,
+                2226.1298828125,
+                2487.2877197265625
+            ],
+            "center_px": [
+                2093.5250244140625,
+                2316.8397827148438
+            ],
+            "ground_reference_px": [
+                2093.5250244140625,
+                2487.2877197265625
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 15,
+            "class_name": "cat",
+            "confidence": 0.34374088048934937,
+            "bounding_box_px": [
+                897.3622813224792,
+                1415.2674865722656,
+                1147.2984313964844,
+                2004.310791015625
+            ],
+            "center_px": [
+                1022.3303563594818,
+                1709.7891387939453
+            ],
+            "ground_reference_px": [
+                1022.3303563594818,
+                2004.310791015625
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 74,
+            "class_name": "clock",
+            "confidence": 0.30090221762657166,
+            "bounding_box_px": [
+                1935.6981201171875,
+                2010.453857421875,
+                2011.3751220703125,
+                2082.314453125
+            ],
+            "center_px": [
+                1973.53662109375,
+                2046.3841552734375
+            ],
+            "ground_reference_px": [
+                1973.53662109375,
+                2082.314453125
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

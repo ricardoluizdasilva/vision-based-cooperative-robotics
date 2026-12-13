@@ -1,0 +1,48 @@
+{
+    "version": "V421.0.4",
+    "date": "2026-12-09",
+    "experiment": "Physical goal clearance validation",
+    "arena_cm": {
+        "width": 100,
+        "length": 130
+    },
+    "robots": {
+        "0": {
+            "name": "Thymio",
+            "target": "cup",
+            "estimated_position_cm": [25.112454, 62.090208],
+            "measured_position_cm": [25.11, 60.7],
+            "estimated_target_position_cm": [25.122443, 95.198681],
+            "measured_target_position_cm": [25.12, 98.0],
+            "marker_to_front_cm": 5.6,
+            "measured_front_clearance_cm": 30.0,
+            "desired_front_clearance_cm": 10.0,
+            "approach_quality": "UNSATISFACTORY"
+        },
+        "1": {
+            "name": "Keyestudio",
+            "target": "coca_cola",
+            "estimated_position_cm": [71.807782, 57.976664],
+            "measured_position_cm": [71.5, 60.2],
+            "estimated_target_position_cm": [75.036127, 96.366189],
+            "measured_target_position_cm": [75.04, 99.7],
+            "marker_to_front_cm": 10.8,
+            "measured_front_clearance_cm": 24.0,
+            "desired_front_clearance_cm": 10.0,
+            "approach_quality": "UNSATISFACTORY"
+        }
+    },
+    "cooperative_architecture_validated": true,
+    "estimated_goals_reached": true,
+    "physical_approach_quality_validated": false,
+    "uninterrupted_full_mission_validated": false,
+    "mission_sessions": 3,
+    "limitations": [
+        "Excessive final clearance from target objects",
+        "Low effective navigation speed",
+        "Short fixed movement pulses",
+        "Experimental localization accuracy",
+        "Manual recovery between mission sessions"
+    ],
+    "next_version": "V421.0.5"
+}

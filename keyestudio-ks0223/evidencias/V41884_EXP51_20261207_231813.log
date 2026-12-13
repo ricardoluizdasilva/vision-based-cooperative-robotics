@@ -1,0 +1,61 @@
+=================================================================
+EXP51 - SUPERVISED NAVIGATION SIMULATION
+GPIO BACKEND: SimulatedGPIO
+PHYSICAL MOTION: DISABLED
+MAXIMUM PULSES: 3
+LOCAL ARM/DISARM PER PULSE
+=================================================================
+2026-12-07 23:18:13,684 | supervised-krcp | INFO | Listening on ('127.0.0.1', 18778)
+SERVER READY: ('127.0.0.1', 18778)
+2026-12-07 23:18:21,373 | supervised-krcp | INFO | Client connected: ('127.0.0.1', 57328)
+Type AUTHORIZE 1 TURN_RIGHT: LOCAL AUTHORIZATION ACCEPTED: bench-1
+2026-12-07 23:18:39,742 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-07 23:18:39,743 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-07 23:18:39,743 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-07 23:18:39,743 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-07 23:18:39,826 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-07 23:18:39,826 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-07 23:18:39,826 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-07 23:18:39,827 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-07 23:18:39,827 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"d064ce89ed9c4920a754bd49f717042e","left":30,"right":-30,"duration_ms":100,"accepted_ns":3235903014158,"pwm_first_on_ns":3235924082427,"pwm_all_on_ns":3235924711290,"cancel_requested_ns":3236006377083,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":3236008125637,"stop_completed_ns":3236008145914,"stop_confirmed_ns":3236008226024,"activation_latency_ms":21.068269,"pwm_setup_ms":0.628863,"pwm_active_interval_ms":84.04321,"cancel_to_pwm_zero_ms":1.748554,"cancel_to_stop_ms":1.768831,"cancel_to_confirmed_ms":1.848941,"total_execution_ms":105.211866}
+SOFTWARE STOP AND DISARM: PASS
+Type VERIFIED 1: LOCAL STOP CONFIRMED: bench-1
+Type AUTHORIZE 2 TURN_RIGHT: LOCAL AUTHORIZATION ACCEPTED: bench-2
+2026-12-07 23:19:03,793 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-07 23:19:03,793 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-07 23:19:03,793 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-07 23:19:03,794 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-07 23:19:03,875 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-07 23:19:03,876 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-07 23:19:03,876 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-07 23:19:03,876 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-07 23:19:03,877 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"6e50a4b517324ed1bddaf8aa4db81344","left":30,"right":-30,"duration_ms":100,"accepted_ns":3259953165530,"pwm_first_on_ns":3259974122357,"pwm_all_on_ns":3259975636043,"cancel_requested_ns":3260055758764,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":3260057746833,"stop_completed_ns":3260057768759,"stop_confirmed_ns":3260057844351,"activation_latency_ms":20.956827,"pwm_setup_ms":1.513686,"pwm_active_interval_ms":83.624476,"cancel_to_pwm_zero_ms":1.988069,"cancel_to_stop_ms":2.009995,"cancel_to_confirmed_ms":2.085587,"total_execution_ms":104.678821}
+SOFTWARE STOP AND DISARM: PASS
+Type VERIFIED 2: LOCAL STOP CONFIRMED: bench-2
+Type AUTHORIZE 3 FORWARD: LOCAL AUTHORIZATION ACCEPTED: bench-3
+2026-12-07 23:19:16,167 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-07 23:19:16,167 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-07 23:19:16,167 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-07 23:19:16,167 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-07 23:19:16,250 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-07 23:19:16,251 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-07 23:19:16,251 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-07 23:19:16,251 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-07 23:19:16,252 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"8cddeab422104d25a9177445036eb014","left":30,"right":30,"duration_ms":100,"accepted_ns":3272327314780,"pwm_first_on_ns":3272348148145,"pwm_all_on_ns":3272348699194,"cancel_requested_ns":3272430990003,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":3272432860777,"stop_completed_ns":3272432876851,"stop_confirmed_ns":3272432923387,"activation_latency_ms":20.833365,"pwm_setup_ms":0.551049,"pwm_active_interval_ms":84.712632,"cancel_to_pwm_zero_ms":1.870774,"cancel_to_stop_ms":1.886848,"cancel_to_confirmed_ms":1.933384,"total_execution_ms":105.608607}
+SOFTWARE STOP AND DISARM: PASS
+Type VERIFIED 3: LOCAL STOP CONFIRMED: bench-3
+LOCAL CAMPAIGN COMPLETED
+2026-12-07 23:19:19,115 | supervised-krcp | INFO | Client disconnected
+LOCAL CONFIRMATIONS: 3/3
+=================================================================
+RESULT: PASS
+OPERATOR ERRORS: []
+SERVER ERRORS: []
+FINAL SIMULATED GPIO: {1: 0, 0: 0, 12: 0, 13: 0, 22: 0, 23: 0, 20: 0, 21: 0, 24: 0, 25: 0, 26: 0, 27: 0}
+ALL SIMULATED OUTPUTS LOW: True
+LIFECYCLE SUPERVISOR: {'running': False, 'interval_ms': 10.0, 'communication_timeout_ms': 500.0, 'cycles': 5689, 'overruns': 0, 'max_cycle_ms': 1.0494319999452273, 'fault_reason': None, 'physical_motion_enabled': False, 'navigation_authorized': False}
+PRIMARY WATCHDOG: {'running': False, 'interval_ms': 10.0, 'cycles': 6455, 'overruns': 0, 'max_cycle_ms': 0.17573900004208554, 'last_error': None}
+SECONDARY SUPERVISOR: {'running': False, 'interval_ms': 10.0, 'cycles': 6455, 'overruns': 0, 'max_cycle_ms': 0.15312800042011077, 'last_error': None}
+POWER MONITOR: {'running': False, 'healthy': True, 'fault': None, 'last_flags': '0x0', 'samples': 655, 'sample_age_ms': 50.133077000282356, 'interval_ms': 100.0}
+PHYSICAL COMMANDS SENT: 0
+NAVIGATION AUTHORIZED: FALSE

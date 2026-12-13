@@ -1,0 +1,91 @@
+{
+  "version": "V418.5",
+  "experiment": "EXP49_CURRENT_OBJECT_APPROACH",
+  "robot_id": "1",
+  "robot": "Keyestudio",
+  "source": "/dados/projetos/robotica/cooperative-navigation/evidencias/objetos/V418_EXP48_validated_objects.json",
+  "source_experiment": "EXP48",
+  "historical_perception": false,
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "physical_position_validated": false,
+  "start_cm": [
+    32.86890479811525,
+    47.37928441684412
+  ],
+  "stationary_thymio_cm": [
+    81.39920112846639,
+    33.66435520227457
+  ],
+  "robot_radius_cm": 17.2148689758295,
+  "target": {
+    "object_id": 0,
+    "class_id": 41,
+    "class_name": "cup",
+    "confidence": 0.38980260491371155,
+    "bbox_px": [
+      2472.462890625,
+      472.52783203125,
+      2641.311279296875,
+      641.9454345703125
+    ],
+    "contact_point_px": [
+      2556.8870849609375,
+      641.9454345703125
+    ],
+    "position_cm": [
+      81.06660420564803,
+      98.21700475966637
+    ],
+    "inside_arena": true,
+    "target_candidate": true,
+    "physical_validation_completed": false,
+    "include_as_object": true,
+    "physical_identity": "Cup",
+    "status": "CONFIRMED_TARGET",
+    "assigned_robot_id": 1
+  },
+  "obstacles": [
+    {
+      "name": "Thymio",
+      "center_cm": [
+        81.39920112846639,
+        33.66435520227457
+      ],
+      "radius_cm": 10.707788269017254
+    },
+    {
+      "name": "Cup",
+      "center_cm": [
+        81.06660420564803,
+        98.21700475966637
+      ],
+      "radius_cm": 8.75
+    }
+  ],
+  "result": "PASS",
+  "plan": {
+    "goal_cm": [
+      61.1627700924177,
+      74.49653894882493
+    ],
+    "target_heading_deg": 49.99999999999999,
+    "approach_angle_deg": 230,
+    "path_cm": [
+      [
+        32.86890479811525,
+        47.37928441684412
+      ],
+      [
+        61.1627700924177,
+        74.49653894882493
+      ]
+    ],
+    "path_length_cm": 39.19041090170358,
+    "approach_distance_cm": 30.9648689758295,
+    "feasible_candidates": 12,
+    "collision_free_in_model": true,
+    "navigation_authorized": false
+  }
+}

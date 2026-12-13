@@ -1,0 +1,104 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T181543_310690Z/iteracao_011/tentativa_01/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1600,
+    "processing_time_s": 4.446869847000016,
+    "total_objects": 4,
+    "target_class": "cup",
+    "target_classes": [
+        "cup"
+    ],
+    "target_detected": true,
+    "target_count": 2,
+    "objects": [
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.8919566869735718,
+            "bounding_box_px": [
+                2565.299072265625,
+                1894.8798828125,
+                2899.5443115234375,
+                2233.628173828125
+            ],
+            "center_px": [
+                2732.4216918945312,
+                2064.2540283203125
+            ],
+            "ground_reference_px": [
+                2732.4216918945312,
+                2233.628173828125
+            ],
+            "is_target": true
+        },
+        {
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.728078305721283,
+            "bounding_box_px": [
+                1846.7676391601562,
+                1119.5422973632812,
+                1977.1146850585938,
+                1424.0313720703125
+            ],
+            "center_px": [
+                1911.941162109375,
+                1271.7868347167969
+            ],
+            "ground_reference_px": [
+                1911.941162109375,
+                1424.0313720703125
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 61,
+            "class_name": "toilet",
+            "confidence": 0.2766582667827606,
+            "bounding_box_px": [
+                1590.090347290039,
+                574.172663807869,
+                1766.0262756347656,
+                641.8475646972656
+            ],
+            "center_px": [
+                1678.0583114624023,
+                608.0101142525673
+            ],
+            "ground_reference_px": [
+                1678.0583114624023,
+                641.8475646972656
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.2625637650489807,
+            "bounding_box_px": [
+                2585.8995361328125,
+                574.248498275876,
+                2745.7689208984375,
+                622.920970916748
+            ],
+            "center_px": [
+                2665.834228515625,
+                598.584734596312
+            ],
+            "ground_reference_px": [
+                2665.834228515625,
+                622.920970916748
+            ],
+            "is_target": true
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

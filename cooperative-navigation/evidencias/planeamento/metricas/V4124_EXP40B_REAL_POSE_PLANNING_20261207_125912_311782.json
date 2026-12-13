@@ -1,0 +1,109 @@
+{
+  "version": "V412.4",
+  "experiment": "EXP40B",
+  "simulation_only": true,
+  "real_perception": true,
+  "virtual_goals": true,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0,
+  "planning_order": [
+    "0",
+    "1"
+  ],
+  "robots": {
+    "0": {
+      "robot_id": "0",
+      "name": "Thymio",
+      "start_cm": [
+        76.66985498448744,
+        32.957090714652686
+      ],
+      "goal_cm": [
+        65.0,
+        60.0
+      ],
+      "waypoints_cm": [
+        [
+          76.66985498448744,
+          32.957090714652686
+        ],
+        [
+          65.0,
+          60.0
+        ]
+      ],
+      "obstacles": [
+        {
+          "name": "Keyestudio",
+          "center_cm": [
+            26.14617366715506,
+            33.194252709176375
+          ],
+          "radius_cm": 17.2148689758295
+        }
+      ],
+      "radius_cm": 10.707788269017254,
+      "path_length_cm": 29.45342862850589,
+      "expanded_nodes": 12,
+      "planning_time_ms": 2.450514,
+      "collision_free_in_model": true
+    },
+    "1": {
+      "robot_id": "1",
+      "name": "Keyestudio",
+      "start_cm": [
+        26.14617366715506,
+        33.194252709176375
+      ],
+      "goal_cm": [
+        55.0,
+        25.0
+      ],
+      "waypoints_cm": [
+        [
+          26.14617366715506,
+          33.194252709176375
+        ],
+        [
+          55.0,
+          25.0
+        ]
+      ],
+      "obstacles": [
+        {
+          "name": "Thymio",
+          "center_cm": [
+            65.0,
+            60.0
+          ],
+          "radius_cm": 10.707788269017254
+        }
+      ],
+      "radius_cm": 17.2148689758295,
+      "path_length_cm": 29.994817410809826,
+      "expanded_nodes": 12,
+      "planning_time_ms": 1.996181,
+      "collision_free_in_model": true
+    }
+  },
+  "result": "PASS",
+  "source_session": "20261207_125427",
+  "source_frame": 953,
+  "source_sensor_timestamp_ns": 4767882589000,
+  "initial_positions_cm": {
+    "0": [
+      76.66985498448744,
+      32.957090714652686
+    ],
+    "1": [
+      26.14617366715506,
+      33.194252709176375
+    ]
+  },
+  "initial_headings_deg": {
+    "0": 86.56105996052071,
+    "1": 93.95763611515702
+  },
+  "initial_separation_cm": 50.52423794246686,
+  "requires_replanning_before_execution": true
+}

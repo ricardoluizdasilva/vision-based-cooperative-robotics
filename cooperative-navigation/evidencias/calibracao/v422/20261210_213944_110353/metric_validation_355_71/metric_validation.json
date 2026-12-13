@@ -1,0 +1,104 @@
+{
+  "experiment": "V422_METRIC_VALIDATION_355_71",
+  "created_utc": "2026-12-10T22:40:02.531745+00:00",
+  "source": "STEP_355_71_5_OPERATOR_REPORTED_OUTPUT",
+  "acquisition_opencv": "4.10.0",
+  "metric_validation_opencv": "5.0.0",
+  "review_opencv": "5.0.0",
+  "source_geometry_sha256": "42248a446ddf6e11a26a320c2a7906e2c2356eabc1174adc1d5a5eeda0eec383",
+  "acquisition_sha256": "67181eafbcfff6ad4afe84df32d11af0cd4847871690e2c1a5939ec357428581",
+  "extrinsic_candidates_sha256": "66c8320f7800e0ad7b838e4e663e20ff834cd20b20b91612bb0a87197847c980",
+  "frame_sha256": "4bac3f0bc53cacf9256279bcbc194c9fe4deba0999fa55c978263691a4bdc2ce",
+  "reference_points_cm": {
+    "P1": [
+      25.0,
+      30.0,
+      0.0
+    ],
+    "P2": [
+      70.0,
+      30.0,
+      0.0
+    ],
+    "P3": [
+      70.0,
+      100.0,
+      0.0
+    ],
+    "P4": [
+      25.0,
+      100.0,
+      0.0
+    ],
+    "P5": [
+      50.0,
+      65.0,
+      0.0
+    ]
+  },
+  "reference_points_px": {
+    "P1": [
+      1453.0081,
+      1757.9839
+    ],
+    "P2": [
+      2503.0333,
+      1787.5
+    ],
+    "P3": [
+      2396.36,
+      841.28
+    ],
+    "P4": [
+      1630.0,
+      825.3571
+    ],
+    "P5": [
+      2049.25,
+      1228.7273
+    ]
+  },
+  "reference_points_review_sha256": "ad95f3abb533c1141610a0c4d45e6412d879e33da641628218d29c291a3f5806",
+  "ranking": [
+    {
+      "rank": 1,
+      "model": "HOMOGRAPHY_A_radial_k1",
+      "historical_rmse_cm": 3.1172,
+      "corrected_rmse_cm": 0.4912,
+      "maximum_error_cm": 0.7373
+    },
+    {
+      "rank": 2,
+      "model": "HOMOGRAPHY_RAW",
+      "historical_rmse_cm": 3.3965,
+      "corrected_rmse_cm": 0.6929,
+      "maximum_error_cm": 1.0284
+    },
+    {
+      "rank": 3,
+      "model": "EXTRINSICS_A_radial_k1",
+      "historical_rmse_cm": 2.6792,
+      "corrected_rmse_cm": 0.835,
+      "maximum_error_cm": 1.0107
+    },
+    {
+      "rank": 4,
+      "model": "HOMOGRAPHY_D_standard",
+      "historical_rmse_cm": 3.6817,
+      "corrected_rmse_cm": 2.1462,
+      "maximum_error_cm": 2.7392
+    },
+    {
+      "rank": 5,
+      "model": "EXTRINSICS_D_standard",
+      "historical_rmse_cm": 3.5505,
+      "corrected_rmse_cm": 2.1783,
+      "maximum_error_cm": 2.7951
+    }
+  ],
+  "reference_point_review_pending": true,
+  "extrinsics_validated": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "candidate_geometry_sha256": "a9734fab4c98574344cc7c2e18d51826192f26d13bcef81048963598dd5215c5"
+}

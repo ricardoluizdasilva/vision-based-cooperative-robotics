@@ -1,0 +1,164 @@
+============================================================
+V404.11.10 - EXP-PHY-REMOTE-04
+PHYSICAL REMOTE BACKWARD
+Left: -30% | Right: -30%
+Duration: 100 ms
+Single movement only
+============================================================
+Wheels suspended, area clear and operator present? Type YES: PING         | ACK   | RTT=15.831 ms
+[PASS] KRCP communication available
+STATUS       | ACK   | RTT=7.001 ms
+
+Initial status:
+{
+  "state": "FAULT",
+  "heartbeat_valid": false,
+  "heartbeat_age_ms": null,
+  "stop_requested": false,
+  "stop_pending": false,
+  "fault_reason": "COMMUNICATION_LOST",
+  "executor_ready": true,
+  "hardware_fault": false,
+  "last_error": null,
+  "supervision_valid": true,
+  "supervision_age_ms": 9.073,
+  "watchdog_failed": false,
+  "watchdog_error": null,
+  "safety_enabled": true,
+  "permanent_fault": null,
+  "power_monitor": {
+    "running": true,
+    "healthy": true,
+    "fault": null,
+    "last_flags": "0x0",
+    "samples": 5043,
+    "sample_age_ms": 75.17280000001847,
+    "interval_ms": 100.0
+  },
+  "safety_supervisor": {
+    "running": true,
+    "interval_ms": 10.0,
+    "cycles": 49292,
+    "overruns": 0,
+    "max_cycle_ms": 0.21018300003561308,
+    "last_error": null
+  },
+  "uptime_seconds": 504.906
+}
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] No watchdog failure
+[PASS] No hardware fault
+[PASS] No permanent safety fault
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor running
+[PASS] PowerMonitor healthy
+[PASS] Power flags normal
+[PASS] Power sample freshness valid
+[PASS] Expected communication fault
+[PASS] Previous stop completed
+RESET        | ACK   | RTT=8.158 ms
+[PASS] Explicit RESET accepted
+STATUS       | ACK   | RTT=6.802 ms
+[PASS] DISARMED before experiment
+
+Movement starts in 3 seconds
+3
+2
+1
+STATUS       | ACK   | RTT=63.260 ms
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] No watchdog failure
+[PASS] No hardware fault
+[PASS] No permanent safety fault
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor running
+[PASS] PowerMonitor healthy
+[PASS] Power flags normal
+[PASS] Power sample freshness valid
+[PASS] DISARMED before ARM
+HEARTBEAT    | ACK   | RTT=11.657 ms
+[PASS] Heartbeat accepted
+ARM          | ACK   | RTT=7.407 ms
+[PASS] ARM accepted
+HEARTBEAT    | ACK   | RTT=5.971 ms
+[PASS] Heartbeat refreshed
+MOVE         | ACK   | RTT=7.618 ms
+[PASS] Physical BACKWARD accepted
+STATUS       | ACK   | RTT=136.204 ms
+[PASS] Movement operations completed
+STOP         | ACK   | RTT=7.552 ms
+[PASS] Explicit STOP accepted
+STATUS       | ACK   | RTT=7.959 ms
+[PASS] Stop operations completed
+DISARM       | ACK   | RTT=7.783 ms
+[PASS] DISARM accepted
+STATUS       | ACK   | RTT=6.179 ms
+[PASS] Final DISARMED state
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] No watchdog failure
+[PASS] No hardware fault
+[PASS] No permanent safety fault
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor running
+[PASS] PowerMonitor healthy
+[PASS] Power flags normal
+[PASS] Power sample freshness valid
+
+Final status:
+{
+  "state": "DISARMED",
+  "heartbeat_valid": false,
+  "heartbeat_age_ms": null,
+  "stop_requested": false,
+  "stop_pending": false,
+  "fault_reason": null,
+  "executor_ready": true,
+  "hardware_fault": false,
+  "last_error": null,
+  "supervision_valid": true,
+  "supervision_age_ms": 7.589,
+  "watchdog_failed": false,
+  "watchdog_error": null,
+  "safety_enabled": true,
+  "permanent_fault": null,
+  "power_monitor": {
+    "running": true,
+    "healthy": true,
+    "fault": null,
+    "last_flags": "0x0",
+    "samples": 5076,
+    "sample_age_ms": 49.767118000090704,
+    "interval_ms": 100.0
+  },
+  "safety_supervisor": {
+    "running": true,
+    "interval_ms": 10.0,
+    "cycles": 49614,
+    "overruns": 0,
+    "max_cycle_ms": 0.21018300003561308,
+    "last_error": null
+  },
+  "uptime_seconds": 508.185
+}
+STOP         | ACK   | RTT=131.989 ms
+
+Was BACKWARD physically correct and stop automatically? Type YES: [PASS] Physical movement visually confirmed
+
+============================================================
+EXP-PHY-REMOTE-04 - FINAL RESULTS
+============================================================
+Checks: 49
+Passed: 49
+Failures: 0
+Requests: 15
+RTT minimum: 5.971 ms
+RTT maximum: 136.204 ms
+RTT average: 28.758 ms
+RESULT: PASS
+============================================================

@@ -1,0 +1,40 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 31 items
+
+tests/test_autonomous_safety_integration.py::test_healthy_initial_state PASSED [  3%]
+tests/test_autonomous_safety_integration.py::test_explicit_abort_propagates PASSED [  6%]
+tests/test_autonomous_safety_integration.py::test_model_fault_propagates PASSED [  9%]
+tests/test_autonomous_safety_integration.py::test_disconnect_propagates PASSED [ 12%]
+tests/test_autonomous_safety_integration.py::test_original_fault_preserved PASSED [ 16%]
+tests/test_autonomous_safety_integration.py::test_unhealthy_executor_blocks_model PASSED [ 19%]
+tests/test_autonomous_safety_integration.py::test_no_reauthorization_after_abort PASSED [ 22%]
+tests/test_autonomous_safety_integration.py::test_no_motor_movement PASSED [ 25%]
+tests/test_autonomous_safety_integration.py::test_bridge_rejects_physical_commands PASSED [ 29%]
+tests/test_autonomous_safety_integration.py::test_supervisor_independent_cycles PASSED [ 32%]
+tests/test_autonomous_safety_integration.py::test_supervisor_heartbeat_timeout PASSED [ 35%]
+tests/test_autonomous_safety_integration.py::test_supervisor_model_fault PASSED [ 38%]
+tests/test_autonomous_safety_integration.py::test_supervisor_executor_fault PASSED [ 41%]
+tests/test_autonomous_safety_integration.py::test_supervisor_restart_forbidden PASSED [ 45%]
+tests/test_autonomous_safety_integration.py::test_supervisor_no_physical_operations PASSED [ 48%]
+tests/test_autonomous_safety_integration.py::test_supervisor_mission_expiration PASSED [ 51%]
+tests/test_autonomous_safety_integration.py::test_supervisor_thread_shutdown PASSED [ 54%]
+tests/test_autonomous_safety_integration.py::test_supervisor_normal_completion PASSED [ 58%]
+tests/test_autonomous_safety_integration.py::test_supervisor_pending_authorization_expires PASSED [ 61%]
+tests/test_autonomous_safety_integration.py::test_supervisor_late_heartbeat_rejected PASSED [ 64%]
+tests/test_autonomous_safety_integration.py::test_supervisor_invalid_clock PASSED [ 67%]
+tests/test_autonomous_safety_integration.py::test_supervision_exception_revokes_mission PASSED [ 70%]
+tests/test_autonomous_safety_integration.py::test_concurrent_heartbeats PASSED [ 74%]
+tests/test_autonomous_safety_integration.py::test_concurrent_heartbeats_after_revocation PASSED [ 77%]
+tests/test_autonomous_safety_integration.py::test_supervised_complete_mission PASSED [ 80%]
+tests/test_autonomous_safety_integration.py::test_supervised_requires_local_authorization PASSED [ 83%]
+tests/test_autonomous_safety_integration.py::test_supervised_invalid_perception PASSED [ 87%]
+tests/test_autonomous_safety_integration.py::test_supervised_executor_failure PASSED [ 90%]
+tests/test_autonomous_safety_integration.py::test_supervised_disconnect PASSED [ 93%]
+tests/test_autonomous_safety_integration.py::test_supervised_action_requires_verification PASSED [ 96%]
+tests/test_autonomous_safety_integration.py::test_supervised_no_physical_operations PASSED [100%]
+
+============================== 31 passed in 0.98s ==============================

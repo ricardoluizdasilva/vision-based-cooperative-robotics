@@ -1,0 +1,355 @@
+=== CAPTURING CURRENT ARENA ===
+[16:29:48.724325429] [590835]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[16:29:48.732588111] [590838]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[16:29:48.742213870] [590838]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx500.json
+[16:29:48.749207865] [590838]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a' for pipeline handler rpi/pisp
+[16:29:48.749230013] [590838]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a to CFE device /dev/media0 and ISP device /dev/media1 using PiSP variant BCM2712_D0
+WARNING: Capture will not make use of temporal denoise
+         Consider using the --zsl option for best results, for example:
+         rpicam-still --zsl -o /dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V420_MISSION_20261208_040932_811244.jpg
+[16:29:48.779021181] [590838]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[16:29:48.779040218] [590838]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+Mode selection for 2028:1520:12:P
+    SRGGB10_CSI2P,2028x1520/0 - Score: 1000
+    SRGGB10_CSI2P,4056x3040/0 - Score: 1887
+Stream configuration adjusted
+[16:29:48.779205496] [590835]  INFO Camera camera.cpp:1216 configuring streams: (0) 2028x1520-YUV420/sYCC (1) 2028x1520-RGGB_PISP_COMP1/RAW
+[16:29:48.779291497] [590838]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 2028x1520-SRGGB10_1X10/RAW - Selected CFE format: 2028x1520-PC1R/RAW
+[16:29:50.817522843] [590838]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[16:29:50.817546287] [590838]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+Mode selection for 4056:3040:12:P
+    SRGGB10_CSI2P,2028x1520/0 - Score: 8096
+    SRGGB10_CSI2P,4056x3040/0 - Score: 1000
+Stream configuration adjusted
+[16:29:50.817700621] [590835]  INFO Camera camera.cpp:1216 configuring streams: (0) 4056x3040-YUV420/sYCC (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[16:29:50.819103272] [590838]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+Still capture image received
+=== DETECTING ROBOTS ===
+============================================================
+V405.3 - MULTI-ARUCO DETECTION
+============================================================
+{
+  "version": "V405.3",
+  "opencv_version": "5.0.0",
+  "image": "/dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V420_MISSION_20261208_040932_811244.jpg",
+  "image_width_px": 4056,
+  "image_height_px": 3040,
+  "dictionary": "DICT_4X4_50",
+  "expected_ids": [
+    0,
+    1,
+    10,
+    11,
+    12,
+    13
+  ],
+  "detected_ids": [
+    0,
+    1,
+    10,
+    11,
+    12,
+    13
+  ],
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "rejected_candidates": 5,
+  "markers": [
+    {
+      "id": 0,
+      "name": "Thymio",
+      "center_px": [
+        2778.410400390625,
+        1490.9073486328125
+      ],
+      "corners_px": [
+        [
+          2908.92041015625,
+          1585.7406005859375
+        ],
+        [
+          2671.335205078125,
+          1571.465087890625
+        ],
+        [
+          2653.514404296875,
+          1396.3751220703125
+        ],
+        [
+          2879.870849609375,
+          1410.048828125
+        ]
+      ],
+      "mean_side_px": 204.71361923217773,
+      "min_side_px": 175.99453735351562,
+      "max_side_px": 238.01370239257812
+    },
+    {
+      "id": 1,
+      "name": "Keyestudio",
+      "center_px": [
+        1512.60986328125,
+        1022.261474609375
+      ],
+      "corners_px": [
+        [
+          1658.7357177734375,
+          948.5028076171875
+        ],
+        [
+          1616.40625,
+          1107.1884765625
+        ],
+        [
+          1361.6705322265625,
+          1103.1998291015625
+        ],
+        [
+          1413.626708984375,
+          930.15478515625
+        ]
+      ],
+      "mean_side_px": 211.36816787719727,
+      "min_side_px": 164.23435974121094,
+      "max_side_px": 254.76693725585938
+    },
+    {
+      "id": 10,
+      "name": "Arena P1",
+      "center_px": [
+        474.66534423828125,
+        2395.806884765625
+      ],
+      "corners_px": [
+        [
+          365.7997741699219,
+          2253.13037109375
+        ],
+        [
+          668.6561279296875,
+          2249.1396484375
+        ],
+        [
+          591.16943359375,
+          2535.199951171875
+        ],
+        [
+          273.0359802246094,
+          2545.7578125
+        ]
+      ],
+      "mean_side_px": 306.1347885131836,
+      "min_side_px": 296.3691711425781,
+      "max_side_px": 318.30859375
+    },
+    {
+      "id": 11,
+      "name": "Arena P2",
+      "center_px": [
+        3713.988525390625,
+        2404.146728515625
+      ],
+      "corners_px": [
+        [
+          3515.49951171875,
+          2269.44287109375
+        ],
+        [
+          3793.24462890625,
+          2258.86279296875
+        ],
+        [
+          3922.306396484375,
+          2538.801025390625
+        ],
+        [
+          3624.903076171875,
+          2549.480224609375
+        ]
+      ],
+      "mean_side_px": 296.1119842529297,
+      "min_side_px": 277.9465637207031,
+      "max_side_px": 308.2569580078125
+    },
+    {
+      "id": 12,
+      "name": "Arena P3",
+      "center_px": [
+        2936.58056640625,
+        336.333251953125
+      ],
+      "corners_px": [
+        [
+          3033.6845703125,
+          379.0867004394531
+        ],
+        [
+          2871.222412109375,
+          378.3349609375
+        ],
+        [
+          2842.48486328125,
+          293.5169982910156
+        ],
+        [
+          2998.92919921875,
+          294.3944396972656
+        ]
+      ],
+      "mean_side_px": 125.00275421142578,
+      "min_side_px": 89.55408477783203,
+      "max_side_px": 162.46389770507812
+    },
+    {
+      "id": 13,
+      "name": "Arena P4",
+      "center_px": [
+        1189.4508056640625,
+        303.3327941894531
+      ],
+      "corners_px": [
+        [
+          1261.3643798828125,
+          345.6142883300781
+        ],
+        [
+          1093.970703125,
+          343.56134033203125
+        ],
+        [
+          1120.38671875,
+          260.78363037109375
+        ],
+        [
+          1282.0814208984375,
+          263.3719177246094
+        ]
+      ],
+      "mean_side_px": 125.2059326171875,
+      "min_side_px": 84.81157684326172,
+      "max_side_px": 167.40626525878906
+    }
+  ],
+  "result": "PASS"
+}
+============================================================
+RESULT: PASS
+Annotated image: /dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V420_MISSION_20261208_040932_811244_annotated.jpg
+JSON report: /dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V420_MISSION_20261208_040932_811244.json
+============================================================
+=== METRIC LOCALIZATION ===
+======================================================================
+V405.5 - GEOMETRIC ROBOT LOCALIZATION
+======================================================================
+Fixed references: [10, 11, 13]
+Correspondences: 12
+
+======================================================================
+MODEL: A_radial_k1
+======================================================================
+Camera XY: [ 57.435 -53.948]
+Camera XY source: previous_pose_estimate
+Ground fit RMS: 0.999 cm
+
+Thymio (ID 0)
+Ground projection: [80.996 34.6  ]
+Corrected position: [79.874 30.384]
+Marker angle: 175.14 deg
+Recovered sides: [9.282 9.562 9.305 9.484] cm
+
+Keyestudio (ID 1)
+Ground projection: [23.474 65.692]
+Corrected position: [29.943 42.903]
+Marker angle: 264.1 deg
+Recovered sides: [ 9.787 10.066 10.718 10.376] cm
+
+======================================================================
+MODEL: D_standard
+======================================================================
+Camera XY: [ 57.366 -54.403]
+Camera XY source: previous_pose_estimate
+Ground fit RMS: 0.919 cm
+
+Thymio (ID 0)
+Ground projection: [82.051 34.992]
+Corrected position: [80.876 30.735]
+Marker angle: 173.62 deg
+Recovered sides: [9.19  9.48  9.235 9.354] cm
+
+Keyestudio (ID 1)
+Ground projection: [23.671 66.625]
+Corrected position: [30.089 43.572]
+Marker angle: 263.47 deg
+Recovered sides: [ 9.794 10.342 10.739 10.656] cm
+
+======================================================================
+MODEL: RAW
+======================================================================
+Camera XY: [ 57.366 -54.403]
+Camera XY source: previous_pose_estimate
+Ground fit RMS: 1.008 cm
+
+Thymio (ID 0)
+Ground projection: [80.173 34.66 ]
+Corrected position: [79.087 30.419]
+Marker angle: 175.57 deg
+Recovered sides: [9.262 9.451 9.279 9.407] cm
+
+Keyestudio (ID 1)
+Ground projection: [23.657 65.003]
+Corrected position: [30.078 42.259]
+Marker angle: 264.19 deg
+Recovered sides: [ 9.671  9.879 10.598 10.194] cm
+
+======================================================================
+RESULT: LOCALIZATION COMPUTED
+PHYSICAL VALIDATION: PENDING
+NAVIGATION AUTHORIZED: FALSE
+Report: /dados/projetos/robotica/cooperative-navigation/evidencias/localizacao/V420_MISSION_20261208_040932_811244_geometric_localization.json
+=== DETECTING CURRENT OBJECTS ===
+======================================================================
+V418.4.1 - YOLO OBJECT LOCALIZATION
+======================================================================
+Model: /dados/projetos/robotica/cooperative-navigation/recursos/models/yolov8n.pt
+Image: /dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V420_MISSION_20261208_040932_811244.jpg
+Device: CPU
+Image size for inference: 2048
+
+Object 0: bottle | Confidence: 0.516
+Contact pixel: [1595.8093872070312, 594.3446044921875]
+Position cm: [     24.845      103.97]
+Inside arena: True
+Target candidate: True
+
+Object 1: cup | Confidence: 0.382
+Contact pixel: [2557.203369140625, 633.7970581054688]
+Position cm: [       81.1      98.144]
+Inside arena: True
+Target candidate: True
+
+======================================================================
+OBJECT LOCALIZATION SUMMARY
+======================================================================
+Objects detected: 2
+Target candidates: 2
+Inference elapsed ms: 5301.73
+Report: /dados/projetos/robotica/cooperative-navigation/evidencias/objetos/V420_MISSION_20261208_040932_811244.json
+Annotated image: /dados/projetos/robotica/cooperative-navigation/evidencias/objetos/V420_MISSION_20261208_040932_811244_annotated.jpg
+NAVIGATION AUTHORIZED: FALSE
+RAW DETECTIONS: 2
+RETAINED DETECTIONS: 2
+SUPPRESSED DETECTIONS: 0
+=================================================================
+V420 AUTOMATIC MISSION INITIALIZATION
+TARGET: cup
+TARGET POSITION: [81.10012284654628, 98.14402945084562]
+KEYESTUDIO: {'x_cm': 30.088934366163798, 'y_cm': 43.57168617781472, 'heading_deg': 86.6414864779166}
+THYMIO: {'x_cm': 80.87586642920752, 'y_cm': 30.734746452992304, 'heading_deg': 265.5075476658354}
+APPROACH GOAL: (61.19628873331595, 74.4235636400042)
+PATH: [(30.088934366163798, 43.57168617781472), (61.19628873331595, 74.4235636400042)]
+PATH LENGTH CM: 43.81216541858592
+HISTORICAL PERCEPTION: FALSE
+RESULT: PASS
+PHYSICAL COMMANDS SENT: 0
+REPORT: /dados/projetos/robotica/cooperative-navigation/evidencias/missoes/V420_MISSION_20261208_040932_811244.json

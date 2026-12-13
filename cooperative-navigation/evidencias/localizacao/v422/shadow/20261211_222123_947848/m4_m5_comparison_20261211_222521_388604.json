@@ -1,0 +1,176 @@
+{
+  "experiment": "V422_M4_M5_GEOMETRIC_COMPARISON",
+  "source_sha256": "efc5a1829f9f167f4d66128bfa212ff6c1334ff106d48703d05d8b89b204f5e3",
+  "observations_sha256": "7043c866610ae3815c75cc13e034689423d928daeab0840c02a109f8b3de6f27",
+  "geometry_sha256": "a9734fab4c98574344cc7c2e18d51826192f26d13bcef81048963598dd5215c5",
+  "fit_frames": 10,
+  "evaluation_frames": 50,
+  "fixed_marker_axis_alignment_assumed": true,
+  "fixed_marker_size_cm": 10.0,
+  "corner_correspondence": {
+    "10": {
+      "corner_order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "historical_rmse_cm": 0.47274125893691593,
+      "second_best_rmse_cm": 7.157290965808914
+    },
+    "11": {
+      "corner_order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "historical_rmse_cm": 0.4384653257664825,
+      "second_best_rmse_cm": 7.1797705203178905
+    },
+    "12": {
+      "corner_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "historical_rmse_cm": 0.6888588287450346,
+      "second_best_rmse_cm": 7.235413781397943
+    },
+    "13": {
+      "corner_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "historical_rmse_cm": 0.43523187362578336,
+      "second_best_rmse_cm": 7.198124931217166
+    }
+  },
+  "results": {
+    "M4_FOUR_CENTERS": {
+      "homography": [
+        [
+          0.07767569319147122,
+          0.027091731127267163,
+          -113.89300640055245
+        ],
+        [
+          0.0022539890481255865,
+          -0.08469908659462551,
+          196.29953321333088
+        ],
+        [
+          -2.1849320335128883e-05,
+          0.0005112892007960844,
+          1.0
+        ]
+      ],
+      "fixed_center_rmse_cm": 0.008864308766739064,
+      "fixed_corner_rmse_cm": 0.6297576055308102,
+      "fixed_corner_max_cm": 0.9433684096536081,
+      "fixed_size_max_error_percent": 15.426926964312337,
+      "robots": {
+        "0": {
+          "mean_xy_cm": [
+            24.01789581339239,
+            54.3786000892673
+          ],
+          "mean_heading_deg": 86.29489167981252,
+          "mean_sides_cm": [
+            9.97155901211352,
+            9.518811988236394,
+            9.808508337279367,
+            10.199621552064942
+          ],
+          "marker_size_max_error_percent": 4.915875032636774,
+          "marker_size_pass_frames": 50,
+          "distance_to_previous_reference_cm": 1.0525524504486252
+        },
+        "1": {
+          "mean_xy_cm": [
+            69.01963644884431,
+            46.148465772191194
+          ],
+          "mean_heading_deg": 90.84360758338809,
+          "mean_sides_cm": [
+            10.882055179406228,
+            10.311177516214237,
+            11.086660013921037,
+            10.353392069925025
+          ],
+          "marker_size_max_error_percent": 5.78079850215556,
+          "marker_size_pass_frames": 0,
+          "distance_to_previous_reference_cm": 0.13026379592168302
+        }
+      }
+    },
+    "M5_SIXTEEN_CORNERS": {
+      "homography": [
+        [
+          0.07775427108642342,
+          0.027194216732100533,
+          -114.07840571782882
+        ],
+        [
+          0.0022557417369897374,
+          -0.08477328469900862,
+          196.43061756631815
+        ],
+        [
+          -2.1836045501088454e-05,
+          0.0005130330459227586,
+          1.0
+        ]
+      ],
+      "fixed_center_rmse_cm": 0.04734760081334886,
+      "fixed_corner_rmse_cm": 0.6281343476110377,
+      "fixed_corner_max_cm": 0.963591776897764,
+      "fixed_size_max_error_percent": 15.572083467086628,
+      "robots": {
+        "0": {
+          "mean_xy_cm": [
+            24.02383245551664,
+            54.32672830000203
+          ],
+          "mean_heading_deg": 86.29134297047837,
+          "mean_sides_cm": [
+            9.967911981268983,
+            9.518150012774107,
+            9.805530601318596,
+            10.198864376739728
+          ],
+          "marker_size_max_error_percent": 4.922479788712653,
+          "marker_size_pass_frames": 50,
+          "distance_to_previous_reference_cm": 1.0293951898687355
+        },
+        "1": {
+          "mean_xy_cm": [
+            69.00914077211166,
+            46.10125481822884
+          ],
+          "mean_heading_deg": 90.84018731319077,
+          "mean_sides_cm": [
+            10.882132138520019,
+            10.306759425549444,
+            11.087008466305836,
+            10.350221199654039
+          ],
+          "marker_size_max_error_percent": 5.7841185584945,
+          "marker_size_pass_frames": 0,
+          "distance_to_previous_reference_cm": 0.14718124561284704
+        }
+      }
+    }
+  },
+  "previous_physical_reference_reconfirmed": false,
+  "robot_positions_used_for_fitting": false,
+  "independent_metric_validation": false,
+  "candidate_only": true,
+  "active_models_modified": false,
+  "safety_limits_modified": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

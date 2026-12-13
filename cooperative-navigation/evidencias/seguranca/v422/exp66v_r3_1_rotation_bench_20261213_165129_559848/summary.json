@@ -1,0 +1,193 @@
+{
+  "experiment": "EXP66V_R3_1_SUSPENDED_ROTATION_BENCH",
+  "result": "FAIL",
+  "error": "RuntimeError('ROTATION_RESIDUAL_SPEED_NOT_ZERO')",
+  "cleanup_completed": false,
+  "navigation_authorized": false,
+  "arena_motion": false,
+  "attempts": 2,
+  "proofs": [
+    {
+      "action": "FORWARD",
+      "proof": {
+        "sequence": 2546,
+        "command": 5,
+        "motor_profile": [
+          100,
+          100,
+          500
+        ],
+        "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+        "ack_persisted": true,
+        "done_persisted": true,
+        "ack_received": true,
+        "done_received": true,
+        "ack_snapshot_while_active": true,
+        "ack_to_done_s": 0.501329682,
+        "dispatch_ns": 33138937365578,
+        "done_snapshot_ns": 33139676161684,
+        "session": 144,
+        "snapshots": [
+          {
+            "received_ns": 33138974198163,
+            "data": [
+              5,
+              2546,
+              0,
+              0,
+              0,
+              0,
+              144
+            ],
+            "phase": "PENDING"
+          },
+          {
+            "received_ns": 33139084907902,
+            "data": [
+              0,
+              2546,
+              2546,
+              1,
+              2546,
+              0,
+              144
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 33139155509570,
+            "data": [
+              0,
+              2546,
+              2546,
+              1,
+              2546,
+              0,
+              144
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 33139226084867,
+            "data": [
+              0,
+              2546,
+              2546,
+              1,
+              2546,
+              0,
+              144
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 33139296733108,
+            "data": [
+              0,
+              2546,
+              2546,
+              1,
+              2546,
+              0,
+              144
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 33139417586916,
+            "data": [
+              0,
+              2546,
+              2546,
+              1,
+              2546,
+              0,
+              144
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 33139488261380,
+            "data": [
+              0,
+              2546,
+              2546,
+              1,
+              2546,
+              0,
+              144
+            ],
+            "phase": "ACK"
+          },
+          {
+            "received_ns": 33139584020266,
+            "data": [
+              0,
+              2546,
+              2546,
+              0,
+              2546,
+              2546,
+              144
+            ],
+            "phase": "DONE"
+          },
+          {
+            "received_ns": 33139676161684,
+            "data": [
+              0,
+              2546,
+              2546,
+              0,
+              2546,
+              2546,
+              144
+            ],
+            "phase": "DONE"
+          }
+        ],
+        "events": [
+          {
+            "event_id": 100,
+            "args": [
+              2546
+            ],
+            "received_ns": 33139022200171
+          },
+          {
+            "event_id": 101,
+            "args": [
+              2546
+            ],
+            "received_ns": 33139523529853
+          }
+        ],
+        "settling_diagnostic": [],
+        "final_state": {
+          "left_target": 0,
+          "right_target": 0,
+          "left_speed": 0,
+          "right_speed": 0,
+          "timer_period": [
+            0,
+            50
+          ],
+          "button_center": 0
+        }
+      }
+    }
+  ],
+  "controller_sha256": "e6b7c48ae79d862bcefa834c4d9ff1f4dc002c0e9391b83fe59cfd2c9d7b6d1f",
+  "script_sha256": "4da4b445210281dde8fde525cdb1d83f27f418371c64ab92228b985608030aee",
+  "node_id": 42792,
+  "device_uuid": "3305388d-274e-42f2-b28d-073ef9d1d538",
+  "legacy_sources": {
+    "src/navegacao/controlar_thymio.py": "353f5b946c36c0648078ea92a8c1700ae752305e95d06fe2a405c658ba40ef2b",
+    "src/navegacao/controlar_thymio_watchdog.py": "102f0a59ff098102816f7d089f7589c81ae02ae343e161e7ed5f2abd34495880",
+    "src/navegacao/validar_comunicacao.py": "9035776bbfadad1ac76297d33270c3b7f010f279b58aef5cd265ba83d081d482",
+    "src/firmware/thymio/executor_impulsos.asm": "c20d1f41b2293c9a22123440721949f401161a5a488c21ad617b12ab5d59aaf3",
+    "evidencias/watchdog/executor_impulsos_bytecode.json": "f4cc0788e959c45657b3240cbcf174c7d9f89f831b7846c5ec995bb42b9bfaf3"
+  },
+  "firmware_source_sha": "c20d1f41b2293c9a22123440721949f401161a5a488c21ad617b12ab5d59aaf3",
+  "firmware_candidate_sha": "393368dea8b2908f71592fd0a805cf60059b948bb6dfbcb88274a7e991893e49"
+}

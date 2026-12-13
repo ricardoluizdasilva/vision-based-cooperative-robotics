@@ -1,0 +1,140 @@
+{
+    "version": "V405.4.7",
+    "status": "GEOMETRY_CORRECTED",
+    "units": "cm",
+    "reference_frame": {
+        "origin": "physical_arena_front_left",
+        "x_direction": "right",
+        "y_direction": "away_from_camera",
+        "z_direction": "up"
+    },
+    "calibration_area": {
+        "width_cm": 109.14566141274538,
+        "length_cm": 141.889359836569,
+        "area_cm2": 15486.608026793356,
+        "diagonal_cm": 179.01219466856725,
+        "center_cm": [
+            50.0,
+            65.0,
+            0.0
+        ]
+    },
+    "physical_arena": {
+        "bounds_cm": {
+            "x_min": 0.0,
+            "x_max": 100.0,
+            "y_min": 0.0,
+            "y_max": 130.0
+        },
+        "navigable_bounds_cm": null,
+        "width_cm": 100.0,
+        "length_cm": 130.0,
+        "area_cm2": 13000.0
+    },
+    "camera": {
+        "model": "IMX500",
+        "height_cm": 105.0,
+        "mount": "inclined",
+        "inclination_deg": null,
+        "calibration_resolution": {
+            "width_px": 4056,
+            "height_px": 3040
+        },
+        "operational_resolution": {
+            "width_px": 2028,
+            "height_px": 1520
+        }
+    },
+    "aruco": {
+        "dictionary": "DICT_4X4_50",
+        "fixed_markers": {
+            "10": [
+                -4.572830706372693,
+                -5.944679918284501,
+                0.0
+            ],
+            "11": [
+                104.5728307063727,
+                -5.944679918284501,
+                0.0
+            ],
+            "12": [
+                104.5728307063727,
+                135.9446799182845,
+                0.0
+            ],
+            "13": [
+                -4.572830706372693,
+                135.9446799182845,
+                0.0
+            ]
+        },
+        "fixed_marker_coded_size_cm": 10.0,
+        "fixed_marker_total_size_cm": null,
+        "fixed_marker_placement": "outside_arena",
+        "corner_to_marker_center_cm": 7.5,
+        "offset_x_cm": 4.572830706372693,
+        "offset_y_cm": 5.944679918284501,
+        "orientation": "aligned_with_arena_diagonals"
+    },
+    "robots": {
+        "thymio": {
+            "baseline": "V308",
+            "aruco_id": 0,
+            "marker_size_cm": 6.0,
+            "marker_height_cm": 5.0,
+            "marker_longitudinal_offset_cm": null,
+            "marker_lateral_offset_cm": null,
+            "marker_heading_offset_deg": null,
+            "width_cm": 11.0,
+            "length_cm": 10.8
+        },
+        "keyestudio": {
+            "baseline": "V404",
+            "aruco_id": 1,
+            "marker_size_cm": 8.0,
+            "marker_height_cm": 20.0,
+            "marker_longitudinal_offset_cm": null,
+            "marker_lateral_offset_cm": null,
+            "marker_heading_offset_deg": null,
+            "width_cm": 16.0,
+            "length_cm": 23.5
+        }
+    },
+    "validation": {
+        "reference_side_lengths_confirmed": false,
+        "diagonals_validated": false,
+        "reference_coplanarity_confirmed": true,
+        "physical_arena_bounds_confirmed": true,
+        "intrinsics_validated": false,
+        "extrinsics_validated": false,
+        "homography_validated": false,
+        "height_compensation_validated": false,
+        "navigation_authorized": false,
+        "diagonal_10_12_validated": false,
+        "diagonal_11_13_validated": false,
+        "fixed_marker_sizes_confirmed": true,
+        "camera_height_confirmed": true,
+        "external_marker_offsets_confirmed": true
+    },
+    "physical_measurements": {
+        "arena_width_cm": 100.0,
+        "arena_length_cm": 130.0,
+        "arena_diagonal_measured_cm": 164.0,
+        "camera_vertical_height_cm": 105.0,
+        "reference_coplanarity": true,
+        "fixed_marker_sizes_cm": {
+            "10": 10.0,
+            "11": 10.0,
+            "12": 10.0,
+            "13": 10.0
+        },
+        "corner_to_marker_center_cm": {
+            "10": 7.5,
+            "11": 7.5,
+            "12": 7.5,
+            "13": 7.5
+        },
+        "marker_center_diagonal_measured_cm": null
+    }
+}

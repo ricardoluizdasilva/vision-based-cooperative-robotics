@@ -1,0 +1,54 @@
+{
+  "version": "V421.0-experimental",
+  "physical_navigation_authorized": false,
+  "objects": {
+    "cup": {
+      "class_id": 41,
+      "physical_radius_cm": 5.75,
+      "safety_margin_cm": 3.0,
+      "occupancy_radius_cm": 8.75,
+      "height_cm": null,
+      "target_candidate": true,
+      "characterization": "PREVIOUS_EXPERIMENTAL_MEASUREMENT"
+    },
+    "bottle": {
+      "class_id": 39,
+      "maximum_diameter_cm": 5.0,
+      "physical_radius_cm": 2.5,
+      "safety_margin_cm": 3.0,
+      "occupancy_radius_cm": 5.5,
+      "height_cm": 14.2,
+      "target_candidate": true,
+      "characterization": "OPERATOR_PHYSICAL_MEASUREMENT",
+      "measurement_date": "2026-12-08"
+    }
+  },
+  "duplicate_resolution": {
+    "cup_bowl": {
+      "standard": {
+        "minimum_iou": 0.7,
+        "maximum_distance_cm": 0.5,
+        "maximum_confidence_ratio": 0.5
+      },
+      "high_overlap": {
+        "minimum_iou": 0.95,
+        "maximum_distance_cm": 0.25,
+        "maximum_confidence_ratio": 0.75
+      },
+      "near_identical": {
+        "minimum_iou": 0.98,
+        "maximum_distance_cm": 0.15,
+        "maximum_confidence_ratio": 1.0
+      }
+    }
+  },
+  "robot_association": {
+    "tv": {
+      "class_id": 62,
+      "robot_id": 0,
+      "minimum_marker_containment": 1.0,
+      "maximum_distance_cm": 6.0,
+      "maximum_bbox_marker_area_ratio": 3.0
+    }
+  }
+}

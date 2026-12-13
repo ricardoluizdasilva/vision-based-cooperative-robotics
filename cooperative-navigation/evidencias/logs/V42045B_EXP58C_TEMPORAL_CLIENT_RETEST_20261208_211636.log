@@ -1,0 +1,176 @@
+=================================================================
+V420.4.5b - LIVE TEMPORAL VALIDATION
+MISSION ID: exp58c-live-temporal
+SERVER PORT: 18769
+CHALLENGE TTL: 500 ms
+PHYSICAL MOTION: DISABLED
+=================================================================
+{
+  "version": "V420.4.5b",
+  "experiment": "EXP58C_LIVE_TEMPORAL",
+  "mission_id": "exp58c-live-temporal",
+  "mode": "LIVE_TEMPORAL_SIMULATION",
+  "physical_commands_sent": 0,
+  "physical_motion_enabled": false,
+  "navigation_authorized": false,
+  "mechanical_stop_verified": false,
+  "goal_completion_claimed": false,
+  "result": "PASS",
+  "visual_session": "20261208_211421",
+  "frame_id": 1331,
+  "action": "TURN_RIGHT",
+  "command_id": "c3a539dfe65d4c529190a09efd4ef6c1",
+  "observation_and_decision": {
+    "version": "V420.3",
+    "pose": {
+      "x_cm": 28.10280764554523,
+      "y_cm": 34.82906630849646,
+      "heading_deg": 90.70670357053643
+    },
+    "thymio_position_cm": [
+      79.24638677659523,
+      43.11195344843433
+    ],
+    "session": "20261208_211421",
+    "frame_id": 1331,
+    "sensor_timestamp_ns": 12528650545000,
+    "after_stop_ns": 12528551820195,
+    "decision": {
+      "status": "NAVIGATING",
+      "action": "TURN_RIGHT",
+      "distance_cm": 38.85975946738761,
+      "goal_cm": [
+        32.94214917398221,
+        73.38631827792973
+      ],
+      "path_cm": [
+        [
+          28.10280764554523,
+          34.82906630849646
+        ],
+        [
+          32.94214917398221,
+          73.38631827792973
+        ]
+      ],
+      "command": {
+        "command_id": "04c74974fdc74835a9251c0e845b39d2",
+        "robot_id": "1",
+        "left": 30,
+        "right": -30,
+        "duration_ms": 100
+      },
+      "predicted_pose": {
+        "x_cm": 28.124634075889198,
+        "y_cm": 34.90691830094235,
+        "heading_deg": 89.19041572405003
+      },
+      "navigation_authorized": false
+    },
+    "physical_commands_sent": 0,
+    "physical_motion_authorized": false,
+    "navigation_authorized": false
+  },
+  "challenge_roundtrip_ms": 8.166586,
+  "post_challenge_capture_wait_ms": 98.724805,
+  "observation_and_planning_ms": 329.736329,
+  "sensor_age_at_decision_ms": 231.035246,
+  "action_roundtrip_ms": 12.645416,
+  "challenge_to_action_ack_ms": 350.575108,
+  "local_remaining_budget_ms": 149.424892,
+  "post_challenge_observation": true,
+  "simulated_action_verified": true,
+  "source_mission": "evidencias/missoes/V420_MISSION_20261208_210450_514926.json",
+  "session_after_cleanup": {
+    "version": "V420.4.3.4",
+    "mode": "MISSION_SESSION_SIMULATION",
+    "state": "FAULT",
+    "mission_id": "exp58c-live-temporal",
+    "pending_action_id": null,
+    "completed_actions": 1,
+    "completed": false,
+    "fault_reason": "MISSION_ABORTED",
+    "client": {
+      "version": "V420.4.3.2",
+      "mode": "AUTONOMOUS_CLIENT_SIMULATION",
+      "host": "127.0.0.1",
+      "port": 18769,
+      "connected": false,
+      "session_created": true,
+      "fault_latched": true,
+      "fault_reason": "MISSION_ABORTED",
+      "total_requests": 9,
+      "requests": [
+        {
+          "command": "PING",
+          "command_id": "ddee381749a94394a3f6385626871697",
+          "rtt_ms": 21.891907
+        },
+        {
+          "command": "STATUS",
+          "command_id": "91fefe4cb302434bb159b5e885babd7c",
+          "rtt_ms": 7.30229
+        },
+        {
+          "command": "HEARTBEAT",
+          "command_id": "af6d62fc59824330967f0fa48b5e8b3e",
+          "rtt_ms": 8.343752
+        },
+        {
+          "command": "MISSION_START",
+          "command_id": "50f96778afcb4b13a9c682b7e3267e87",
+          "rtt_ms": 6.685754
+        },
+        {
+          "command": "MISSION_CHALLENGE",
+          "command_id": "12842f039f714b09b3d37b569b82ee55",
+          "rtt_ms": 8.012068
+        },
+        {
+          "command": "HEARTBEAT",
+          "command_id": "ce430bdbe1f3495fb73272515304acb9",
+          "rtt_ms": 9.186066
+        },
+        {
+          "command": "MISSION_ACTION_LIVE",
+          "command_id": "c3a539dfe65d4c529190a09efd4ef6c1",
+          "rtt_ms": 12.458434
+        },
+        {
+          "command": "MISSION_VERIFY",
+          "command_id": "89109b58d410422f96e9a6a4ff822232",
+          "rtt_ms": 7.705326
+        },
+        {
+          "command": "STOP",
+          "command_id": "3952aca746394638b05584d5ed907f26",
+          "rtt_ms": 7.86516
+        }
+      ],
+      "physical_commands_sent": 0,
+      "physical_motion_enabled": false,
+      "navigation_authorized": false
+    },
+    "heartbeat": {
+      "version": "V420.4.3.3",
+      "running": false,
+      "started": true,
+      "cycles": 2,
+      "interval_ms": 200.0,
+      "last_ack_age_ms": 164.391266,
+      "maximum_ack_gap_ms": 209.472376,
+      "fault_reason": null,
+      "physical_commands_sent": 0,
+      "physical_motion_enabled": false,
+      "navigation_authorized": false
+    },
+    "physical_commands_sent": 0,
+    "physical_motion_enabled": false,
+    "navigation_authorized": false
+  },
+  "runner_failed": false
+}
+=================================================================
+RESULT: PASS
+PHYSICAL COMMANDS SENT: 0
+REPORT: evidencias/missoes/V42045B_EXP58C_LIVE_TEMPORAL_20261208_211637_018029.json

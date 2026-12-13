@@ -1,0 +1,635 @@
+test_01_status_available (test_arena_protocol.ArenaProtocolTests.test_01_status_available) ... ok
+test_02_move_before_arm_rejected (test_arena_protocol.ArenaProtocolTests.test_02_move_before_arm_rejected) ... ok
+test_03_single_arm (test_arena_protocol.ArenaProtocolTests.test_03_single_arm) ... ok
+test_04_single_move (test_arena_protocol.ArenaProtocolTests.test_04_single_move) ... ok
+test_05_wrong_action (test_arena_protocol.ArenaProtocolTests.test_05_wrong_action) ... ok
+test_06_duration_limit (test_arena_protocol.ArenaProtocolTests.test_06_duration_limit) ... ok
+test_07_duty_limit (test_arena_protocol.ArenaProtocolTests.test_07_duty_limit) ... ok
+test_08_reset_forbidden (test_arena_protocol.ArenaProtocolTests.test_08_reset_forbidden) ... ok
+test_09_stop_remains_available (test_arena_protocol.ArenaProtocolTests.test_09_stop_remains_available) ... ok
+test_10_no_move_after_stop (test_arena_protocol.ArenaProtocolTests.test_10_no_move_after_stop) ... ok
+test_11_no_rearm_after_disarm (test_arena_protocol.ArenaProtocolTests.test_11_no_rearm_after_disarm) ... ok
+test_12_rejected_move_consumed (test_arena_protocol.ArenaProtocolTests.test_12_rejected_move_consumed) ... ok
+test_13_rejected_arm_consumed (test_arena_protocol.ArenaProtocolTests.test_13_rejected_arm_consumed) ... ok
+test_14_disconnect_invalidates_session (test_arena_protocol.ArenaProtocolTests.test_14_disconnect_invalidates_session) ... ok
+test_15_boolean_motor_value (test_arena_protocol.ArenaProtocolTests.test_15_boolean_motor_value) ... ok
+test_16_invalid_move_revokes_authorization (test_arena_protocol.ArenaProtocolTests.test_16_invalid_move_revokes_authorization) ... ok
+test_17_malformed_json_revokes_authorization (test_arena_protocol.ArenaProtocolTests.test_17_malformed_json_revokes_authorization) ... ok
+test_01_tcp_single_pulse (test_arena_server.ArenaServerTests.test_01_tcp_single_pulse) ... ok
+test_02_duplicate_command (test_arena_server.ArenaServerTests.test_02_duplicate_command) ... ok
+test_03_disconnect_before_arm (test_arena_server.ArenaServerTests.test_03_disconnect_before_arm) ... ok
+test_04_disconnect_after_arm (test_arena_server.ArenaServerTests.test_04_disconnect_after_arm) ... ok
+test_05_stop_and_no_rearm (test_arena_server.ArenaServerTests.test_05_stop_and_no_rearm) ... ok
+test_arm_with_valid_supervision (test_guarded_executor.GuardedExecutorTests.test_arm_with_valid_supervision) ... ok
+test_arm_without_watchdog_rejected (test_guarded_executor.GuardedExecutorTests.test_arm_without_watchdog_rejected) ... ok
+test_communication_fault_is_recoverable (test_guarded_executor.GuardedExecutorTests.test_communication_fault_is_recoverable) ... ok
+test_initial_supervision_invalid (test_guarded_executor.GuardedExecutorTests.test_initial_supervision_invalid) ... ok
+test_invalid_supervision_timeout (test_guarded_executor.GuardedExecutorTests.test_invalid_supervision_timeout) ... ok
+test_late_cycle_cannot_hide_timeout (test_guarded_executor.GuardedExecutorTests.test_late_cycle_cannot_hide_timeout) ... ok
+test_move_without_watchdog_rejected (test_guarded_executor.GuardedExecutorTests.test_move_without_watchdog_rejected) ... ok
+test_real_watchdog_failure_blocks_reset (test_guarded_executor.GuardedExecutorTests.test_real_watchdog_failure_blocks_reset) ... ok
+test_real_watchdog_shutdown_blocks_rearm (test_guarded_executor.GuardedExecutorTests.test_real_watchdog_shutdown_blocks_rearm) ... ok
+test_rearm_after_watchdog_failure_rejected (test_guarded_executor.GuardedExecutorTests.test_rearm_after_watchdog_failure_rejected) ... ok
+test_reset_after_watchdog_failure_rejected (test_guarded_executor.GuardedExecutorTests.test_reset_after_watchdog_failure_rejected) ... ok
+test_stale_supervision_blocks_move (test_guarded_executor.GuardedExecutorTests.test_stale_supervision_blocks_move) ... ok
+test_stop_without_watchdog_allowed (test_guarded_executor.GuardedExecutorTests.test_stop_without_watchdog_allowed) ... ok
+test_supervision_refresh (test_guarded_executor.GuardedExecutorTests.test_supervision_refresh) ... ok
+test_watchdog_unavailable_latches_fault (test_guarded_executor.GuardedExecutorTests.test_watchdog_unavailable_latches_fault) ... ok
+test_01_initial_disarmed (test_incremental_policy.IncrementalPolicyTests.test_01_initial_disarmed) ... ok
+test_02_arm (test_incremental_policy.IncrementalPolicyTests.test_02_arm) ... ok
+test_03_disarmed_move_rejected (test_incremental_policy.IncrementalPolicyTests.test_03_disarmed_move_rejected) ... ok
+test_04_sequential_forward (test_incremental_policy.IncrementalPolicyTests.test_04_sequential_forward) ... ok
+test_05_mixed_actions (test_incremental_policy.IncrementalPolicyTests.test_05_mixed_actions) ... ok
+test_06_concurrent_request (test_incremental_policy.IncrementalPolicyTests.test_06_concurrent_request) ... ok
+test_07_duplicate_command (test_incremental_policy.IncrementalPolicyTests.test_07_duplicate_command) ... ok
+test_08_wrong_stop_sequence (test_incremental_policy.IncrementalPolicyTests.test_08_wrong_stop_sequence) ... ok
+test_09_stop_unconfirmed (test_incremental_policy.IncrementalPolicyTests.test_09_stop_unconfirmed) ... ok
+test_10_unhealthy_executor (test_incremental_policy.IncrementalPolicyTests.test_10_unhealthy_executor) ... ok
+test_11_invalid_pwm (test_incremental_policy.IncrementalPolicyTests.test_11_invalid_pwm) ... ok
+test_12_invalid_duration (test_incremental_policy.IncrementalPolicyTests.test_12_invalid_duration) ... ok
+test_13_pulse_limit (test_incremental_policy.IncrementalPolicyTests.test_13_pulse_limit) ... ok
+test_14_disconnect (test_incremental_policy.IncrementalPolicyTests.test_14_disconnect) ... ok
+test_15_no_rearm (test_incremental_policy.IncrementalPolicyTests.test_15_no_rearm) ... ok
+test_16_physical_disabled (test_incremental_policy.IncrementalPolicyTests.test_16_physical_disabled) ... ok
+test_01_initial_status (test_incremental_protocol.IncrementalProtocolTests.test_01_initial_status) ... ok
+test_02_arm (test_incremental_protocol.IncrementalProtocolTests.test_02_arm) ... ok
+test_03_move_before_arm (test_incremental_protocol.IncrementalProtocolTests.test_03_move_before_arm) ... ok
+test_04_ten_sequential_pulses (test_incremental_protocol.IncrementalProtocolTests.test_04_ten_sequential_pulses) ... ok
+test_05_mixed_actions (test_incremental_protocol.IncrementalProtocolTests.test_05_mixed_actions) ... ok
+test_06_concurrent_move (test_incremental_protocol.IncrementalProtocolTests.test_06_concurrent_move) ... ok
+test_07_status_during_movement (test_incremental_protocol.IncrementalProtocolTests.test_07_status_during_movement) ... ok
+test_08_missing_stop_confirmation (test_incremental_protocol.IncrementalProtocolTests.test_08_missing_stop_confirmation) ... ok
+test_09_watchdog_timeout (test_incremental_protocol.IncrementalProtocolTests.test_09_watchdog_timeout) ... ok
+test_10_invalid_pwm (test_incremental_protocol.IncrementalProtocolTests.test_10_invalid_pwm) ... ok
+test_11_invalid_duration (test_incremental_protocol.IncrementalProtocolTests.test_11_invalid_duration) ... ok
+test_12_duplicate_command (test_incremental_protocol.IncrementalProtocolTests.test_12_duplicate_command) ... ok
+test_13_reset_forbidden (test_incremental_protocol.IncrementalProtocolTests.test_13_reset_forbidden) ... ok
+test_14_stop_terminal (test_incremental_protocol.IncrementalProtocolTests.test_14_stop_terminal) ... ok
+test_15_disconnect (test_incremental_protocol.IncrementalProtocolTests.test_15_disconnect) ... ok
+test_16_physical_executor_rejected (test_incremental_protocol.IncrementalProtocolTests.test_16_physical_executor_rejected) ... ok
+test_17_pulse_limit (test_incremental_protocol.IncrementalProtocolTests.test_17_pulse_limit) ... ok
+test_18_arm_without_heartbeat (test_incremental_protocol.IncrementalProtocolTests.test_18_arm_without_heartbeat) ... ok
+test_arm_without_safety_rejected (test_incremental_safety_protocol.IncrementalSafetyTests.test_arm_without_safety_rejected) ... ok
+test_communication_fault_is_recoverable (test_incremental_safety_protocol.IncrementalSafetyTests.test_communication_fault_is_recoverable) ... ERROR
+test_healthy_safety_allows_arm (test_incremental_safety_protocol.IncrementalSafetyTests.test_healthy_safety_allows_arm) ... ERROR
+test_healthy_safety_allows_move (test_incremental_safety_protocol.IncrementalSafetyTests.test_healthy_safety_allows_move) ... ERROR
+test_incremental_01_initial_state (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_01_initial_state) ... ok
+test_incremental_02_ten_pulses (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_02_ten_pulses) ... ok
+test_incremental_03_concurrent_move (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_03_concurrent_move) ... ok
+test_incremental_04_power_fault (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_04_power_fault) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_incremental_05_disconnect (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_05_disconnect) ... ok
+test_incremental_06_reset_forbidden (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_06_reset_forbidden) ... ok
+test_incremental_07_secondary_loss (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_07_secondary_loss) ... ok
+test_incremental_08_stop_after_fault (test_incremental_safety_protocol.IncrementalSafetyTests.test_incremental_08_stop_after_fault) ... ok
+test_move_without_safety_rejected (test_incremental_safety_protocol.IncrementalSafetyTests.test_move_without_safety_rejected) ... ok
+test_power_fault_cancels_active_move (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_fault_cancels_active_move) ... ERROR
+test_power_monitor_shutdown_blocks_operation (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_monitor_shutdown_blocks_operation) ... ERROR
+test_power_recovery_does_not_clear_fault (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_recovery_does_not_clear_fault) ... ERROR
+test_power_sample_age_available (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_sample_age_available) ... ERROR
+test_primary_detects_secondary_stall (test_incremental_safety_protocol.IncrementalSafetyTests.test_primary_detects_secondary_stall) ... ERROR
+test_primary_supervision_stall (test_incremental_safety_protocol.IncrementalSafetyTests.test_primary_supervision_stall) ... ERROR
+test_secondary_supervisor_shutdown (test_incremental_safety_protocol.IncrementalSafetyTests.test_secondary_supervisor_shutdown) ... ERROR
+test_stale_power_sample_blocks_movement (test_incremental_safety_protocol.IncrementalSafetyTests.test_stale_power_sample_blocks_movement) ... ERROR
+test_stale_power_sample_cancels_active_move (test_incremental_safety_protocol.IncrementalSafetyTests.test_stale_power_sample_cancels_active_move) ... ERROR
+test_stop_after_permanent_fault (test_incremental_safety_protocol.IncrementalSafetyTests.test_stop_after_permanent_fault) ... ERROR
+test_stop_without_safety_allowed (test_incremental_safety_protocol.IncrementalSafetyTests.test_stop_without_safety_allowed) ... ok
+test_arm_without_safety_rejected (test_safety_executor.SafetyExecutorTests.test_arm_without_safety_rejected) ... ok
+test_communication_fault_is_recoverable (test_safety_executor.SafetyExecutorTests.test_communication_fault_is_recoverable) ... ok
+test_healthy_safety_allows_arm (test_safety_executor.SafetyExecutorTests.test_healthy_safety_allows_arm) ... ok
+test_healthy_safety_allows_move (test_safety_executor.SafetyExecutorTests.test_healthy_safety_allows_move) ... ok
+test_move_without_safety_rejected (test_safety_executor.SafetyExecutorTests.test_move_without_safety_rejected) ... ok
+test_power_fault_cancels_active_move (test_safety_executor.SafetyExecutorTests.test_power_fault_cancels_active_move) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_power_monitor_shutdown_blocks_operation (test_safety_executor.SafetyExecutorTests.test_power_monitor_shutdown_blocks_operation) ... ok
+test_power_recovery_does_not_clear_fault (test_safety_executor.SafetyExecutorTests.test_power_recovery_does_not_clear_fault) ... ok
+test_power_sample_age_available (test_safety_executor.SafetyExecutorTests.test_power_sample_age_available) ... ok
+test_primary_detects_secondary_stall (test_safety_executor.SafetyExecutorTests.test_primary_detects_secondary_stall) ... ok
+test_primary_supervision_stall (test_safety_executor.SafetyExecutorTests.test_primary_supervision_stall) ... ok
+test_secondary_supervisor_shutdown (test_safety_executor.SafetyExecutorTests.test_secondary_supervisor_shutdown) ... ok
+test_stale_power_sample_blocks_movement (test_safety_executor.SafetyExecutorTests.test_stale_power_sample_blocks_movement) ... ok
+test_stale_power_sample_cancels_active_move (test_safety_executor.SafetyExecutorTests.test_stale_power_sample_cancels_active_move) ... ok
+test_stop_after_permanent_fault (test_safety_executor.SafetyExecutorTests.test_stop_after_permanent_fault) ... ok
+test_stop_without_safety_allowed (test_safety_executor.SafetyExecutorTests.test_stop_without_safety_allowed) ... ok
+test_arm_with_heartbeat (test_local_executor.LocalExecutorTests.test_arm_with_heartbeat) ... ok
+test_arm_without_heartbeat (test_local_executor.LocalExecutorTests.test_arm_without_heartbeat) ... ok
+test_concurrent_move_rejected (test_local_executor.LocalExecutorTests.test_concurrent_move_rejected) ... ok
+test_differential_movement (test_local_executor.LocalExecutorTests.test_differential_movement) ... ok
+test_disarm (test_local_executor.LocalExecutorTests.test_disarm) ... ok
+test_disconnect_during_move (test_local_executor.LocalExecutorTests.test_disconnect_during_move) ... ok
+test_explicit_recovery (test_local_executor.LocalExecutorTests.test_explicit_recovery) ... ok
+test_explicit_stop (test_local_executor.LocalExecutorTests.test_explicit_stop) ... ok
+test_hardware_fault (test_local_executor.LocalExecutorTests.test_hardware_fault) ... ok
+test_idle_stop (test_local_executor.LocalExecutorTests.test_idle_stop) ... ok
+test_initial_state (test_local_executor.LocalExecutorTests.test_initial_state) ... ok
+test_invalid_duration (test_local_executor.LocalExecutorTests.test_invalid_duration) ... ok
+test_invalid_speed (test_local_executor.LocalExecutorTests.test_invalid_speed) ... ok
+test_late_heartbeat (test_local_executor.LocalExecutorTests.test_late_heartbeat) ... ok
+test_motor_created_in_worker (test_local_executor.LocalExecutorTests.test_motor_created_in_worker) ... ok
+test_move_deadline (test_local_executor.LocalExecutorTests.test_move_deadline) ... ok
+test_move_without_arm (test_local_executor.LocalExecutorTests.test_move_without_arm) ... ok
+test_no_automatic_rearm (test_local_executor.LocalExecutorTests.test_no_automatic_rearm) ... ok
+test_shutdown (test_local_executor.LocalExecutorTests.test_shutdown) ... ok
+test_valid_movement (test_local_executor.LocalExecutorTests.test_valid_movement) ... ok
+test_watchdog_timeout_moving (test_local_executor.LocalExecutorTests.test_watchdog_timeout_moving) ... ok
+test_watchdog_timeout_ready (test_local_executor.LocalExecutorTests.test_watchdog_timeout_ready) ... ok
+test_cancel_before_move (test_motor_cancellation.MotorCancellationTests.test_cancel_before_move) ... ok
+test_cancel_during_dead_time (test_motor_cancellation.MotorCancellationTests.test_cancel_during_dead_time) ... ok
+test_cancel_during_direction_setup (test_motor_cancellation.MotorCancellationTests.test_cancel_during_direction_setup) ... ok
+test_cancel_during_movement_wait (test_motor_cancellation.MotorCancellationTests.test_cancel_during_movement_wait) ... ok
+test_cancel_during_pwm_activation (test_motor_cancellation.MotorCancellationTests.test_cancel_during_pwm_activation) ... ok
+test_cancel_event_is_not_cleared (test_motor_cancellation.MotorCancellationTests.test_cancel_event_is_not_cleared) ... ok
+test_completed_movement (test_motor_cancellation.MotorCancellationTests.test_completed_movement) ... ok
+test_foreign_thread_cannot_close (test_motor_cancellation.MotorCancellationTests.test_foreign_thread_cannot_close) ... ok
+test_foreign_thread_cannot_move (test_motor_cancellation.MotorCancellationTests.test_foreign_thread_cannot_move) ... ok
+test_foreign_thread_cannot_stop (test_motor_cancellation.MotorCancellationTests.test_foreign_thread_cannot_stop) ... ok
+test_invalid_cancel_event (test_motor_cancellation.MotorCancellationTests.test_invalid_cancel_event) ... ok
+test_pwm_failure_requests_stop (test_motor_cancellation.MotorCancellationTests.test_pwm_failure_requests_stop) ... ok
+test_backward (test_motor_controller.MotorControllerTest.test_backward) ... ok
+test_closed_controller (test_motor_controller.MotorControllerTest.test_closed_controller) ... ok
+test_forward (test_motor_controller.MotorControllerTest.test_forward) ... ok
+test_initialization (test_motor_controller.MotorControllerTest.test_initialization) ... ok
+test_invalid_duration (test_motor_controller.MotorControllerTest.test_invalid_duration) ... ok
+test_invalid_nan_speed (test_motor_controller.MotorControllerTest.test_invalid_nan_speed) ... ok
+test_invalid_negative_speed (test_motor_controller.MotorControllerTest.test_invalid_negative_speed) ... ok
+test_invalid_speed (test_motor_controller.MotorControllerTest.test_invalid_speed) ... ok
+test_pwm_activation (test_motor_controller.MotorControllerTest.test_pwm_activation) ... ok
+test_stop (test_motor_controller.MotorControllerTest.test_stop) ... ok
+test_stop_after_interruption (test_motor_controller.MotorControllerTest.test_stop_after_interruption) ... ok
+test_turn_left (test_motor_controller.MotorControllerTest.test_turn_left) ... ok
+test_turn_right (test_motor_controller.MotorControllerTest.test_turn_right) ... ok
+test_zero_duration (test_motor_controller.MotorControllerTest.test_zero_duration) ... ok
+test_cancel_before_activation (test_movement_trace.MovementTraceTests.test_cancel_before_activation) ... ok
+test_cancel_request (test_movement_trace.MovementTraceTests.test_cancel_request) ... ok
+test_completed_simulated_movement (test_movement_trace.MovementTraceTests.test_completed_simulated_movement) ... ok
+test_elapsed_ms (test_movement_trace.MovementTraceTests.test_elapsed_ms) ... ok
+test_event_compatibility (test_movement_trace.MovementTraceTests.test_event_compatibility) ... ok
+test_first_cancel_preserved (test_movement_trace.MovementTraceTests.test_first_cancel_preserved) ... ok
+test_initial_state (test_movement_trace.MovementTraceTests.test_initial_state) ... ok
+test_missing_timestamp (test_movement_trace.MovementTraceTests.test_missing_timestamp) ... ok
+test_controlled_shutdown (test_power_monitor.PowerMonitorTests.test_controlled_shutdown) ... ok
+test_current_undervoltage (test_power_monitor.PowerMonitorTests.test_current_undervoltage) ... POWER FAULT: POWER_FAULT: 0x1
+ok
+test_fault_latched (test_power_monitor.PowerMonitorTests.test_fault_latched) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_historical_undervoltage (test_power_monitor.PowerMonitorTests.test_historical_undervoltage) ... POWER FAULT: POWER_FAULT: 0x10000
+ok
+test_incident_0x50000 (test_power_monitor.PowerMonitorTests.test_incident_0x50000) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_initial_status_not_healthy (test_power_monitor.PowerMonitorTests.test_initial_status_not_healthy) ... ok
+test_invalid_flags (test_power_monitor.PowerMonitorTests.test_invalid_flags) ... POWER FAULT: POWER_MONITOR_ERROR: Invalid power flags
+ok
+test_invalid_interval (test_power_monitor.PowerMonitorTests.test_invalid_interval) ... ok
+test_normal_power (test_power_monitor.PowerMonitorTests.test_normal_power) ... ok
+test_parse_invalid_response (test_power_monitor.PowerMonitorTests.test_parse_invalid_response) ... ok
+test_parse_valid_response (test_power_monitor.PowerMonitorTests.test_parse_valid_response) ... ok
+test_periodic_fault_detection (test_power_monitor.PowerMonitorTests.test_periodic_fault_detection) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_reader_failure (test_power_monitor.PowerMonitorTests.test_reader_failure) ... POWER FAULT: POWER_MONITOR_ERROR: Read failure
+ok
+test_reader_timeout (test_power_monitor.PowerMonitorTests.test_reader_timeout) ... POWER FAULT: POWER_MONITOR_ERROR: Command 'vcgencmd' timed out after 0.25 seconds
+ok
+test_start_rejects_power_fault (test_power_monitor.PowerMonitorTests.test_start_rejects_power_fault) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_arm (test_protocol.ProtocolTests.test_arm) ... ok
+test_differential_move (test_protocol.ProtocolTests.test_differential_move) ... ok
+test_disarm (test_protocol.ProtocolTests.test_disarm) ... ok
+test_disconnect_failure_reported (test_protocol.ProtocolTests.test_disconnect_failure_reported) ... ok
+test_duplicate_json_keys (test_protocol.ProtocolTests.test_duplicate_json_keys) ... ok
+test_empty_message (test_protocol.ProtocolTests.test_empty_message) ... ok
+test_executor_exception_disconnects (test_protocol.ProtocolTests.test_executor_exception_disconnects) ... ok
+test_executor_rejection (test_protocol.ProtocolTests.test_executor_rejection) ... ok
+test_heartbeat (test_protocol.ProtocolTests.test_heartbeat) ... ok
+test_heartbeat_rejection (test_protocol.ProtocolTests.test_heartbeat_rejection) ... ok
+test_invalid_command_id (test_protocol.ProtocolTests.test_invalid_command_id) ... ok
+test_invalid_command_type (test_protocol.ProtocolTests.test_invalid_command_type) ... ok
+test_invalid_duration (test_protocol.ProtocolTests.test_invalid_duration) ... ok
+test_invalid_json (test_protocol.ProtocolTests.test_invalid_json) ... ok
+test_invalid_left_speed (test_protocol.ProtocolTests.test_invalid_left_speed) ... ok
+test_invalid_payload_type (test_protocol.ProtocolTests.test_invalid_payload_type) ... ok
+test_invalid_protocol_version (test_protocol.ProtocolTests.test_invalid_protocol_version) ... ok
+test_invalid_right_speed (test_protocol.ProtocolTests.test_invalid_right_speed) ... ok
+test_invalid_robot_id (test_protocol.ProtocolTests.test_invalid_robot_id) ... ok
+test_invalid_utf8 (test_protocol.ProtocolTests.test_invalid_utf8) ... ok
+test_missing_movement_parameter (test_protocol.ProtocolTests.test_missing_movement_parameter) ... ok
+test_move (test_protocol.ProtocolTests.test_move) ... ok
+test_ndjson_encoding (test_protocol.ProtocolTests.test_ndjson_encoding) ... ok
+test_non_object_message (test_protocol.ProtocolTests.test_non_object_message) ... ok
+test_oversized_message (test_protocol.ProtocolTests.test_oversized_message) ... ok
+test_ping (test_protocol.ProtocolTests.test_ping) ... ok
+test_reset (test_protocol.ProtocolTests.test_reset) ... ok
+test_response_envelope (test_protocol.ProtocolTests.test_response_envelope) ... ok
+test_status (test_protocol.ProtocolTests.test_status) ... ok
+test_stop (test_protocol.ProtocolTests.test_stop) ... ok
+test_unexpected_payload (test_protocol.ProtocolTests.test_unexpected_payload) ... ok
+test_unknown_command (test_protocol.ProtocolTests.test_unknown_command) ... ok
+test_unknown_movement_parameter (test_protocol.ProtocolTests.test_unknown_movement_parameter) ... ok
+test_arm_without_safety_rejected (test_safety_executor.SafetyExecutorTests.test_arm_without_safety_rejected) ... ok
+test_communication_fault_is_recoverable (test_safety_executor.SafetyExecutorTests.test_communication_fault_is_recoverable) ... ok
+test_healthy_safety_allows_arm (test_safety_executor.SafetyExecutorTests.test_healthy_safety_allows_arm) ... ok
+test_healthy_safety_allows_move (test_safety_executor.SafetyExecutorTests.test_healthy_safety_allows_move) ... ok
+test_move_without_safety_rejected (test_safety_executor.SafetyExecutorTests.test_move_without_safety_rejected) ... ok
+test_power_fault_cancels_active_move (test_safety_executor.SafetyExecutorTests.test_power_fault_cancels_active_move) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_power_monitor_shutdown_blocks_operation (test_safety_executor.SafetyExecutorTests.test_power_monitor_shutdown_blocks_operation) ... ok
+test_power_recovery_does_not_clear_fault (test_safety_executor.SafetyExecutorTests.test_power_recovery_does_not_clear_fault) ... ok
+test_power_sample_age_available (test_safety_executor.SafetyExecutorTests.test_power_sample_age_available) ... ok
+test_primary_detects_secondary_stall (test_safety_executor.SafetyExecutorTests.test_primary_detects_secondary_stall) ... ok
+test_primary_supervision_stall (test_safety_executor.SafetyExecutorTests.test_primary_supervision_stall) ... ok
+test_secondary_supervisor_shutdown (test_safety_executor.SafetyExecutorTests.test_secondary_supervisor_shutdown) ... ok
+test_stale_power_sample_blocks_movement (test_safety_executor.SafetyExecutorTests.test_stale_power_sample_blocks_movement) ... ok
+test_stale_power_sample_cancels_active_move (test_safety_executor.SafetyExecutorTests.test_stale_power_sample_cancels_active_move) ... ok
+test_stop_after_permanent_fault (test_safety_executor.SafetyExecutorTests.test_stop_after_permanent_fault) ... ok
+test_stop_without_safety_allowed (test_safety_executor.SafetyExecutorTests.test_stop_without_safety_allowed) ... ok
+test_client_timeout (test_server.ServerTests.test_client_timeout) ... Client inactivity timeout
+ok
+test_disconnect_notifies_executor (test_server.ServerTests.test_disconnect_notifies_executor) ... ok
+test_duplicate_command_rejected (test_server.ServerTests.test_duplicate_command_rejected) ... ok
+test_duplicate_move_not_executed (test_server.ServerTests.test_duplicate_move_not_executed) ... ok
+test_fragmented_message (test_server.ServerTests.test_fragmented_message) ... ok
+test_invalid_json_recovery (test_server.ServerTests.test_invalid_json_recovery) ... ok
+test_multiple_messages_in_one_send (test_server.ServerTests.test_multiple_messages_in_one_send) ... ok
+test_new_session_has_new_history (test_server.ServerTests.test_new_session_has_new_history) ... ok
+test_oversized_frame_disconnects (test_server.ServerTests.test_oversized_frame_disconnects) ... Session ended: Oversized incomplete frame
+ok
+test_oversized_incomplete_frame (test_server.ServerTests.test_oversized_incomplete_frame) ... Session ended: Oversized incomplete frame
+ok
+test_persistent_session (test_server.ServerTests.test_persistent_session) ... ok
+test_ping (test_server.ServerTests.test_ping) ... ok
+test_server_shutdown (test_server.ServerTests.test_server_shutdown) ... ok
+test_session_command_limit (test_server.ServerTests.test_session_command_limit) ... Session ended: Session command limit reached
+ok
+test_status (test_server.ServerTests.test_status) ... ok
+test_unauthorized_client (test_server.ServerTests.test_unauthorized_client) ... Rejected client: ('127.0.0.1', 39770)
+ok
+test_duplicate_stop_is_processed (test_server_safety.ServerSafetyTests.test_duplicate_stop_is_processed) ... ok
+test_move_replay_across_sessions (test_server_safety.ServerSafetyTests.test_move_replay_across_sessions) ... ok
+test_stop_allowed_when_history_full (test_server_safety.ServerSafetyTests.test_stop_allowed_when_history_full) ... ok
+test_arm_with_expired_heartbeat (test_state_machine.StateMachineTests.test_arm_with_expired_heartbeat) ... ok
+test_arm_with_valid_heartbeat (test_state_machine.StateMachineTests.test_arm_with_valid_heartbeat) ... ok
+test_arm_without_heartbeat (test_state_machine.StateMachineTests.test_arm_without_heartbeat) ... ok
+test_concurrent_move_rejected (test_state_machine.StateMachineTests.test_concurrent_move_rejected) ... ok
+test_confirm_stop_returns_ready (test_state_machine.StateMachineTests.test_confirm_stop_returns_ready) ... ok
+test_disarm (test_state_machine.StateMachineTests.test_disarm) ... ok
+test_disconnect (test_state_machine.StateMachineTests.test_disconnect) ... ok
+test_explicit_recovery (test_state_machine.StateMachineTests.test_explicit_recovery) ... ok
+test_heartbeat_cannot_rearm_fault (test_state_machine.StateMachineTests.test_heartbeat_cannot_rearm_fault) ... ok
+test_heartbeat_does_not_extend_movement (test_state_machine.StateMachineTests.test_heartbeat_does_not_extend_movement) ... ok
+test_initial_state (test_state_machine.StateMachineTests.test_initial_state) ... ok
+test_invalid_duration (test_state_machine.StateMachineTests.test_invalid_duration) ... ok
+test_late_heartbeat_cannot_hide_timeout (test_state_machine.StateMachineTests.test_late_heartbeat_cannot_hide_timeout) ... ok
+test_move_deadline_requests_stop (test_state_machine.StateMachineTests.test_move_deadline_requests_stop) ... ok
+test_move_without_arm (test_state_machine.StateMachineTests.test_move_without_arm) ... ok
+test_reset_requires_stop_confirmation (test_state_machine.StateMachineTests.test_reset_requires_stop_confirmation) ... ok
+test_snapshot (test_state_machine.StateMachineTests.test_snapshot) ... ok
+test_stop_requires_confirmation (test_state_machine.StateMachineTests.test_stop_requires_confirmation) ... ok
+test_valid_move (test_state_machine.StateMachineTests.test_valid_move) ... ok
+test_watchdog_timeout_moving (test_state_machine.StateMachineTests.test_watchdog_timeout_moving) ... ok
+test_watchdog_timeout_ready (test_state_machine.StateMachineTests.test_watchdog_timeout_ready) ... ok
+test_stale_supervision_cancels_active_move (test_supervision_active_move.ActiveSupervisionTests.test_stale_supervision_cancels_active_move) ... ok
+test_context_manager (test_watchdog.WatchdogTests.test_context_manager) ... ok
+test_default_interval (test_watchdog.WatchdogTests.test_default_interval) ... ok
+test_diagnostics (test_watchdog.WatchdogTests.test_diagnostics) ... ok
+test_duplicate_start_rejected (test_watchdog.WatchdogTests.test_duplicate_start_rejected) ... ok
+test_initial_state (test_watchdog.WatchdogTests.test_initial_state) ... ok
+test_invalid_interval (test_watchdog.WatchdogTests.test_invalid_interval) ... ok
+test_no_supervision_after_stop (test_watchdog.WatchdogTests.test_no_supervision_after_stop) ... ok
+test_periodic_supervision (test_watchdog.WatchdogTests.test_periodic_supervision) ... ok
+test_restart_rejected (test_watchdog.WatchdogTests.test_restart_rejected) ... ok
+test_start (test_watchdog.WatchdogTests.test_start) ... ok
+test_stop_disconnects_executor (test_watchdog.WatchdogTests.test_stop_disconnects_executor) ... ok
+test_stop_terminates_thread (test_watchdog.WatchdogTests.test_stop_terminates_thread) ... ok
+test_supervision_failure_disconnects (test_watchdog.WatchdogTests.test_supervision_failure_disconnects) ... ok
+test_supervision_overrun (test_watchdog.WatchdogTests.test_supervision_overrun) ... ok
+test_supervision_runs_in_separate_thread (test_watchdog.WatchdogTests.test_supervision_runs_in_separate_thread) ... ok
+test_01_regular_heartbeats (test_watchdog_integration.WatchdogIntegrationTests.test_01_regular_heartbeats) ... ok
+test_02_automatic_timeout (test_watchdog_integration.WatchdogIntegrationTests.test_02_automatic_timeout) ... ok
+test_03_timeout_during_movement (test_watchdog_integration.WatchdogIntegrationTests.test_03_timeout_during_movement) ... ok
+test_04_movement_deadline (test_watchdog_integration.WatchdogIntegrationTests.test_04_movement_deadline) ... ok
+test_05_watchdog_failure (test_watchdog_integration.WatchdogIntegrationTests.test_05_watchdog_failure) ... ok
+test_06_timeout_detection_latency (test_watchdog_integration.WatchdogIntegrationTests.test_06_timeout_detection_latency) ... ok
+test_07_integrated_stop_latency (test_watchdog_integration.WatchdogIntegrationTests.test_07_integrated_stop_latency) ... ok
+test_08_concurrent_commands (test_watchdog_integration.WatchdogIntegrationTests.test_08_concurrent_commands) ... ok
+test_09_integrated_shutdown (test_watchdog_integration.WatchdogIntegrationTests.test_09_integrated_shutdown) ... ok
+
+======================================================================
+ERROR: test_communication_fault_is_recoverable (test_incremental_safety_protocol.IncrementalSafetyTests.test_communication_fault_is_recoverable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 253, in test_communication_fault_is_recoverable
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_healthy_safety_allows_arm (test_incremental_safety_protocol.IncrementalSafetyTests.test_healthy_safety_allows_arm)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 127, in test_healthy_safety_allows_arm
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_healthy_safety_allows_move (test_incremental_safety_protocol.IncrementalSafetyTests.test_healthy_safety_allows_move)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 135, in test_healthy_safety_allows_move
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_power_fault_cancels_active_move (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_fault_cancels_active_move)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 148, in test_power_fault_cancels_active_move
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_power_monitor_shutdown_blocks_operation (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_monitor_shutdown_blocks_operation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 189, in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_power_recovery_does_not_clear_fault (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_recovery_does_not_clear_fault)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 173, in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_power_sample_age_available (test_incremental_safety_protocol.IncrementalSafetyTests.test_power_sample_age_available)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 386, in test_power_sample_age_available
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_primary_detects_secondary_stall (test_incremental_safety_protocol.IncrementalSafetyTests.test_primary_detects_secondary_stall)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 294, in test_primary_detects_secondary_stall
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_primary_supervision_stall (test_incremental_safety_protocol.IncrementalSafetyTests.test_primary_supervision_stall)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 228, in test_primary_supervision_stall
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_secondary_supervisor_shutdown (test_incremental_safety_protocol.IncrementalSafetyTests.test_secondary_supervisor_shutdown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 207, in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_stale_power_sample_blocks_movement (test_incremental_safety_protocol.IncrementalSafetyTests.test_stale_power_sample_blocks_movement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 314, in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_stale_power_sample_cancels_active_move (test_incremental_safety_protocol.IncrementalSafetyTests.test_stale_power_sample_cancels_active_move)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 351, in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+======================================================================
+ERROR: test_stop_after_permanent_fault (test_incremental_safety_protocol.IncrementalSafetyTests.test_stop_after_permanent_fault)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 280, in test_stop_after_permanent_fault
+    self.prepare_robot()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 93, in prepare_robot
+    self.enable()
+    ~~~~~~~~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_safety_executor.py", line 87, in enable
+    self.executor.enable_safety(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.power,
+        ^^^^^^^^^^^
+        self.secondary,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/control/safety_executor.py", line 54, in enable_safety
+    raise RuntimeError("Safety already enabled")
+RuntimeError: Safety already enabled
+
+----------------------------------------------------------------------
+Ran 296 tests in 7.802s
+
+FAILED (errors=13)
+
+EXP-WD-01: No false timeout during regular heartbeats
+
+EXP-WD-02: Automatic watchdog timeout
+
+EXP-WD-03: PWM active for 101.691 ms before timeout stop
+
+EXP-WD-04: Requested 100 ms; simulated PWM active 79.420 ms
+
+EXP-WD-05: Watchdog failure latched
+
+EXP-WD-06: Timeout detection latency 3.738548 ms
+
+EXP-WD-07: Integrated STOP latency 0.267904 ms
+
+EXP-WD-08: Concurrent heartbeat accepted; second MOVE rejected; STOP completed
+
+EXP-WD-09: All worker threads terminated

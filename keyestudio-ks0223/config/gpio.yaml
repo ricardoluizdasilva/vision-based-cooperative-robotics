@@ -1,0 +1,48 @@
+robot:
+  id: keyestudio
+  model: KS0223
+  aruco_id: 1
+
+gpio:
+  numbering: BCM
+
+pwm:
+  frequency_hz: 100
+
+motors:
+  M1:
+    position: rear_left
+    in1: 22
+    in2: 23
+    pwm: 1
+    inverted: false
+
+  M2:
+    position: front_left
+    in1: 20
+    in2: 21
+    pwm: 0
+    inverted: true
+
+  M3:
+    position: front_right
+    in1: 24
+    in2: 25
+    pwm: 12
+    inverted: false
+
+  M4:
+    position: rear_right
+    in1: 26
+    in2: 27
+    pwm: 13
+    inverted: true
+
+bench_test:
+  max_duty_cycle: 30
+  max_duration_ms: 1000
+
+safety:
+  heartbeat_interval_ms: 200
+  watchdog_timeout_ms: 500
+  max_move_duration_ms: 200

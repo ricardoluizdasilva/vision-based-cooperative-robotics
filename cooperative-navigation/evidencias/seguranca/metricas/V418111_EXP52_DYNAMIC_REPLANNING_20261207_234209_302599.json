@@ -1,0 +1,147 @@
+{
+  "version": "V418.11.1",
+  "experiment": "EXP50_LIVE_OBJECT_MISSION",
+  "source_plan": "/dados/projetos/robotica/cooperative-navigation/evidencias/planeamento/metricas/V4185_EXP49_OBJECT_APPROACH_20261207_225738_257385.json",
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "PASS",
+  "previous_plan_start_cm": [
+    32.86890479811525,
+    47.37928441684412
+  ],
+  "previous_thymio_position_cm": [
+    81.39920112846639,
+    33.66435520227457
+  ],
+  "current_thymio_position_cm": [
+    80.81110161745873,
+    30.663250002389113
+  ],
+  "keyestudio_position_change_cm": 4.77451148102221,
+  "thymio_position_change_cm": 3.0581846666980366,
+  "updated_approach_plan": {
+    "goal_cm": [
+      61.1627700924177,
+      74.49653894882493
+    ],
+    "target_heading_deg": 49.99999999999999,
+    "approach_angle_deg": 230,
+    "path_cm": [
+      [
+        30.140011080708653,
+        43.46149180345687
+      ],
+      [
+        61.1627700924177,
+        74.49653894882493
+      ]
+    ],
+    "path_length_cm": 43.88149641949091,
+    "approach_distance_cm": 30.9648689758295,
+    "feasible_candidates": 12,
+    "collision_free_in_model": true,
+    "navigation_authorized": false
+  },
+  "dynamic_replanning": true,
+  "target": {
+    "object_id": 0,
+    "class_id": 41,
+    "class_name": "cup",
+    "confidence": 0.38980260491371155,
+    "bbox_px": [
+      2472.462890625,
+      472.52783203125,
+      2641.311279296875,
+      641.9454345703125
+    ],
+    "contact_point_px": [
+      2556.8870849609375,
+      641.9454345703125
+    ],
+    "position_cm": [
+      81.06660420564803,
+      98.21700475966637
+    ],
+    "inside_arena": true,
+    "target_candidate": true,
+    "physical_validation_completed": false,
+    "include_as_object": true,
+    "physical_identity": "Cup",
+    "status": "CONFIRMED_TARGET",
+    "assigned_robot_id": 1
+  },
+  "goal_cm": [
+    61.1627700924177,
+    74.49653894882493
+  ],
+  "planned_path_cm": [
+    [
+      30.140011080708653,
+      43.46149180345687
+    ],
+    [
+      61.1627700924177,
+      74.49653894882493
+    ]
+  ],
+  "initial_position_cm": [
+    30.140011080708653,
+    43.46149180345687
+  ],
+  "mission_step": {
+    "version": "V418.3",
+    "status": "PROPOSAL_READY",
+    "action": "TURN_RIGHT",
+    "sensor_age_ms": 337.120952,
+    "navigation_step": {
+      "version": "V417.5.4",
+      "robot_id": "1",
+      "source_session": "20261207_233943",
+      "source_frame": 479,
+      "sensor_timestamp_ns": 43344865131000,
+      "after_stop_ns": null,
+      "proposal": {
+        "version": "V417.3",
+        "robot_id": "1",
+        "pose": {
+          "x_cm": 30.147118276512806,
+          "y_cm": 43.45973515272582,
+          "heading_deg": 89.33428893286657
+        },
+        "waypoint": {
+          "x_cm": 61.1627700924177,
+          "y_cm": 74.49653894882493
+        },
+        "decision": {
+          "action": "TURN_RIGHT",
+          "distance_cm": 43.877714701691076,
+          "target_heading_deg": 45.019530559017866,
+          "heading_error_deg": -44.31475837384869,
+          "reason": "NEGATIVE_HEADING_ERROR"
+        },
+        "command": {
+          "command_id": "f9205768c3734ab38f5a5e442efcab99",
+          "robot_id": "1",
+          "left": 30,
+          "right": -30,
+          "duration_ms": 100
+        },
+        "predicted_pose": {
+          "x_cm": 30.170803068116534,
+          "y_cm": 43.53704205045199,
+          "heading_deg": 87.81800108638016
+        },
+        "segment_free_in_model": true,
+        "proposal_valid": true,
+        "physical_motion_authorized": false,
+        "navigation_authorized": false,
+        "reason": "VALID_MOTION_PROPOSAL"
+      },
+      "physical_commands_sent": 0,
+      "navigation_authorized": false
+    },
+    "physical_commands_sent": 0,
+    "physical_motion_authorized": false,
+    "navigation_authorized": false
+  }
+}

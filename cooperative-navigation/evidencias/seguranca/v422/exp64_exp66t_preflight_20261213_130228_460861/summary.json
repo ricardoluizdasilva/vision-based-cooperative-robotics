@@ -1,0 +1,319 @@
+{
+  "experiment": "EXP66T_LIVE_OBJECT_PREFLIGHT",
+  "result": "OBSERVED_DYNAMIC_SCENE",
+  "error": null,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0,
+  "mission_goal_verified": false,
+  "object_positions_from_current_frames": true,
+  "target_geometry_validated": false,
+  "current_poses": {
+    "0": {
+      "x_cm": 27.090075010610796,
+      "y_cm": 22.79337516471004,
+      "robot_heading_deg": 86.96321142638193,
+      "marker_size_max_error_percent": 2.9646793041859576,
+      "marker_sides_cm": [
+        9.803615865044273,
+        10.079415257067355,
+        9.866615300805694,
+        9.703532069581405
+      ],
+      "inside_arena": true,
+      "position_reference": "marker_center",
+      "model": "M4_DIRECT_RAW_HEIGHT"
+    },
+    "1": {
+      "x_cm": 81.33042394280886,
+      "y_cm": 22.36945687528083,
+      "robot_heading_deg": 91.31241332871042,
+      "marker_size_max_error_percent": 4.163584838711398,
+      "marker_sides_cm": [
+        10.796963232726023,
+        10.359142816798933,
+        10.937176408064698,
+        10.322556932180222
+      ],
+      "inside_arena": true,
+      "position_reference": "marker_center",
+      "model": "M4_DIRECT_RAW_HEIGHT"
+    }
+  },
+  "targets": {
+    "coca_cola": {
+      "class_name": "bottle",
+      "assigned_robot": "0",
+      "raw_contact_cm": [
+        28.15370829763488,
+        81.33414582934962
+      ],
+      "historical_calibration_offset_cm": [
+        0.5509181982125426,
+        3.990843956490721
+      ],
+      "estimated_center_cm": [
+        28.70462649584742,
+        85.32498978584034
+      ],
+      "nominal_radius_cm": 2.75,
+      "temporal_max_cm": 0.01295157665878572,
+      "minimum_detection_confidence": 0.27284640073776245,
+      "physical_center_validated": false,
+      "samples": 5
+    },
+    "cup": {
+      "class_name": "cup",
+      "assigned_robot": "1",
+      "raw_contact_cm": [
+        78.69397727887416,
+        89.33589495778142
+      ],
+      "historical_calibration_offset_cm": [
+        -1.0908629989179275,
+        3.4353686547289044
+      ],
+      "estimated_center_cm": [
+        77.60311427995623,
+        92.77126361251032
+      ],
+      "nominal_radius_cm": 5.75,
+      "temporal_max_cm": 0.02455659320092984,
+      "minimum_detection_confidence": 0.6502852439880371,
+      "physical_center_validated": false,
+      "samples": 5
+    }
+  },
+  "distances": {
+    "0": {
+      "target": "coca_cola",
+      "raw_contact_hypothesis_gap_cm": 50.16491157780127,
+      "corrected_center_gap_cm": 54.17933736614848,
+      "hypothesis_range_cm": [
+        50.16491157780127,
+        54.17933736614848
+      ],
+      "phase": "NORMAL_NAVIGATION",
+      "gap_certified": false
+    },
+    "1": {
+      "target": "cup",
+      "raw_contact_hypothesis_gap_cm": 50.45925580674759,
+      "corrected_center_gap_cm": 53.91870831374045,
+      "hypothesis_range_cm": [
+        50.45925580674759,
+        53.91870831374045
+      ],
+      "phase": "NORMAL_NAVIGATION",
+      "gap_certified": false
+    }
+  },
+  "dynamic_scene": {
+    "coca_cola": {
+      "measured_center_cm": [
+        28.70462649584742,
+        85.32498978584034
+      ],
+      "nominal_radius_cm": 2.75
+    },
+    "cup": {
+      "measured_center_cm": [
+        77.60311427995623,
+        92.77126361251032
+      ],
+      "nominal_radius_cm": 5.75
+    }
+  },
+  "raw_contact_scene": {
+    "coca_cola": {
+      "measured_center_cm": [
+        28.15370829763488,
+        81.33414582934962
+      ],
+      "nominal_radius_cm": 2.75
+    },
+    "cup": {
+      "measured_center_cm": [
+        78.69397727887416,
+        89.33589495778142
+      ],
+      "nominal_radius_cm": 5.75
+    }
+  },
+  "historical_calibration_sha256": "22151f9ea6ada73b417a7d544f9e66e2ff677b356efe49e94681b4217bc71998",
+  "measured_geometry_sha256": "1a94bf48227d1b83bb3df2d1956701f3b69ced5d3746123a2961e712d57708a2",
+  "acquisition_sha256": "0cf5d1dd4bc046983aad1432ef4d225795b54e0143eea401c33eee8d0c242e1e",
+  "detections_sha256": "ec13e5da1da6b64105d741c70311a4cdf2a14b2d9deb11ae0f12bf31a857c910",
+  "notes": [
+    "Historical offsets are local experimental calibration, not certified accuracy.",
+    "Bounding-box contact point is not physical center.",
+    "No automatic motor dispatch; object geometry and other obstacles require review.",
+    "Both gap hypotheses use freshly detected objects. No old target position is used as current."
+  ],
+  "other_detections": [
+    {
+      "frame_id": 1,
+      "objects": [
+        {
+          "class_name": "tv",
+          "confidence": 0.4682609438896179,
+          "bbox_px": [
+            1320.5172119140625,
+            1748.6636962890625,
+            1669.6634521484375,
+            2045.6068115234375
+          ],
+          "contact_cm": [
+            26.716969666761795,
+            17.51600487012766
+          ]
+        },
+        {
+          "class_name": "dining table",
+          "confidence": 0.16893370449543,
+          "bbox_px": [
+            432.0656433105469,
+            27.252424240112305,
+            2203.51025390625,
+            1474.478515625
+          ],
+          "contact_cm": [
+            14.140014790195645,
+            49.84880347799039
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "objects": [
+        {
+          "class_name": "tv",
+          "confidence": 0.4625075161457062,
+          "bbox_px": [
+            1320.8082275390625,
+            1748.8614501953125,
+            1669.36474609375,
+            2045.3883056640625
+          ],
+          "contact_cm": [
+            26.715463383467277,
+            17.526536908568435
+          ]
+        },
+        {
+          "class_name": "dining table",
+          "confidence": 0.16998915374279022,
+          "bbox_px": [
+            432.1751708984375,
+            26.139747619628906,
+            2204.163818359375,
+            1475.7852783203125
+          ],
+          "contact_cm": [
+            14.172859448562878,
+            49.761401146744156
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 3,
+      "objects": [
+        {
+          "class_name": "tv",
+          "confidence": 0.371761292219162,
+          "bbox_px": [
+            1320.753173828125,
+            1749.1378173828125,
+            1669.608154296875,
+            2044.238037109375
+          ],
+          "contact_cm": [
+            26.712122240037193,
+            17.582109853642486
+          ]
+        },
+        {
+          "class_name": "dining table",
+          "confidence": 0.1826288104057312,
+          "bbox_px": [
+            432.0784606933594,
+            26.40277671813965,
+            2204.307373046875,
+            1476.2098388671875
+          ],
+          "contact_cm": [
+            14.178781639787575,
+            49.73285879996292
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "objects": [
+        {
+          "class_name": "tv",
+          "confidence": 0.38173672556877136,
+          "bbox_px": [
+            1321.05322265625,
+            1748.65087890625,
+            1669.5614013671875,
+            2043.9290771484375
+          ],
+          "contact_cm": [
+            26.71529172668489,
+            17.597139199125696
+          ]
+        },
+        {
+          "class_name": "dining table",
+          "confidence": 0.17278671264648438,
+          "bbox_px": [
+            431.64324951171875,
+            23.424840927124023,
+            2209.314208984375,
+            1478.5560302734375
+          ],
+          "contact_cm": [
+            14.31313461425444,
+            49.57872344286578
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 5,
+      "objects": [
+        {
+          "class_name": "tv",
+          "confidence": 0.4212683141231537,
+          "bbox_px": [
+            1320.9901123046875,
+            1748.8643798828125,
+            1669.593994140625,
+            2044.3475341796875
+          ],
+          "contact_cm": [
+            26.71726965536228,
+            17.576932866713467
+          ]
+        },
+        {
+          "class_name": "dining table",
+          "confidence": 0.20315055549144745,
+          "bbox_px": [
+            431.8613586425781,
+            23.48963165283203,
+            2208.1298828125,
+            1477.9630126953125
+          ],
+          "contact_cm": [
+            14.283656951500756,
+            49.61781301480969
+          ]
+        }
+      ]
+    }
+  ]
+}

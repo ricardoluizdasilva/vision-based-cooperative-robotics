@@ -1,0 +1,113 @@
+============================================================
+V405.4.4 - CAMERA INTRINSIC CALIBRATION
+============================================================
+OpenCV: 5.0.0
+Resolution: (4056, 3040)
+
+Training images: 26
+Validation images: 4
+[training] Loading training_01_attempt_01.jpg
+[training] Loading training_02_attempt_01.jpg
+[training] Loading training_03_attempt_01.jpg
+[training] Loading training_04_attempt_01.jpg
+[training] Loading training_05_attempt_01.jpg
+[training] Loading training_06_attempt_01.jpg
+[training] Loading training_07_attempt_01.jpg
+[training] Loading training_08_attempt_01.jpg
+[training] Loading training_09_attempt_01.jpg
+[training] Loading training_10_attempt_01.jpg
+[training] Loading training_11_attempt_01.jpg
+[training] Loading training_12_attempt_01.jpg
+[training] Loading training_13_attempt_01.jpg
+[training] Loading training_14_attempt_01.jpg
+[training] Loading training_15_attempt_01.jpg
+[training] Loading training_16_attempt_01.jpg
+[training] Loading training_17_attempt_01.jpg
+[training] Loading training_18_attempt_01.jpg
+[training] Loading training_23_attempt_12.jpg
+[training] Loading training_24_attempt_01.jpg
+[training] Loading training_25_attempt_01.jpg
+[training] Loading training_26_attempt_01.jpg
+[training] Loading training_27_attempt_01.jpg
+[training] Loading training_28_attempt_01.jpg
+[training] Loading training_29_attempt_01.jpg
+[training] Loading training_30_attempt_01.jpg
+[validation] Loading validation_19_attempt_01.jpg
+[validation] Loading validation_20_attempt_01.jpg
+[validation] Loading validation_21_attempt_01.jpg
+[validation] Loading validation_22_attempt_01.jpg
+
+============================================================
+CALIBRATING: A_radial_k1
+============================================================
+Camera matrix:
+[[2.90421745e+03 0.00000000e+00 1.97229856e+03]
+ [0.00000000e+00 3.01670157e+03 1.76765164e+03]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+
+Distortion:
+[0.06471703 0.         0.         0.         0.        ]
+
+Training RMS: 1.4948620287579213
+Validation RMS: 4.026262178145004
+Basic parameter check: True
+
+============================================================
+CALIBRATING: B_radial_k1_k2
+============================================================
+Camera matrix:
+[[2.98011935e+03 0.00000000e+00 1.97623428e+03]
+ [0.00000000e+00 3.04476919e+03 1.62113982e+03]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+
+Distortion:
+[ 0.14714449 -0.21967939  0.          0.          0.        ]
+
+Training RMS: 1.4903543640180006
+Validation RMS: 4.0316774334967365
+Basic parameter check: True
+
+============================================================
+CALIBRATING: C_radial_k1_k2_k3
+============================================================
+Camera matrix:
+[[2.99291748e+03 0.00000000e+00 1.97591314e+03]
+ [0.00000000e+00 3.05313143e+03 1.60582353e+03]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+
+Distortion:
+[ 0.15096302 -0.24584155  0.          0.          0.04593869]
+
+Training RMS: 1.4904831385755586
+Validation RMS: 4.031398833966732
+Basic parameter check: True
+
+============================================================
+CALIBRATING: D_standard
+============================================================
+Camera matrix:
+[[2.92766493e+03 0.00000000e+00 1.95179171e+03]
+ [0.00000000e+00 3.05767125e+03 1.50599269e+03]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+
+Distortion:
+[ 0.17301467 -0.17418589 -0.04131185 -0.00588143 -0.02447685]
+
+Training RMS: 1.4813101576055698
+Validation RMS: 3.987234715156263
+Basic parameter check: True
+
+============================================================
+FINAL MODEL COMPARISON
+============================================================
+MODEL                      TRAIN RMS   VALID RMS
+D_standard                  1.481310    3.987235
+A_radial_k1                 1.494862    4.026262
+C_radial_k1_k2_k3           1.490483    4.031399
+B_radial_k1_k2              1.490354    4.031677
+
+Best validation RMS: D_standard
+Model selection: PENDING REVIEW
+Report: /dados/projetos/robotica/cooperative-navigation/evidencias/calibracao_intrinseca/metricas_expanded/V405_intrinsics_comparison.json
+
+RESULT: PASS

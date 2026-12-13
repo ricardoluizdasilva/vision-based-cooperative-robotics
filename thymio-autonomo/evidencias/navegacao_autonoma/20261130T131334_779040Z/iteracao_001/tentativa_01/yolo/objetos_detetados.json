@@ -1,0 +1,61 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T131334_779040Z/iteracao_001/tentativa_01/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1600,
+    "processing_time_s": 3.7536151410004095,
+    "total_objects": 2,
+    "target_class": "cup",
+    "target_detected": true,
+    "target_count": 1,
+    "objects": [
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.6424565315246582,
+            "bounding_box_px": [
+                2098.27880859375,
+                2153.156982421875,
+                2394.156494140625,
+                2405.53173828125
+            ],
+            "center_px": [
+                2246.2176513671875,
+                2279.3443603515625
+            ],
+            "ground_reference_px": [
+                2246.2176513671875,
+                2405.53173828125
+            ],
+            "is_target": true
+        },
+        {
+            "class_id": 25,
+            "class_name": "umbrella",
+            "confidence": 0.424047589302063,
+            "bounding_box_px": [
+                2.1345739364624023,
+                1425.228515625,
+                1101.7874755859375,
+                2251.827880859375
+            ],
+            "center_px": [
+                551.9610247612,
+                1838.5281982421875
+            ],
+            "ground_reference_px": [
+                551.9610247612,
+                2251.827880859375
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

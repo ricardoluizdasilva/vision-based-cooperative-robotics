@@ -1,0 +1,747 @@
+{
+  "experiment": "EXP65D_SIMULATED_PROTOCOL",
+  "session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+  "actions": [
+    "FORWARD",
+    "TURN_RIGHT",
+    "FORWARD",
+    "TURN_LEFT",
+    "FORWARD"
+  ],
+  "simulated_attempts": 5,
+  "synthetic_visual_references": true,
+  "records": [
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "54f68488b70e428298b87cc0f4d3b3ac"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "54f68488b70e428298b87cc0f4d3b3ac",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 0,
+        "simulated_move_attempts": 0,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 13.160599
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "c5120fc3580c479abbc9effd8e04f813"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "c5120fc3580c479abbc9effd8e04f813",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 0,
+        "simulated_move_attempts": 0,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 5.817068
+    },
+    {
+      "command": "CHALLENGE",
+      "request": {
+        "command": "CHALLENGE",
+        "request_id": "14565373e62d418ea33d86396dfd24da"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "14565373e62d418ea33d86396dfd24da",
+        "payload": {
+          "nonce": "1917ef058a9e402bbed95844e5436513",
+          "ttl_ms": 500
+        },
+        "physical_move_attempts": 0,
+        "simulated_move_attempts": 0,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 7.097085
+    },
+    {
+      "command": "ACTION",
+      "request": {
+        "command": "ACTION",
+        "request_id": "33b779ced5f145a58fdb12b302e30873",
+        "nonce": "1917ef058a9e402bbed95844e5436513",
+        "command_id": "cf4fa90025bc4f7eb674cbef2ac5c032",
+        "action": "FORWARD",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 1,
+        "perception_valid": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "33b779ced5f145a58fdb12b302e30873",
+        "payload": {
+          "command_id": "cf4fa90025bc4f7eb674cbef2ac5c032",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": true,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 11087911419438,
+            "pwm_first_on_ns": 11087443588436,
+            "pwm_all_on_ns": 11087443605047,
+            "stop_completed_ns": 11087525104523
+          },
+          "simulated_move_attempts": 1
+        },
+        "physical_move_attempts": 1,
+        "simulated_move_attempts": 1,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 117.029927
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "4489c2e683bb4ff2862a1f2e4d4632da"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "4489c2e683bb4ff2862a1f2e4d4632da",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 1,
+        "simulated_move_attempts": 1,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 8.48414
+    },
+    {
+      "command": "VERIFY",
+      "request": {
+        "command": "VERIFY",
+        "request_id": "817a869af8eb41c79d4104c8689e52d5",
+        "command_id": "cf4fa90025bc4f7eb674cbef2ac5c032",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 2,
+        "visual_stop_verified": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "817a869af8eb41c79d4104c8689e52d5",
+        "payload": {
+          "completed_pulses": 1
+        },
+        "physical_move_attempts": 1,
+        "simulated_move_attempts": 1,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 5.24881
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "e8e58af44f1b41818167a03ed495e476"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "e8e58af44f1b41818167a03ed495e476",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 1,
+        "simulated_move_attempts": 1,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 6.077957
+    },
+    {
+      "command": "CHALLENGE",
+      "request": {
+        "command": "CHALLENGE",
+        "request_id": "d2d089ec6a6849a28ffae6075319c0ad"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "d2d089ec6a6849a28ffae6075319c0ad",
+        "payload": {
+          "nonce": "d8a08fad7df445f195e40ca5443ab3e1",
+          "ttl_ms": 500
+        },
+        "physical_move_attempts": 1,
+        "simulated_move_attempts": 1,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 6.233105
+    },
+    {
+      "command": "ACTION",
+      "request": {
+        "command": "ACTION",
+        "request_id": "49b8bbc6c9fb4c8499f29e6b6a41c9e8",
+        "nonce": "d8a08fad7df445f195e40ca5443ab3e1",
+        "command_id": "ad0aff9876124c2bb29d3b3b268665c6",
+        "action": "TURN_RIGHT",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 3,
+        "perception_valid": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "49b8bbc6c9fb4c8499f29e6b6a41c9e8",
+        "payload": {
+          "command_id": "ad0aff9876124c2bb29d3b3b268665c6",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": true,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 11088057895849,
+            "pwm_first_on_ns": 11087584128036,
+            "pwm_all_on_ns": 11087584140091,
+            "stop_completed_ns": 11087666175636
+          },
+          "simulated_move_attempts": 2
+        },
+        "physical_move_attempts": 2,
+        "simulated_move_attempts": 2,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 113.990709
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "fc0374defdb64e6bbc4cd9100821f45f"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "fc0374defdb64e6bbc4cd9100821f45f",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 2,
+        "simulated_move_attempts": 2,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 9.025047
+    },
+    {
+      "command": "VERIFY",
+      "request": {
+        "command": "VERIFY",
+        "request_id": "0736118ea5da4f2e928c7ab6f4443b93",
+        "command_id": "ad0aff9876124c2bb29d3b3b268665c6",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 4,
+        "visual_stop_verified": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "0736118ea5da4f2e928c7ab6f4443b93",
+        "payload": {
+          "completed_pulses": 2
+        },
+        "physical_move_attempts": 2,
+        "simulated_move_attempts": 2,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 8.708492
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "3e754450682d4a1b8d122334687e5316"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "3e754450682d4a1b8d122334687e5316",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 2,
+        "simulated_move_attempts": 2,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 6.225623
+    },
+    {
+      "command": "CHALLENGE",
+      "request": {
+        "command": "CHALLENGE",
+        "request_id": "0db655471615430f8f7e11745a8e77df"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "0db655471615430f8f7e11745a8e77df",
+        "payload": {
+          "nonce": "e88a026642ee42039828bdb9cdfe4e26",
+          "ttl_ms": 500
+        },
+        "physical_move_attempts": 2,
+        "simulated_move_attempts": 2,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 7.721085
+    },
+    {
+      "command": "ACTION",
+      "request": {
+        "command": "ACTION",
+        "request_id": "1a9f16afab8b4e1abed313599b830198",
+        "nonce": "e88a026642ee42039828bdb9cdfe4e26",
+        "command_id": "f93c1bd700c4467885547c26097e42ec",
+        "action": "FORWARD",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 5,
+        "perception_valid": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "1a9f16afab8b4e1abed313599b830198",
+        "payload": {
+          "command_id": "f93c1bd700c4467885547c26097e42ec",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": true,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 11088202083542,
+            "pwm_first_on_ns": 11087728663985,
+            "pwm_all_on_ns": 11087728674559,
+            "stop_completed_ns": 11087810954064
+          },
+          "simulated_move_attempts": 3
+        },
+        "physical_move_attempts": 3,
+        "simulated_move_attempts": 3,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 118.281371
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "d53ebbe6c07143a8987b113292e8471b"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "d53ebbe6c07143a8987b113292e8471b",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 3,
+        "simulated_move_attempts": 3,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 9.041436
+    },
+    {
+      "command": "VERIFY",
+      "request": {
+        "command": "VERIFY",
+        "request_id": "a989ac6dafbd4a479e04549297446311",
+        "command_id": "f93c1bd700c4467885547c26097e42ec",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 6,
+        "visual_stop_verified": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "a989ac6dafbd4a479e04549297446311",
+        "payload": {
+          "completed_pulses": 3
+        },
+        "physical_move_attempts": 3,
+        "simulated_move_attempts": 3,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 6.156383
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "9fdabbe833f94aec9f7c736a17c69b68"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "9fdabbe833f94aec9f7c736a17c69b68",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 3,
+        "simulated_move_attempts": 3,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 11.54923
+    },
+    {
+      "command": "CHALLENGE",
+      "request": {
+        "command": "CHALLENGE",
+        "request_id": "5d0ee0fe76e04ae79ca3ff84da880b9c"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "5d0ee0fe76e04ae79ca3ff84da880b9c",
+        "payload": {
+          "nonce": "f54db3cd05db4ed89cf71d835fceeabc",
+          "ttl_ms": 500
+        },
+        "physical_move_attempts": 3,
+        "simulated_move_attempts": 3,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 7.23116
+    },
+    {
+      "command": "ACTION",
+      "request": {
+        "command": "ACTION",
+        "request_id": "2237aa60b89a4580a10d2a23dbdd4677",
+        "nonce": "f54db3cd05db4ed89cf71d835fceeabc",
+        "command_id": "babe864aa429458fb5334f4e77828d9b",
+        "action": "TURN_LEFT",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 7,
+        "perception_valid": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "2237aa60b89a4580a10d2a23dbdd4677",
+        "payload": {
+          "command_id": "babe864aa429458fb5334f4e77828d9b",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": true,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 11088354096196,
+            "pwm_first_on_ns": 11087880382900,
+            "pwm_all_on_ns": 11087880393493,
+            "stop_completed_ns": 11087962668684
+          },
+          "simulated_move_attempts": 4
+        },
+        "physical_move_attempts": 4,
+        "simulated_move_attempts": 4,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 117.956853
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "17d17b96b4de4b6392c0807f1034e6bc"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "17d17b96b4de4b6392c0807f1034e6bc",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 4,
+        "simulated_move_attempts": 4,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 7.815975
+    },
+    {
+      "command": "VERIFY",
+      "request": {
+        "command": "VERIFY",
+        "request_id": "d9bb4d938ab54e05899244612e848f15",
+        "command_id": "babe864aa429458fb5334f4e77828d9b",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 8,
+        "visual_stop_verified": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "d9bb4d938ab54e05899244612e848f15",
+        "payload": {
+          "completed_pulses": 4
+        },
+        "physical_move_attempts": 4,
+        "simulated_move_attempts": 4,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 4.178459
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "7be621a2c8e94a18b3079c1793869abd"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "7be621a2c8e94a18b3079c1793869abd",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 4,
+        "simulated_move_attempts": 4,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 6.096291
+    },
+    {
+      "command": "CHALLENGE",
+      "request": {
+        "command": "CHALLENGE",
+        "request_id": "b82c3c7b45a14e3ab28171f9a57067f7"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "b82c3c7b45a14e3ab28171f9a57067f7",
+        "payload": {
+          "nonce": "11fbd418a2c544e1ac4102eb747ecc08",
+          "ttl_ms": 500
+        },
+        "physical_move_attempts": 4,
+        "simulated_move_attempts": 4,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 6.17555
+    },
+    {
+      "command": "ACTION",
+      "request": {
+        "command": "ACTION",
+        "request_id": "d57e2c6235f94f078d2c62a04f71d194",
+        "nonce": "11fbd418a2c544e1ac4102eb747ecc08",
+        "command_id": "ddba6908bbbf46cba59ffc183c6221f8",
+        "action": "FORWARD",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 9,
+        "perception_valid": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "d57e2c6235f94f078d2c62a04f71d194",
+        "payload": {
+          "command_id": "ddba6908bbbf46cba59ffc183c6221f8",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": true,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 11088498040243,
+            "pwm_first_on_ns": 11088024757943,
+            "pwm_all_on_ns": 11088024768295,
+            "stop_completed_ns": 11088106802951
+          },
+          "simulated_move_attempts": 5
+        },
+        "physical_move_attempts": 5,
+        "simulated_move_attempts": 5,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 113.718967
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "e8579e69b3804c1587b6d43d63f49d45"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "e8579e69b3804c1587b6d43d63f49d45",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 5,
+        "simulated_move_attempts": 5,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 9.251788
+    },
+    {
+      "command": "VERIFY",
+      "request": {
+        "command": "VERIFY",
+        "request_id": "71a545dec694494aaa48759643235bdc",
+        "command_id": "ddba6908bbbf46cba59ffc183c6221f8",
+        "visual_session": "EXP65D_SYNTHETIC_b45921f656754be3a2c6ffc68824d767",
+        "frame_id": 10,
+        "visual_stop_verified": true
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "71a545dec694494aaa48759643235bdc",
+        "payload": {
+          "completed_pulses": 5
+        },
+        "physical_move_attempts": 5,
+        "simulated_move_attempts": 5,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 8.81251
+    },
+    {
+      "command": "HEARTBEAT",
+      "request": {
+        "command": "HEARTBEAT",
+        "request_id": "f00c066d43654645bfd1beb594c2ed6c"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "f00c066d43654645bfd1beb594c2ed6c",
+        "payload": {
+          "healthy": true,
+          "disarmed": true,
+          "software_stopped": true
+        },
+        "physical_move_attempts": 5,
+        "simulated_move_attempts": 5,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 5.255236
+    },
+    {
+      "command": "COMPLETE",
+      "request": {
+        "command": "COMPLETE",
+        "request_id": "c22c94f37090468ba7c92eef1cfe01a2"
+      },
+      "response": {
+        "status": "ACK",
+        "request_id": "c22c94f37090468ba7c92eef1cfe01a2",
+        "payload": {
+          "mission_id": "V421-cooperative-demo",
+          "state": "COMPLETED",
+          "completed_pulses": 5,
+          "maximum_pulses": 25,
+          "last_frame": 10,
+          "fault_reason": null,
+          "physical_commands_sent": 0,
+          "navigation_authorized": false,
+          "trial_completed": true,
+          "simulated_move_attempts": 5,
+          "mission_goal_verified": false,
+          "simulated": true
+        },
+        "physical_move_attempts": 5,
+        "simulated_move_attempts": 5,
+        "simulated": true,
+        "physical_commands_sent": 0,
+        "navigation_authorized": false
+      },
+      "rtt_ms": 4.731051
+    }
+  ],
+  "remote_complete": {
+    "mission_id": "V421-cooperative-demo",
+    "state": "COMPLETED",
+    "completed_pulses": 5,
+    "maximum_pulses": 25,
+    "last_frame": 10,
+    "fault_reason": null,
+    "physical_commands_sent": 0,
+    "navigation_authorized": false,
+    "trial_completed": true,
+    "simulated_move_attempts": 5,
+    "mission_goal_verified": false,
+    "simulated": true
+  },
+  "physical_commands_sent": 0,
+  "mission_goal_verified": false,
+  "navigation_authorized": false
+}

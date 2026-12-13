@@ -1,0 +1,492 @@
+{
+    "description": "Diagnóstico de localização 3D IMX500",
+    "calibration_file": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/config/camera/imx500_extrinsics_sessao_controlada.json",
+    "calibration_points": 5,
+    "validation_points": 4,
+    "rms_xy_calibration_cm": 0.8569413513980462,
+    "rms_xy_validation_cm": 3.308435369707763,
+    "rms_xy_back_cm": 1.5736027215119879,
+    "rms_xy_front_cm": 4.406275486838828,
+    "positions": {
+        "centro": {
+            "group": "calibration",
+            "expected_xyz_cm": [
+                25.0,
+                30.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                24.903463835373003,
+                29.580045525233256,
+                7.462653566675573
+            ],
+            "error_xyz_cm": [
+                -0.09653616462699799,
+                -0.41995447476674275,
+                0.16265356667557324
+            ],
+            "error_xy_cm": 0.4309071732490672,
+            "normal_angle_vs_center_deg": 0.0,
+            "rms_reprojection_px": 0.161797323588247
+        },
+        "esquerda": {
+            "group": "calibration",
+            "expected_xyz_cm": [
+                15.0,
+                30.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                14.175090252733325,
+                29.525469012309824,
+                7.287348088555054
+            ],
+            "error_xyz_cm": [
+                -0.824909747266675,
+                -0.4745309876901749,
+                -0.01265191144494554
+            ],
+            "error_xy_cm": 0.9516594713519024,
+            "normal_angle_vs_center_deg": 12.185967319388435,
+            "rms_reprojection_px": 0.3516576944448576
+        },
+        "direita": {
+            "group": "calibration",
+            "expected_xyz_cm": [
+                35.0,
+                30.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                35.52167024949624,
+                30.137380695827552,
+                7.287348088555054
+            ],
+            "error_xyz_cm": [
+                0.5216702494962422,
+                0.13738069582755474,
+                -0.01265191144494554
+            ],
+            "error_xy_cm": 0.5394564901783412,
+            "normal_angle_vs_center_deg": 23.3507134941931,
+            "rms_reprojection_px": 0.529418091757954
+        },
+        "superior": {
+            "group": "calibration",
+            "expected_xyz_cm": [
+                25.0,
+                40.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                25.505843672957578,
+                41.31012639925513,
+                7.231325128107163
+            ],
+            "error_xyz_cm": [
+                0.5058436729575788,
+                1.3101263992551293,
+                -0.06867487189283622
+            ],
+            "error_xy_cm": 1.4043891923168679,
+            "normal_angle_vs_center_deg": 18.47467105502181,
+            "rms_reprojection_px": 0.22076243438635315
+        },
+        "inferior": {
+            "group": "calibration",
+            "expected_xyz_cm": [
+                25.0,
+                20.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                24.89393198943985,
+                19.44697836737419,
+                7.231325128107158
+            ],
+            "error_xyz_cm": [
+                -0.1060680105601508,
+                -0.5530216326258108,
+                -0.06867487189284177
+            ],
+            "error_xy_cm": 0.5631015441430662,
+            "normal_angle_vs_center_deg": 12.440295772005683,
+            "rms_reprojection_px": 0.02377047551144621
+        },
+        "esquerda_fundo": {
+            "group": "validation",
+            "expected_xyz_cm": [
+                15.0,
+                40.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                14.48197496949878,
+                38.394954527368206,
+                7.309037585227529
+            ],
+            "error_xyz_cm": [
+                -0.5180250305012207,
+                -1.6050454726317942,
+                0.009037585227529565
+            ],
+            "error_xy_cm": 1.6865707519821427,
+            "normal_angle_vs_center_deg": 17.640092598626605,
+            "rms_reprojection_px": 0.09581631088129818
+        },
+        "direita_fundo": {
+            "group": "validation",
+            "expected_xyz_cm": [
+                35.0,
+                40.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                36.27056537085369,
+                39.29743769867316,
+                7.475995993953363
+            ],
+            "error_xyz_cm": [
+                1.2705653708536935,
+                -0.7025623013268478,
+                0.17599599395336368
+            ],
+            "error_xy_cm": 1.4518712576734412,
+            "normal_angle_vs_center_deg": 27.88342053199327,
+            "rms_reprojection_px": 0.5230434952861422
+        },
+        "esquerda_frente": {
+            "group": "validation",
+            "expected_xyz_cm": [
+                15.0,
+                20.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                14.707092244725384,
+                16.58905942031105,
+                7.268066952056229
+            ],
+            "error_xyz_cm": [
+                -0.29290775527461566,
+                -3.410940579688954,
+                -0.03193304794377044
+            ],
+            "error_xy_cm": 3.423493915763373,
+            "normal_angle_vs_center_deg": 6.490774240854282,
+            "rms_reprojection_px": 0.32458261568302543
+        },
+        "direita_frente": {
+            "group": "validation",
+            "expected_xyz_cm": [
+                35.0,
+                20.0,
+                7.3
+            ],
+            "estimated_xyz_cm": [
+                36.87671327870802,
+                15.143235232164765,
+                7.450535152634139
+            ],
+            "error_xyz_cm": [
+                1.8767132787080198,
+                -4.856764767835236,
+                0.1505351526341389
+            ],
+            "error_xy_cm": 5.206747232252077,
+            "normal_angle_vs_center_deg": 12.224177517050839,
+            "rms_reprojection_px": 0.3863633051065819
+        }
+    },
+    "pairwise_distances": [
+        {
+            "point_a": "centro",
+            "point_b": "esquerda",
+            "real_distance_cm": 10.0,
+            "measured_distance_cm": 10.729944563468298,
+            "deviation_cm": 0.7299445634682975,
+            "scale_ratio": 1.0729944563468297
+        },
+        {
+            "point_a": "centro",
+            "point_b": "direita",
+            "real_distance_cm": 9.999999999999998,
+            "measured_distance_cm": 10.634268284934716,
+            "deviation_cm": 0.6342682849347181,
+            "scale_ratio": 1.0634268284934718
+        },
+        {
+            "point_a": "centro",
+            "point_b": "superior",
+            "real_distance_cm": 10.000000000000004,
+            "measured_distance_cm": 11.747815610840703,
+            "deviation_cm": 1.7478156108407,
+            "scale_ratio": 1.17478156108407
+        },
+        {
+            "point_a": "centro",
+            "point_b": "inferior",
+            "real_distance_cm": 9.999999999999998,
+            "measured_distance_cm": 10.135711801756175,
+            "deviation_cm": 0.1357118017561767,
+            "scale_ratio": 1.0135711801756178
+        },
+        {
+            "point_a": "centro",
+            "point_b": "esquerda_fundo",
+            "real_distance_cm": 14.142135623730953,
+            "measured_distance_cm": 13.650408373642753,
+            "deviation_cm": -0.49172725008819995,
+            "scale_ratio": 0.965229632696842
+        },
+        {
+            "point_a": "centro",
+            "point_b": "direita_fundo",
+            "real_distance_cm": 14.142135623730951,
+            "measured_distance_cm": 14.954560708717723,
+            "deviation_cm": 0.8124250849867725,
+            "scale_ratio": 1.0574471286800204
+        },
+        {
+            "point_a": "centro",
+            "point_b": "esquerda_frente",
+            "real_distance_cm": 14.142135623730951,
+            "measured_distance_cm": 16.515737269145355,
+            "deviation_cm": 2.3736016454144035,
+            "scale_ratio": 1.1678389819308073
+        },
+        {
+            "point_a": "centro",
+            "point_b": "direita_frente",
+            "real_distance_cm": 14.142135623730947,
+            "measured_distance_cm": 18.755808181102985,
+            "deviation_cm": 4.613672557372038,
+            "scale_ratio": 1.326235915149205
+        },
+        {
+            "point_a": "esquerda",
+            "point_b": "direita",
+            "real_distance_cm": 20.0,
+            "measured_distance_cm": 21.35534859155018,
+            "deviation_cm": 1.3553485915501788,
+            "scale_ratio": 1.067767429577509
+        },
+        {
+            "point_a": "esquerda",
+            "point_b": "superior",
+            "real_distance_cm": 14.142135623730953,
+            "measured_distance_cm": 16.348310657976423,
+            "deviation_cm": 2.2061750342454705,
+            "scale_ratio": 1.1560001327199436
+        },
+        {
+            "point_a": "esquerda",
+            "point_b": "inferior",
+            "real_distance_cm": 14.142135623730951,
+            "measured_distance_cm": 14.713010583450082,
+            "deviation_cm": 0.5708749597191307,
+            "scale_ratio": 1.0403669555226995
+        },
+        {
+            "point_a": "esquerda",
+            "point_b": "esquerda_fundo",
+            "real_distance_cm": 10.000000000000004,
+            "measured_distance_cm": 8.874819545516427,
+            "deviation_cm": -1.1251804544835764,
+            "scale_ratio": 0.8874819545516424
+        },
+        {
+            "point_a": "esquerda",
+            "point_b": "direita_fundo",
+            "real_distance_cm": 22.360679774997898,
+            "measured_distance_cm": 24.160649427011535,
+            "deviation_cm": 1.7999696520136368,
+            "scale_ratio": 1.0804970899867827
+        },
+        {
+            "point_a": "esquerda",
+            "point_b": "esquerda_frente",
+            "real_distance_cm": 9.999999999999998,
+            "measured_distance_cm": 12.947358456985194,
+            "deviation_cm": 2.947358456985196,
+            "scale_ratio": 1.2947358456985196
+        },
+        {
+            "point_a": "esquerda",
+            "point_b": "direita_frente",
+            "real_distance_cm": 22.360679774997894,
+            "measured_distance_cm": 26.874504024039087,
+            "deviation_cm": 4.513824249041193,
+            "scale_ratio": 1.201864357186861
+        },
+        {
+            "point_a": "direita",
+            "point_b": "superior",
+            "real_distance_cm": 14.142135623730951,
+            "measured_distance_cm": 15.005004736315646,
+            "deviation_cm": 0.8628691125846952,
+            "scale_ratio": 1.0610140600785056
+        },
+        {
+            "point_a": "direita",
+            "point_b": "inferior",
+            "real_distance_cm": 14.142135623730947,
+            "measured_distance_cm": 15.074370999831627,
+            "deviation_cm": 0.9322353761006799,
+            "scale_ratio": 1.0659189956102781
+        },
+        {
+            "point_a": "direita",
+            "point_b": "esquerda_fundo",
+            "real_distance_cm": 22.360679774997898,
+            "measured_distance_cm": 22.602140905072652,
+            "deviation_cm": 0.24146113007475378,
+            "scale_ratio": 1.0107984700154213
+        },
+        {
+            "point_a": "direita",
+            "point_b": "direita_fundo",
+            "real_distance_cm": 10.000000000000004,
+            "measured_distance_cm": 9.19255547877656,
+            "deviation_cm": -0.8074445212234433,
+            "scale_ratio": 0.9192555478776557
+        },
+        {
+            "point_a": "direita",
+            "point_b": "esquerda_frente",
+            "real_distance_cm": 22.360679774997894,
+            "measured_distance_cm": 24.83553983032236,
+            "deviation_cm": 2.4748600553244664,
+            "scale_ratio": 1.110679106370088
+        },
+        {
+            "point_a": "direita",
+            "point_b": "direita_frente",
+            "real_distance_cm": 9.999999999999998,
+            "measured_distance_cm": 15.056133959764622,
+            "deviation_cm": 5.056133959764624,
+            "scale_ratio": 1.5056133959764626
+        },
+        {
+            "point_a": "superior",
+            "point_b": "inferior",
+            "real_distance_cm": 20.0,
+            "measured_distance_cm": 21.87170953017538,
+            "deviation_cm": 1.87170953017538,
+            "scale_ratio": 1.093585476508769
+        },
+        {
+            "point_a": "superior",
+            "point_b": "esquerda_fundo",
+            "real_distance_cm": 10.0,
+            "measured_distance_cm": 11.403067458352195,
+            "deviation_cm": 1.4030674583521954,
+            "scale_ratio": 1.1403067458352196
+        },
+        {
+            "point_a": "superior",
+            "point_b": "direita_fundo",
+            "real_distance_cm": 9.999999999999998,
+            "measured_distance_cm": 10.953995292640933,
+            "deviation_cm": 0.9539952926409345,
+            "scale_ratio": 1.0953995292640935
+        },
+        {
+            "point_a": "superior",
+            "point_b": "esquerda_frente",
+            "real_distance_cm": 22.360679774997898,
+            "measured_distance_cm": 26.97675916317253,
+            "deviation_cm": 4.616079388174633,
+            "scale_ratio": 1.2064373460298823
+        },
+        {
+            "point_a": "superior",
+            "point_b": "direita_frente",
+            "real_distance_cm": 22.360679774997898,
+            "measured_distance_cm": 28.531577628588717,
+            "deviation_cm": 6.170897853590819,
+            "scale_ratio": 1.2759709416567324
+        },
+        {
+            "point_a": "inferior",
+            "point_b": "esquerda_fundo",
+            "real_distance_cm": 22.360679774997898,
+            "measured_distance_cm": 21.620376702795742,
+            "deviation_cm": -0.7403030722021562,
+            "scale_ratio": 0.9668926401320809
+        },
+        {
+            "point_a": "inferior",
+            "point_b": "direita_fundo",
+            "real_distance_cm": 22.360679774997898,
+            "measured_distance_cm": 22.880742701915242,
+            "deviation_cm": 0.520062926917344,
+            "scale_ratio": 1.0232579211432937
+        },
+        {
+            "point_a": "inferior",
+            "point_b": "esquerda_frente",
+            "real_distance_cm": 10.0,
+            "measured_distance_cm": 10.580205794506263,
+            "deviation_cm": 0.5802057945062629,
+            "scale_ratio": 1.0580205794506263
+        },
+        {
+            "point_a": "inferior",
+            "point_b": "direita_frente",
+            "real_distance_cm": 9.999999999999998,
+            "measured_distance_cm": 12.73410010307563,
+            "deviation_cm": 2.7341001030756313,
+            "scale_ratio": 1.2734100103075632
+        },
+        {
+            "point_a": "esquerda_fundo",
+            "point_b": "direita_fundo",
+            "real_distance_cm": 20.0,
+            "measured_distance_cm": 21.807911928076663,
+            "deviation_cm": 1.8079119280766633,
+            "scale_ratio": 1.0903955964038332
+        },
+        {
+            "point_a": "esquerda_fundo",
+            "point_b": "esquerda_frente",
+            "real_distance_cm": 20.0,
+            "measured_distance_cm": 21.80709558378572,
+            "deviation_cm": 1.8070955837857205,
+            "scale_ratio": 1.090354779189286
+        },
+        {
+            "point_a": "esquerda_fundo",
+            "point_b": "direita_frente",
+            "real_distance_cm": 28.284271247461902,
+            "measured_distance_cm": 32.282917707085915,
+            "deviation_cm": 3.9986464596240126,
+            "scale_ratio": 1.141373501358386
+        },
+        {
+            "point_a": "direita_fundo",
+            "point_b": "esquerda_frente",
+            "real_distance_cm": 28.284271247461902,
+            "measured_distance_cm": 31.316082957178885,
+            "deviation_cm": 3.031811709716983,
+            "scale_ratio": 1.107190730961083
+        },
+        {
+            "point_a": "direita_fundo",
+            "point_b": "direita_frente",
+            "real_distance_cm": 20.0,
+            "measured_distance_cm": 24.161820302570685,
+            "deviation_cm": 4.1618203025706855,
+            "scale_ratio": 1.2080910151285342
+        },
+        {
+            "point_a": "esquerda_frente",
+            "point_b": "direita_frente",
+            "real_distance_cm": 20.0,
+            "measured_distance_cm": 22.21746608003839,
+            "deviation_cm": 2.2174660800383883,
+            "scale_ratio": 1.1108733040019194
+        }
+    ],
+    "note": "Análise diagnóstica sem alteração dos parâmetros de calibração."
+}

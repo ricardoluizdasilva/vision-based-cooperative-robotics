@@ -1,0 +1,147 @@
+{
+  "experiment": "V422_INDEPENDENT_GROUND_METRIC_VALIDATION",
+  "model": "M4_RECOVERED",
+  "source_sha256": "2ff72d233ae50022887bcbd30418ae9400a2c74c2e88fdafea059c2e5d40138a",
+  "source_image_sha256": "5679eb81eb6c6c952380639256a3491db274dbb9b3ec6cbe6dd245d3fc15df0e",
+  "homography": [
+    [
+      0.07767569319147122,
+      0.027091731127267163,
+      -113.89300640055245
+    ],
+    [
+      0.0022539890481255865,
+      -0.08469908659462551,
+      196.29953321333088
+    ],
+    [
+      -2.1849320335128883e-05,
+      0.0005112892007960844,
+      1.0
+    ]
+  ],
+  "reference_method": "RED_DOT_COLOR_CENTROID",
+  "observations_from_review_image": true,
+  "reference_points_used_for_fitting": false,
+  "pixel_sensitivity_test_px": 2,
+  "measurement_uncertainty_certified": false,
+  "points": {
+    "P1": {
+      "expected_xy_cm": [
+        25.0,
+        30.0
+      ],
+      "observed_pixel_xy": [
+        1456.65,
+        1704.95
+      ],
+      "estimated_xy_cm": [
+        24.698866796961067,
+        29.98816637158624
+      ],
+      "residual_xy_cm": [
+        -0.3011332030389333,
+        -0.011833628413761232
+      ],
+      "error_cm": 0.30136562633107716,
+      "pixel_sensitivity_max_error_cm": 0.41272970963321814
+    },
+    "P2": {
+      "expected_xy_cm": [
+        70.0,
+        30.0
+      ],
+      "observed_pixel_xy": [
+        2505.86,
+        1746.99
+      ],
+      "estimated_xy_cm": [
+        69.6669966248717,
+        29.36103430228326
+      ],
+      "residual_xy_cm": [
+        -0.3330033751282997,
+        -0.6389656977167384
+      ],
+      "error_cm": 0.7205334209496999,
+      "pixel_sensitivity_max_error_cm": 0.8641735570683289
+    },
+    "P3": {
+      "expected_xy_cm": [
+        70.0,
+        100.0
+      ],
+      "observed_pixel_xy": [
+        2405.65,
+        797.8
+      ],
+      "estimated_xy_cm": [
+        69.78395055898143,
+        98.9777065537321
+      ],
+      "residual_xy_cm": [
+        -0.21604944101856915,
+        -1.022293446267895
+      ],
+      "error_cm": 1.0448737968035784,
+      "pixel_sensitivity_max_error_cm": 1.2759746260527538
+    },
+    "P4": {
+      "expected_xy_cm": [
+        25.0,
+        100.0
+      ],
+      "observed_pixel_xy": [
+        1635.95,
+        771.09
+      ],
+      "estimated_xy_cm": [
+        25.07954842102056,
+        99.13564470063523
+      ],
+      "residual_xy_cm": [
+        0.07954842102056148,
+        -0.8643552993647745
+      ],
+      "error_cm": 0.8680080845400194,
+      "pixel_sensitivity_max_error_cm": 1.0787928778955675
+    },
+    "P5": {
+      "expected_xy_cm": [
+        50.0,
+        65.0
+      ],
+      "observed_pixel_xy": [
+        2055.56,
+        1182.72
+      ],
+      "estimated_xy_cm": [
+        49.888450398973895,
+        64.59640956454852
+      ],
+      "residual_xy_cm": [
+        -0.11154960102610545,
+        -0.403590435451477
+      ],
+      "error_cm": 0.4187225251607514,
+      "pixel_sensitivity_max_error_cm": 0.5974269035970966
+    }
+  },
+  "summary": {
+    "reference_points": 5,
+    "rmse_cm": 0.7253299236333705,
+    "mean_error_cm": 0.6707006907570253,
+    "maximum_error_cm": 1.0448737968035784,
+    "maximum_error_point": "P3",
+    "all_points_within_1_cm": false,
+    "all_points_within_2_cm": true
+  },
+  "formal_ground_acceptance_pending": true,
+  "model_refitted": false,
+  "continuous_corridor_validated": false,
+  "historical_reference_replaced": false,
+  "active_models_modified": false,
+  "safety_limits_modified": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

@@ -1,0 +1,101 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T151322_152904Z/iteracao_005/tentativa_01/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1600,
+    "processing_time_s": 4.465000651000082,
+    "total_objects": 4,
+    "target_class": "cup",
+    "target_detected": true,
+    "target_count": 1,
+    "objects": [
+        {
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.8995434641838074,
+            "bounding_box_px": [
+                2213.173095703125,
+                1503.2012329101562,
+                2329.2984619140625,
+                1739.5403442382812
+            ],
+            "center_px": [
+                2271.2357788085938,
+                1621.3707885742188
+            ],
+            "ground_reference_px": [
+                2271.2357788085938,
+                1739.5403442382812
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.8285866379737854,
+            "bounding_box_px": [
+                1961.446533203125,
+                2147.426513671875,
+                2225.935302734375,
+                2488.71435546875
+            ],
+            "center_px": [
+                2093.69091796875,
+                2318.0704345703125
+            ],
+            "ground_reference_px": [
+                2093.69091796875,
+                2488.71435546875
+            ],
+            "is_target": true
+        },
+        {
+            "class_id": 15,
+            "class_name": "cat",
+            "confidence": 0.26220226287841797,
+            "bounding_box_px": [
+                898.2600994110107,
+                1418.1603393554688,
+                1137.8447265625,
+                1970.3279418945312
+            ],
+            "center_px": [
+                1018.0524129867554,
+                1694.244140625
+            ],
+            "ground_reference_px": [
+                1018.0524129867554,
+                1970.3279418945312
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 67,
+            "class_name": "cell phone",
+            "confidence": 0.25752219557762146,
+            "bounding_box_px": [
+                1569.8645629882812,
+                1721.6597900390625,
+                1818.9698486328125,
+                1958.590087890625
+            ],
+            "center_px": [
+                1694.4172058105469,
+                1840.1249389648438
+            ],
+            "ground_reference_px": [
+                1694.4172058105469,
+                1958.590087890625
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

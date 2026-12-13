@@ -1,0 +1,664 @@
+[8:07:26.794173993] [257800]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[8:07:26.802808313] [257812]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[8:07:26.811945320] [257812]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx500.json
+[8:07:26.819069195] [257812]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a' for pipeline handler rpi/pisp
+[8:07:26.819090510] [257812]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_D0
+[8:07:26.821480290] [257812]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[8:07:26.821495049] [257812]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[8:07:26.821875290] [257800]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/sRGB (1) 2028x1520-RGGB_PISP_COMP1/RAW
+[8:07:26.821965031] [257812]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 2028x1520-SRGGB10_1X10/RAW - Selected CFE format: 2028x1520-PC1R/RAW
+[8:07:26.826770942] [257812]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[8:07:26.826793979] [257812]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[8:07:26.827229498] [257800]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/sRGB (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[8:07:26.827315886] [257812]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+[8:07:26.838551709] [257812]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[8:07:26.838575172] [257812]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[8:07:26.839040117] [257800]  INFO Camera camera.cpp:1216 configuring streams: (0) 4056x3040-RGB888/Rec709/Rec709/None/Full (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[8:07:26.839128265] [257812]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+Camera configuration:
+{'use_case': 'video', 'transform': <libcamera.Transform 'identity'>, 'colour_space': <libcamera.ColorSpace 'Rec709'>, 'buffer_count': 3, 'queue': False, 'main': {'format': 'RGB888', 'size': (4056, 3040), 'preserve_ar': True, 'stride': 12224, 'framesize': 37160960}, 'lores': None, 'raw': {'format': 'RGGB_PISP_COMP1', 'size': (4056, 3040), 'stride': 4096, 'framesize': 12451840}, 'controls': {'NoiseReductionMode': <NoiseReductionModeEnum.Fast: 1>, 'FrameDurationLimits': (33333, 33333), 'FrameRate': 10.0}, 'sensor': {'bit_depth': 10, 'output_size': (4056, 3040)}, 'display': None, 'encode': 'main'}
+
+======================================================================
+V405.8 - CONTINUOUS LOCALIZATION
+======================================================================
+OpenCV: 4.10.0
+Resolution: 4056 x 3040
+Frames: 2000
+Model: D_standard
+Motor control: DISABLED
+Frame 001 | INVALID | INSUFFICIENT_REFERENCES
+Frame 002 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 003 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 004 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 005 | INVALID | ROBOT_NOT_DETECTED
+Frame 006 | INVALID | ROBOT_NOT_DETECTED
+Frame 007 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 008 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 009 | INVALID | ROBOT_NOT_DETECTED
+Frame 010 | INVALID | ROBOT_NOT_DETECTED
+Frame 011 | INVALID | ROBOT_NOT_DETECTED
+Frame 012 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 013 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 014 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 015 | INVALID | HOMOGRAPHY_INITIALIZING
+Stable homography initialized
+Frame 016 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.19 | K_heading=181.54 | RMS=0.755 | 227.6 ms
+Frame 017 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.21 | K_heading=181.55 | RMS=0.802 | 273.2 ms
+Frame 018 | T=(73.39,52.72) | K=(38.52,78.58) | T_heading=181.22 | K_heading=181.50 | RMS=0.771 | 212.2 ms
+Frame 019 | T=(73.39,52.72) | K=(38.53,78.57) | T_heading=181.24 | K_heading=181.51 | RMS=0.804 | 284.8 ms
+Frame 020 | T=(73.39,52.72) | K=(38.53,78.57) | T_heading=181.23 | K_heading=181.51 | RMS=0.777 | 215.9 ms
+Frame 021 | INVALID | ROBOT_NOT_DETECTED
+Frame 022 | INVALID | ROBOT_NOT_DETECTED
+Frame 023 | INVALID | ROBOT_NOT_DETECTED
+Frame 024 | INVALID | ROBOT_NOT_DETECTED
+Frame 025 | INVALID | ROBOT_NOT_DETECTED
+Frame 026 | INVALID | ROBOT_NOT_DETECTED
+Frame 027 | INVALID | ROBOT_NOT_DETECTED
+Frame 028 | INVALID | ROBOT_NOT_DETECTED
+Frame 029 | INVALID | ROBOT_NOT_DETECTED
+Frame 030 | T=(73.39,52.72) | K=(38.53,78.58) | T_heading=181.23 | K_heading=181.57 | RMS=0.806 | 280.7 ms
+Frame 031 | T=(73.39,52.72) | K=(38.53,78.58) | T_heading=181.23 | K_heading=181.52 | RMS=0.795 | 209.4 ms
+Frame 032 | T=(73.39,52.72) | K=(38.54,78.58) | T_heading=181.20 | K_heading=181.56 | RMS=0.778 | 288.8 ms
+Frame 033 | T=(73.39,52.73) | K=(38.53,78.58) | T_heading=181.19 | K_heading=181.56 | RMS=0.808 | 211.7 ms
+Frame 034 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.20 | K_heading=181.54 | RMS=0.806 | 284.7 ms
+Frame 035 | INVALID | ROBOT_NOT_DETECTED
+Frame 036 | INVALID | ROBOT_NOT_DETECTED
+Frame 037 | INVALID | ROBOT_NOT_DETECTED
+Frame 038 | INVALID | ROBOT_NOT_DETECTED
+Frame 039 | INVALID | ROBOT_NOT_DETECTED
+Frame 040 | INVALID | ROBOT_NOT_DETECTED
+Frame 041 | T=(73.39,52.72) | K=(38.54,78.58) | T_heading=181.20 | K_heading=181.58 | RMS=0.792 | 212.5 ms
+Frame 042 | T=(73.39,52.72) | K=(38.54,78.58) | T_heading=181.22 | K_heading=181.57 | RMS=0.761 | 276.7 ms
+Frame 043 | INVALID | ROBOT_NOT_DETECTED
+Frame 044 | INVALID | ROBOT_NOT_DETECTED
+Frame 045 | INVALID | ROBOT_NOT_DETECTED
+Frame 046 | INVALID | ROBOT_NOT_DETECTED
+Frame 047 | INVALID | ROBOT_NOT_DETECTED
+Frame 048 | INVALID | ROBOT_NOT_DETECTED
+Frame 049 | INVALID | ROBOT_NOT_DETECTED
+Frame 050 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.19 | K_heading=181.53 | RMS=0.807 | 280.9 ms
+Frame 051 | INVALID | ROBOT_NOT_DETECTED
+Frame 052 | T=(73.39,52.72) | K=(38.53,78.58) | T_heading=181.20 | K_heading=181.51 | RMS=0.816 | 285.2 ms
+Frame 053 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.23 | K_heading=181.52 | RMS=0.757 | 213.1 ms
+Frame 054 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.20 | K_heading=181.52 | RMS=0.816 | 286.0 ms
+Frame 055 | INVALID | INSUFFICIENT_REFERENCES
+Frame 056 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.53 | RMS=0.835 | 210.0 ms
+Frame 057 | T=(73.39,52.72) | K=(38.53,78.59) | T_heading=181.20 | K_heading=181.57 | RMS=0.774 | 278.9 ms
+Frame 058 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.18 | K_heading=181.55 | RMS=0.790 | 212.5 ms
+Frame 059 | INVALID | ROBOT_NOT_DETECTED
+Frame 060 | T=(73.39,52.72) | K=(38.53,78.58) | T_heading=181.20 | K_heading=181.56 | RMS=0.722 | 215.9 ms
+Frame 061 | T=(73.39,52.72) | K=(38.54,78.58) | T_heading=181.18 | K_heading=181.60 | RMS=0.796 | 210.8 ms
+Frame 062 | INVALID | ROBOT_NOT_DETECTED
+Frame 063 | T=(73.39,52.72) | K=(38.53,78.58) | T_heading=181.19 | K_heading=181.58 | RMS=0.802 | 216.3 ms
+Frame 064 | INVALID | ROBOT_NOT_DETECTED
+Frame 065 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.20 | K_heading=181.56 | RMS=0.792 | 217.5 ms
+Frame 066 | T=(73.39,52.72) | K=(38.54,78.59) | T_heading=181.20 | K_heading=181.59 | RMS=0.783 | 210.1 ms
+Frame 067 | T=(73.38,52.72) | K=(38.54,78.59) | T_heading=181.17 | K_heading=181.57 | RMS=0.784 | 278.2 ms
+Frame 068 | T=(73.38,52.72) | K=(38.54,78.59) | T_heading=181.20 | K_heading=181.59 | RMS=0.734 | 211.5 ms
+Frame 069 | T=(73.38,52.72) | K=(38.54,78.58) | T_heading=181.19 | K_heading=181.59 | RMS=0.738 | 282.6 ms
+Frame 070 | T=(73.39,52.72) | K=(38.53,78.58) | T_heading=181.21 | K_heading=181.56 | RMS=0.740 | 217.2 ms
+Frame 071 | INVALID | ROBOT_NOT_DETECTED
+Frame 072 | INVALID | ROBOT_NOT_DETECTED
+Frame 073 | INVALID | ROBOT_NOT_DETECTED
+Frame 074 | INVALID | ROBOT_NOT_DETECTED
+Frame 075 | T=(73.39,52.72) | K=(38.53,78.58) | T_heading=181.19 | K_heading=181.56 | RMS=0.745 | 217.1 ms
+Frame 076 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.17 | K_heading=181.55 | RMS=0.738 | 284.6 ms
+Frame 077 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.16 | K_heading=181.55 | RMS=0.790 | 213.4 ms
+Frame 078 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.15 | K_heading=181.54 | RMS=0.741 | 284.5 ms
+Frame 079 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.17 | K_heading=181.55 | RMS=0.759 | 215.3 ms
+Frame 080 | INVALID | ROBOT_NOT_DETECTED
+Frame 081 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.16 | K_heading=181.56 | RMS=0.842 | 214.6 ms
+Frame 082 | INVALID | ROBOT_NOT_DETECTED
+Frame 083 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.19 | K_heading=181.57 | RMS=0.843 | 215.4 ms
+Frame 084 | INVALID | ROBOT_NOT_DETECTED
+Frame 085 | INVALID | ROBOT_NOT_DETECTED
+Frame 086 | INVALID | ROBOT_NOT_DETECTED
+Frame 087 | INVALID | ROBOT_NOT_DETECTED
+Frame 088 | INVALID | ROBOT_NOT_DETECTED
+Frame 089 | INVALID | ROBOT_NOT_DETECTED
+Frame 090 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.18 | K_heading=181.59 | RMS=0.803 | 290.8 ms
+Frame 091 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.20 | K_heading=181.55 | RMS=0.799 | 213.0 ms
+Frame 092 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.20 | K_heading=181.58 | RMS=0.783 | 284.6 ms
+Frame 093 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.20 | K_heading=181.57 | RMS=0.761 | 212.2 ms
+Frame 094 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.22 | K_heading=181.60 | RMS=0.791 | 285.7 ms
+Frame 095 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.22 | K_heading=181.56 | RMS=0.828 | 214.8 ms
+Frame 096 | INVALID | ROBOT_NOT_DETECTED
+Frame 097 | INVALID | ROBOT_NOT_DETECTED
+Frame 098 | INVALID | ROBOT_NOT_DETECTED
+Frame 099 | INVALID | ROBOT_NOT_DETECTED
+Frame 100 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.22 | K_heading=181.58 | RMS=0.835 | 279.7 ms
+Frame 101 | INVALID | ROBOT_NOT_DETECTED
+Frame 102 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.15 | K_heading=181.52 | RMS=0.815 | 287.8 ms
+Frame 103 | T=(73.38,52.72) | K=(38.54,78.59) | T_heading=181.19 | K_heading=181.57 | RMS=0.823 | 213.4 ms
+Frame 104 | T=(73.38,52.72) | K=(38.54,78.59) | T_heading=181.22 | K_heading=181.62 | RMS=0.753 | 283.9 ms
+Frame 105 | INVALID | ROBOT_NOT_DETECTED
+Frame 106 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.23 | K_heading=181.57 | RMS=0.762 | 285.3 ms
+Frame 107 | INVALID | ROBOT_NOT_DETECTED
+Frame 108 | INVALID | ROBOT_NOT_DETECTED
+Frame 109 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.16 | K_heading=181.50 | RMS=0.816 | 217.3 ms
+Frame 110 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.16 | K_heading=181.48 | RMS=0.811 | 285.1 ms
+Frame 111 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.18 | K_heading=181.48 | RMS=0.788 | 213.7 ms
+Frame 112 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.18 | K_heading=181.46 | RMS=0.830 | 284.5 ms
+Frame 113 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.18 | K_heading=181.57 | RMS=0.758 | 214.2 ms
+Frame 114 | INVALID | ROBOT_NOT_DETECTED
+Frame 115 | INVALID | ROBOT_NOT_DETECTED
+Frame 116 | INVALID | ROBOT_NOT_DETECTED
+Frame 117 | INVALID | ROBOT_NOT_DETECTED
+Frame 118 | INVALID | ROBOT_NOT_DETECTED
+Frame 119 | INVALID | ROBOT_NOT_DETECTED
+Frame 120 | INVALID | ROBOT_NOT_DETECTED
+Frame 121 | INVALID | ROBOT_NOT_DETECTED
+Frame 122 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.13 | K_heading=181.56 | RMS=0.787 | 289.6 ms
+Frame 123 | INVALID | ROBOT_NOT_DETECTED
+Frame 124 | INVALID | ROBOT_NOT_DETECTED
+Frame 125 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.14 | K_heading=181.60 | RMS=0.751 | 218.2 ms
+Frame 126 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.17 | K_heading=181.58 | RMS=0.747 | 288.4 ms
+Frame 127 | T=(73.38,52.72) | K=(38.54,78.59) | T_heading=181.20 | K_heading=181.59 | RMS=0.763 | 213.5 ms
+Frame 128 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.15 | K_heading=181.58 | RMS=0.753 | 280.9 ms
+Frame 129 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.18 | K_heading=181.57 | RMS=0.752 | 216.3 ms
+Frame 130 | INVALID | INSUFFICIENT_REFERENCES
+Frame 131 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.58 | RMS=0.743 | 214.2 ms
+Frame 132 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.18 | K_heading=181.53 | RMS=0.736 | 279.5 ms
+Frame 133 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.21 | K_heading=181.51 | RMS=0.805 | 214.7 ms
+Frame 134 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.18 | K_heading=181.53 | RMS=0.743 | 287.2 ms
+Frame 135 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.17 | K_heading=181.51 | RMS=0.772 | 213.4 ms
+Frame 136 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.21 | K_heading=181.57 | RMS=0.773 | 282.1 ms
+Frame 137 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.21 | K_heading=181.54 | RMS=0.750 | 216.7 ms
+Frame 138 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.55 | RMS=0.812 | 288.3 ms
+Frame 139 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.58 | RMS=0.762 | 221.4 ms
+Frame 140 | T=(73.38,52.72) | K=(38.54,78.59) | T_heading=181.17 | K_heading=181.62 | RMS=0.789 | 271.7 ms
+Frame 141 | T=(73.38,52.72) | K=(38.54,78.59) | T_heading=181.16 | K_heading=181.64 | RMS=0.775 | 215.2 ms
+Frame 142 | INVALID | ROBOT_NOT_DETECTED
+Frame 143 | INVALID | ROBOT_NOT_DETECTED
+Frame 144 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.53 | RMS=0.753 | 281.8 ms
+Frame 145 | INVALID | ROBOT_NOT_DETECTED
+Frame 146 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.56 | RMS=0.769 | 292.3 ms
+Frame 147 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.17 | K_heading=181.57 | RMS=0.772 | 212.7 ms
+Frame 148 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.55 | RMS=0.780 | 283.1 ms
+Frame 149 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.22 | K_heading=181.53 | RMS=0.742 | 214.9 ms
+Frame 150 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.20 | K_heading=181.54 | RMS=0.820 | 290.2 ms
+Frame 151 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.21 | K_heading=181.54 | RMS=0.762 | 294.5 ms
+Frame 152 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.17 | K_heading=181.54 | RMS=0.742 | 214.6 ms
+Frame 153 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.16 | K_heading=181.51 | RMS=0.801 | 281.9 ms
+Frame 154 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.16 | K_heading=181.54 | RMS=0.762 | 218.3 ms
+Frame 155 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.21 | K_heading=181.50 | RMS=0.766 | 285.5 ms
+Frame 156 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.16 | K_heading=181.51 | RMS=0.831 | 293.1 ms
+Frame 157 | INVALID | ROBOT_NOT_DETECTED
+Frame 158 | T=(73.37,52.72) | K=(38.53,78.59) | T_heading=181.17 | K_heading=181.56 | RMS=0.808 | 286.1 ms
+Frame 159 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.15 | K_heading=181.54 | RMS=0.803 | 218.0 ms
+Frame 160 | INVALID | ROBOT_NOT_DETECTED
+Frame 161 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.16 | K_heading=181.57 | RMS=0.746 | 215.6 ms
+Frame 162 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.23 | K_heading=181.53 | RMS=0.745 | 287.4 ms
+Frame 163 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.24 | K_heading=181.53 | RMS=0.774 | 216.2 ms
+Frame 164 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.51 | RMS=0.753 | 285.5 ms
+Frame 165 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.15 | K_heading=181.57 | RMS=0.741 | 301.6 ms
+Frame 166 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.14 | K_heading=181.59 | RMS=0.819 | 293.6 ms
+Frame 167 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.17 | K_heading=181.59 | RMS=0.826 | 215.0 ms
+Frame 168 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.14 | K_heading=181.58 | RMS=0.770 | 280.5 ms
+Frame 169 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.14 | K_heading=181.58 | RMS=0.741 | 216.7 ms
+Frame 170 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.13 | K_heading=181.52 | RMS=0.816 | 290.1 ms
+Frame 171 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.12 | K_heading=181.48 | RMS=0.802 | 211.1 ms
+Frame 172 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.14 | K_heading=181.57 | RMS=0.840 | 284.8 ms
+Frame 173 | INVALID | ROBOT_NOT_DETECTED
+Frame 174 | INVALID | ROBOT_NOT_DETECTED
+Frame 175 | T=(73.38,52.73) | K=(38.52,78.58) | T_heading=181.14 | K_heading=181.57 | RMS=0.800 | 215.4 ms
+Frame 176 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.17 | K_heading=181.57 | RMS=0.804 | 287.1 ms
+Frame 177 | INVALID | ROBOT_NOT_DETECTED
+Frame 178 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.16 | K_heading=181.54 | RMS=0.833 | 281.1 ms
+Frame 179 | T=(73.37,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.61 | RMS=0.835 | 287.4 ms
+Frame 180 | T=(73.37,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.60 | RMS=0.828 | 216.2 ms
+Frame 181 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.21 | K_heading=181.58 | RMS=0.798 | 293.4 ms
+Frame 182 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.16 | K_heading=181.62 | RMS=0.805 | 292.2 ms
+Frame 183 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.20 | K_heading=181.63 | RMS=0.812 | 213.6 ms
+Frame 184 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.58 | RMS=0.797 | 282.8 ms
+Frame 185 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.18 | K_heading=181.56 | RMS=0.819 | 218.1 ms
+Frame 186 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.24 | K_heading=181.53 | RMS=0.818 | 282.0 ms
+Frame 187 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.21 | K_heading=181.53 | RMS=0.814 | 213.8 ms
+Frame 188 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.22 | K_heading=181.53 | RMS=0.826 | 281.7 ms
+Frame 189 | INVALID | ROBOT_NOT_DETECTED
+Frame 190 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.16 | K_heading=181.51 | RMS=0.819 | 286.2 ms
+Frame 191 | T=(73.37,52.72) | K=(38.52,78.58) | T_heading=181.18 | K_heading=181.47 | RMS=0.766 | 212.2 ms
+Frame 192 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.16 | K_heading=181.58 | RMS=0.817 | 282.6 ms
+Frame 193 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.19 | K_heading=181.55 | RMS=0.817 | 218.2 ms
+Frame 194 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.17 | K_heading=181.54 | RMS=0.810 | 281.8 ms
+Frame 195 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.17 | K_heading=181.52 | RMS=0.818 | 213.1 ms
+Frame 196 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.20 | K_heading=181.56 | RMS=0.839 | 288.3 ms
+Frame 197 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.17 | K_heading=181.55 | RMS=0.822 | 215.1 ms
+Frame 198 | T=(73.38,52.72) | K=(38.53,78.58) | T_heading=181.16 | K_heading=181.54 | RMS=0.782 | 287.0 ms
+Frame 199 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.16 | K_heading=181.50 | RMS=0.787 | 293.6 ms
+Frame 200 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.14 | K_heading=181.48 | RMS=0.831 | 214.0 ms
+Frame 201 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.49 | RMS=0.750 | 285.8 ms
+Frame 202 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.49 | RMS=0.822 | 215.6 ms
+Frame 203 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.13 | K_heading=181.50 | RMS=0.799 | 282.5 ms
+Frame 204 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.14 | K_heading=181.55 | RMS=0.809 | 214.9 ms
+Frame 205 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.15 | K_heading=181.57 | RMS=0.819 | 285.4 ms
+Frame 206 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.14 | K_heading=181.56 | RMS=0.802 | 215.7 ms
+Frame 207 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.55 | RMS=0.803 | 282.0 ms
+Frame 208 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.22 | K_heading=181.57 | RMS=0.800 | 215.7 ms
+Frame 209 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.25 | K_heading=181.57 | RMS=0.798 | 282.1 ms
+Frame 210 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.21 | K_heading=181.55 | RMS=0.819 | 217.3 ms
+Frame 211 | T=(73.38,52.72) | K=(38.52,78.58) | T_heading=181.18 | K_heading=181.57 | RMS=0.807 | 280.5 ms
+Frame 212 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.55 | RMS=0.742 | 213.7 ms
+Frame 213 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.15 | K_heading=181.53 | RMS=0.801 | 285.5 ms
+Frame 214 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.15 | K_heading=181.56 | RMS=0.743 | 215.6 ms
+Frame 215 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.15 | K_heading=181.56 | RMS=0.749 | 283.9 ms
+Frame 216 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.15 | K_heading=181.64 | RMS=0.822 | 214.5 ms
+Frame 217 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.62 | RMS=0.817 | 283.7 ms
+Frame 218 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.64 | RMS=0.838 | 216.4 ms
+Frame 219 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.59 | RMS=0.802 | 280.9 ms
+Frame 220 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.14 | K_heading=181.57 | RMS=0.820 | 216.5 ms
+Frame 221 | T=(73.38,52.73) | K=(38.52,78.59) | T_heading=181.13 | K_heading=181.56 | RMS=0.754 | 287.4 ms
+Frame 222 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.58 | RMS=0.747 | 213.3 ms
+Frame 223 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.18 | K_heading=181.59 | RMS=0.756 | 280.9 ms
+Frame 224 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.62 | RMS=0.804 | 216.4 ms
+Frame 225 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.22 | K_heading=181.58 | RMS=0.802 | 286.2 ms
+Frame 226 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.56 | RMS=0.759 | 215.2 ms
+Frame 227 | T=(73.38,52.72) | K=(38.53,78.60) | T_heading=181.21 | K_heading=181.67 | RMS=0.821 | 289.6 ms
+Frame 228 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.20 | K_heading=181.60 | RMS=0.814 | 211.6 ms
+Frame 229 | T=(73.37,52.72) | K=(38.53,78.59) | T_heading=181.19 | K_heading=181.60 | RMS=0.809 | 278.8 ms
+Frame 230 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.56 | RMS=0.825 | 216.8 ms
+Frame 231 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.56 | RMS=0.787 | 281.0 ms
+Frame 232 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.15 | K_heading=181.56 | RMS=0.824 | 217.3 ms
+Frame 233 | T=(73.38,52.72) | K=(38.53,78.59) | T_heading=181.20 | K_heading=181.52 | RMS=0.826 | 285.0 ms
+Frame 234 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.52 | RMS=0.801 | 215.4 ms
+Frame 235 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.50 | RMS=0.817 | 284.4 ms
+Frame 236 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.49 | RMS=0.800 | 212.4 ms
+Frame 237 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.50 | RMS=0.812 | 288.2 ms
+Frame 238 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.56 | RMS=0.811 | 213.8 ms
+Frame 239 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.22 | K_heading=181.53 | RMS=0.799 | 281.9 ms
+Frame 240 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.52 | RMS=0.766 | 228.9 ms
+Frame 241 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.49 | RMS=0.800 | 297.6 ms
+Frame 242 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.51 | RMS=0.812 | 296.6 ms
+Frame 243 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.21 | K_heading=181.56 | RMS=0.823 | 317.2 ms
+Frame 244 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.54 | RMS=0.754 | 258.3 ms
+Frame 245 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.57 | RMS=0.816 | 217.5 ms
+Frame 246 | T=(73.37,52.72) | K=(38.52,78.58) | T_heading=181.22 | K_heading=181.53 | RMS=0.823 | 277.7 ms
+Frame 247 | T=(73.37,52.72) | K=(38.52,78.58) | T_heading=181.23 | K_heading=181.59 | RMS=0.823 | 214.7 ms
+Frame 248 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.24 | K_heading=181.56 | RMS=0.833 | 288.7 ms
+Frame 249 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.55 | RMS=0.834 | 212.5 ms
+Frame 250 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.20 | K_heading=181.45 | RMS=0.738 | 282.0 ms
+Frame 251 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.46 | RMS=0.732 | 214.3 ms
+Frame 252 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.19 | K_heading=181.47 | RMS=0.814 | 211.1 ms
+Frame 253 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.24 | K_heading=181.52 | RMS=0.801 | 277.3 ms
+Frame 254 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.27 | K_heading=181.53 | RMS=0.802 | 211.6 ms
+Frame 255 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.24 | K_heading=181.56 | RMS=0.816 | 285.8 ms
+Frame 256 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.56 | RMS=0.808 | 213.2 ms
+Frame 257 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.60 | RMS=0.769 | 212.0 ms
+Frame 258 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.59 | RMS=0.809 | 271.9 ms
+Frame 259 | T=(73.38,52.73) | K=(38.52,78.59) | T_heading=181.13 | K_heading=181.58 | RMS=0.821 | 211.5 ms
+Frame 260 | T=(73.38,52.73) | K=(38.52,78.59) | T_heading=181.15 | K_heading=181.60 | RMS=0.773 | 231.7 ms
+Frame 261 | T=(73.37,52.73) | K=(38.53,78.60) | T_heading=181.17 | K_heading=181.58 | RMS=0.802 | 287.5 ms
+Frame 262 | T=(73.38,52.73) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.58 | RMS=0.801 | 305.3 ms
+Frame 263 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.59 | RMS=0.802 | 274.7 ms
+Frame 264 | T=(73.38,52.73) | K=(38.52,78.59) | T_heading=181.16 | K_heading=181.53 | RMS=0.818 | 288.9 ms
+Frame 265 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.55 | RMS=0.801 | 217.5 ms
+Frame 266 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.15 | K_heading=181.58 | RMS=0.820 | 278.4 ms
+Frame 267 | T=(73.38,52.72) | K=(38.51,78.59) | T_heading=181.16 | K_heading=181.54 | RMS=0.810 | 212.6 ms
+Frame 268 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.17 | K_heading=181.51 | RMS=0.801 | 287.2 ms
+Frame 269 | T=(73.38,52.72) | K=(38.51,78.59) | T_heading=181.20 | K_heading=181.51 | RMS=0.802 | 213.2 ms
+Frame 270 | T=(73.38,52.72) | K=(38.51,78.59) | T_heading=181.19 | K_heading=181.55 | RMS=0.779 | 282.3 ms
+Frame 271 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.20 | K_heading=181.54 | RMS=0.795 | 213.9 ms
+Frame 272 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.56 | RMS=0.813 | 289.1 ms
+Frame 273 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.56 | RMS=0.829 | 211.8 ms
+Frame 274 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.55 | RMS=0.808 | 285.5 ms
+Frame 275 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.21 | K_heading=181.54 | RMS=0.799 | 208.6 ms
+Frame 276 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.54 | RMS=0.801 | 291.8 ms
+Frame 277 | T=(73.38,52.72) | K=(38.51,78.59) | T_heading=181.18 | K_heading=181.54 | RMS=0.735 | 214.6 ms
+Frame 278 | T=(73.38,52.72) | K=(38.51,78.58) | T_heading=181.24 | K_heading=181.51 | RMS=0.763 | 281.7 ms
+Frame 279 | T=(73.38,52.72) | K=(38.51,78.59) | T_heading=181.25 | K_heading=181.49 | RMS=0.801 | 211.4 ms
+Frame 280 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.23 | K_heading=181.57 | RMS=0.799 | 289.4 ms
+Frame 281 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.23 | K_heading=181.57 | RMS=0.800 | 212.8 ms
+Frame 282 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.23 | K_heading=181.54 | RMS=0.801 | 288.2 ms
+Frame 283 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.20 | K_heading=181.54 | RMS=0.806 | 211.2 ms
+Frame 284 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.22 | K_heading=181.52 | RMS=0.800 | 288.3 ms
+Frame 285 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.24 | K_heading=181.58 | RMS=0.800 | 211.3 ms
+Frame 286 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.25 | K_heading=181.63 | RMS=0.812 | 286.4 ms
+Frame 287 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.16 | K_heading=181.61 | RMS=0.762 | 209.7 ms
+Frame 288 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.61 | RMS=0.801 | 287.8 ms
+Frame 289 | T=(73.37,52.73) | K=(38.51,78.59) | T_heading=181.22 | K_heading=181.58 | RMS=0.812 | 211.7 ms
+Frame 290 | T=(73.37,52.73) | K=(38.51,78.59) | T_heading=181.18 | K_heading=181.54 | RMS=0.830 | 208.5 ms
+Frame 291 | T=(73.37,52.73) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.55 | RMS=0.801 | 307.5 ms
+Frame 292 | T=(73.37,52.73) | K=(38.51,78.59) | T_heading=181.20 | K_heading=181.56 | RMS=0.823 | 308.9 ms
+Frame 293 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.18 | K_heading=181.54 | RMS=0.822 | 305.4 ms
+Frame 294 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.23 | K_heading=181.53 | RMS=0.800 | 251.0 ms
+Frame 295 | T=(73.37,52.73) | K=(38.52,78.59) | T_heading=181.22 | K_heading=181.58 | RMS=0.800 | 211.9 ms
+Frame 296 | T=(73.37,52.73) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.59 | RMS=0.800 | 210.6 ms
+Frame 297 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.18 | K_heading=181.59 | RMS=0.795 | 281.3 ms
+Frame 298 | T=(73.37,52.73) | K=(38.51,78.59) | T_heading=181.16 | K_heading=181.55 | RMS=0.799 | 212.3 ms
+Frame 299 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.21 | K_heading=181.51 | RMS=0.812 | 282.2 ms
+Frame 300 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.52 | RMS=0.800 | 216.2 ms
+Frame 301 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.21 | K_heading=181.49 | RMS=0.818 | 281.6 ms
+Frame 302 | T=(73.37,52.73) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.51 | RMS=0.818 | 213.2 ms
+Frame 303 | T=(73.38,52.73) | K=(38.52,78.59) | T_heading=181.18 | K_heading=181.55 | RMS=0.829 | 288.2 ms
+Frame 304 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.56 | RMS=0.783 | 212.2 ms
+Frame 305 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.17 | K_heading=181.56 | RMS=0.785 | 289.4 ms
+Frame 306 | T=(73.37,52.73) | K=(38.52,78.60) | T_heading=181.15 | K_heading=181.57 | RMS=0.741 | 210.6 ms
+Frame 307 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.20 | K_heading=181.59 | RMS=0.813 | 281.8 ms
+Frame 308 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.20 | K_heading=181.58 | RMS=0.814 | 214.3 ms
+Frame 309 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.26 | K_heading=181.58 | RMS=0.801 | 207.3 ms
+Frame 310 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.54 | RMS=0.795 | 278.8 ms
+Frame 311 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.56 | RMS=0.809 | 212.8 ms
+Frame 312 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.23 | K_heading=181.56 | RMS=0.813 | 291.9 ms
+Frame 313 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.20 | K_heading=181.57 | RMS=0.815 | 209.5 ms
+Frame 314 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.23 | K_heading=181.59 | RMS=0.760 | 283.8 ms
+Frame 315 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.25 | K_heading=181.56 | RMS=0.753 | 211.5 ms
+Frame 316 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.22 | K_heading=181.52 | RMS=0.808 | 288.5 ms
+Frame 317 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.54 | RMS=0.819 | 213.8 ms
+Frame 318 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.20 | K_heading=181.57 | RMS=0.801 | 280.6 ms
+Frame 319 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.21 | K_heading=181.57 | RMS=0.801 | 213.1 ms
+Frame 320 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.21 | K_heading=181.61 | RMS=0.815 | 293.8 ms
+Frame 321 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.20 | K_heading=181.52 | RMS=0.808 | 207.5 ms
+Frame 322 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.21 | K_heading=181.55 | RMS=0.809 | 284.0 ms
+Frame 323 | T=(73.37,52.73) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.59 | RMS=0.789 | 210.9 ms
+Frame 324 | T=(73.38,52.72) | K=(38.52,78.59) | T_heading=181.19 | K_heading=181.56 | RMS=0.758 | 210.3 ms
+Frame 325 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.59 | RMS=0.805 | 279.9 ms
+Frame 326 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.18 | K_heading=181.62 | RMS=0.815 | 212.2 ms
+Frame 327 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.24 | K_heading=181.57 | RMS=0.829 | 282.9 ms
+Frame 328 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.22 | K_heading=181.50 | RMS=0.795 | 211.9 ms
+Frame 329 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.21 | K_heading=181.58 | RMS=0.801 | 210.1 ms
+Frame 330 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.25 | K_heading=181.55 | RMS=0.799 | 278.6 ms
+Frame 331 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.51 | RMS=0.800 | 212.6 ms
+Frame 332 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.22 | K_heading=181.50 | RMS=0.800 | 285.1 ms
+Frame 333 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.53 | RMS=0.818 | 212.4 ms
+Frame 334 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.51 | RMS=0.773 | 210.4 ms
+Frame 335 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.45 | RMS=0.802 | 277.1 ms
+Frame 336 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.25 | K_heading=181.45 | RMS=0.836 | 210.3 ms
+Frame 337 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.30 | K_heading=181.49 | RMS=0.820 | 289.4 ms
+Frame 338 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.50 | RMS=0.795 | 215.2 ms
+Frame 339 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.55 | RMS=0.809 | 281.8 ms
+Frame 340 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.22 | K_heading=181.54 | RMS=0.803 | 212.3 ms
+Frame 341 | T=(73.37,52.73) | K=(38.52,78.60) | T_heading=181.20 | K_heading=181.63 | RMS=0.791 | 294.2 ms
+Frame 342 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.20 | K_heading=181.67 | RMS=0.830 | 216.7 ms
+Frame 343 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.22 | K_heading=181.61 | RMS=0.820 | 275.3 ms
+Frame 344 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.21 | K_heading=181.61 | RMS=0.814 | 210.8 ms
+Frame 345 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.18 | K_heading=181.64 | RMS=0.795 | 209.3 ms
+Frame 346 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.23 | K_heading=181.60 | RMS=0.798 | 278.3 ms
+Frame 347 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.22 | K_heading=181.60 | RMS=0.805 | 212.1 ms
+Frame 348 | T=(73.37,52.72) | K=(38.52,78.59) | T_heading=181.26 | K_heading=181.57 | RMS=0.814 | 285.5 ms
+Frame 349 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.20 | K_heading=181.58 | RMS=0.807 | 212.4 ms
+Frame 350 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.20 | K_heading=181.57 | RMS=0.808 | 285.5 ms
+Frame 351 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.20 | K_heading=181.54 | RMS=0.746 | 211.8 ms
+Frame 352 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.18 | K_heading=181.52 | RMS=0.806 | 285.9 ms
+Frame 353 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.17 | K_heading=181.59 | RMS=0.813 | 213.7 ms
+Frame 354 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.17 | K_heading=181.60 | RMS=0.791 | 287.1 ms
+Frame 355 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.18 | K_heading=181.61 | RMS=0.806 | 210.4 ms
+Frame 356 | T=(73.38,52.72) | K=(38.51,78.59) | T_heading=181.24 | K_heading=181.58 | RMS=0.812 | 207.3 ms
+Frame 357 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.28 | K_heading=181.57 | RMS=0.808 | 280.6 ms
+Frame 358 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.25 | K_heading=181.57 | RMS=0.752 | 219.8 ms
+Frame 359 | T=(73.38,52.73) | K=(38.51,78.59) | T_heading=181.23 | K_heading=181.55 | RMS=0.797 | 280.3 ms
+Frame 360 | T=(73.38,52.73) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.55 | RMS=0.806 | 209.8 ms
+Frame 361 | T=(73.38,52.73) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.51 | RMS=0.822 | 206.7 ms
+Frame 362 | T=(73.38,52.73) | K=(38.52,78.60) | T_heading=181.24 | K_heading=181.54 | RMS=0.800 | 280.1 ms
+Frame 363 | T=(73.37,52.73) | K=(38.52,78.60) | T_heading=181.27 | K_heading=181.51 | RMS=0.806 | 211.3 ms
+Frame 364 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.46 | RMS=0.787 | 207.1 ms
+Frame 365 | T=(73.38,52.73) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.41 | RMS=0.784 | 278.1 ms
+Frame 366 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.22 | K_heading=181.48 | RMS=0.815 | 214.7 ms
+Frame 367 | T=(73.37,52.72) | K=(38.51,78.59) | T_heading=181.23 | K_heading=181.48 | RMS=0.802 | 209.7 ms
+Frame 368 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.52 | RMS=0.814 | 276.8 ms
+Frame 369 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.18 | K_heading=181.54 | RMS=0.803 | 212.0 ms
+Frame 370 | T=(73.36,52.73) | K=(38.51,78.60) | T_heading=181.25 | K_heading=181.55 | RMS=0.801 | 208.9 ms
+Frame 371 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.29 | K_heading=181.57 | RMS=0.829 | 276.8 ms
+Frame 372 | T=(73.36,52.72) | K=(38.51,78.60) | T_heading=181.29 | K_heading=181.51 | RMS=0.762 | 210.4 ms
+Frame 373 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.27 | K_heading=181.57 | RMS=0.815 | 286.8 ms
+Frame 374 | T=(73.36,52.72) | K=(38.52,78.60) | T_heading=181.28 | K_heading=181.59 | RMS=0.815 | 211.7 ms
+Frame 375 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.23 | K_heading=181.60 | RMS=0.751 | 206.9 ms
+Frame 376 | T=(73.37,52.73) | K=(38.52,78.60) | T_heading=181.24 | K_heading=181.65 | RMS=0.803 | 281.6 ms
+Frame 377 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.29 | K_heading=181.59 | RMS=0.806 | 209.1 ms
+Frame 378 | T=(73.37,52.73) | K=(38.52,78.60) | T_heading=181.28 | K_heading=181.60 | RMS=0.805 | 208.3 ms
+Frame 379 | T=(73.37,52.72) | K=(38.52,78.60) | T_heading=181.29 | K_heading=181.64 | RMS=0.801 | 285.9 ms
+Frame 380 | T=(73.37,52.73) | K=(38.52,78.60) | T_heading=181.23 | K_heading=181.69 | RMS=0.801 | 206.3 ms
+Frame 381 | T=(73.37,52.73) | K=(38.52,78.60) | T_heading=181.20 | K_heading=181.65 | RMS=0.801 | 206.5 ms
+Frame 382 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.63 | RMS=0.815 | 278.5 ms
+Frame 383 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.65 | RMS=0.836 | 213.5 ms
+Frame 384 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.22 | K_heading=181.59 | RMS=0.801 | 207.0 ms
+Frame 385 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.59 | RMS=0.813 | 278.8 ms
+Frame 386 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.61 | RMS=0.814 | 209.3 ms
+Frame 387 | T=(73.36,52.73) | K=(38.50,78.60) | T_heading=181.23 | K_heading=181.51 | RMS=0.808 | 206.6 ms
+Frame 388 | T=(73.37,52.72) | K=(38.51,78.61) | T_heading=181.25 | K_heading=181.53 | RMS=0.807 | 283.9 ms
+Frame 389 | T=(73.37,52.72) | K=(38.51,78.61) | T_heading=181.26 | K_heading=181.56 | RMS=0.816 | 211.1 ms
+Frame 390 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.25 | K_heading=181.55 | RMS=0.758 | 285.5 ms
+Frame 391 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.22 | K_heading=181.54 | RMS=0.842 | 210.2 ms
+Frame 392 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.28 | K_heading=181.52 | RMS=0.817 | 208.5 ms
+Frame 393 | T=(73.37,52.72) | K=(38.50,78.60) | T_heading=181.27 | K_heading=181.54 | RMS=0.815 | 278.6 ms
+Frame 394 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.27 | K_heading=181.59 | RMS=0.799 | 208.8 ms
+Frame 395 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.28 | K_heading=181.55 | RMS=0.798 | 205.7 ms
+Frame 396 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.26 | K_heading=181.55 | RMS=0.816 | 285.4 ms
+Frame 397 | T=(73.37,52.72) | K=(38.50,78.60) | T_heading=181.29 | K_heading=181.51 | RMS=0.800 | 208.4 ms
+Frame 398 | T=(73.37,52.72) | K=(38.50,78.61) | T_heading=181.24 | K_heading=181.52 | RMS=0.816 | 207.1 ms
+Frame 399 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.26 | K_heading=181.53 | RMS=0.816 | 281.2 ms
+Frame 400 | T=(73.37,52.72) | K=(38.52,78.61) | T_heading=181.25 | K_heading=181.58 | RMS=0.805 | 212.8 ms
+Frame 401 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.18 | K_heading=181.56 | RMS=0.795 | 287.2 ms
+Frame 402 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.25 | K_heading=181.53 | RMS=0.799 | 208.8 ms
+Frame 403 | T=(73.37,52.72) | K=(38.50,78.60) | T_heading=181.28 | K_heading=181.48 | RMS=0.800 | 206.2 ms
+Frame 404 | T=(73.37,52.72) | K=(38.50,78.61) | T_heading=181.32 | K_heading=181.49 | RMS=0.799 | 285.2 ms
+Frame 405 | T=(73.37,52.72) | K=(38.51,78.61) | T_heading=181.28 | K_heading=181.53 | RMS=0.800 | 210.5 ms
+Frame 406 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.32 | K_heading=181.52 | RMS=0.788 | 285.7 ms
+Frame 407 | T=(73.36,52.72) | K=(38.50,78.61) | T_heading=181.31 | K_heading=181.54 | RMS=0.752 | 209.7 ms
+Frame 408 | T=(73.37,52.72) | K=(38.50,78.61) | T_heading=181.28 | K_heading=181.51 | RMS=0.829 | 209.0 ms
+Frame 409 | T=(73.37,52.72) | K=(38.50,78.61) | T_heading=181.30 | K_heading=181.54 | RMS=0.799 | 279.0 ms
+Frame 410 | T=(73.37,52.72) | K=(38.50,78.61) | T_heading=181.31 | K_heading=181.55 | RMS=0.813 | 210.4 ms
+Frame 411 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.32 | K_heading=181.56 | RMS=0.778 | 205.4 ms
+Frame 412 | T=(73.37,52.72) | K=(38.50,78.60) | T_heading=181.30 | K_heading=181.47 | RMS=0.798 | 282.9 ms
+Frame 413 | T=(73.37,52.72) | K=(38.50,78.60) | T_heading=181.29 | K_heading=181.49 | RMS=0.824 | 211.0 ms
+Frame 414 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.28 | K_heading=181.51 | RMS=0.825 | 206.8 ms
+Frame 415 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.52 | RMS=0.814 | 281.6 ms
+Frame 416 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.23 | K_heading=181.49 | RMS=0.813 | 210.4 ms
+Frame 417 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.51 | RMS=0.800 | 211.0 ms
+Frame 418 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.31 | K_heading=181.51 | RMS=0.800 | 279.4 ms
+Frame 419 | T=(73.37,52.72) | K=(38.50,78.60) | T_heading=181.28 | K_heading=181.54 | RMS=0.801 | 210.6 ms
+Frame 420 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.57 | RMS=0.814 | 283.7 ms
+Frame 421 | T=(73.37,52.72) | K=(38.51,78.60) | T_heading=181.28 | K_heading=181.60 | RMS=0.813 | 214.2 ms
+Frame 422 | T=(73.37,52.72) | K=(38.51,78.61) | T_heading=181.27 | K_heading=181.63 | RMS=0.824 | 208.0 ms
+Frame 423 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.21 | K_heading=181.57 | RMS=0.812 | 277.7 ms
+Frame 424 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.21 | K_heading=181.51 | RMS=0.780 | 209.6 ms
+Frame 425 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.25 | K_heading=181.59 | RMS=0.764 | 206.4 ms
+Frame 426 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.24 | K_heading=181.61 | RMS=0.801 | 206.7 ms
+Frame 427 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.27 | K_heading=181.65 | RMS=0.801 | 274.7 ms
+Frame 428 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.26 | K_heading=181.66 | RMS=0.800 | 209.1 ms
+Frame 429 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.27 | K_heading=181.64 | RMS=0.800 | 205.2 ms
+Frame 430 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.24 | K_heading=181.66 | RMS=0.800 | 209.5 ms
+Frame 431 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.27 | K_heading=181.59 | RMS=0.806 | 278.0 ms
+Frame 432 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.24 | K_heading=181.58 | RMS=0.801 | 205.9 ms
+Frame 433 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.25 | K_heading=181.59 | RMS=0.801 | 204.7 ms
+Frame 434 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.28 | K_heading=181.63 | RMS=0.820 | 205.8 ms
+Frame 435 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.28 | K_heading=181.62 | RMS=0.806 | 277.3 ms
+Frame 436 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.29 | K_heading=181.59 | RMS=0.819 | 205.9 ms
+Frame 437 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.26 | K_heading=181.64 | RMS=0.828 | 205.4 ms
+Frame 438 | T=(73.36,52.73) | K=(38.51,78.60) | T_heading=181.24 | K_heading=181.62 | RMS=0.799 | 204.9 ms
+Frame 439 | T=(73.37,52.73) | K=(38.51,78.60) | T_heading=181.25 | K_heading=181.61 | RMS=0.752 | 282.6 ms
+Frame 440 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.23 | K_heading=181.63 | RMS=0.837 | 207.1 ms
+Frame 441 | T=(73.37,52.73) | K=(38.51,78.62) | T_heading=181.19 | K_heading=181.63 | RMS=0.807 | 205.6 ms
+Frame 442 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.23 | K_heading=181.63 | RMS=0.739 | 205.5 ms
+Frame 443 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.19 | K_heading=181.57 | RMS=0.782 | 287.1 ms
+Frame 444 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.23 | K_heading=181.54 | RMS=0.740 | 209.4 ms
+Frame 445 | T=(73.37,52.73) | K=(38.50,78.60) | T_heading=181.21 | K_heading=181.61 | RMS=0.772 | 278.8 ms
+Frame 446 | T=(73.37,52.73) | K=(38.50,78.60) | T_heading=181.25 | K_heading=181.53 | RMS=0.770 | 206.4 ms
+Frame 447 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.27 | K_heading=181.43 | RMS=0.813 | 207.2 ms
+Frame 448 | T=(73.37,52.73) | K=(38.49,78.61) | T_heading=181.27 | K_heading=181.41 | RMS=0.812 | 204.4 ms
+Frame 449 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.53 | RMS=0.813 | 279.0 ms
+Frame 450 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.25 | K_heading=181.58 | RMS=0.808 | 209.4 ms
+Frame 451 | T=(73.37,52.73) | K=(38.51,78.61) | T_heading=181.24 | K_heading=181.64 | RMS=0.788 | 203.9 ms
+Frame 452 | T=(73.37,52.73) | K=(38.51,78.62) | T_heading=181.24 | K_heading=181.65 | RMS=0.828 | 209.3 ms
+Frame 453 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.20 | K_heading=181.57 | RMS=0.836 | 281.2 ms
+Frame 454 | T=(73.37,52.73) | K=(38.51,78.62) | T_heading=181.22 | K_heading=181.61 | RMS=0.814 | 204.8 ms
+Frame 455 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.23 | K_heading=181.58 | RMS=0.808 | 203.6 ms
+Frame 456 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.59 | RMS=0.801 | 204.6 ms
+Frame 457 | T=(73.37,52.73) | K=(38.51,78.62) | T_heading=181.23 | K_heading=181.67 | RMS=0.847 | 283.7 ms
+Frame 458 | T=(73.37,52.73) | K=(38.52,78.62) | T_heading=181.24 | K_heading=181.72 | RMS=0.793 | 204.5 ms
+Frame 459 | T=(73.37,52.72) | K=(38.51,78.62) | T_heading=181.29 | K_heading=181.62 | RMS=0.808 | 205.3 ms
+Frame 460 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.57 | RMS=0.813 | 204.5 ms
+Frame 461 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.24 | K_heading=181.52 | RMS=0.794 | 281.1 ms
+Frame 462 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.28 | K_heading=181.46 | RMS=0.801 | 205.3 ms
+Frame 463 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.27 | K_heading=181.52 | RMS=0.821 | 206.4 ms
+Frame 464 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.26 | K_heading=181.48 | RMS=0.820 | 203.4 ms
+Frame 465 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.28 | K_heading=181.44 | RMS=0.800 | 286.7 ms
+Frame 466 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.30 | K_heading=181.45 | RMS=0.772 | 210.0 ms
+Frame 467 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.28 | K_heading=181.46 | RMS=0.820 | 204.1 ms
+Frame 468 | T=(73.37,52.73) | K=(38.49,78.61) | T_heading=181.30 | K_heading=181.46 | RMS=0.807 | 277.4 ms
+Frame 469 | T=(73.37,52.72) | K=(38.50,78.61) | T_heading=181.31 | K_heading=181.49 | RMS=0.821 | 207.9 ms
+Frame 470 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.28 | K_heading=181.50 | RMS=0.800 | 205.4 ms
+Frame 471 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.31 | K_heading=181.55 | RMS=0.829 | 202.4 ms
+Frame 472 | T=(73.37,52.72) | K=(38.50,78.61) | T_heading=181.31 | K_heading=181.52 | RMS=0.787 | 283.3 ms
+Frame 473 | T=(73.37,52.72) | K=(38.50,78.62) | T_heading=181.31 | K_heading=181.54 | RMS=0.814 | 206.5 ms
+Frame 474 | T=(73.36,52.72) | K=(38.49,78.62) | T_heading=181.30 | K_heading=181.53 | RMS=0.819 | 210.1 ms
+Frame 475 | T=(73.36,52.72) | K=(38.49,78.61) | T_heading=181.30 | K_heading=181.53 | RMS=0.813 | 204.9 ms
+Frame 476 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.31 | K_heading=181.54 | RMS=0.800 | 275.1 ms
+Frame 477 | T=(73.37,52.72) | K=(38.50,78.62) | T_heading=181.32 | K_heading=181.55 | RMS=0.787 | 207.1 ms
+Frame 478 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.51 | RMS=0.798 | 207.1 ms
+Frame 479 | T=(73.36,52.73) | K=(38.49,78.62) | T_heading=181.28 | K_heading=181.48 | RMS=0.806 | 204.3 ms
+Frame 480 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.30 | K_heading=181.56 | RMS=0.799 | 278.5 ms
+Frame 481 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.62 | RMS=0.798 | 206.7 ms
+Frame 482 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.29 | K_heading=181.64 | RMS=0.793 | 204.2 ms
+Frame 483 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.32 | K_heading=181.57 | RMS=0.802 | 210.8 ms
+Frame 484 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.29 | K_heading=181.55 | RMS=0.792 | 278.1 ms
+Frame 485 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.29 | K_heading=181.54 | RMS=0.787 | 206.8 ms
+Frame 486 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.54 | RMS=0.804 | 205.2 ms
+Frame 487 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.51 | RMS=0.799 | 205.7 ms
+Frame 488 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.23 | K_heading=181.52 | RMS=0.850 | 281.5 ms
+Frame 489 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.25 | K_heading=181.51 | RMS=0.817 | 205.4 ms
+Frame 490 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.25 | K_heading=181.55 | RMS=0.821 | 203.2 ms
+Frame 491 | T=(73.37,52.73) | K=(38.50,78.63) | T_heading=181.25 | K_heading=181.57 | RMS=0.808 | 203.2 ms
+Frame 492 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.55 | RMS=0.825 | 207.8 ms
+Frame 493 | T=(73.37,52.73) | K=(38.49,78.61) | T_heading=181.25 | K_heading=181.42 | RMS=0.797 | 276.3 ms
+Frame 494 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.46 | RMS=0.814 | 204.4 ms
+Frame 495 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.26 | K_heading=181.46 | RMS=0.821 | 206.1 ms
+Frame 496 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.23 | K_heading=181.49 | RMS=0.813 | 204.5 ms
+Frame 497 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.54 | RMS=0.820 | 205.0 ms
+Frame 498 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.25 | K_heading=181.57 | RMS=0.820 | 273.7 ms
+Frame 499 | T=(73.36,52.73) | K=(38.51,78.62) | T_heading=181.29 | K_heading=181.62 | RMS=0.823 | 207.8 ms
+Frame 500 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.62 | RMS=0.810 | 205.7 ms
+Frame 501 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.64 | RMS=0.794 | 209.1 ms
+Frame 502 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.24 | K_heading=181.60 | RMS=0.775 | 278.2 ms
+Frame 503 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.62 | RMS=0.794 | 203.2 ms
+Frame 504 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.23 | K_heading=181.59 | RMS=0.799 | 207.3 ms
+Frame 505 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.22 | K_heading=181.55 | RMS=0.782 | 203.7 ms
+Frame 506 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.55 | RMS=0.832 | 205.4 ms
+Frame 507 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.23 | K_heading=181.47 | RMS=0.782 | 276.1 ms
+Frame 508 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.22 | K_heading=181.51 | RMS=0.797 | 207.0 ms
+Frame 509 | T=(73.37,52.72) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.55 | RMS=0.801 | 204.3 ms
+Frame 510 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.29 | K_heading=181.51 | RMS=0.820 | 210.1 ms
+Frame 511 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.31 | K_heading=181.48 | RMS=0.820 | 276.0 ms
+Frame 512 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.29 | K_heading=181.46 | RMS=0.813 | 207.9 ms
+Frame 513 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.54 | RMS=0.806 | 201.9 ms
+Frame 514 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.31 | K_heading=181.50 | RMS=0.819 | 208.9 ms
+Frame 515 | T=(73.37,52.73) | K=(38.51,78.62) | T_heading=181.29 | K_heading=181.64 | RMS=0.814 | 280.6 ms
+Frame 516 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.23 | K_heading=181.61 | RMS=0.821 | 204.3 ms
+Frame 517 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.29 | K_heading=181.54 | RMS=0.800 | 202.1 ms
+Frame 518 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.63 | RMS=0.801 | 204.1 ms
+Frame 519 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.58 | RMS=0.787 | 207.2 ms
+Frame 520 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.59 | RMS=0.815 | 280.8 ms
+Frame 521 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.29 | K_heading=181.54 | RMS=0.807 | 202.8 ms
+Frame 522 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.58 | RMS=0.800 | 208.7 ms
+Frame 523 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.59 | RMS=0.838 | 201.6 ms
+Frame 524 | T=(73.37,52.73) | K=(38.49,78.63) | T_heading=181.29 | K_heading=181.53 | RMS=0.827 | 285.7 ms
+Frame 525 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.29 | K_heading=181.49 | RMS=0.783 | 203.3 ms
+Frame 526 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.23 | K_heading=181.52 | RMS=0.808 | 203.6 ms
+Frame 527 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.27 | K_heading=181.47 | RMS=0.802 | 201.7 ms
+Frame 528 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.26 | K_heading=181.52 | RMS=0.795 | 209.0 ms
+Frame 529 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.24 | K_heading=181.57 | RMS=0.814 | 272.9 ms
+Frame 530 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.54 | RMS=0.807 | 205.5 ms
+Frame 531 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.30 | K_heading=181.52 | RMS=0.802 | 205.4 ms
+Frame 532 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.31 | K_heading=181.55 | RMS=0.805 | 204.2 ms
+Frame 533 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.30 | K_heading=181.53 | RMS=0.802 | 203.2 ms
+Frame 534 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.54 | RMS=0.815 | 199.8 ms
+Frame 535 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.26 | K_heading=181.53 | RMS=0.817 | 200.5 ms
+Frame 536 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.25 | K_heading=181.55 | RMS=0.803 | 201.7 ms
+Frame 537 | T=(73.36,52.73) | K=(38.50,78.61) | T_heading=181.27 | K_heading=181.58 | RMS=0.810 | 203.1 ms
+Frame 538 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.28 | K_heading=181.57 | RMS=0.797 | 275.4 ms
+Frame 539 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.23 | K_heading=181.55 | RMS=0.803 | 201.9 ms
+Frame 540 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.21 | K_heading=181.62 | RMS=0.800 | 203.7 ms
+Frame 541 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.21 | K_heading=181.57 | RMS=0.807 | 201.9 ms
+Frame 542 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.22 | K_heading=181.61 | RMS=0.799 | 205.9 ms
+Frame 543 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.22 | K_heading=181.59 | RMS=0.794 | 203.2 ms
+Frame 544 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.27 | K_heading=181.53 | RMS=0.781 | 276.9 ms
+Frame 545 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.59 | RMS=0.797 | 204.8 ms
+Frame 546 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.61 | RMS=0.797 | 206.7 ms
+Frame 547 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.29 | K_heading=181.56 | RMS=0.801 | 203.7 ms
+Frame 548 | T=(73.37,52.73) | K=(38.49,78.61) | T_heading=181.30 | K_heading=181.54 | RMS=0.813 | 199.8 ms
+Frame 549 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.29 | K_heading=181.58 | RMS=0.808 | 200.2 ms
+Frame 550 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.30 | K_heading=181.52 | RMS=0.796 | 201.4 ms
+Frame 551 | T=(73.37,52.73) | K=(38.49,78.63) | T_heading=181.29 | K_heading=181.50 | RMS=0.808 | 203.4 ms
+Frame 552 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.56 | RMS=0.820 | 277.2 ms
+Frame 553 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.30 | K_heading=181.54 | RMS=0.814 | 203.4 ms
+Frame 554 | T=(73.37,52.74) | K=(38.50,78.62) | T_heading=181.29 | K_heading=181.56 | RMS=0.802 | 204.6 ms
+Frame 555 | T=(73.36,52.74) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.55 | RMS=0.778 | 201.1 ms
+Frame 556 | T=(73.36,52.74) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.61 | RMS=0.807 | 202.6 ms
+Frame 557 | T=(73.36,52.74) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.59 | RMS=0.798 | 208.6 ms
+Frame 558 | T=(73.36,52.73) | K=(38.51,78.61) | T_heading=181.25 | K_heading=181.62 | RMS=0.795 | 276.1 ms
+Frame 559 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.62 | RMS=0.795 | 202.6 ms
+Frame 560 | T=(73.37,52.73) | K=(38.50,78.61) | T_heading=181.29 | K_heading=181.59 | RMS=0.812 | 203.1 ms
+Frame 561 | T=(73.37,52.74) | K=(38.50,78.62) | T_heading=181.27 | K_heading=181.62 | RMS=0.825 | 204.5 ms
+Frame 562 | T=(73.36,52.74) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.64 | RMS=0.826 | 201.2 ms
+Frame 563 | T=(73.36,52.74) | K=(38.50,78.62) | T_heading=181.25 | K_heading=181.62 | RMS=0.807 | 197.0 ms
+Frame 564 | T=(73.36,52.74) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.57 | RMS=0.800 | 202.0 ms
+Frame 565 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.26 | K_heading=181.50 | RMS=0.806 | 201.2 ms
+Frame 566 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.24 | K_heading=181.53 | RMS=0.794 | 204.8 ms
+Frame 567 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.27 | K_heading=181.53 | RMS=0.795 | 200.7 ms
+Frame 568 | T=(73.36,52.73) | K=(38.50,78.62) | T_heading=181.24 | K_heading=181.48 | RMS=0.786 | 275.0 ms
+Frame 569 | T=(73.37,52.73) | K=(38.50,78.63) | T_heading=181.21 | K_heading=181.54 | RMS=0.785 | 204.1 ms
+Frame 570 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.24 | K_heading=181.54 | RMS=0.771 | 204.5 ms
+Frame 571 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.22 | K_heading=181.57 | RMS=0.838 | 204.6 ms
+Frame 572 | T=(73.36,52.73) | K=(38.49,78.64) | T_heading=181.23 | K_heading=181.50 | RMS=0.813 | 199.7 ms
+Frame 573 | T=(73.36,52.73) | K=(38.49,78.64) | T_heading=181.24 | K_heading=181.52 | RMS=0.799 | 197.6 ms
+Frame 574 | T=(73.37,52.73) | K=(38.49,78.63) | T_heading=181.25 | K_heading=181.57 | RMS=0.800 | 199.9 ms
+Frame 575 | T=(73.36,52.74) | K=(38.51,78.62) | T_heading=181.23 | K_heading=181.72 | RMS=0.816 | 203.1 ms
+Frame 576 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.27 | K_heading=181.59 | RMS=0.794 | 203.2 ms
+Frame 577 | T=(73.37,52.74) | K=(38.50,78.62) | T_heading=181.24 | K_heading=181.57 | RMS=0.817 | 200.0 ms
+Frame 578 | T=(73.37,52.73) | K=(38.51,78.63) | T_heading=181.27 | K_heading=181.73 | RMS=0.816 | 200.8 ms
+Frame 579 | T=(73.37,52.73) | K=(38.50,78.63) | T_heading=181.31 | K_heading=181.66 | RMS=0.804 | 277.5 ms
+Frame 580 | T=(73.37,52.73) | K=(38.50,78.63) | T_heading=181.27 | K_heading=181.59 | RMS=0.820 | 209.4 ms
+Frame 581 | T=(73.37,52.73) | K=(38.50,78.63) | T_heading=181.28 | K_heading=181.63 | RMS=0.809 | 201.9 ms
+Frame 582 | T=(73.37,52.74) | K=(38.50,78.64) | T_heading=181.27 | K_heading=181.61 | RMS=0.820 | 198.5 ms
+Frame 583 | T=(73.36,52.74) | K=(38.50,78.63) | T_heading=181.28 | K_heading=181.62 | RMS=0.820 | 202.2 ms
+Frame 584 | T=(73.36,52.74) | K=(38.49,78.63) | T_heading=181.24 | K_heading=181.59 | RMS=0.821 | 202.4 ms
+Frame 585 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.28 | K_heading=181.59 | RMS=0.821 | 201.9 ms
+Frame 586 | T=(73.37,52.73) | K=(38.50,78.63) | T_heading=181.29 | K_heading=181.64 | RMS=0.808 | 276.9 ms
+Frame 587 | T=(73.36,52.74) | K=(38.50,78.63) | T_heading=181.29 | K_heading=181.59 | RMS=0.800 | 203.3 ms
+Frame 588 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.30 | K_heading=181.59 | RMS=0.806 | 204.0 ms
+Frame 589 | T=(73.36,52.74) | K=(38.49,78.63) | T_heading=181.28 | K_heading=181.58 | RMS=0.806 | 206.6 ms
+Frame 590 | T=(73.36,52.74) | K=(38.50,78.63) | T_heading=181.27 | K_heading=181.60 | RMS=0.772 | 202.1 ms
+Frame 591 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.25 | K_heading=181.62 | RMS=0.818 | 198.9 ms
+Frame 592 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.27 | K_heading=181.69 | RMS=0.819 | 199.9 ms
+Frame 593 | T=(73.37,52.73) | K=(38.50,78.63) | T_heading=181.23 | K_heading=181.70 | RMS=0.823 | 198.7 ms
+Frame 594 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.28 | K_heading=181.61 | RMS=0.759 | 201.9 ms
+Frame 595 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.29 | K_heading=181.59 | RMS=0.842 | 201.8 ms
+Frame 596 | T=(73.37,52.73) | K=(38.49,78.63) | T_heading=181.31 | K_heading=181.58 | RMS=0.782 | 278.0 ms
+Frame 597 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.29 | K_heading=181.55 | RMS=0.821 | 202.8 ms
+Frame 598 | T=(73.37,52.73) | K=(38.49,78.62) | T_heading=181.30 | K_heading=181.53 | RMS=0.844 | 202.7 ms
+Frame 599 | T=(73.37,52.73) | K=(38.49,78.63) | T_heading=181.29 | K_heading=181.51 | RMS=0.799 | 205.1 ms
+Frame 600 | T=(73.37,52.73) | K=(38.48,78.62) | T_heading=181.27 | K_heading=181.50 | RMS=0.832 | 200.3 ms
+Frame 601 | T=(73.36,52.73) | K=(38.48,78.63) | T_heading=181.30 | K_heading=181.50 | RMS=0.815 | 200.9 ms
+Frame 602 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.31 | K_heading=181.46 | RMS=0.818 | 200.2 ms
+Frame 603 | T=(73.36,52.74) | K=(38.48,78.63) | T_heading=181.26 | K_heading=181.48 | RMS=0.806 | 200.2 ms
+Frame 604 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.27 | K_heading=181.53 | RMS=0.814 | 204.5 ms
+Frame 605 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.33 | K_heading=181.57 | RMS=0.837 | 198.2 ms
+Frame 606 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.31 | K_heading=181.53 | RMS=0.816 | 278.5 ms
+Frame 607 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.32 | K_heading=181.56 | RMS=0.807 | 201.8 ms
+Frame 608 | T=(73.36,52.74) | K=(38.49,78.63) | T_heading=181.31 | K_heading=181.55 | RMS=0.786 | 204.9 ms
+Frame 609 | T=(73.36,52.74) | K=(38.49,78.63) | T_heading=181.26 | K_heading=181.55 | RMS=0.799 | 205.3 ms
+Frame 610 | T=(73.36,52.74) | K=(38.50,78.63) | T_heading=181.28 | K_heading=181.58 | RMS=0.799 | 199.0 ms
+Frame 611 | T=(73.36,52.74) | K=(38.50,78.62) | T_heading=181.28 | K_heading=181.67 | RMS=0.807 | 200.1 ms
+Frame 612 | T=(73.37,52.74) | K=(38.50,78.63) | T_heading=181.30 | K_heading=181.66 | RMS=0.809 | 199.7 ms
+Frame 613 | T=(73.36,52.74) | K=(38.50,78.63) | T_heading=181.28 | K_heading=181.67 | RMS=0.809 | 199.6 ms
+Frame 614 | T=(73.37,52.73) | K=(38.50,78.62) | T_heading=181.30 | K_heading=181.67 | RMS=0.736 | 203.0 ms
+Frame 615 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.29 | K_heading=181.69 | RMS=0.771 | 200.2 ms
+Frame 616 | T=(73.36,52.73) | K=(38.50,78.63) | T_heading=181.28 | K_heading=181.78 | RMS=0.787 | 198.5 ms
+Frame 617 | T=(73.36,52.73) | K=(38.51,78.64) | T_heading=181.28 | K_heading=181.81 | RMS=0.770 | 199.9 ms
+Frame 618 | T=(73.36,52.74) | K=(38.51,78.63) | T_heading=181.26 | K_heading=181.76 | RMS=0.768 | 201.6 ms
+Frame 619 | T=(73.36,52.74) | K=(38.50,78.63) | T_heading=181.24 | K_heading=181.68 | RMS=0.793 | 276.6 ms
+Frame 620 | T=(73.36,52.74) | K=(38.50,78.63) | T_heading=181.25 | K_heading=181.66 | RMS=0.798 | 201.7 ms
+Frame 621 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.25 | K_heading=181.60 | RMS=0.788 | 205.5 ms
+Frame 622 | T=(73.37,52.73) | K=(38.49,78.63) | T_heading=181.27 | K_heading=181.57 | RMS=0.800 | 199.0 ms
+Frame 623 | T=(73.36,52.73) | K=(38.49,78.64) | T_heading=181.28 | K_heading=181.52 | RMS=0.820 | 204.8 ms
+Frame 624 | T=(73.36,52.73) | K=(38.49,78.64) | T_heading=181.31 | K_heading=181.53 | RMS=0.842 | 199.2 ms
+Frame 625 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.30 | K_heading=181.58 | RMS=0.836 | 200.6 ms
+Frame 626 | T=(73.36,52.74) | K=(38.48,78.63) | T_heading=181.28 | K_heading=181.50 | RMS=0.804 | 199.3 ms
+Frame 627 | T=(73.36,52.74) | K=(38.49,78.63) | T_heading=181.27 | K_heading=181.49 | RMS=0.801 | 200.0 ms
+Frame 628 | T=(73.36,52.74) | K=(38.49,78.63) | T_heading=181.26 | K_heading=181.51 | RMS=0.792 | 205.0 ms
+Frame 629 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.28 | K_heading=181.48 | RMS=0.810 | 197.1 ms
+Frame 630 | T=(73.36,52.74) | K=(38.49,78.63) | T_heading=181.30 | K_heading=181.51 | RMS=0.818 | 199.6 ms
+Frame 631 | T=(73.36,52.74) | K=(38.49,78.64) | T_heading=181.30 | K_heading=181.56 | RMS=0.816 | 196.7 ms
+Frame 632 | T=(73.37,52.74) | K=(38.49,78.64) | T_heading=181.31 | K_heading=181.55 | RMS=0.758 | 198.0 ms
+Frame 633 | T=(73.37,52.74) | K=(38.49,78.63) | T_heading=181.26 | K_heading=181.55 | RMS=0.838 | 204.2 ms
+Frame 634 | T=(73.37,52.74) | K=(38.49,78.63) | T_heading=181.28 | K_heading=181.55 | RMS=0.806 | 197.1 ms
+Frame 635 | T=(73.36,52.73) | K=(38.49,78.63) | T_heading=181.27 | K_heading=181.54 | RMS=0.814 | 195.4 ms

@@ -1,0 +1,61 @@
+{
+    "status": "experimental_object_detection",
+    "model": "modelos/yolo/yolov8n.pt",
+    "image": "evidencias/navegacao_autonoma/20261130T140810_481994Z/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1280,
+    "processing_time_s": 2.9490008470002067,
+    "total_objects": 2,
+    "target_class": "cup",
+    "target_detected": false,
+    "target_count": 0,
+    "objects": [
+        {
+            "class_id": 25,
+            "class_name": "umbrella",
+            "confidence": 0.6398876309394836,
+            "bounding_box_px": [
+                0.0,
+                1407.90478515625,
+                1092.380126953125,
+                2191.267822265625
+            ],
+            "center_px": [
+                546.1900634765625,
+                1799.5863037109375
+            ],
+            "ground_reference_px": [
+                546.1900634765625,
+                2191.267822265625
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 45,
+            "class_name": "bowl",
+            "confidence": 0.290562242269516,
+            "bounding_box_px": [
+                2011.40576171875,
+                2167.15869140625,
+                2256.56201171875,
+                2422.794677734375
+            ],
+            "center_px": [
+                2133.98388671875,
+                2294.9766845703125
+            ],
+            "ground_reference_px": [
+                2133.98388671875,
+                2422.794677734375
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

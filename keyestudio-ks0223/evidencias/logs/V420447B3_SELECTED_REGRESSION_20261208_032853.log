@@ -1,0 +1,174 @@
+...........................FF.F..F....FF.F........................F..... [ 49%]
+F.F.................F.............................................FFFFF. [ 99%]
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______________________ test_complete_simulated_mission ________________________
+tests/test_autonomous_mission_coordinator.py:66: in test_complete_simulated_mission
+    state = coordinator.status()
+            ^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+______________________________ test_initial_state ______________________________
+tests/test_autonomous_mission_coordinator.py:76: in test_initial_state
+    state = coordinator.status()
+            ^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+_______________________ test_local_authorization_denied ________________________
+tests/test_autonomous_mission_coordinator.py:98: in test_local_authorization_denied
+    assert coordinator.status()["authorization"]["terminal"]
+           ^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+____________________________ test_duplicate_action _____________________________
+tests/test_autonomous_mission_coordinator.py:133: in test_duplicate_action
+    assert coordinator.status()["authorization"]["terminal"]
+           ^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+_______________________ test_disconnect_after_completion _______________________
+tests/test_autonomous_mission_coordinator.py:195: in test_disconnect_after_completion
+    state = coordinator.status()["authorization"]
+            ^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+_________________________ test_no_physical_operations __________________________
+tests/test_autonomous_mission_coordinator.py:206: in test_no_physical_operations
+    assert coordinator.status()["physical_commands_sent"] == 0
+           ^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+____________________ test_local_authorization_not_reusable _____________________
+tests/test_autonomous_mission_coordinator.py:225: in test_local_authorization_not_reusable
+    assert coordinator.status()["authorization"]["terminal"]
+           ^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+_______________________ test_supervised_complete_mission _______________________
+tests/test_autonomous_safety_integration.py:654: in test_supervised_complete_mission
+    state = mission.status()
+            ^^^^^^^^^^^^^^^^
+src/communication/supervised_autonomous_mission.py:255: in status
+    "coordinator": self.coordinator.status(),
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+____________________ test_supervised_no_physical_operations ____________________
+tests/test_autonomous_safety_integration.py:752: in test_supervised_no_physical_operations
+    state = mission.status()
+            ^^^^^^^^^^^^^^^^
+src/communication/supervised_autonomous_mission.py:255: in status
+    "coordinator": self.coordinator.status(),
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+_________________________ test_mission_protocol_status _________________________
+tests/test_autonomous_safety_integration.py:807: in test_mission_protocol_status
+    assert response["status"] == "ACK"
+E   AssertionError: assert 'ERROR' == 'ACK'
+E
+E     - ACK
+E     + ERROR
+_____________________ test_mission_tcp_persistent_session ______________________
+tests/test_autonomous_safety_integration.py:1120: in test_mission_tcp_persistent_session
+    assert response["status"] == "ACK"
+E   AssertionError: assert 'ERROR' == 'ACK'
+E
+E     - ACK
+E     + ERROR
+___________________ test_no_active_command_after_revocation ____________________
+tests/test_autonomous_terminal_states.py:101: in test_no_active_command_after_revocation
+    assert state["active_command"] is None
+E   AssertionError: assert 'cmd-1' is None
+__________________ test_no_simulated_action_after_revocation ___________________
+tests/test_autonomous_terminal_states.py:122: in test_no_simulated_action_after_revocation
+    state = mission.coordinator.status()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:234: in status
+    "simulated_action": self.simulated_action,
+                        ^^^^^^^^^^^^^^^^^^^^^
+src/communication/autonomous_mission_coordinator.py:28: in simulated_action
+    return self.authorization.active_action
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'AutonomousMissionAuthorization' object has no attribute 'active_action'
+_______________ test_completed_and_fault_are_mutually_exclusive ________________
+tests/test_autonomous_terminal_states.py:148: in test_completed_and_fault_are_mutually_exclusive
+    assert not (
+E   AssertionError: assert not (True and 'LATE_TEST_FAILURE' is not None)
+______________________ test_revoked_command_traceability _______________________
+tests/test_autonomous_terminal_states.py:174: in test_revoked_command_traceability
+    assert state["active_command"] is None
+E   AssertionError: assert 'cmd-1' is None
+________________ test_completion_history_preserved_after_fault _________________
+tests/test_autonomous_terminal_states.py:202: in test_completion_history_preserved_after_fault
+    assert state["fault_reason"] is None
+E   AssertionError: assert 'FIRST_LATE_FAULT' is None
+_________________ test_verified_action_not_reported_as_revoked _________________
+tests/test_autonomous_terminal_states.py:265: in test_verified_action_not_reported_as_revoked
+    assert state["revoked_command"] is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'revoked_command'
+=========================== short test summary info ============================
+FAILED tests/test_autonomous_mission_coordinator.py::test_complete_simulated_mission
+FAILED tests/test_autonomous_mission_coordinator.py::test_initial_state - Att...
+FAILED tests/test_autonomous_mission_coordinator.py::test_local_authorization_denied
+FAILED tests/test_autonomous_mission_coordinator.py::test_duplicate_action - ...
+FAILED tests/test_autonomous_mission_coordinator.py::test_disconnect_after_completion
+FAILED tests/test_autonomous_mission_coordinator.py::test_no_physical_operations
+FAILED tests/test_autonomous_mission_coordinator.py::test_local_authorization_not_reusable
+FAILED tests/test_autonomous_safety_integration.py::test_supervised_complete_mission
+FAILED tests/test_autonomous_safety_integration.py::test_supervised_no_physical_operations
+FAILED tests/test_autonomous_safety_integration.py::test_mission_protocol_status
+FAILED tests/test_autonomous_safety_integration.py::test_mission_tcp_persistent_session
+FAILED tests/test_autonomous_terminal_states.py::test_no_active_command_after_revocation
+FAILED tests/test_autonomous_terminal_states.py::test_no_simulated_action_after_revocation
+FAILED tests/test_autonomous_terminal_states.py::test_completed_and_fault_are_mutually_exclusive
+FAILED tests/test_autonomous_terminal_states.py::test_revoked_command_traceability
+FAILED tests/test_autonomous_terminal_states.py::test_completion_history_preserved_after_fault
+FAILED tests/test_autonomous_terminal_states.py::test_verified_action_not_reported_as_revoked
+17 failed, 128 passed in 3.52s

@@ -1,0 +1,61 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "evidencias/yolo/arena_teste.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1920,
+    "processing_time_s": 4.888991886999975,
+    "total_objects": 2,
+    "target_class": "cup",
+    "target_detected": false,
+    "target_count": 0,
+    "objects": [
+        {
+            "class_id": 25,
+            "class_name": "umbrella",
+            "confidence": 0.7098193764686584,
+            "bounding_box_px": [
+                1.425331473350525,
+                1476.58642578125,
+                1064.919921875,
+                2297.326416015625
+            ],
+            "center_px": [
+                533.1726266741753,
+                1886.9564208984375
+            ],
+            "ground_reference_px": [
+                533.1726266741753,
+                2297.326416015625
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 62,
+            "class_name": "tv",
+            "confidence": 0.3014199435710907,
+            "bounding_box_px": [
+                1708.782958984375,
+                1829.38330078125,
+                1966.646240234375,
+                2060.76220703125
+            ],
+            "center_px": [
+                1837.714599609375,
+                1945.07275390625
+            ],
+            "ground_reference_px": [
+                1837.714599609375,
+                2060.76220703125
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

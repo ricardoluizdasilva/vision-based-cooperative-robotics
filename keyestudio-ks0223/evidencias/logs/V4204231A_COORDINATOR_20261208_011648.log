@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 15 items
+
+tests/test_autonomous_mission_coordinator.py::test_complete_simulated_mission PASSED [  6%]
+tests/test_autonomous_mission_coordinator.py::test_initial_state PASSED  [ 13%]
+tests/test_autonomous_mission_coordinator.py::test_start_without_local_authorization PASSED [ 20%]
+tests/test_autonomous_mission_coordinator.py::test_local_authorization_denied PASSED [ 26%]
+tests/test_autonomous_mission_coordinator.py::test_mission_id_mismatch PASSED [ 33%]
+tests/test_autonomous_mission_coordinator.py::test_second_action_before_verification PASSED [ 40%]
+tests/test_autonomous_mission_coordinator.py::test_duplicate_action PASSED [ 46%]
+tests/test_autonomous_mission_coordinator.py::test_invalid_perception PASSED [ 53%]
+tests/test_autonomous_mission_coordinator.py::test_unconfirmed_stop PASSED [ 60%]
+tests/test_autonomous_mission_coordinator.py::test_complete_with_unverified_action PASSED [ 66%]
+tests/test_autonomous_mission_coordinator.py::test_disconnect_revokes_mission PASSED [ 73%]
+tests/test_autonomous_mission_coordinator.py::test_disconnect_after_completion PASSED [ 80%]
+tests/test_autonomous_mission_coordinator.py::test_no_physical_operations PASSED [ 86%]
+tests/test_autonomous_mission_coordinator.py::test_unverified_goal PASSED [ 93%]
+tests/test_autonomous_mission_coordinator.py::test_local_authorization_not_reusable PASSED [100%]
+
+============================== 15 passed in 0.11s ==============================

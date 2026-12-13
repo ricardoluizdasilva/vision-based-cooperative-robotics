@@ -1,0 +1,155 @@
+{
+  "version": "V421.0.2-experimental",
+  "source_scene": "/dados/projetos/robotica/cooperative-navigation/evidencias/objetos/V421_OPERATIONAL_SCENE_20261209_153416_504265.json",
+  "mode": "COOPERATIVE_PLANNING_ONLY",
+  "targets": {
+    "0": {
+      "name": "cup",
+      "center_cm": [
+        25.12244322602333,
+        95.19868128508234
+      ],
+      "radius_cm": 5.75
+    },
+    "1": {
+      "name": "coca_cola",
+      "center_cm": [
+        75.03612712857566,
+        96.36618943222598
+      ],
+      "radius_cm": 2.6
+    }
+  },
+  "radii_cm": {
+    "0": 10.707788269017254,
+    "1": 17.2148689758295
+  },
+  "uncertainty_allowance_cm": 5.0,
+  "uncertainty_certified": false,
+  "plans": {
+    "0": {
+      "target": {
+        "name": "cup",
+        "center_cm": [
+          25.12244322602333,
+          95.19868128508234
+        ],
+        "radius_cm": 5.75
+      },
+      "start_cm": [
+        25.335962599868118,
+        29.335678263502558
+      ],
+      "initial_heading_deg": 92.49974750510046,
+      "goal_cm": [
+        25.12244322602332,
+        64.74089301606509
+      ],
+      "approach": {
+        "goal_cm": [
+          25.12244322602332,
+          64.74089301606509
+        ],
+        "target_heading_deg": 89.99999999999999,
+        "approach_angle_deg": 270,
+        "path_cm": [
+          [
+            25.335962599868118,
+            29.335678263502558
+          ],
+          [
+            25.12244322602332,
+            64.74089301606509
+          ]
+        ],
+        "path_length_cm": 35.4058585858058,
+        "approach_distance_cm": 30.457788269017254,
+        "feasible_candidates": 13,
+        "collision_free_in_model": true,
+        "navigation_authorized": false
+      },
+      "first_action": "FORWARD",
+      "first_path_cm": [
+        [
+          25.335962599868118,
+          29.335678263502558
+        ],
+        [
+          25.12244322602332,
+          64.74089301606509
+        ]
+      ],
+      "predicted_pose": {
+        "x_cm": 25.32515285422205,
+        "y_cm": 30.760602371743175,
+        "heading_deg": 92.06470697410296
+      },
+      "initial_goal_distance_cm": 35.4058585858058
+    },
+    "1": {
+      "target": {
+        "name": "coca_cola",
+        "center_cm": [
+          75.03612712857566,
+          96.36618943222598
+        ],
+        "radius_cm": 2.6
+      },
+      "start_cm": [
+        73.74359965532975,
+        27.93191508083222
+      ],
+      "initial_heading_deg": 88.33624181047061,
+      "goal_cm": [
+        75.03612712857566,
+        62.55132045639648
+      ],
+      "approach": {
+        "goal_cm": [
+          75.03612712857566,
+          62.55132045639648
+        ],
+        "target_heading_deg": 90.0,
+        "approach_angle_deg": 270,
+        "path_cm": [
+          [
+            73.74359965532975,
+            27.93191508083222
+          ],
+          [
+            75.03612712857566,
+            62.55132045639648
+          ]
+        ],
+        "path_length_cm": 34.643525453203274,
+        "approach_distance_cm": 33.8148689758295,
+        "feasible_candidates": 6,
+        "collision_free_in_model": true,
+        "navigation_authorized": false
+      },
+      "first_action": "FORWARD",
+      "first_path_cm": [
+        [
+          73.74359965532975,
+          27.93191508083222
+        ],
+        [
+          75.03612712857566,
+          62.55132045639648
+        ]
+      ],
+      "predicted_pose": {
+        "x_cm": 73.81744343475607,
+        "y_cm": 29.257306566969607,
+        "heading_deg": 88.26817290689746
+      },
+      "initial_goal_distance_cm": 34.643525453203274
+    }
+  },
+  "goal_changes": [],
+  "static_scene_required": true,
+  "physical_position_validated": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "PASS"
+}

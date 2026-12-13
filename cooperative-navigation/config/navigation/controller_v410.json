@@ -1,0 +1,51 @@
+{
+  "version": "V410.5",
+  "status": "SIMULATION_OPTIMIZED",
+  "strategy": "SEQUENTIAL_COOPERATION",
+  "goal_tolerance_cm": 2.0,
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "heading_tolerance_deg": 15.0,
+      "motion_model": "config/robots/motion_model_thymio_v409.json",
+      "duration_ms": 500
+    },
+    "1": {
+      "name": "Keyestudio",
+      "heading_tolerance_deg": 5.0,
+      "motion_model": "config/robots/motion_model_keyestudio_v407.json",
+      "duration_ms": 100
+    }
+  },
+  "experimental_results": {
+    "tolerance_deg": 15,
+    "result": "PASS",
+    "scenarios_passed": 3,
+    "total_impulses": 367,
+    "thymio_impulses": 170,
+    "keyestudio_impulses": 197,
+    "thymio_actions": {
+      "FORWARD": 160,
+      "TURN_LEFT": 10
+    },
+    "keyestudio_actions": {
+      "FORWARD": 165,
+      "TURN_LEFT": 32
+    },
+    "thymio_reversals": 0,
+    "keyestudio_reversals": 0,
+    "nominal_motor_time_s": 104.7,
+    "mean_goal_error_cm": 1.5244206690518425,
+    "max_goal_error_cm": 1.6851344745178882,
+    "minimum_separation_cm": 41.24376418415477,
+    "authorized_impulses": 367,
+    "confirmed_stops": 367,
+    "source": "evidencias/seguranca/metricas/V4104_TOL15_EXP34_COOPERATIVE_20261206_212636_950971.json"
+  },
+  "evidence": {
+    "source": "evidencias/seguranca/metricas/V4104_EXP34_OPTIMIZATION_20261206_212637_353339.json",
+    "sha256": "f963581bb2bc30c3a7df2d91838d129fe304b08ace8823b40059d2749ddf49b4"
+  },
+  "physical_motion_enabled": false,
+  "navigation_authorized": false
+}

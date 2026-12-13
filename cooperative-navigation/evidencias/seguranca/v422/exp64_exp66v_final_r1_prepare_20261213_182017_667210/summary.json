@@ -1,0 +1,165 @@
+{
+  "experiment": "EXP66V_FINAL_R1_LOCAL_INTEGRATION_CANDIDATE",
+  "result": "LOCAL_CANDIDATE_ONLY_RELEASE_BLOCKED",
+  "source_sha256": "0e1936b8e7e8c46948e1341727c38eb4f2f54347ed2c9b14f26056654ccd5884",
+  "last_report_sha256": "32ca704424fac43911c5d035c10b2eb99628e923b81fc865617d431a00712f4b",
+  "final_audit_sha256": "f696929e19833f0316473b773b23182c166bc568057fc422ddc4fb91c5d0de78",
+  "local_validation_sha256": "548ae76f0ea189f2382f60d1801f8c4e62261e9627e907d9b1ee985c56d75568",
+  "script_sha256": "e2c0d55f79363e037877445b19145fceaf167f73e271348346305c003e098f18",
+  "decisions": {
+    "0": {
+      "reason": "CANDIDATE_ONLY",
+      "candidate": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "endpoint": {
+          "x_cm": 22.382911083666194,
+          "y_cm": 55.10614809726033,
+          "robot_heading_deg": 92.51622962998599
+        },
+        "amplified_endpoint": {
+          "x_cm": 22.382029544089985,
+          "y_cm": 55.16313988431539,
+          "robot_heading_deg": 92.51622962998599
+        },
+        "nominal_gaps_before_cm": {
+          "RIM_REVIEWED_HYPOTHESIS": 22.425594236751746,
+          "CORRECTED_CENTER_HYPOTHESIS": 23.259696836500513
+        },
+        "nominal_gaps_after_cm": [
+          {
+            "RIM_REVIEWED_HYPOTHESIS": 21.041758556711972,
+            "CORRECTED_CENTER_HYPOTHESIS": 21.874973968891368
+          },
+          {
+            "RIM_REVIEWED_HYPOTHESIS": 20.9849372987877,
+            "CORRECTED_CENTER_HYPOTHESIS": 21.81808193086527
+          }
+        ],
+        "minimum_non_target_margin_cm": 3.362086293492953,
+        "required_independent_initial_gap_lower_bound_cm": 18.68475492048989,
+        "assumed_whole_step_reach_cm": 3.18475492048989,
+        "physical_motion_authorized": false
+      }
+    },
+    "1": {
+      "reason": "CANDIDATE_ONLY",
+      "candidate": {
+        "robot_id": "1",
+        "action": "FORWARD",
+        "endpoint": {
+          "x_cm": 72.68324174337053,
+          "y_cm": 53.53185081485706,
+          "robot_heading_deg": 91.73969994692685
+        },
+        "amplified_endpoint": {
+          "x_cm": 72.6800989400846,
+          "y_cm": 54.16901761633158,
+          "robot_heading_deg": 91.73969994692685
+        },
+        "nominal_gaps_before_cm": {
+          "RIM_REVIEWED_HYPOTHESIS": 24.3919152613767,
+          "CORRECTED_CENTER_HYPOTHESIS": 24.681798373542552
+        },
+        "nominal_gaps_after_cm": [
+          {
+            "RIM_REVIEWED_HYPOTHESIS": 23.073027716180935,
+            "CORRECTED_CENTER_HYPOTHESIS": 23.362286998245526
+          },
+          {
+            "RIM_REVIEWED_HYPOTHESIS": 22.43605919562739,
+            "CORRECTED_CENTER_HYPOTHESIS": 22.72531847769198
+          }
+        ],
+        "minimum_non_target_margin_cm": 3.3400417154143165,
+        "required_independent_initial_gap_lower_bound_cm": 19.309424657558157,
+        "assumed_whole_step_reach_cm": 3.809424657558157,
+        "physical_motion_authorized": false
+      }
+    }
+  },
+  "reference_points": {
+    "0": {
+      "marker_height_cm": 5.0,
+      "points": [
+        {
+          "label": "CURRENT",
+          "x_cm": 22.404949573071445,
+          "y_cm": 53.681353420883774,
+          "robot_heading_deg": 92.95127016098348
+        },
+        {
+          "label": "MIDPOINT",
+          "x_cm": 22.393489558580715,
+          "y_cm": 54.42224665259958,
+          "robot_heading_deg": 92.73374989548473
+        },
+        {
+          "label": "AMPLIFIED_ENDPOINT",
+          "x_cm": 22.382029544089985,
+          "y_cm": 55.16313988431539,
+          "robot_heading_deg": 92.51622962998599
+        }
+      ]
+    },
+    "1": {
+      "marker_height_cm": 19.45,
+      "points": [
+        {
+          "label": "CURRENT",
+          "x_cm": 72.68978925021622,
+          "y_cm": 52.20441997845181,
+          "robot_heading_deg": 91.8077688505
+        },
+        {
+          "label": "MIDPOINT",
+          "x_cm": 72.68494409515041,
+          "y_cm": 53.18671879739169,
+          "robot_heading_deg": 91.77373439871343
+        },
+        {
+          "label": "AMPLIFIED_ENDPOINT",
+          "x_cm": 72.6800989400846,
+          "y_cm": 54.16901761633158,
+          "robot_heading_deg": 91.73969994692686
+        }
+      ]
+    }
+  },
+  "independent_witness": {
+    "0": {
+      "observed_gap_cm": 23.0,
+      "required_verified_initial_gap_lower_bound_cm": 18.68475492048989,
+      "observed_minus_requirement_cm": 4.31524507951011,
+      "verified_lower_bound_cm": null,
+      "conditional_only": true,
+      "continuous_motion_bound_validated": false
+    },
+    "1": {
+      "observed_gap_cm": 24.0,
+      "required_verified_initial_gap_lower_bound_cm": 19.309424657558157,
+      "observed_minus_requirement_cm": 4.690575342441843,
+      "verified_lower_bound_cm": null,
+      "conditional_only": true,
+      "continuous_motion_bound_validated": false
+    }
+  },
+  "release_blockers": [
+    "REFERENCE_MEASUREMENT_UNCERTAINTY_NOT_ESTABLISHED",
+    "CONTINUOUS_CORRIDOR_NOT_VALIDATED",
+    "CONTINUOUS_MOTION_BOUND_NOT_VALIDATED",
+    "ABSOLUTE_HEADING_NOT_VALIDATED",
+    "RIM_GEOMETRY_BOTTLE_AMBIGUITY_NOT_INDEPENDENTLY_RESOLVED",
+    "PHYSICAL_INTEGRATION_NOT_RELEASED"
+  ],
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "mission_goal_verified": false,
+  "continuous_bounds_certified": false,
+  "physical_release_blocked": true,
+  "notes": [
+    "Physical witness requirements are conditional on inherited assumed continuous motion bounds.",
+    "No physical executor is invoked.",
+    "Reference points are for validation only."
+  ]
+}

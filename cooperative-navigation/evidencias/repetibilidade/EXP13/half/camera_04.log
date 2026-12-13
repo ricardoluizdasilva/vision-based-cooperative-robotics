@@ -1,0 +1,25 @@
+[6:19:12.610574893] [200557]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[6:19:12.618886399] [200560]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[6:19:12.628364145] [200560]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx500.json
+[6:19:12.635235968] [200560]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a' for pipeline handler rpi/pisp
+[6:19:12.635271061] [200560]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_D0
+WARNING: Capture will not make use of temporal denoise
+         Consider using the --zsl option for best results, for example:
+         rpicam-still --zsl -o evidencias/repetibilidade/EXP13/half/capture_04.jpg
+[6:19:12.664212389] [200560]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[6:19:12.664243167] [200560]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+Mode selection for 2028:1520:12:P
+    SRGGB10_CSI2P,2028x1520/0 - Score: 1000
+    SRGGB10_CSI2P,4056x3040/0 - Score: 1887
+Stream configuration adjusted
+[6:19:12.664390852] [200557]  INFO Camera camera.cpp:1216 configuring streams: (0) 2028x1520-YUV420/sYCC (1) 2028x1520-RGGB_PISP_COMP1/RAW
+[6:19:12.664470481] [200560]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 2028x1520-SRGGB10_1X10/RAW - Selected CFE format: 2028x1520-PC1R/RAW
+[6:19:14.692699660] [200560]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[6:19:14.692737697] [200560]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+Mode selection for 2028:1520:12:P
+    SRGGB10_CSI2P,2028x1520/0 - Score: 1000
+    SRGGB10_CSI2P,4056x3040/0 - Score: 1887
+Stream configuration adjusted
+[6:19:14.692874363] [200557]  INFO Camera camera.cpp:1216 configuring streams: (0) 2028x1520-YUV420/sYCC (1) 2028x1520-RGGB_PISP_COMP1/RAW
+[6:19:14.694387139] [200560]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 2028x1520-SRGGB10_1X10/RAW - Selected CFE format: 2028x1520-PC1R/RAW
+Still capture image received

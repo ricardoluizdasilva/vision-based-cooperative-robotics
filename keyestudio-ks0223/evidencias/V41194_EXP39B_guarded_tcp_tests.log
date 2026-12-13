@@ -1,0 +1,32 @@
+test_tcp_01_three_authorized_pulses (test_bench_guarded_tcp.GuardedBenchTCPTests.test_tcp_01_three_authorized_pulses) ... ok
+test_tcp_02_unauthorized_move (test_bench_guarded_tcp.GuardedBenchTCPTests.test_tcp_02_unauthorized_move) ... ok
+test_tcp_03_stop_before_move (test_bench_guarded_tcp.GuardedBenchTCPTests.test_tcp_03_stop_before_move) ... ok
+test_tcp_04_disconnect_revokes_authorization (test_bench_guarded_tcp.GuardedBenchTCPTests.test_tcp_04_disconnect_revokes_authorization) ... ok
+test_tcp_05_duplicate_move (test_bench_guarded_tcp.GuardedBenchTCPTests.test_tcp_05_duplicate_move) ... ok
+test_tcp_06_remote_authorization_forbidden (test_bench_guarded_tcp.GuardedBenchTCPTests.test_tcp_06_remote_authorization_forbidden) ... FAIL
+
+======================================================================
+FAIL: test_tcp_06_remote_authorization_forbidden (test_bench_guarded_tcp.GuardedBenchTCPTests.test_tcp_06_remote_authorization_forbidden)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_bench_guarded_tcp.py", line 275, in test_tcp_06_remote_authorization_forbidden
+    response = self.request(
+        "AUTHORIZE",
+    ...<3 lines>...
+        },
+    )
+  File "/home/madrlds/projetos/robotica/keyestudio/tests/test_bench_guarded_tcp.py", line 124, in request
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        response["command_id"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+        command_id,
+        ^^^^^^^^^^^
+    )
+    ^
+AssertionError: None != '79690aeb995845f9b424922743ec31f4'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.380s
+
+FAILED (failures=1)

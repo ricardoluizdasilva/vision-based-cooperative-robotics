@@ -1,0 +1,7142 @@
+{
+  "version": "V412.5",
+  "experiment": "EXP40CD",
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "initial_perception": "REAL_CAMERA_SNAPSHOT",
+  "subsequent_perception": "VIRTUAL_WORLD",
+  "source_plan": "/dados/projetos/robotica/cooperative-navigation/evidencias/planeamento/metricas/V4124_EXP40B_REAL_POSE_PLANNING_20261207_125912_311782.json",
+  "source_session": "20261207_125427",
+  "source_frame": 953,
+  "initial_poses": {
+    "0": {
+      "x_cm": 76.66985498448744,
+      "y_cm": 32.957090714652686,
+      "heading_deg": 86.56105996052071
+    },
+    "1": {
+      "x_cm": 26.14617366715506,
+      "y_cm": 33.194252709176375,
+      "heading_deg": 93.95763611515702
+    }
+  },
+  "goals": {
+    "0": [
+      65.0,
+      60.0
+    ],
+    "1": [
+      55.0,
+      25.0
+    ]
+  },
+  "execution_order": [
+    "0",
+    "1"
+  ],
+  "missions": [
+    {
+      "robot_id": "0",
+      "robot": "Thymio",
+      "start": {
+        "x_cm": 76.66985498448744,
+        "y_cm": 32.957090714652686,
+        "heading_deg": 86.56105996052071
+      },
+      "goal": [
+        65.0,
+        60.0
+      ],
+      "planned_path_cm": [
+        [
+          76.66985498448744,
+          32.957090714652686
+        ],
+        [
+          65.0,
+          60.0
+        ]
+      ],
+      "impulses": 23,
+      "actual_path_length_cm": 30.335747524171502,
+      "actions": {
+        "TURN_LEFT": 3,
+        "FORWARD": 20
+      },
+      "status": "PASS",
+      "final_pose": {
+        "x_cm": 65.33900591245859,
+        "y_cm": 59.11020896623187,
+        "heading_deg": 128.3340815634842
+      },
+      "goal_error_cm": 0.9521833292260646
+    },
+    {
+      "robot_id": "1",
+      "robot": "Keyestudio",
+      "start": {
+        "x_cm": 26.14617366715506,
+        "y_cm": 33.194252709176375,
+        "heading_deg": 93.95763611515702
+      },
+      "goal": [
+        55.0,
+        25.0
+      ],
+      "planned_path_cm": [
+        [
+          26.14617366715506,
+          33.194252709176375
+        ],
+        [
+          55.0,
+          25.0
+        ]
+      ],
+      "impulses": 97,
+      "actual_path_length_cm": 31.528083700525038,
+      "actions": {
+        "TURN_RIGHT": 78,
+        "FORWARD": 19
+      },
+      "status": "PASS",
+      "final_pose": {
+        "x_cm": 54.431057962739665,
+        "y_cm": 25.383669503319908,
+        "heading_deg": 334.3938749213278
+      },
+      "goal_error_cm": 0.6862195927978778
+    }
+  ],
+  "history": [
+    {
+      "step": 1,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "TURN_LEFT",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 1500000000,
+      "before": {
+        "x_cm": 76.66985498448744,
+        "y_cm": 32.957090714652686,
+        "heading_deg": 86.56105996052071
+      },
+      "after": {
+        "x_cm": 76.05790136741018,
+        "y_cm": 32.94164777213466,
+        "heading_deg": 103.38567070149186
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 76.05790136741018,
+          "y_cm": 32.94164777213466,
+          "heading_deg": 103.38567070149186
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 49.912366917214335,
+      "stop_confirmed": true
+    },
+    {
+      "step": 2,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 2000000000,
+      "before": {
+        "x_cm": 76.05790136741018,
+        "y_cm": 32.94164777213466,
+        "heading_deg": 103.38567070149186
+      },
+      "after": {
+        "x_cm": 75.77818326300316,
+        "y_cm": 34.33888910666251,
+        "heading_deg": 102.95063017049436
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 75.77818326300316,
+          "y_cm": 34.33888910666251,
+          "heading_deg": 102.95063017049436
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 49.64520690867153,
+      "stop_confirmed": true
+    },
+    {
+      "step": 3,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 2500000000,
+      "before": {
+        "x_cm": 75.77818326300316,
+        "y_cm": 34.33888910666251,
+        "heading_deg": 102.95063017049436
+      },
+      "after": {
+        "x_cm": 75.50908221903002,
+        "y_cm": 35.73821401281505,
+        "heading_deg": 102.51558963949687
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 75.50908221903002,
+          "y_cm": 35.73821401281505,
+          "heading_deg": 102.51558963949687
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 49.428417735298595,
+      "stop_confirmed": true
+    },
+    {
+      "step": 4,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 3000000000,
+      "before": {
+        "x_cm": 75.50908221903002,
+        "y_cm": 35.73821401281505,
+        "heading_deg": 102.51558963949687
+      },
+      "after": {
+        "x_cm": 75.25061374962239,
+        "y_cm": 37.1395418171379,
+        "heading_deg": 102.08054910849937
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 75.25061374962239,
+          "y_cm": 37.1395418171379,
+          "heading_deg": 102.08054910849937
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 49.26267696703077,
+      "stop_confirmed": true
+    },
+    {
+      "step": 5,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 3500000000,
+      "before": {
+        "x_cm": 75.25061374962239,
+        "y_cm": 37.1395418171379,
+        "heading_deg": 102.08054910849937
+      },
+      "after": {
+        "x_cm": 75.00279275592592,
+        "y_cm": 38.54279173070624,
+        "heading_deg": 101.64550857750187
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 75.00279275592592,
+          "y_cm": 38.54279173070624,
+          "heading_deg": 101.64550857750187
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 49.148510643254255,
+      "stop_confirmed": true
+    },
+    {
+      "step": 6,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 4000000000,
+      "before": {
+        "x_cm": 75.00279275592592,
+        "y_cm": 38.54279173070624,
+        "heading_deg": 101.64550857750187
+      },
+      "after": {
+        "x_cm": 74.76563352524128,
+        "y_cm": 39.94788285378236,
+        "heading_deg": 101.21046804650437
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 74.76563352524128,
+          "y_cm": 39.94788285378236,
+          "heading_deg": 101.21046804650437
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 49.086285223290105,
+      "stop_confirmed": true
+    },
+    {
+      "step": 7,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 4500000000,
+      "before": {
+        "x_cm": 74.76563352524128,
+        "y_cm": 39.94788285378236,
+        "heading_deg": 101.21046804650437
+      },
+      "after": {
+        "x_cm": 74.53914973020038,
+        "y_cm": 41.35473418047972,
+        "heading_deg": 100.77542751550688
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 74.53914973020038,
+          "y_cm": 41.35473418047972,
+          "heading_deg": 100.77542751550688
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 49.07620187098796,
+      "stop_confirmed": true
+    },
+    {
+      "step": 8,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "TURN_LEFT",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 5000000000,
+      "before": {
+        "x_cm": 74.53914973020038,
+        "y_cm": 41.35473418047972,
+        "heading_deg": 100.77542751550688
+      },
+      "after": {
+        "x_cm": 73.94972382577811,
+        "y_cm": 41.189498539277345,
+        "heading_deg": 117.60003825647803
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.94972382577811,
+          "y_cm": 41.189498539277345,
+          "heading_deg": 117.60003825647803
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 48.46754959405041,
+      "stop_confirmed": true
+    },
+    {
+      "step": 9,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 5500000000,
+      "before": {
+        "x_cm": 73.94972382577811,
+        "y_cm": 41.189498539277345,
+        "heading_deg": 117.60003825647803
+      },
+      "after": {
+        "x_cm": 73.33547634844618,
+        "y_cm": 42.475276747771176,
+        "heading_deg": 117.16499772548053
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33547634844618,
+          "y_cm": 42.475276747771176,
+          "heading_deg": 117.16499772548053
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 48.09332276679876,
+      "stop_confirmed": true
+    },
+    {
+      "step": 10,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 6000000000,
+      "before": {
+        "x_cm": 73.33547634844618,
+        "y_cm": 42.475276747771176,
+        "heading_deg": 117.16499772548053
+      },
+      "after": {
+        "x_cm": 72.73100925555754,
+        "y_cm": 43.76568176111427,
+        "heading_deg": 116.72995719448303
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 72.73100925555754,
+          "y_cm": 43.76568176111427,
+          "heading_deg": 116.72995719448303
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.769258095543485,
+      "stop_confirmed": true
+    },
+    {
+      "step": 11,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 6500000000,
+      "before": {
+        "x_cm": 72.73100925555754,
+        "y_cm": 43.76568176111427,
+        "heading_deg": 116.72995719448303
+      },
+      "after": {
+        "x_cm": 72.13635739566539,
+        "y_cm": 45.06063918526885,
+        "heading_deg": 116.29491666348554
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 72.13635739566539,
+          "y_cm": 45.06063918526885,
+          "heading_deg": 116.29491666348554
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.496401204534706,
+      "stop_confirmed": true
+    },
+    {
+      "step": 12,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 7000000000,
+      "before": {
+        "x_cm": 72.13635739566539,
+        "y_cm": 45.06063918526885,
+        "heading_deg": 116.29491666348554
+      },
+      "after": {
+        "x_cm": 71.55155505145808,
+        "y_cm": 46.360074363742896,
+        "heading_deg": 115.85987613248804
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 71.55155505145808,
+          "y_cm": 46.360074363742896,
+          "heading_deg": 115.85987613248804
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.27565460671977,
+      "stop_confirmed": true
+    },
+    {
+      "step": 13,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 7500000000,
+      "before": {
+        "x_cm": 71.55155505145808,
+        "y_cm": 46.360074363742896,
+        "heading_deg": 115.85987613248804
+      },
+      "after": {
+        "x_cm": 70.9766359377827,
+        "y_cm": 47.66391238189429,
+        "heading_deg": 115.42483560149054
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 70.9766359377827,
+          "y_cm": 47.66391238189429,
+          "heading_deg": 115.42483560149054
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.10776367481742,
+      "stop_confirmed": true
+    },
+    {
+      "step": 14,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 8000000000,
+      "before": {
+        "x_cm": 70.9766359377827,
+        "y_cm": 47.66391238189429,
+        "heading_deg": 115.42483560149054
+      },
+      "after": {
+        "x_cm": 70.41163319970133,
+        "y_cm": 48.97207807124973,
+        "heading_deg": 114.98979507049305
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 70.41163319970133,
+          "y_cm": 48.97207807124973,
+          "heading_deg": 114.98979507049305
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 46.99330463782661,
+      "stop_confirmed": true
+    },
+    {
+      "step": 15,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 8500000000,
+      "before": {
+        "x_cm": 70.41163319970133,
+        "y_cm": 48.97207807124973,
+        "heading_deg": 114.98979507049305
+      },
+      "after": {
+        "x_cm": 69.85657941058017,
+        "y_cm": 50.28449601383833,
+        "heading_deg": 114.55475453949555
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 69.85657941058017,
+          "y_cm": 50.28449601383833,
+          "heading_deg": 114.55475453949555
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 46.9326750406089,
+      "stop_confirmed": true
+    },
+    {
+      "step": 16,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 9000000000,
+      "before": {
+        "x_cm": 69.85657941058017,
+        "y_cm": 50.28449601383833,
+        "heading_deg": 114.55475453949555
+      },
+      "after": {
+        "x_cm": 69.31150657021163,
+        "y_cm": 51.60109054653958,
+        "heading_deg": 114.11971400849805
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 69.31150657021163,
+          "y_cm": 51.60109054653958,
+          "heading_deg": 114.11971400849805
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 46.92608702846088,
+      "stop_confirmed": true
+    },
+    {
+      "step": 17,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 9500000000,
+      "before": {
+        "x_cm": 69.31150657021163,
+        "y_cm": 51.60109054653958,
+        "heading_deg": 114.11971400849805
+      },
+      "after": {
+        "x_cm": 68.77644610296952,
+        "y_cm": 52.92178576544548,
+        "heading_deg": 113.68467347750055
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 68.77644610296952,
+          "y_cm": 52.92178576544548,
+          "heading_deg": 113.68467347750055
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 46.97356371873388,
+      "stop_confirmed": true
+    },
+    {
+      "step": 18,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 10000000000,
+      "before": {
+        "x_cm": 68.77644610296952,
+        "y_cm": 52.92178576544548,
+        "heading_deg": 113.68467347750055
+      },
+      "after": {
+        "x_cm": 68.25142885599733,
+        "y_cm": 54.246505530236504,
+        "heading_deg": 113.24963294650306
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 68.25142885599733,
+          "y_cm": 54.246505530236504,
+          "heading_deg": 113.24963294650306
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.07493880356472,
+      "stop_confirmed": true
+    },
+    {
+      "step": 19,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 10500000000,
+      "before": {
+        "x_cm": 68.25142885599733,
+        "y_cm": 54.246505530236504,
+        "heading_deg": 113.24963294650306
+      },
+      "after": {
+        "x_cm": 67.73648509742989,
+        "y_cm": 55.57517346857124,
+        "heading_deg": 112.81459241550556
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 67.73648509742989,
+          "y_cm": 55.57517346857124,
+          "heading_deg": 112.81459241550556
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.22985939959552,
+      "stop_confirmed": true
+    },
+    {
+      "step": 20,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 11000000000,
+      "before": {
+        "x_cm": 67.73648509742989,
+        "y_cm": 55.57517346857124,
+        "heading_deg": 112.81459241550556
+      },
+      "after": {
+        "x_cm": 67.23164451464831,
+        "y_cm": 56.90771298048937,
+        "heading_deg": 112.37955188450806
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 67.23164451464831,
+          "y_cm": 56.90771298048937,
+          "heading_deg": 112.37955188450806
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.4377920312419,
+      "stop_confirmed": true
+    },
+    {
+      "step": 21,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 11500000000,
+      "before": {
+        "x_cm": 67.23164451464831,
+        "y_cm": 56.90771298048937,
+        "heading_deg": 112.37955188450806
+      },
+      "after": {
+        "x_cm": 66.7369362125685,
+        "y_cm": 58.24404724282779,
+        "heading_deg": 111.94451135351056
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 66.7369362125685,
+          "y_cm": 58.24404724282779,
+          "heading_deg": 111.94451135351056
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.698031512802395,
+      "stop_confirmed": true
+    },
+    {
+      "step": 22,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "TURN_LEFT",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 12000000000,
+      "before": {
+        "x_cm": 66.7369362125685,
+        "y_cm": 58.24404724282779,
+        "heading_deg": 111.94451135351056
+      },
+      "after": {
+        "x_cm": 66.19068111295077,
+        "y_cm": 57.96776644351449,
+        "heading_deg": 128.7691220944817
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 66.19068111295077,
+          "y_cm": 57.96776644351449,
+          "heading_deg": 128.7691220944817
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 47.088104223060704,
+      "stop_confirmed": true
+    },
+    {
+      "step": 23,
+      "robot_id": "0",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 500,
+      "virtual_timestamp_ns": 12500000000,
+      "before": {
+        "x_cm": 66.19068111295077,
+        "y_cm": 57.96776644351449,
+        "heading_deg": 128.7691220944817
+      },
+      "after": {
+        "x_cm": 65.33900591245859,
+        "y_cm": 59.11020896623187,
+        "heading_deg": 128.3340815634842
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.14617366715506,
+          "y_cm": 33.194252709176375,
+          "heading_deg": 93.95763611515702
+        }
+      },
+      "separation_cm": 46.98632660813269,
+      "stop_confirmed": true
+    },
+    {
+      "step": 24,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 12600000000,
+      "before": {
+        "x_cm": 26.14617366715506,
+        "y_cm": 33.194252709176375,
+        "heading_deg": 93.95763611515702
+      },
+      "after": {
+        "x_cm": 26.163550061718077,
+        "y_cm": 33.27321717397761,
+        "heading_deg": 92.44134826867061
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.163550061718077,
+          "y_cm": 33.27321717397761,
+          "heading_deg": 92.44134826867061
+        }
+      },
+      "separation_cm": 46.92831220048653,
+      "stop_confirmed": true
+    },
+    {
+      "step": 25,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 12700000000,
+      "before": {
+        "x_cm": 26.163550061718077,
+        "y_cm": 33.27321717397761,
+        "heading_deg": 92.44134826867061
+      },
+      "after": {
+        "x_cm": 26.183009860499194,
+        "y_cm": 33.35169418985331,
+        "heading_deg": 90.9250604221842
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.183009860499194,
+          "y_cm": 33.35169418985331,
+          "heading_deg": 90.9250604221842
+        }
+      },
+      "separation_cm": 46.86889277875009,
+      "stop_confirmed": true
+    },
+    {
+      "step": 26,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 12800000000,
+      "before": {
+        "x_cm": 26.183009860499194,
+        "y_cm": 33.35169418985331,
+        "heading_deg": 90.9250604221842
+      },
+      "after": {
+        "x_cm": 26.204539435532407,
+        "y_cm": 33.42962879826476,
+        "heading_deg": 89.4087725756978
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.204539435532407,
+          "y_cm": 33.42962879826476,
+          "heading_deg": 89.4087725756978
+        }
+      },
+      "separation_cm": 46.808104684947935,
+      "stop_confirmed": true
+    },
+    {
+      "step": 27,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 12900000000,
+      "before": {
+        "x_cm": 26.204539435532407,
+        "y_cm": 33.42962879826476,
+        "heading_deg": 89.4087725756978
+      },
+      "after": {
+        "x_cm": 26.228123709358798,
+        "y_cm": 33.506966420528684,
+        "heading_deg": 87.89248472921139
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.228123709358798,
+          "y_cm": 33.506966420528684,
+          "heading_deg": 87.89248472921139
+        }
+      },
+      "separation_cm": 46.745985234657894,
+      "stop_confirmed": true
+    },
+    {
+      "step": 28,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13000000000,
+      "before": {
+        "x_cm": 26.228123709358798,
+        "y_cm": 33.506966420528684,
+        "heading_deg": 87.89248472921139
+      },
+      "after": {
+        "x_cm": 26.25374616558549,
+        "y_cm": 33.583652896039474,
+        "heading_deg": 86.37619688272498
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.25374616558549,
+          "y_cm": 33.583652896039474,
+          "heading_deg": 86.37619688272498
+        }
+      },
+      "separation_cm": 46.68257270422459,
+      "stop_confirmed": true
+    },
+    {
+      "step": 29,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13100000000,
+      "before": {
+        "x_cm": 26.25374616558549,
+        "y_cm": 33.583652896039474,
+        "heading_deg": 86.37619688272498
+      },
+      "after": {
+        "x_cm": 26.281388860452306,
+        "y_cm": 33.65963452019859,
+        "heading_deg": 84.85990903623858
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.281388860452306,
+          "y_cm": 33.65963452019859,
+          "heading_deg": 84.85990903623858
+        }
+      },
+      "separation_cm": 46.61790631736108,
+      "stop_confirmed": true
+    },
+    {
+      "step": 30,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13200000000,
+      "before": {
+        "x_cm": 26.281388860452306,
+        "y_cm": 33.65963452019859,
+        "heading_deg": 84.85990903623858
+      },
+      "after": {
+        "x_cm": 26.31103243539803,
+        "y_cm": 33.73485808202461,
+        "heading_deg": 83.34362118975217
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.31103243539803,
+          "y_cm": 33.73485808202461,
+          "heading_deg": 83.34362118975217
+        }
+      },
+      "separation_cm": 46.55202623111889,
+      "stop_confirmed": true
+    },
+    {
+      "step": 31,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13300000000,
+      "before": {
+        "x_cm": 26.31103243539803,
+        "y_cm": 33.73485808202461,
+        "heading_deg": 83.34362118975217
+      },
+      "after": {
+        "x_cm": 26.342656130617474,
+        "y_cm": 33.80927090141766,
+        "heading_deg": 81.82733334326576
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.342656130617474,
+          "y_cm": 33.80927090141766,
+          "heading_deg": 81.82733334326576
+        }
+      },
+      "separation_cm": 46.48497352120645,
+      "stop_confirmed": true
+    },
+    {
+      "step": 32,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13400000000,
+      "before": {
+        "x_cm": 26.342656130617474,
+        "y_cm": 33.80927090141766,
+        "heading_deg": 81.82733334326576
+      },
+      "after": {
+        "x_cm": 26.376237799599863,
+        "y_cm": 33.88282086605201,
+        "heading_deg": 80.31104549677936
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.376237799599863,
+          "y_cm": 33.88282086605201,
+          "heading_deg": 80.31104549677936
+        }
+      },
+      "separation_cm": 46.41679016663579,
+      "stop_confirmed": true
+    },
+    {
+      "step": 33,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13500000000,
+      "before": {
+        "x_cm": 26.376237799599863,
+        "y_cm": 33.88282086605201,
+        "heading_deg": 80.31104549677936
+      },
+      "after": {
+        "x_cm": 26.411753924638337,
+        "y_cm": 33.955456467871,
+        "heading_deg": 78.79475765029295
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.411753924638337,
+          "y_cm": 33.955456467871,
+          "heading_deg": 78.79475765029295
+        }
+      },
+      "separation_cm": 46.34751903367697,
+      "stop_confirmed": true
+    },
+    {
+      "step": 34,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13600000000,
+      "before": {
+        "x_cm": 26.411753924638337,
+        "y_cm": 33.955456467871,
+        "heading_deg": 78.79475765029295
+      },
+      "after": {
+        "x_cm": 26.449179633299725,
+        "y_cm": 34.027126839158925,
+        "heading_deg": 77.27846980380654
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.449179633299725,
+          "y_cm": 34.027126839158925,
+          "heading_deg": 77.27846980380654
+        }
+      },
+      "separation_cm": 46.27720385909937,
+      "stop_confirmed": true
+    },
+    {
+      "step": 35,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13700000000,
+      "before": {
+        "x_cm": 26.449179633299725,
+        "y_cm": 34.027126839158925,
+        "heading_deg": 77.27846980380654
+      },
+      "after": {
+        "x_cm": 26.488488715843058,
+        "y_cm": 34.09778178816433,
+        "heading_deg": 75.76218195732014
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.488488715843058,
+          "y_cm": 34.09778178816433,
+          "heading_deg": 75.76218195732014
+        }
+      },
+      "separation_cm": 46.20588923267953,
+      "stop_confirmed": true
+    },
+    {
+      "step": 36,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13800000000,
+      "before": {
+        "x_cm": 26.488488715843058,
+        "y_cm": 34.09778178816433,
+        "heading_deg": 75.76218195732014
+      },
+      "after": {
+        "x_cm": 26.529653643574612,
+        "y_cm": 34.16737183425005,
+        "heading_deg": 74.24589411083373
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.529653643574612,
+          "y_cm": 34.16737183425005,
+          "heading_deg": 74.24589411083373
+        }
+      },
+      "separation_cm": 46.133620578954144,
+      "stop_confirmed": true
+    },
+    {
+      "step": 37,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 13900000000,
+      "before": {
+        "x_cm": 26.529653643574612,
+        "y_cm": 34.16737183425005,
+        "heading_deg": 74.24589411083373
+      },
+      "after": {
+        "x_cm": 26.572645588126626,
+        "y_cm": 34.23584824254511,
+        "heading_deg": 72.72960626434732
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.572645588126626,
+          "y_cm": 34.23584824254511,
+          "heading_deg": 72.72960626434732
+        }
+      },
+      "separation_cm": 46.06044413819769,
+      "stop_confirmed": true
+    },
+    {
+      "step": 38,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14000000000,
+      "before": {
+        "x_cm": 26.572645588126626,
+        "y_cm": 34.23584824254511,
+        "heading_deg": 72.72960626434732
+      },
+      "after": {
+        "x_cm": 26.617434441646218,
+        "y_cm": 34.3031630580745,
+        "heading_deg": 71.21331841786092
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.617434441646218,
+          "y_cm": 34.3031630580745,
+          "heading_deg": 71.21331841786092
+        }
+      },
+      "separation_cm": 45.986406946603886,
+      "stop_confirmed": true
+    },
+    {
+      "step": 39,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14100000000,
+      "before": {
+        "x_cm": 26.617434441646218,
+        "y_cm": 34.3031630580745,
+        "heading_deg": 71.21331841786092
+      },
+      "after": {
+        "x_cm": 26.66398883788032,
+        "y_cm": 34.36926913934268,
+        "heading_deg": 69.69703057137451
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.66398883788032,
+          "y_cm": 34.36926913934268,
+          "heading_deg": 69.69703057137451
+        }
+      },
+      "separation_cm": 45.91155681565016,
+      "stop_confirmed": true
+    },
+    {
+      "step": 40,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14200000000,
+      "before": {
+        "x_cm": 26.66398883788032,
+        "y_cm": 34.36926913934268,
+        "heading_deg": 69.69703057137451
+      },
+      "after": {
+        "x_cm": 26.712276174141905,
+        "y_cm": 34.43412019134738,
+        "heading_deg": 68.1807427248881
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.712276174141905,
+          "y_cm": 34.43412019134738,
+          "heading_deg": 68.1807427248881
+        }
+      },
+      "separation_cm": 45.83594231062495,
+      "stop_confirmed": true
+    },
+    {
+      "step": 41,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14300000000,
+      "before": {
+        "x_cm": 26.712276174141905,
+        "y_cm": 34.43412019134738,
+        "heading_deg": 68.1807427248881
+      },
+      "after": {
+        "x_cm": 26.762262634142093,
+        "y_cm": 34.497670798000705,
+        "heading_deg": 66.6644548784017
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.762262634142093,
+          "y_cm": 34.497670798000705,
+          "heading_deg": 66.6644548784017
+        }
+      },
+      "separation_cm": 45.759612728297576,
+      "stop_confirmed": true
+    },
+    {
+      "step": 42,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14400000000,
+      "before": {
+        "x_cm": 26.762262634142093,
+        "y_cm": 34.497670798000705,
+        "heading_deg": 66.6644548784017
+      },
+      "after": {
+        "x_cm": 26.813913211672176,
+        "y_cm": 34.55987645393459,
+        "heading_deg": 65.14816703191529
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.813913211672176,
+          "y_cm": 34.55987645393459,
+          "heading_deg": 65.14816703191529
+        }
+      },
+      "separation_cm": 45.68261807371101,
+      "stop_confirmed": true
+    },
+    {
+      "step": 43,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14500000000,
+      "before": {
+        "x_cm": 26.813913211672176,
+        "y_cm": 34.55987645393459,
+        "heading_deg": 65.14816703191529
+      },
+      "after": {
+        "x_cm": 26.867191735118936,
+        "y_cm": 34.620693595668556,
+        "heading_deg": 63.63187918542889
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.867191735118936,
+          "y_cm": 34.620693595668556,
+          "heading_deg": 63.63187918542889
+        }
+      },
+      "separation_cm": 45.605009036078584,
+      "stop_confirmed": true
+    },
+    {
+      "step": 44,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14600000000,
+      "before": {
+        "x_cm": 26.867191735118936,
+        "y_cm": 34.620693595668556,
+        "heading_deg": 63.63187918542889
+      },
+      "after": {
+        "x_cm": 26.92206089279614,
+        "y_cm": 34.680079632117796,
+        "heading_deg": 62.115591338942494
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.92206089279614,
+          "y_cm": 34.680079632117796,
+          "heading_deg": 62.115591338942494
+        }
+      },
+      "separation_cm": 45.52683696376576,
+      "stop_confirmed": true
+    },
+    {
+      "step": 45,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14700000000,
+      "before": {
+        "x_cm": 26.92206089279614,
+        "y_cm": 34.680079632117796,
+        "heading_deg": 62.115591338942494
+      },
+      "after": {
+        "x_cm": 26.97848225907441,
+        "y_cm": 34.737992974420315,
+        "heading_deg": 60.599303492456094
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 26.97848225907441,
+          "y_cm": 34.737992974420315,
+          "heading_deg": 60.599303492456094
+        }
+      },
+      "separation_cm": 45.44815383833937,
+      "stop_confirmed": true
+    },
+    {
+      "step": 46,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14800000000,
+      "before": {
+        "x_cm": 26.97848225907441,
+        "y_cm": 34.737992974420315,
+        "heading_deg": 60.599303492456094
+      },
+      "after": {
+        "x_cm": 27.036416321291252,
+        "y_cm": 34.79439306506219,
+        "heading_deg": 59.083015645969695
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.036416321291252,
+          "y_cm": 34.79439306506219,
+          "heading_deg": 59.083015645969695
+        }
+      },
+      "separation_cm": 45.3690122476672,
+      "stop_confirmed": true
+    },
+    {
+      "step": 47,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 14900000000,
+      "before": {
+        "x_cm": 27.036416321291252,
+        "y_cm": 34.79439306506219,
+        "heading_deg": 59.083015645969695
+      },
+      "after": {
+        "x_cm": 27.095822507422284,
+        "y_cm": 34.84924040628053,
+        "heading_deg": 57.566727799483296
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.095822507422284,
+          "y_cm": 34.84924040628053,
+          "heading_deg": 57.566727799483296
+        }
+      },
+      "separation_cm": 45.289465358052,
+      "stop_confirmed": true
+    },
+    {
+      "step": 48,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15000000000,
+      "before": {
+        "x_cm": 27.095822507422284,
+        "y_cm": 34.84924040628053,
+        "heading_deg": 57.566727799483296
+      },
+      "after": {
+        "x_cm": 27.156659214494415,
+        "y_cm": 34.902496587724336,
+        "heading_deg": 56.050439952996896
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.156659214494415,
+          "y_cm": 34.902496587724336,
+          "heading_deg": 56.050439952996896
+        }
+      },
+      "separation_cm": 45.20956688538481,
+      "stop_confirmed": true
+    },
+    {
+      "step": 49,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15100000000,
+      "before": {
+        "x_cm": 27.156659214494415,
+        "y_cm": 34.902496587724336,
+        "heading_deg": 56.050439952996896
+      },
+      "after": {
+        "x_cm": 27.218883837720966,
+        "y_cm": 34.95412431335379,
+        "heading_deg": 54.5341521065105
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.218883837720966,
+          "y_cm": 34.95412431335379,
+          "heading_deg": 54.5341521065105
+        }
+      },
+      "separation_cm": 45.12937106530414,
+      "stop_confirmed": true
+    },
+    {
+      "step": 50,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15200000000,
+      "before": {
+        "x_cm": 27.218883837720966,
+        "y_cm": 34.95412431335379,
+        "heading_deg": 54.5341521065105
+      },
+      "after": {
+        "x_cm": 27.282452800338397,
+        "y_cm": 35.00408742755916,
+        "heading_deg": 53.0178642600241
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.282452800338397,
+          "y_cm": 35.00408742755916,
+          "heading_deg": 53.0178642600241
+        }
+      },
+      "separation_cm": 45.048932622348396,
+      "stop_confirmed": true
+    },
+    {
+      "step": 51,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15300000000,
+      "before": {
+        "x_cm": 27.282452800338397,
+        "y_cm": 35.00408742755916,
+        "heading_deg": 53.0178642600241
+      },
+      "after": {
+        "x_cm": 27.347321584123712,
+        "y_cm": 35.05235094048114,
+        "heading_deg": 51.5015764135377
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.347321584123712,
+          "y_cm": 35.05235094048114,
+          "heading_deg": 51.5015764135377
+        }
+      },
+      "separation_cm": 44.968306738090824,
+      "stop_confirmed": true
+    },
+    {
+      "step": 52,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15400000000,
+      "before": {
+        "x_cm": 27.347321584123712,
+        "y_cm": 35.05235094048114,
+        "heading_deg": 51.5015764135377
+      },
+      "after": {
+        "x_cm": 27.413444760571192,
+        "y_cm": 35.098881052514656,
+        "heading_deg": 49.9852885670513
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.413444760571192,
+          "y_cm": 35.098881052514656,
+          "heading_deg": 49.9852885670513
+        }
+      },
+      "separation_cm": 44.887549018247874,
+      "stop_confirmed": true
+    },
+    {
+      "step": 53,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15500000000,
+      "before": {
+        "x_cm": 27.413444760571192,
+        "y_cm": 35.098881052514656,
+        "heading_deg": 49.9852885670513
+      },
+      "after": {
+        "x_cm": 27.480776022706596,
+        "y_cm": 35.143645177979245,
+        "heading_deg": 48.4690007205649
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.480776022706596,
+          "y_cm": 35.143645177979245,
+          "heading_deg": 48.4690007205649
+        }
+      },
+      "separation_cm": 44.80671545875343,
+      "stop_confirmed": true
+    },
+    {
+      "step": 54,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15600000000,
+      "before": {
+        "x_cm": 27.480776022706596,
+        "y_cm": 35.143645177979245,
+        "heading_deg": 48.4690007205649
+      },
+      "after": {
+        "x_cm": 27.54926821751659,
+        "y_cm": 35.186611967939236,
+        "heading_deg": 46.9527128740785
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.54926821751659,
+          "y_cm": 35.186611967939236,
+          "heading_deg": 46.9527128740785
+        }
+      },
+      "separation_cm": 44.72586241079356,
+      "stop_confirmed": true
+    },
+    {
+      "step": 55,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15700000000,
+      "before": {
+        "x_cm": 27.54926821751659,
+        "y_cm": 35.186611967939236,
+        "heading_deg": 46.9527128740785
+      },
+      "after": {
+        "x_cm": 27.61887337897064,
+        "y_cm": 35.22775133215785,
+        "heading_deg": 45.4364250275921
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.61887337897064,
+          "y_cm": 35.22775133215785,
+          "heading_deg": 45.4364250275921
+        }
+      },
+      "separation_cm": 44.64504654479863,
+      "stop_confirmed": true
+    },
+    {
+      "step": 56,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15800000000,
+      "before": {
+        "x_cm": 27.61887337897064,
+        "y_cm": 35.22775133215785,
+        "heading_deg": 45.4364250275921
+      },
+      "after": {
+        "x_cm": 27.689542761612287,
+        "y_cm": 35.26703446016982,
+        "heading_deg": 43.9201371811057
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.689542761612287,
+          "y_cm": 35.26703446016982,
+          "heading_deg": 43.9201371811057
+        }
+      },
+      "separation_cm": 44.564324813391494,
+      "stop_confirmed": true
+    },
+    {
+      "step": 57,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 15900000000,
+      "before": {
+        "x_cm": 27.689542761612287,
+        "y_cm": 35.26703446016982,
+        "heading_deg": 43.9201371811057
+      },
+      "after": {
+        "x_cm": 27.761226874696273,
+        "y_cm": 35.30443384145772,
+        "heading_deg": 42.4038493346193
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.761226874696273,
+          "y_cm": 35.30443384145772,
+          "heading_deg": 42.4038493346193
+        }
+      },
+      "separation_cm": 44.48375441329345,
+      "stop_confirmed": true
+    },
+    {
+      "step": 58,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16000000000,
+      "before": {
+        "x_cm": 27.761226874696273,
+        "y_cm": 35.30443384145772,
+        "heading_deg": 42.4038493346193
+      },
+      "after": {
+        "x_cm": 27.833875516847588,
+        "y_cm": 35.33992328471802,
+        "heading_deg": 40.8875614881329
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.833875516847588,
+          "y_cm": 35.33992328471802,
+          "heading_deg": 40.8875614881329
+        }
+      },
+      "separation_cm": 44.4033927461919,
+      "stop_confirmed": true
+    },
+    {
+      "step": 59,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16100000000,
+      "before": {
+        "x_cm": 27.833875516847588,
+        "y_cm": 35.33992328471802,
+        "heading_deg": 40.8875614881329
+      },
+      "after": {
+        "x_cm": 27.907437811218188,
+        "y_cm": 35.37347793620316,
+        "heading_deg": 39.3712736416465
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.907437811218188,
+          "y_cm": 35.37347793620316,
+          "heading_deg": 39.3712736416465
+        }
+      },
+      "separation_cm": 44.3232973785765,
+      "stop_confirmed": true
+    },
+    {
+      "step": 60,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16200000000,
+      "before": {
+        "x_cm": 27.907437811218188,
+        "y_cm": 35.37347793620316,
+        "heading_deg": 39.3712736416465
+      },
+      "after": {
+        "x_cm": 27.981862241116747,
+        "y_cm": 35.40507429712701,
+        "heading_deg": 37.854985795160104
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 27.981862241116747,
+          "y_cm": 35.40507429712701,
+          "heading_deg": 37.854985795160104
+        }
+      },
+      "separation_cm": 44.24352600055372,
+      "stop_confirmed": true
+    },
+    {
+      "step": 61,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16300000000,
+      "before": {
+        "x_cm": 27.981862241116747,
+        "y_cm": 35.40507429712701,
+        "heading_deg": 37.854985795160104
+      },
+      "after": {
+        "x_cm": 28.057096686086524,
+        "y_cm": 35.43469024012138,
+        "heading_deg": 36.338697948673705
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.057096686086524,
+          "y_cm": 35.43469024012138,
+          "heading_deg": 36.338697948673705
+        }
+      },
+      "separation_cm": 44.16413638365246,
+      "stop_confirmed": true
+    },
+    {
+      "step": 62,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16400000000,
+      "before": {
+        "x_cm": 28.057096686086524,
+        "y_cm": 35.43469024012138,
+        "heading_deg": 36.338697948673705
+      },
+      "after": {
+        "x_cm": 28.13308845840602,
+        "y_cm": 35.46230502473212,
+        "heading_deg": 34.822410102187305
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.13308845840602,
+          "y_cm": 35.46230502473212,
+          "heading_deg": 34.822410102187305
+        }
+      },
+      "separation_cm": 44.08518633763697,
+      "stop_confirmed": true
+    },
+    {
+      "step": 63,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16500000000,
+      "before": {
+        "x_cm": 28.13308845840602,
+        "y_cm": 35.46230502473212,
+        "heading_deg": 34.822410102187305
+      },
+      "after": {
+        "x_cm": 28.20978433998694,
+        "y_cm": 35.48789931194395,
+        "heading_deg": 33.306122255700906
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.20978433998694,
+          "y_cm": 35.48789931194395,
+          "heading_deg": 33.306122255700906
+        }
+      },
+      "separation_cm": 44.00673366634655,
+      "stop_confirmed": true
+    },
+    {
+      "step": 64,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16600000000,
+      "before": {
+        "x_cm": 28.20978433998694,
+        "y_cm": 35.48789931194395,
+        "heading_deg": 33.306122255700906
+      },
+      "after": {
+        "x_cm": 28.28713061964353,
+        "y_cm": 35.51145517772384,
+        "heading_deg": 31.789834409214503
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.28713061964353,
+          "y_cm": 35.51145517772384,
+          "heading_deg": 31.789834409214503
+        }
+      },
+      "separation_cm": 43.92883612258514,
+      "stop_confirmed": true
+    },
+    {
+      "step": 65,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16700000000,
+      "before": {
+        "x_cm": 28.28713061964353,
+        "y_cm": 35.51145517772384,
+        "heading_deg": 31.789834409214503
+      },
+      "after": {
+        "x_cm": 28.365073130707284,
+        "y_cm": 35.53295612557346,
+        "heading_deg": 30.2735465627281
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.365073130707284,
+          "y_cm": 35.53295612557346,
+          "heading_deg": 30.2735465627281
+        }
+      },
+      "separation_cm": 43.851551362087505,
+      "stop_confirmed": true
+    },
+    {
+      "step": 66,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16800000000,
+      "before": {
+        "x_cm": 28.365073130707284,
+        "y_cm": 35.53295612557346,
+        "heading_deg": 30.2735465627281
+      },
+      "after": {
+        "x_cm": 28.4435572889606,
+        "y_cm": 35.55238709808192,
+        "heading_deg": 28.757258716241697
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.4435572889606,
+          "y_cm": 35.55238709808192,
+          "heading_deg": 28.757258716241697
+        }
+      },
+      "separation_cm": 43.77493689659259,
+      "stop_confirmed": true
+    },
+    {
+      "step": 67,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 16900000000,
+      "before": {
+        "x_cm": 28.4435572889606,
+        "y_cm": 35.55238709808192,
+        "heading_deg": 28.757258716241697
+      },
+      "after": {
+        "x_cm": 28.522528130862863,
+        "y_cm": 35.56973448747064,
+        "heading_deg": 27.240970869755294
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.522528130862863,
+          "y_cm": 35.56973448747064,
+          "heading_deg": 27.240970869755294
+        }
+      },
+      "separation_cm": 43.69905004605867,
+      "stop_confirmed": true
+    },
+    {
+      "step": 68,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17000000000,
+      "before": {
+        "x_cm": 28.522528130862863,
+        "y_cm": 35.56973448747064,
+        "heading_deg": 27.240970869755294
+      },
+      "after": {
+        "x_cm": 28.601930352042174,
+        "y_cm": 35.5849861451231,
+        "heading_deg": 25.72468302326889
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.601930352042174,
+          "y_cm": 35.5849861451231,
+          "heading_deg": 25.72468302326889
+        }
+      },
+      "separation_cm": 43.62394789005876,
+      "stop_confirmed": true
+    },
+    {
+      "step": 69,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17100000000,
+      "before": {
+        "x_cm": 28.601930352042174,
+        "y_cm": 35.5849861451231,
+        "heading_deg": 25.72468302326889
+      },
+      "after": {
+        "x_cm": 28.681708346025765,
+        "y_cm": 35.59813139009269,
+        "heading_deg": 24.20839517678249
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.681708346025765,
+          "y_cm": 35.59813139009269,
+          "heading_deg": 24.20839517678249
+        }
+      },
+      "separation_cm": 43.54968721839904,
+      "stop_confirmed": true
+    },
+    {
+      "step": 70,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17200000000,
+      "before": {
+        "x_cm": 28.681708346025765,
+        "y_cm": 35.59813139009269,
+        "heading_deg": 24.20839517678249
+      },
+      "after": {
+        "x_cm": 28.761806243181976,
+        "y_cm": 35.60916101658269,
+        "heading_deg": 22.692107330296086
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.761806243181976,
+          "y_cm": 35.60916101658269,
+          "heading_deg": 22.692107330296086
+        }
+      },
+      "separation_cm": 43.47632448100735,
+      "stop_confirmed": true
+    },
+    {
+      "step": 71,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17300000000,
+      "before": {
+        "x_cm": 28.761806243181976,
+        "y_cm": 35.60916101658269,
+        "heading_deg": 22.692107330296086
+      },
+      "after": {
+        "x_cm": 28.84216794984654,
+        "y_cm": 35.61806730039326,
+        "heading_deg": 21.175819483809683
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.84216794984654,
+          "y_cm": 35.61806730039326,
+          "heading_deg": 21.175819483809683
+        }
+      },
+      "separation_cm": 43.40391573714278,
+      "stop_confirmed": true
+    },
+    {
+      "step": 72,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17400000000,
+      "before": {
+        "x_cm": 28.84216794984654,
+        "y_cm": 35.61806730039326,
+        "heading_deg": 21.175819483809683
+      },
+      "after": {
+        "x_cm": 28.922737187605748,
+        "y_cm": 35.624844004330754,
+        "heading_deg": 19.65953163732328
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 28.922737187605748,
+          "y_cm": 35.624844004330754,
+          "heading_deg": 19.65953163732328
+        }
+      },
+      "separation_cm": 43.33251660398214,
+      "stop_confirmed": true
+    },
+    {
+      "step": 73,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17500000000,
+      "before": {
+        "x_cm": 28.922737187605748,
+        "y_cm": 35.624844004330754,
+        "heading_deg": 19.65953163732328
+      },
+      "after": {
+        "x_cm": 29.00345753270899,
+        "y_cm": 35.62948638257577,
+        "heading_deg": 18.143243790836877
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.00345753270899,
+          "y_cm": 35.62948638257577,
+          "heading_deg": 18.143243790836877
+        }
+      },
+      "separation_cm": 43.26218220464314,
+      "stop_confirmed": true
+    },
+    {
+      "step": 74,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17600000000,
+      "before": {
+        "x_cm": 29.00345753270899,
+        "y_cm": 35.62948638257577,
+        "heading_deg": 18.143243790836877
+      },
+      "after": {
+        "x_cm": 29.084272455583097,
+        "y_cm": 35.631991184006665,
+        "heading_deg": 16.626955944350474
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.084272455583097,
+          "y_cm": 35.631991184006665,
+          "heading_deg": 16.626955944350474
+        }
+      },
+      "separation_cm": 43.19296711570858,
+      "stop_confirmed": true
+    },
+    {
+      "step": 75,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17700000000,
+      "before": {
+        "x_cm": 29.084272455583097,
+        "y_cm": 35.631991184006665,
+        "heading_deg": 16.626955944350474
+      },
+      "after": {
+        "x_cm": 29.16512536042078,
+        "y_cm": 35.632356654476375,
+        "heading_deg": 15.110668097864073
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.16512536042078,
+          "y_cm": 35.632356654476375,
+          "heading_deg": 15.110668097864073
+        }
+      },
+      "separation_cm": 43.12492531432028,
+      "stop_confirmed": true
+    },
+    {
+      "step": 76,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17800000000,
+      "before": {
+        "x_cm": 29.16512536042078,
+        "y_cm": 35.632356654476375,
+        "heading_deg": 15.110668097864073
+      },
+      "after": {
+        "x_cm": 29.245959624815463,
+        "y_cm": 35.63058253804089,
+        "heading_deg": 13.594380251377672
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.245959624815463,
+          "y_cm": 35.63058253804089,
+          "heading_deg": 13.594380251377672
+        }
+      },
+      "separation_cm": 43.05811012491554,
+      "stop_confirmed": true
+    },
+    {
+      "step": 77,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 17900000000,
+      "before": {
+        "x_cm": 29.245959624815463,
+        "y_cm": 35.63058253804089,
+        "heading_deg": 13.594380251377672
+      },
+      "after": {
+        "x_cm": 29.326718639414718,
+        "y_cm": 35.62667007713846,
+        "heading_deg": 12.07809240489127
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.326718639414718,
+          "y_cm": 35.62667007713846,
+          "heading_deg": 12.07809240489127
+        }
+      },
+      "separation_cm": 42.99257416568354,
+      "stop_confirmed": true
+    },
+    {
+      "step": 78,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18000000000,
+      "before": {
+        "x_cm": 29.326718639414718,
+        "y_cm": 35.62667007713846,
+        "heading_deg": 12.07809240489127
+      },
+      "after": {
+        "x_cm": 29.4073458475646,
+        "y_cm": 35.62062201171953,
+        "heading_deg": 10.56180455840487
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.4073458475646,
+          "y_cm": 35.62062201171953,
+          "heading_deg": 10.56180455840487
+        }
+      },
+      "separation_cm": 42.9283692948229,
+      "stop_confirmed": true
+    },
+    {
+      "step": 79,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18100000000,
+      "before": {
+        "x_cm": 29.4073458475646,
+        "y_cm": 35.62062201171953,
+        "heading_deg": 10.56180455840487
+      },
+      "after": {
+        "x_cm": 29.487784784917032,
+        "y_cm": 35.61244257732788,
+        "heading_deg": 9.045516711918468
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.487784784917032,
+          "y_cm": 35.61244257732788,
+          "heading_deg": 9.045516711918468
+        }
+      },
+      "separation_cm": 42.865546556685686,
+      "stop_confirmed": true
+    },
+    {
+      "step": 80,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18200000000,
+      "before": {
+        "x_cm": 29.487784784917032,
+        "y_cm": 35.61244257732788,
+        "heading_deg": 9.045516711918468
+      },
+      "after": {
+        "x_cm": 29.567979118972588,
+        "y_cm": 35.60213750213446,
+        "heading_deg": 7.529228865432066
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.567979118972588,
+          "y_cm": 35.60213750213446,
+          "heading_deg": 7.529228865432066
+        }
+      },
+      "separation_cm": 42.80415612789726,
+      "stop_confirmed": true
+    },
+    {
+      "step": 81,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18300000000,
+      "before": {
+        "x_cm": 29.567979118972588,
+        "y_cm": 35.60213750213446,
+        "heading_deg": 7.529228865432066
+      },
+      "after": {
+        "x_cm": 29.647872688530903,
+        "y_cm": 35.58971400292583,
+        "heading_deg": 6.012941018945664
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.647872688530903,
+          "y_cm": 35.58971400292583,
+          "heading_deg": 6.012941018945664
+        }
+      },
+      "separation_cm": 42.74424726354483,
+      "stop_confirmed": true
+    },
+    {
+      "step": 82,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18400000000,
+      "before": {
+        "x_cm": 29.647872688530903,
+        "y_cm": 35.58971400292583,
+        "heading_deg": 6.012941018945664
+      },
+      "after": {
+        "x_cm": 29.727409543021146,
+        "y_cm": 35.57518078005017,
+        "heading_deg": 4.496653172459262
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.727409543021146,
+          "y_cm": 35.57518078005017,
+          "heading_deg": 4.496653172459262
+        }
+      },
+      "separation_cm": 42.685868243531104,
+      "stop_confirmed": true
+    },
+    {
+      "step": 83,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18500000000,
+      "before": {
+        "x_cm": 29.727409543021146,
+        "y_cm": 35.57518078005017,
+        "heading_deg": 4.496653172459262
+      },
+      "after": {
+        "x_cm": 29.806533981684986,
+        "y_cm": 35.5585480113243,
+        "heading_deg": 2.98036532597286
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.806533981684986,
+          "y_cm": 35.5585480113243,
+          "heading_deg": 2.98036532597286
+        }
+      },
+      "separation_cm": 42.62906631919273,
+      "stop_confirmed": true
+    },
+    {
+      "step": 84,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18600000000,
+      "before": {
+        "x_cm": 29.806533981684986,
+        "y_cm": 35.5585480113243,
+        "heading_deg": 2.98036532597286
+      },
+      "after": {
+        "x_cm": 29.885190592584586,
+        "y_cm": 35.539827344906,
+        "heading_deg": 1.4640774794864584
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.885190592584586,
+          "y_cm": 35.539827344906,
+          "heading_deg": 1.4640774794864584
+        }
+      },
+      "separation_cm": 42.573887660286196,
+      "stop_confirmed": true
+    },
+    {
+      "step": 85,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18700000000,
+      "before": {
+        "x_cm": 29.885190592584586,
+        "y_cm": 35.539827344906,
+        "heading_deg": 1.4640774794864584
+      },
+      "after": {
+        "x_cm": 29.96332429140836,
+        "y_cm": 35.519031891136684,
+        "heading_deg": 359.94778963300007
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 29.96332429140836,
+          "y_cm": 35.519031891136684,
+          "heading_deg": 359.94778963300007
+        }
+      },
+      "separation_cm": 42.520377302446505,
+      "stop_confirmed": true
+    },
+    {
+      "step": 86,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18800000000,
+      "before": {
+        "x_cm": 29.96332429140836,
+        "y_cm": 35.519031891136684,
+        "heading_deg": 359.94778963300007
+      },
+      "after": {
+        "x_cm": 30.04088036004727,
+        "y_cm": 35.496176213359995,
+        "heading_deg": 358.43150178651365
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.04088036004727,
+          "y_cm": 35.496176213359995,
+          "heading_deg": 358.43150178651365
+        }
+      },
+      "separation_cm": 42.468579095226374,
+      "stop_confirmed": true
+    },
+    {
+      "step": 87,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 18900000000,
+      "before": {
+        "x_cm": 30.04088036004727,
+        "y_cm": 35.496176213359995,
+        "heading_deg": 358.43150178651365
+      },
+      "after": {
+        "x_cm": 30.117804484914696,
+        "y_cm": 35.471276317722925,
+        "heading_deg": 356.91521394002723
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.117804484914696,
+          "y_cm": 35.471276317722925,
+          "heading_deg": 356.91521394002723
+        }
+      },
+      "separation_cm": 42.418535650825596,
+      "stop_confirmed": true
+    },
+    {
+      "step": 88,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19000000000,
+      "before": {
+        "x_cm": 30.117804484914696,
+        "y_cm": 35.471276317722925,
+        "heading_deg": 356.91521394002723
+      },
+      "after": {
+        "x_cm": 30.194042794982952,
+        "y_cm": 35.44434964196649,
+        "heading_deg": 355.3989260935408
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.194042794982952,
+          "y_cm": 35.44434964196649,
+          "heading_deg": 355.3989260935408
+        }
+      },
+      "separation_cm": 42.370288293622,
+      "stop_confirmed": true
+    },
+    {
+      "step": 89,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19100000000,
+      "before": {
+        "x_cm": 30.194042794982952,
+        "y_cm": 35.44434964196649,
+        "heading_deg": 355.3989260935408
+      },
+      "after": {
+        "x_cm": 30.269541899509946,
+        "y_cm": 35.41541504321383,
+        "heading_deg": 353.8826382470544
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.269541899509946,
+          "y_cm": 35.41541504321383,
+          "heading_deg": 353.8826382470544
+        }
+      },
+      "separation_cm": 42.32387701061651,
+      "stop_confirmed": true
+    },
+    {
+      "step": 90,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19200000000,
+      "before": {
+        "x_cm": 30.269541899509946,
+        "y_cm": 35.41541504321383,
+        "heading_deg": 353.8826382470544
+      },
+      "after": {
+        "x_cm": 30.34424892542944,
+        "y_cm": 35.38449278476429,
+        "heading_deg": 352.36635040056797
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.34424892542944,
+          "y_cm": 35.38449278476429,
+          "heading_deg": 352.36635040056797
+        }
+      },
+      "separation_cm": 42.279340402905746,
+      "stop_confirmed": true
+    },
+    {
+      "step": 91,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19300000000,
+      "before": {
+        "x_cm": 30.34424892542944,
+        "y_cm": 35.38449278476429,
+        "heading_deg": 352.36635040056797
+      },
+      "after": {
+        "x_cm": 30.41811155437879,
+        "y_cm": 35.3516045219028,
+        "heading_deg": 350.85006255408155
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.41811155437879,
+          "y_cm": 35.3516045219028,
+          "heading_deg": 350.85006255408155
+        }
+      },
+      "separation_cm": 42.23671563829582,
+      "stop_confirmed": true
+    },
+    {
+      "step": 92,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19400000000,
+      "before": {
+        "x_cm": 30.41811155437879,
+        "y_cm": 35.3516045219028,
+        "heading_deg": 350.85006255408155
+      },
+      "after": {
+        "x_cm": 30.49107805933822,
+        "y_cm": 35.316773286734325,
+        "heading_deg": 349.3337747075951
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.49107805933822,
+          "y_cm": 35.316773286734325,
+          "heading_deg": 349.3337747075951
+        }
+      },
+      "separation_cm": 42.19603840517104,
+      "stop_confirmed": true
+    },
+    {
+      "step": 93,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19500000000,
+      "before": {
+        "x_cm": 30.49107805933822,
+        "y_cm": 35.316773286734325,
+        "heading_deg": 349.3337747075951
+      },
+      "after": {
+        "x_cm": 30.56309734085597,
+        "y_cm": 35.2800234720542,
+        "heading_deg": 347.8174868611087
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.56309734085597,
+          "y_cm": 35.2800234720542,
+          "heading_deg": 347.8174868611087
+        }
+      },
+      "separation_cm": 42.15734286773042,
+      "stop_confirmed": true
+    },
+    {
+      "step": 94,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19600000000,
+      "before": {
+        "x_cm": 30.56309734085597,
+        "y_cm": 35.2800234720542,
+        "heading_deg": 347.8174868611087
+      },
+      "after": {
+        "x_cm": 30.634118962833934,
+        "y_cm": 35.24138081426549,
+        "heading_deg": 346.3011990146223
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.634118962833934,
+          "y_cm": 35.24138081426549,
+          "heading_deg": 346.3011990146223
+        }
+      },
+      "separation_cm": 42.12066162270401,
+      "stop_confirmed": true
+    },
+    {
+      "step": 95,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19700000000,
+      "before": {
+        "x_cm": 30.634118962833934,
+        "y_cm": 35.24138081426549,
+        "heading_deg": 346.3011990146223
+      },
+      "after": {
+        "x_cm": 30.704093187848784,
+        "y_cm": 35.200872375355466,
+        "heading_deg": 344.78491116813586
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.704093187848784,
+          "y_cm": 35.200872375355466,
+          "heading_deg": 344.78491116813586
+        }
+      },
+      "separation_cm": 42.086025657659334,
+      "stop_confirmed": true
+    },
+    {
+      "step": 96,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19800000000,
+      "before": {
+        "x_cm": 30.704093187848784,
+        "y_cm": 35.200872375355466,
+        "heading_deg": 344.78491116813586
+      },
+      "after": {
+        "x_cm": 30.77297101198375,
+        "y_cm": 35.158526523943685,
+        "heading_deg": 343.26862332164944
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.77297101198375,
+          "y_cm": 35.158526523943685,
+          "heading_deg": 343.26862332164944
+        }
+      },
+      "separation_cm": 42.05346431100607,
+      "stop_confirmed": true
+    },
+    {
+      "step": 97,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 19900000000,
+      "before": {
+        "x_cm": 30.77297101198375,
+        "y_cm": 35.158526523943685,
+        "heading_deg": 343.26862332164944
+      },
+      "after": {
+        "x_cm": 30.840704199146753,
+        "y_cm": 35.11437291541508,
+        "heading_deg": 341.752335475163
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 30.840704199146753,
+          "y_cm": 35.11437291541508,
+          "heading_deg": 341.752335475163
+        }
+      },
+      "separation_cm": 42.023005233804646,
+      "stop_confirmed": true
+    },
+    {
+      "step": 98,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20000000000,
+      "before": {
+        "x_cm": 30.840704199146753,
+        "y_cm": 35.11437291541508,
+        "heading_deg": 341.752335475163
+      },
+      "after": {
+        "x_cm": 32.08988665730649,
+        "y_cm": 34.66530868670004,
+        "heading_deg": 341.6842665715899
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 32.08988665730649,
+          "y_cm": 34.66530868670004,
+          "heading_deg": 341.6842665715899
+        }
+      },
+      "separation_cm": 41.268112155992576,
+      "stop_confirmed": true
+    },
+    {
+      "step": 99,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20100000000,
+      "before": {
+        "x_cm": 32.08988665730649,
+        "y_cm": 34.66530868670004,
+        "heading_deg": 341.6842665715899
+      },
+      "after": {
+        "x_cm": 33.338534733841996,
+        "y_cm": 34.21476071339463,
+        "heading_deg": 341.61619766801675
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 33.338534733841996,
+          "y_cm": 34.21476071339463,
+          "heading_deg": 341.61619766801675
+        }
+      },
+      "separation_cm": 40.54396995069881,
+      "stop_confirmed": true
+    },
+    {
+      "step": 100,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20200000000,
+      "before": {
+        "x_cm": 33.338534733841996,
+        "y_cm": 34.21476071339463,
+        "heading_deg": 341.61619766801675
+      },
+      "after": {
+        "x_cm": 34.58664666640294,
+        "y_cm": 33.76272963140532,
+        "heading_deg": 341.5481287644436
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 34.58664666640294,
+          "y_cm": 33.76272963140532,
+          "heading_deg": 341.5481287644436
+        }
+      },
+      "separation_cm": 39.85225599420845,
+      "stop_confirmed": true
+    },
+    {
+      "step": 101,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20300000000,
+      "before": {
+        "x_cm": 34.58664666640294,
+        "y_cm": 33.76272963140532,
+        "heading_deg": 341.5481287644436
+      },
+      "after": {
+        "x_cm": 35.83422069339569,
+        "y_cm": 33.309216078731836,
+        "heading_deg": 341.4800598608705
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 35.83422069339569,
+          "y_cm": 33.309216078731836,
+          "heading_deg": 341.4800598608705
+        }
+      },
+      "separation_cm": 39.19468822179684,
+      "stop_confirmed": true
+    },
+    {
+      "step": 102,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20400000000,
+      "before": {
+        "x_cm": 35.83422069339569,
+        "y_cm": 33.309216078731836,
+        "heading_deg": 341.4800598608705
+      },
+      "after": {
+        "x_cm": 37.081255053985835,
+        "y_cm": 32.85422069546627,
+        "heading_deg": 341.41199095729735
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 37.081255053985835,
+          "y_cm": 32.85422069546627,
+          "heading_deg": 341.41199095729735
+        }
+      },
+      "separation_cm": 38.57301393013124,
+      "stop_confirmed": true
+    },
+    {
+      "step": 103,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20500000000,
+      "before": {
+        "x_cm": 37.081255053985835,
+        "y_cm": 32.85422069546627,
+        "heading_deg": 341.41199095729735
+      },
+      "after": {
+        "x_cm": 37.14752216441904,
+        "y_cm": 32.80789580081782,
+        "heading_deg": 339.8957031108109
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 37.14752216441904,
+          "y_cm": 32.80789580081782,
+          "heading_deg": 339.8957031108109
+        }
+      },
+      "separation_cm": 38.5560816703084,
+      "stop_confirmed": true
+    },
+    {
+      "step": 104,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20600000000,
+      "before": {
+        "x_cm": 37.14752216441904,
+        "y_cm": 32.80789580081782,
+        "heading_deg": 339.8957031108109
+      },
+      "after": {
+        "x_cm": 38.381499746167094,
+        "y_cm": 32.31859546050662,
+        "heading_deg": 339.8276342072378
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 38.381499746167094,
+          "y_cm": 32.31859546050662,
+          "heading_deg": 339.8276342072378
+        }
+      },
+      "separation_cm": 38.00654802722557,
+      "stop_confirmed": true
+    },
+    {
+      "step": 105,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20700000000,
+      "before": {
+        "x_cm": 38.381499746167094,
+        "y_cm": 32.31859546050662,
+        "heading_deg": 339.8276342072378
+      },
+      "after": {
+        "x_cm": 39.61489515546605,
+        "y_cm": 31.827829467791464,
+        "heading_deg": 339.75956530366466
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 39.61489515546605,
+          "y_cm": 31.827829467791464,
+          "heading_deg": 339.75956530366466
+        }
+      },
+      "separation_cm": 37.49744131717444,
+      "stop_confirmed": true
+    },
+    {
+      "step": 106,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20800000000,
+      "before": {
+        "x_cm": 39.61489515546605,
+        "y_cm": 31.827829467791464,
+        "heading_deg": 339.75956530366466
+      },
+      "after": {
+        "x_cm": 40.84770665149328,
+        "y_cm": 31.335598515342785,
+        "heading_deg": 339.6914964000915
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 40.84770665149328,
+          "y_cm": 31.335598515342785,
+          "heading_deg": 339.6914964000915
+        }
+      },
+      "separation_cm": 37.030429719202516,
+      "stop_confirmed": true
+    },
+    {
+      "step": 107,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 20900000000,
+      "before": {
+        "x_cm": 40.84770665149328,
+        "y_cm": 31.335598515342785,
+        "heading_deg": 339.6914964000915
+      },
+      "after": {
+        "x_cm": 42.07993249425031,
+        "y_cm": 30.841903297898682,
+        "heading_deg": 339.6234274965184
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 42.07993249425031,
+          "y_cm": 30.841903297898682,
+          "heading_deg": 339.6234274965184
+        }
+      },
+      "separation_cm": 36.607125011832345,
+      "stop_confirmed": true
+    },
+    {
+      "step": 108,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21000000000,
+      "before": {
+        "x_cm": 42.07993249425031,
+        "y_cm": 30.841903297898682,
+        "heading_deg": 339.6234274965184
+      },
+      "after": {
+        "x_cm": 43.31157094456523,
+        "y_cm": 30.34674451226392,
+        "heading_deg": 339.55535859294525
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 43.31157094456523,
+          "y_cm": 30.34674451226392,
+          "heading_deg": 339.55535859294525
+        }
+      },
+      "separation_cm": 36.22905986441614,
+      "stop_confirmed": true
+    },
+    {
+      "step": 109,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21100000000,
+      "before": {
+        "x_cm": 43.31157094456523,
+        "y_cm": 30.34674451226392,
+        "heading_deg": 339.55535859294525
+      },
+      "after": {
+        "x_cm": 44.54262026409522,
+        "y_cm": 29.850122857308968,
+        "heading_deg": 339.4872896893721
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 44.54262026409522,
+          "y_cm": 29.850122857308968,
+          "heading_deg": 339.4872896893721
+        }
+      },
+      "separation_cm": 35.897664201686396,
+      "stop_confirmed": true
+    },
+    {
+      "step": 110,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21200000000,
+      "before": {
+        "x_cm": 44.54262026409522,
+        "y_cm": 29.850122857308968,
+        "heading_deg": 339.4872896893721
+      },
+      "after": {
+        "x_cm": 45.77307871532893,
+        "y_cm": 29.35203903396898,
+        "heading_deg": 339.419220785799
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 45.77307871532893,
+          "y_cm": 29.35203903396898,
+          "heading_deg": 339.419220785799
+        }
+      },
+      "separation_cm": 35.61424132002272,
+      "stop_confirmed": true
+    },
+    {
+      "step": 111,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21300000000,
+      "before": {
+        "x_cm": 45.77307871532893,
+        "y_cm": 29.35203903396898,
+        "heading_deg": 339.419220785799
+      },
+      "after": {
+        "x_cm": 47.002944561588976,
+        "y_cm": 28.852493745242835,
+        "heading_deg": 339.35115188222585
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 47.002944561588976,
+          "y_cm": 28.852493745242835,
+          "heading_deg": 339.35115188222585
+        }
+      },
+      "separation_cm": 35.37994454853379,
+      "stop_confirmed": true
+    },
+    {
+      "step": 112,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21400000000,
+      "before": {
+        "x_cm": 47.002944561588976,
+        "y_cm": 28.852493745242835,
+        "heading_deg": 339.35115188222585
+      },
+      "after": {
+        "x_cm": 47.06750293649418,
+        "y_cm": 28.80381580343183,
+        "heading_deg": 337.83486403573943
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 47.06750293649418,
+          "y_cm": 28.80381580343183,
+          "heading_deg": 337.83486403573943
+        }
+      },
+      "separation_cm": 35.38820831207607,
+      "stop_confirmed": true
+    },
+    {
+      "step": 113,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21500000000,
+      "before": {
+        "x_cm": 47.06750293649418,
+        "y_cm": 28.80381580343183,
+        "heading_deg": 337.83486403573943
+      },
+      "after": {
+        "x_cm": 48.283086819646556,
+        "y_cm": 28.27045727644869,
+        "heading_deg": 337.7667951321663
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 48.283086819646556,
+          "y_cm": 28.27045727644869,
+          "heading_deg": 337.7667951321663
+        }
+      },
+      "separation_cm": 35.24194461700482,
+      "stop_confirmed": true
+    },
+    {
+      "step": 114,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21600000000,
+      "before": {
+        "x_cm": 48.283086819646556,
+        "y_cm": 28.27045727644869,
+        "heading_deg": 337.7667951321663
+      },
+      "after": {
+        "x_cm": 49.49803620104996,
+        "y_cm": 27.735654980349555,
+        "heading_deg": 337.69872622859316
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 49.49803620104996,
+          "y_cm": 27.735654980349555,
+          "heading_deg": 337.69872622859316
+        }
+      },
+      "separation_cm": 35.14682004407809,
+      "stop_confirmed": true
+    },
+    {
+      "step": 115,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21700000000,
+      "before": {
+        "x_cm": 49.49803620104996,
+        "y_cm": 27.735654980349555,
+        "heading_deg": 337.69872622859316
+      },
+      "after": {
+        "x_cm": 50.71234936591663,
+        "y_cm": 27.199409669958005,
+        "heading_deg": 337.63065732502
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 50.71234936591663,
+          "y_cm": 27.199409669958005,
+          "heading_deg": 337.63065732502
+        }
+      },
+      "separation_cm": 35.10325046854737,
+      "stop_confirmed": true
+    },
+    {
+      "step": 116,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21800000000,
+      "before": {
+        "x_cm": 50.71234936591663,
+        "y_cm": 27.199409669958005,
+        "heading_deg": 337.63065732502
+      },
+      "after": {
+        "x_cm": 51.92602460035674,
+        "y_cm": 26.6617221021343,
+        "heading_deg": 337.5625884214469
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 51.92602460035674,
+          "y_cm": 26.6617221021343,
+          "heading_deg": 337.5625884214469
+        }
+      },
+      "separation_cm": 35.111427875384194,
+      "stop_confirmed": true
+    },
+    {
+      "step": 117,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 21900000000,
+      "before": {
+        "x_cm": 51.92602460035674,
+        "y_cm": 26.6617221021343,
+        "heading_deg": 337.5625884214469
+      },
+      "after": {
+        "x_cm": 51.98903222358741,
+        "y_cm": 26.611052928032304,
+        "heading_deg": 336.04630057496047
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 51.98903222358741,
+          "y_cm": 26.611052928032304,
+          "heading_deg": 336.04630057496047
+        }
+      },
+      "separation_cm": 35.13427017441513,
+      "stop_confirmed": true
+    },
+    {
+      "step": 118,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 22000000000,
+      "before": {
+        "x_cm": 51.98903222358741,
+        "y_cm": 26.611052928032304,
+        "heading_deg": 336.04630057496047
+      },
+      "after": {
+        "x_cm": 53.18737709945706,
+        "y_cm": 26.04001435336121,
+        "heading_deg": 335.97823167138733
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 53.18737709945706,
+          "y_cm": 26.04001435336121,
+          "heading_deg": 335.97823167138733
+        }
+      },
+      "separation_cm": 35.23208558320255,
+      "stop_confirmed": true
+    },
+    {
+      "step": 119,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 22100000000,
+      "before": {
+        "x_cm": 53.18737709945706,
+        "y_cm": 26.04001435336121,
+        "heading_deg": 335.97823167138733
+      },
+      "after": {
+        "x_cm": 53.24895969724221,
+        "y_cm": 25.987622470026214,
+        "heading_deg": 334.4619438249009
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 53.24895969724221,
+          "y_cm": 25.987622470026214,
+          "heading_deg": 334.4619438249009
+        }
+      },
+      "separation_cm": 35.260104277847695,
+      "stop_confirmed": true
+    },
+    {
+      "step": 120,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 22200000000,
+      "before": {
+        "x_cm": 53.24895969724221,
+        "y_cm": 25.987622470026214,
+        "heading_deg": 334.4619438249009
+      },
+      "after": {
+        "x_cm": 54.431057962739665,
+        "y_cm": 25.383669503319908,
+        "heading_deg": 334.3938749213278
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 65.33900591245859,
+          "y_cm": 59.11020896623187,
+          "heading_deg": 128.3340815634842
+        },
+        "1": {
+          "x_cm": 54.431057962739665,
+          "y_cm": 25.383669503319908,
+          "heading_deg": 334.3938749213278
+        }
+      },
+      "separation_cm": 35.44661891657842,
+      "stop_confirmed": true
+    }
+  ],
+  "authorized_impulses": 120,
+  "confirmed_stops": 120,
+  "nominal_motor_duration_ms": 21200,
+  "result": "PASS",
+  "minimum_robot_separation_cm": 35.10325046854737,
+  "required_separation_cm": 27.922657244846754,
+  "final_supervisor_state": "COMPLETED",
+  "coordinator_events": [
+    {
+      "event": "EXECUTORS_INITIALIZED",
+      "timestamp_ns": 1000000000
+    },
+    {
+      "event": "SUPERVISOR_ARM",
+      "timestamp_ns": 1000000000,
+      "decision": {
+        "state": "READY",
+        "reason": "SIMULATED_ARM_ACCEPTED",
+        "simulated_motion_authorized": false,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": null,
+        "frame_id": 0,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 2,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1000000000,
+      "robot_id": "0",
+      "command_id": "virtual-1",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 13,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1500000000,
+      "robot_id": "0",
+      "command_id": "virtual-2",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 24,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2000000000,
+      "robot_id": "0",
+      "command_id": "virtual-3",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 35,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2500000000,
+      "robot_id": "0",
+      "command_id": "virtual-4",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 46,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3000000000,
+      "robot_id": "0",
+      "command_id": "virtual-5",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 57,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3500000000,
+      "robot_id": "0",
+      "command_id": "virtual-6",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 68,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4000000000,
+      "robot_id": "0",
+      "command_id": "virtual-7",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 79,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4500000000,
+      "robot_id": "0",
+      "command_id": "virtual-8",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 90,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5000000000,
+      "robot_id": "0",
+      "command_id": "virtual-9",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 101,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5500000000,
+      "robot_id": "0",
+      "command_id": "virtual-10",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 112,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6000000000,
+      "robot_id": "0",
+      "command_id": "virtual-11",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 123,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6500000000,
+      "robot_id": "0",
+      "command_id": "virtual-12",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 134,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7000000000,
+      "robot_id": "0",
+      "command_id": "virtual-13",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 145,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7500000000,
+      "robot_id": "0",
+      "command_id": "virtual-14",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 156,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8000000000,
+      "robot_id": "0",
+      "command_id": "virtual-15",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 167,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8500000000,
+      "robot_id": "0",
+      "command_id": "virtual-16",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 178,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9000000000,
+      "robot_id": "0",
+      "command_id": "virtual-17",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 189,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9500000000,
+      "robot_id": "0",
+      "command_id": "virtual-18",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 10000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 10000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 200,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 10000000000,
+      "robot_id": "0",
+      "command_id": "virtual-19",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 10500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 10500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 211,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 10500000000,
+      "robot_id": "0",
+      "command_id": "virtual-20",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 11000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 11000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 222,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 11000000000,
+      "robot_id": "0",
+      "command_id": "virtual-21",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 11500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 11500000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 233,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 11500000000,
+      "robot_id": "0",
+      "command_id": "virtual-22",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 12000000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 12000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 244,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 12000000000,
+      "robot_id": "0",
+      "command_id": "virtual-23",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 12500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 12500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 255,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 12500000000,
+      "robot_id": "1",
+      "command_id": "virtual-24",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 12600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 12600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 258,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 12600000000,
+      "robot_id": "1",
+      "command_id": "virtual-25",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 12700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 12700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 261,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 12700000000,
+      "robot_id": "1",
+      "command_id": "virtual-26",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 12800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 12800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 264,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 12800000000,
+      "robot_id": "1",
+      "command_id": "virtual-27",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 12900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 12900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 267,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 12900000000,
+      "robot_id": "1",
+      "command_id": "virtual-28",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 270,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13000000000,
+      "robot_id": "1",
+      "command_id": "virtual-29",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 273,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13100000000,
+      "robot_id": "1",
+      "command_id": "virtual-30",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 276,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13200000000,
+      "robot_id": "1",
+      "command_id": "virtual-31",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 279,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13300000000,
+      "robot_id": "1",
+      "command_id": "virtual-32",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 282,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13400000000,
+      "robot_id": "1",
+      "command_id": "virtual-33",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 285,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13500000000,
+      "robot_id": "1",
+      "command_id": "virtual-34",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 288,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13600000000,
+      "robot_id": "1",
+      "command_id": "virtual-35",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 291,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13700000000,
+      "robot_id": "1",
+      "command_id": "virtual-36",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 294,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13800000000,
+      "robot_id": "1",
+      "command_id": "virtual-37",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 13900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 13900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 297,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 13900000000,
+      "robot_id": "1",
+      "command_id": "virtual-38",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 300,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14000000000,
+      "robot_id": "1",
+      "command_id": "virtual-39",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 303,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14100000000,
+      "robot_id": "1",
+      "command_id": "virtual-40",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 306,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14200000000,
+      "robot_id": "1",
+      "command_id": "virtual-41",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 309,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14300000000,
+      "robot_id": "1",
+      "command_id": "virtual-42",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 312,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14400000000,
+      "robot_id": "1",
+      "command_id": "virtual-43",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 315,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14500000000,
+      "robot_id": "1",
+      "command_id": "virtual-44",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 318,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14600000000,
+      "robot_id": "1",
+      "command_id": "virtual-45",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 321,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14700000000,
+      "robot_id": "1",
+      "command_id": "virtual-46",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 324,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14800000000,
+      "robot_id": "1",
+      "command_id": "virtual-47",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 14900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 14900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 327,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 14900000000,
+      "robot_id": "1",
+      "command_id": "virtual-48",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 330,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15000000000,
+      "robot_id": "1",
+      "command_id": "virtual-49",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 333,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15100000000,
+      "robot_id": "1",
+      "command_id": "virtual-50",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 336,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15200000000,
+      "robot_id": "1",
+      "command_id": "virtual-51",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 339,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15300000000,
+      "robot_id": "1",
+      "command_id": "virtual-52",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 342,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15400000000,
+      "robot_id": "1",
+      "command_id": "virtual-53",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 345,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15500000000,
+      "robot_id": "1",
+      "command_id": "virtual-54",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 348,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15600000000,
+      "robot_id": "1",
+      "command_id": "virtual-55",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 351,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15700000000,
+      "robot_id": "1",
+      "command_id": "virtual-56",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 354,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15800000000,
+      "robot_id": "1",
+      "command_id": "virtual-57",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 15900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 15900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 357,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 15900000000,
+      "robot_id": "1",
+      "command_id": "virtual-58",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 360,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16000000000,
+      "robot_id": "1",
+      "command_id": "virtual-59",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 363,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16100000000,
+      "robot_id": "1",
+      "command_id": "virtual-60",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 366,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16200000000,
+      "robot_id": "1",
+      "command_id": "virtual-61",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 369,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16300000000,
+      "robot_id": "1",
+      "command_id": "virtual-62",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 372,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16400000000,
+      "robot_id": "1",
+      "command_id": "virtual-63",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 375,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16500000000,
+      "robot_id": "1",
+      "command_id": "virtual-64",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 378,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16600000000,
+      "robot_id": "1",
+      "command_id": "virtual-65",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 381,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16700000000,
+      "robot_id": "1",
+      "command_id": "virtual-66",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 384,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16800000000,
+      "robot_id": "1",
+      "command_id": "virtual-67",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 16900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 16900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 387,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 16900000000,
+      "robot_id": "1",
+      "command_id": "virtual-68",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 390,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17000000000,
+      "robot_id": "1",
+      "command_id": "virtual-69",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 393,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17100000000,
+      "robot_id": "1",
+      "command_id": "virtual-70",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 396,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17200000000,
+      "robot_id": "1",
+      "command_id": "virtual-71",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 399,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17300000000,
+      "robot_id": "1",
+      "command_id": "virtual-72",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 402,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17400000000,
+      "robot_id": "1",
+      "command_id": "virtual-73",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 405,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17500000000,
+      "robot_id": "1",
+      "command_id": "virtual-74",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 408,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17600000000,
+      "robot_id": "1",
+      "command_id": "virtual-75",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 411,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17700000000,
+      "robot_id": "1",
+      "command_id": "virtual-76",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 414,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17800000000,
+      "robot_id": "1",
+      "command_id": "virtual-77",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 17900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 17900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 417,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 17900000000,
+      "robot_id": "1",
+      "command_id": "virtual-78",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 420,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18000000000,
+      "robot_id": "1",
+      "command_id": "virtual-79",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 423,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18100000000,
+      "robot_id": "1",
+      "command_id": "virtual-80",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 426,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18200000000,
+      "robot_id": "1",
+      "command_id": "virtual-81",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 429,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18300000000,
+      "robot_id": "1",
+      "command_id": "virtual-82",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 432,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18400000000,
+      "robot_id": "1",
+      "command_id": "virtual-83",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 435,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18500000000,
+      "robot_id": "1",
+      "command_id": "virtual-84",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 438,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18600000000,
+      "robot_id": "1",
+      "command_id": "virtual-85",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 441,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18700000000,
+      "robot_id": "1",
+      "command_id": "virtual-86",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 444,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18800000000,
+      "robot_id": "1",
+      "command_id": "virtual-87",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 18900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 18900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 447,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 18900000000,
+      "robot_id": "1",
+      "command_id": "virtual-88",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 450,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19000000000,
+      "robot_id": "1",
+      "command_id": "virtual-89",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 453,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19100000000,
+      "robot_id": "1",
+      "command_id": "virtual-90",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 456,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19200000000,
+      "robot_id": "1",
+      "command_id": "virtual-91",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 459,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19300000000,
+      "robot_id": "1",
+      "command_id": "virtual-92",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 462,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19400000000,
+      "robot_id": "1",
+      "command_id": "virtual-93",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 465,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19500000000,
+      "robot_id": "1",
+      "command_id": "virtual-94",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 468,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19600000000,
+      "robot_id": "1",
+      "command_id": "virtual-95",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 471,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19700000000,
+      "robot_id": "1",
+      "command_id": "virtual-96",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 474,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19800000000,
+      "robot_id": "1",
+      "command_id": "virtual-97",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 19900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 19900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 477,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 19900000000,
+      "robot_id": "1",
+      "command_id": "virtual-98",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 480,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20000000000,
+      "robot_id": "1",
+      "command_id": "virtual-99",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 483,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20100000000,
+      "robot_id": "1",
+      "command_id": "virtual-100",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 486,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20200000000,
+      "robot_id": "1",
+      "command_id": "virtual-101",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 489,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20300000000,
+      "robot_id": "1",
+      "command_id": "virtual-102",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 492,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20400000000,
+      "robot_id": "1",
+      "command_id": "virtual-103",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 495,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20500000000,
+      "robot_id": "1",
+      "command_id": "virtual-104",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 498,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20600000000,
+      "robot_id": "1",
+      "command_id": "virtual-105",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 501,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20700000000,
+      "robot_id": "1",
+      "command_id": "virtual-106",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 504,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20800000000,
+      "robot_id": "1",
+      "command_id": "virtual-107",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 20900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 20900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 507,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 20900000000,
+      "robot_id": "1",
+      "command_id": "virtual-108",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 510,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21000000000,
+      "robot_id": "1",
+      "command_id": "virtual-109",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 513,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21100000000,
+      "robot_id": "1",
+      "command_id": "virtual-110",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 516,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21200000000,
+      "robot_id": "1",
+      "command_id": "virtual-111",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 519,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21300000000,
+      "robot_id": "1",
+      "command_id": "virtual-112",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 522,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21400000000,
+      "robot_id": "1",
+      "command_id": "virtual-113",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 525,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21500000000,
+      "robot_id": "1",
+      "command_id": "virtual-114",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 528,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21600000000,
+      "robot_id": "1",
+      "command_id": "virtual-115",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 531,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21700000000,
+      "robot_id": "1",
+      "command_id": "virtual-116",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 534,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21800000000,
+      "robot_id": "1",
+      "command_id": "virtual-117",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 21900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 21900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 537,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 21900000000,
+      "robot_id": "1",
+      "command_id": "virtual-118",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 22000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 22000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 540,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 22000000000,
+      "robot_id": "1",
+      "command_id": "virtual-119",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 22100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 22100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 543,
+        "session": "EXP40CD_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 22100000000,
+      "robot_id": "1",
+      "command_id": "virtual-120",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 22200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SIMULATION_COMPLETED",
+      "timestamp_ns": 22200000000
+    }
+  ],
+  "final_poses": {
+    "0": {
+      "x_cm": 65.33900591245859,
+      "y_cm": 59.11020896623187,
+      "heading_deg": 128.3340815634842
+    },
+    "1": {
+      "x_cm": 54.431057962739665,
+      "y_cm": 25.383669503319908,
+      "heading_deg": 334.3938749213278
+    }
+  },
+  "final_executor_status": {
+    "0": {
+      "robot_id": "0",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": "virtual-23",
+      "simulated": true,
+      "physical_motion_authorized": false
+    },
+    "1": {
+      "robot_id": "1",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": "virtual-120",
+      "simulated": true,
+      "physical_motion_authorized": false
+    }
+  },
+  "elapsed_computation_seconds": 0.029871000999264652
+}

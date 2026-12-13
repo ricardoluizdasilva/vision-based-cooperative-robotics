@@ -1,0 +1,209 @@
+{
+  "version": "V420.4.5a",
+  "multi_object_scene": true,
+  "object_catalog": "V420.4.5a",
+  "raw_objects": [
+    {
+      "object_id": 0,
+      "class_id": 41,
+      "class_name": "cup",
+      "confidence": 0.8193372488021851,
+      "bbox_px": [
+        1631.3304443359375,
+        600.4783935546875,
+        1820.233154296875,
+        762.4644775390625
+      ],
+      "contact_point_px": [
+        1725.7817993164062,
+        762.4644775390625
+      ],
+      "position_cm": [
+        32.942149173982216,
+        104.35118725375924
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    },
+    {
+      "object_id": 1,
+      "class_id": 39,
+      "class_name": "bottle",
+      "confidence": 0.16661487519741058,
+      "bbox_px": [
+        2401.0791015625,
+        510.60693359375,
+        2522.669921875,
+        778.2313232421875
+      ],
+      "contact_point_px": [
+        2461.87451171875,
+        778.2313232421875
+      ],
+      "position_cm": [
+        77.3061391380242,
+        101.65460479458368
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    }
+  ],
+  "retained_objects": [
+    {
+      "object_id": 0,
+      "class_id": 41,
+      "class_name": "cup",
+      "confidence": 0.8193372488021851,
+      "bbox_px": [
+        1631.3304443359375,
+        600.4783935546875,
+        1820.233154296875,
+        762.4644775390625
+      ],
+      "contact_point_px": [
+        1725.7817993164062,
+        762.4644775390625
+      ],
+      "position_cm": [
+        32.942149173982216,
+        104.35118725375924
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    },
+    {
+      "object_id": 1,
+      "class_id": 39,
+      "class_name": "bottle",
+      "confidence": 0.16661487519741058,
+      "bbox_px": [
+        2401.0791015625,
+        510.60693359375,
+        2522.669921875,
+        778.2313232421875
+      ],
+      "contact_point_px": [
+        2461.87451171875,
+        778.2313232421875
+      ],
+      "position_cm": [
+        77.3061391380242,
+        101.65460479458368
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    }
+  ],
+  "suppressed_detections": [],
+  "duplicate_resolution_experimental": true,
+  "mission_id": "V420_MISSION_20261208_210450_514926",
+  "result": "PASS",
+  "source_image": "/dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V420_MISSION_20261208_210450_514926.jpg",
+  "source_perception": "/dados/projetos/robotica/cooperative-navigation/evidencias/objetos/V420_MISSION_20261208_210450_514926.json",
+  "historical_perception": false,
+  "robot_id": "1",
+  "poses": {
+    "0": {
+      "x_cm": 79.24987065756866,
+      "y_cm": 43.12193579249146,
+      "heading_deg": 263.3930943248952
+    },
+    "1": {
+      "x_cm": 28.12734673553746,
+      "y_cm": 34.83557454135923,
+      "heading_deg": 90.54214588200136
+    }
+  },
+  "target": {
+    "object_id": 0,
+    "class_id": 41,
+    "class_name": "cup",
+    "confidence": 0.8193372488021851,
+    "bbox_px": [
+      1631.3304443359375,
+      600.4783935546875,
+      1820.233154296875,
+      762.4644775390625
+    ],
+    "contact_point_px": [
+      1725.7817993164062,
+      762.4644775390625
+    ],
+    "position_cm": [
+      32.942149173982216,
+      104.35118725375924
+    ],
+    "inside_arena": true,
+    "target_candidate": true,
+    "physical_validation_completed": false
+  },
+  "target_radius_cm": 8.75,
+  "robot_radius_cm": 17.2148689758295,
+  "arena": {
+    "width_cm": 100.0,
+    "length_cm": 130.0,
+    "cell_size_cm": 5.0
+  },
+  "obstacles": [
+    {
+      "name": "Thymio",
+      "center_cm": [
+        79.24987065756866,
+        43.12193579249146
+      ],
+      "radius_cm": 10.707788269017254
+    },
+    {
+      "name": "cup",
+      "object_id": 0,
+      "center_cm": [
+        32.942149173982216,
+        104.35118725375924
+      ],
+      "radius_cm": 8.75,
+      "physical_radius_cm": 5.75,
+      "safety_margin_cm": 3.0
+    },
+    {
+      "name": "bottle",
+      "object_id": 1,
+      "center_cm": [
+        77.3061391380242,
+        101.65460479458368
+      ],
+      "radius_cm": 5.5,
+      "physical_radius_cm": 2.5,
+      "safety_margin_cm": 3.0
+    }
+  ],
+  "plan": {
+    "goal_cm": [
+      32.94214917398221,
+      73.38631827792973
+    ],
+    "target_heading_deg": 89.99999999999999,
+    "approach_angle_deg": 270,
+    "path_cm": [
+      [
+        28.12734673553746,
+        34.83557454135923
+      ],
+      [
+        32.94214917398221,
+        73.38631827792973
+      ]
+    ],
+    "path_length_cm": 38.850253090089176,
+    "approach_distance_cm": 30.9648689758295,
+    "feasible_candidates": 9,
+    "collision_free_in_model": true,
+    "navigation_authorized": false
+  },
+  "physical_position_validated": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

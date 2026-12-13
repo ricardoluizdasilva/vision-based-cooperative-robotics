@@ -1,0 +1,58 @@
+{
+    "status": "simulation_only",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T145052_065249Z/arena.jpg",
+    "decisao": {
+        "status": "simulation_only",
+        "robot_position_cm": [
+            11.314097789675008,
+            41.19194656453629
+        ],
+        "robot_heading_deg": 45.99347698498207,
+        "target_class": "cup",
+        "target_confidence": 0.8841179013252258,
+        "target_position_cm": [
+            32.68676486115688,
+            5.863460219705986
+        ],
+        "delta_x_cm": 21.37266707148187,
+        "delta_y_cm": -35.3284863448303,
+        "distance_to_target_cm": 41.29034808723785,
+        "target_heading_deg": -58.82732880236151,
+        "heading_error_deg": -104.82080578734357,
+        "stop_distance_cm": 22.0,
+        "angle_tolerance_deg": 10.0,
+        "decision": "TURN_RIGHT",
+        "impulse": {
+            "motor_esquerdo": 100,
+            "motor_direito": -100,
+            "duracao_s": 0.5
+        },
+        "motores_acionados": false,
+        "autorizacao_fisica": false
+    },
+    "verificacao": {
+        "centro_inicial_cm": [
+            11.314097789675008,
+            41.19194656453629
+        ],
+        "centro_previsto_cm": [
+            11.314097789675008,
+            41.19194656453629
+        ],
+        "deslocamento_previsto_cm": 0.0,
+        "seguranca": {
+            "status": "simulation_only",
+            "geometria_aceite": false,
+            "autorizacao_fisica": false,
+            "motivos": [
+                "Envolvente orientada fora da margem"
+            ],
+            "margem_cm": 5.5,
+            "giro_maximo_hipotetico_deg": 30.0,
+            "aviso": "Modelo experimental; deriva e erros nao limitados por validacao independente."
+        }
+    },
+    "motores_acionados": false,
+    "autorizacao_fisica": false,
+    "comando_final": "STOP_SECURITY"
+}

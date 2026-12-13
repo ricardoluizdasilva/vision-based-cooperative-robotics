@@ -1,0 +1,55 @@
+PING AND STATUS: PASS
+{
+  "version": "V420.4.2.3.1b",
+  "mode": "SUPERVISED_MISSION_SIMULATION",
+  "coordinator": {
+    "version": "V420.4.2.3.1a",
+    "mode": "AUTONOMOUS_MISSION_SIMULATION",
+    "simulated": true,
+    "local_authorization_pending": true,
+    "simulated_action": null,
+    "authorization": {
+      "version": "V420.4.2.1",
+      "mode": "AUTONOMOUS_AUTHORIZATION_MODEL_ONLY",
+      "mission_id": null,
+      "maximum_pulses": 10,
+      "completed_pulses": 0,
+      "authorization_pending": false,
+      "active_command": null,
+      "terminal": false,
+      "completed": false,
+      "fault_reason": null,
+      "physical_motion_enabled": false,
+      "navigation_authorized": false
+    },
+    "physical_commands_sent": 0,
+    "physical_motion_enabled": false,
+    "navigation_authorized": false
+  },
+  "supervisor": {
+    "version": "V420.4.2.2.2",
+    "running": true,
+    "cycles": 1,
+    "interval_ms": 20.0,
+    "heartbeat_timeout_ms": 500.0,
+    "communication_valid": true,
+    "fault_reason": null,
+    "physical_motion_enabled": false,
+    "navigation_authorized": false
+  },
+  "simulated": true,
+  "physical_commands_sent": 0,
+  "physical_motion_enabled": false,
+  "navigation_authorized": false
+}
+HEARTBEAT: ACK
+MISSION START: PASS
+ACTION 1: FORWARD | ID: 0f26ae727a2949718a45d4bbd7903ef1 | VERIFIED IN MODEL
+ACTION 2: TURN_LEFT | ID: 14601639dede4f60a924300bec5788c8 | VERIFIED IN MODEL
+ACTION 3: TURN_RIGHT | ID: 3a43f3846c5f439cae742d27d823c8a3 | VERIFIED IN MODEL
+=================================================================
+DISTRIBUTED SMOKE TEST: PASS
+SESSION STATE: COMPLETED
+SIMULATED ACTIONS: 3
+PHYSICAL COMMANDS SENT: 0
+REPORT: evidencias/missoes/V420442_DISTRIBUTED_SMOKE_20261208_021654_363738.json

@@ -1,0 +1,79 @@
+{
+  "version": "V417.5.5",
+  "experiment": "EXP46_LIVE_NAVIGATION_PROPOSAL",
+  "real_perception": true,
+  "virtual_destination": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "PASS",
+  "initial_position_cm": [
+    27.682264790049153,
+    44.425638323393294
+  ],
+  "stationary_thymio_cm": [
+    81.40459645565213,
+    33.67767469106278
+  ],
+  "goal_cm": [
+    25.0,
+    30.0
+  ],
+  "planned_path_cm": [
+    [
+      27.682264790049153,
+      44.425638323393294
+    ],
+    [
+      25.0,
+      30.0
+    ]
+  ],
+  "initial_frame": 562,
+  "navigation_step": {
+    "version": "V417.5.4",
+    "robot_id": "1",
+    "source_session": "20261207_221621",
+    "source_frame": 563,
+    "sensor_timestamp_ns": 38355998117000,
+    "after_stop_ns": null,
+    "proposal": {
+      "version": "V417.3",
+      "robot_id": "1",
+      "pose": {
+        "x_cm": 27.683105457574587,
+        "y_cm": 44.420688061024386,
+        "heading_deg": 88.51716677032312
+      },
+      "waypoint": {
+        "x_cm": 25.0,
+        "y_cm": 30.0
+      },
+      "decision": {
+        "action": "TURN_LEFT",
+        "distance_cm": 14.668172996315452,
+        "target_heading_deg": 259.46009911343253,
+        "heading_error_deg": 170.94293234310942,
+        "reason": "POSITIVE_HEADING_ERROR"
+      },
+      "command": {
+        "command_id": "daf9a8a0a3a94cd1808c9b1b9422fbd8",
+        "robot_id": "1",
+        "left": -30,
+        "right": 30,
+        "duration_ms": 100
+      },
+      "predicted_pose": {
+        "x_cm": 27.633648339657185,
+        "y_cm": 44.392278078392856,
+        "heading_deg": 91.28957730327456
+      },
+      "segment_free_in_model": true,
+      "proposal_valid": true,
+      "physical_motion_authorized": false,
+      "navigation_authorized": false,
+      "reason": "VALID_MOTION_PROPOSAL"
+    },
+    "physical_commands_sent": 0,
+    "navigation_authorized": false
+  }
+}

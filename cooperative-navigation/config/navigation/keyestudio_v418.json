@@ -1,0 +1,45 @@
+{
+  "version": "V418.2",
+  "robot_id": "1",
+  "robot_name": "Keyestudio",
+  "target": "Cup",
+  "mode": "SUPERVISED_PHYSICAL_PREPARATION",
+  "physical_motion_enabled": false,
+  "navigation_authorized": false,
+  "communication": {
+    "protocol": "KRCP_V1",
+    "host": "127.0.0.1",
+    "port": 18768
+  },
+  "controller": {
+    "goal_tolerance_cm": 2.0,
+    "heading_tolerance_deg": 5.0,
+    "object_alignment_tolerance_deg": 5.0
+  },
+  "execution": {
+    "maximum_pulses_per_session": 1,
+    "maximum_duration_ms": 100,
+    "maximum_absolute_duty": 30,
+    "operator_confirmation_per_pulse": true,
+    "automatic_rearm": false,
+    "automatic_retry": false,
+    "software_stop_confirmation_required": true,
+    "mechanical_stop_confirmation_required": true,
+    "disarm_after_pulse": true
+  },
+  "perception": {
+    "maximum_sensor_age_ms": 500,
+    "fresh_observation_after_stop_required": true,
+    "same_localization_session_required": true,
+    "replan_after_each_pulse": true,
+    "historical_object_positions_allowed": false
+  },
+  "safety": {
+    "stable_power_required": true,
+    "physical_containment_required": true,
+    "operator_present_required": true,
+    "physical_power_cutoff_required": true,
+    "geometric_safety_validation_required": true,
+    "abort_on_fault": true
+  }
+}

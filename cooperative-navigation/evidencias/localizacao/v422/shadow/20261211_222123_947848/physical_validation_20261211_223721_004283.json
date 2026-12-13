@@ -1,0 +1,62 @@
+{
+  "experiment": "V422_CURRENT_PHYSICAL_VALIDATION",
+  "model": "M4_RECOVERED",
+  "source_sha256": "efc5a1829f9f167f4d66128bfa212ff6c1334ff106d48703d05d8b89b204f5e3",
+  "observations_sha256": "7043c866610ae3815c75cc13e034689423d928daeab0840c02a109f8b3de6f27",
+  "camera_xyz_cm": [
+    50.0,
+    -45.0,
+    105.0
+  ],
+  "camera_parameters_operator_confirmed": true,
+  "physical_reference": "MANUAL_OPERATOR_MEASUREMENT",
+  "measurement_uncertainty_certified": false,
+  "evaluation_frames": 50,
+  "results": {
+    "0": {
+      "physical_xy_cm": [
+        24.0,
+        54.4
+      ],
+      "mean_estimated_xy_cm": [
+        24.01789581339239,
+        54.3786000892673
+      ],
+      "mean_position_deviation_mm": 0.2789652875077142,
+      "position_rmse_cm": 0.028125405478159306,
+      "position_max_cm": 0.033111163606170224,
+      "position_pass_frames": 50,
+      "position_pass": true,
+      "marker_size_max_error_percent": 4.915875032636774,
+      "marker_size_pass": true,
+      "heading_reference_physically_measured": false
+    },
+    "1": {
+      "physical_xy_cm": [
+        69.1,
+        46.2
+      ],
+      "mean_estimated_xy_cm": [
+        69.01963644884431,
+        46.148465772191194
+      ],
+      "mean_position_deviation_mm": 0.9546767510630255,
+      "position_rmse_cm": 0.09552269769002099,
+      "position_max_cm": 0.09946479888493948,
+      "position_pass_frames": 50,
+      "position_pass": true,
+      "marker_size_max_error_percent": 5.78079850215556,
+      "marker_size_pass": false,
+      "heading_reference_physically_measured": false
+    }
+  },
+  "both_positions_pass": true,
+  "both_marker_sizes_pass": false,
+  "continuous_corridor_validated": false,
+  "model_refitted": false,
+  "historical_evidence_modified": false,
+  "active_models_modified": false,
+  "safety_limits_modified": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

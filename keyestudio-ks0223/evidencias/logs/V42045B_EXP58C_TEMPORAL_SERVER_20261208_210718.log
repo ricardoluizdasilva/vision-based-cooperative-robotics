@@ -1,0 +1,31 @@
+=================================================================
+V420.4.5b TEMPORAL SIMULATION SERVER
+MODE: SIMULATION ONLY
+MISSION ID: exp58c-live-temporal
+MAXIMUM SIMULATED PULSES: 1
+PHYSICAL MOTION ENABLED: False
+=================================================================
+Type SIMULATION ONLY to authorize this test: Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/madrlds/projetos/robotica/keyestudio/scripts/run_live_temporal_simulation.py", line 328, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/madrlds/projetos/robotica/keyestudio/scripts/run_live_temporal_simulation.py", line 259, in main
+    server = SimulationMissionServer(
+        protocol,
+    ...<2 lines>...
+        port=args.port,
+    )
+  File "/home/madrlds/projetos/robotica/keyestudio/scripts/run_live_temporal_simulation.py", line 61, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        protocol=protocol,
+        ^^^^^^^^^^^^^^^^^^
+        port=port,
+        ^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/src/communication/autonomous_mission_server.py", line 26, in __init__
+    raise TypeError("AUTONOMOUS_PROTOCOL_REQUIRED")
+TypeError: AUTONOMOUS_PROTOCOL_REQUIRED

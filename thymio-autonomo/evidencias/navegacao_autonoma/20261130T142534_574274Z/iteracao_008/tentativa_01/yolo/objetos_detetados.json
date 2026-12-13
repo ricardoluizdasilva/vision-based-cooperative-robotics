@@ -1,0 +1,81 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T142534_574274Z/iteracao_008/tentativa_01/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1600,
+    "processing_time_s": 4.4392999289993895,
+    "total_objects": 3,
+    "target_class": "cup",
+    "target_detected": true,
+    "target_count": 1,
+    "objects": [
+        {
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.8913590908050537,
+            "bounding_box_px": [
+                2202.37353515625,
+                1510.59326171875,
+                2320.037353515625,
+                1746.4103393554688
+            ],
+            "center_px": [
+                2261.2054443359375,
+                1628.5018005371094
+            ],
+            "ground_reference_px": [
+                2261.2054443359375,
+                1746.4103393554688
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.8691638708114624,
+            "bounding_box_px": [
+                2142.0054931640625,
+                2020.7681884765625,
+                2442.5943603515625,
+                2342.0596923828125
+            ],
+            "center_px": [
+                2292.2999267578125,
+                2181.4139404296875
+            ],
+            "ground_reference_px": [
+                2292.2999267578125,
+                2342.0596923828125
+            ],
+            "is_target": true
+        },
+        {
+            "class_id": 74,
+            "class_name": "clock",
+            "confidence": 0.25153136253356934,
+            "bounding_box_px": [
+                1828.00341796875,
+                1840.6013793945312,
+                1894.7903442382812,
+                1907.9142456054688
+            ],
+            "center_px": [
+                1861.3968811035156,
+                1874.2578125
+            ],
+            "ground_reference_px": [
+                1861.3968811035156,
+                1907.9142456054688
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

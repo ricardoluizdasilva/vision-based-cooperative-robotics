@@ -1,0 +1,85 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T184156_988662Z/iteracao_001/tentativa_01/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1600,
+    "processing_time_s": 4.4243812949998755,
+    "total_objects": 3,
+    "target_class": "vase",
+    "target_classes": [
+        "vase",
+        "bottle"
+    ],
+    "target_detected": true,
+    "target_count": 1,
+    "objects": [
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.9268290400505066,
+            "bounding_box_px": [
+                2561.4560546875,
+                1892.920654296875,
+                2897.0762939453125,
+                2229.989013671875
+            ],
+            "center_px": [
+                2729.2661743164062,
+                2061.454833984375
+            ],
+            "ground_reference_px": [
+                2729.2661743164062,
+                2229.989013671875
+            ],
+            "is_target": false
+        },
+        {
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.7190876603126526,
+            "bounding_box_px": [
+                1847.5551452636719,
+                1115.1337280273438,
+                1976.6715087890625,
+                1419.4752197265625
+            ],
+            "center_px": [
+                1912.1133270263672,
+                1267.3044738769531
+            ],
+            "ground_reference_px": [
+                1912.1133270263672,
+                1419.4752197265625
+            ],
+            "is_target": true
+        },
+        {
+            "class_id": 61,
+            "class_name": "toilet",
+            "confidence": 0.250969797372818,
+            "bounding_box_px": [
+                1588.2356262207031,
+                567.2424301803112,
+                1767.1760864257812,
+                635.4363632202148
+            ],
+            "center_px": [
+                1677.7058563232422,
+                601.339396700263
+            ],
+            "ground_reference_px": [
+                1677.7058563232422,
+                635.4363632202148
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

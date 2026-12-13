@@ -1,0 +1,94 @@
+============================================================
+EXP27C.2 - KEYESTUDIO PHYSICAL COMMUNICATION
+PHYSICAL MOVEMENT DISABLED
+============================================================
+Quatro rodas suspensas e operador presente? Escreva SIM: 
+INITIAL STATUS:
+{
+  "robot_id": "1",
+  "robot_name": "Keyestudio",
+  "baseline": "V404",
+  "connected": true,
+  "state": "DISARMED",
+  "stopped_reported": true,
+  "checks": {
+    "disarmed": true,
+    "stop_not_pending": true,
+    "executor_ready": true,
+    "safety_enabled": true,
+    "supervision_valid": true,
+    "watchdog_healthy": true,
+    "hardware_healthy": true,
+    "no_permanent_fault": true,
+    "secondary_supervisor": true,
+    "power_monitor_running": true,
+    "power_monitor_healthy": true,
+    "power_flags_normal": true,
+    "power_sample_fresh": true
+  },
+  "raw_status": {
+    "state": "DISARMED",
+    "heartbeat_valid": false,
+    "heartbeat_age_ms": null,
+    "stop_requested": false,
+    "stop_pending": false,
+    "fault_reason": null,
+    "executor_ready": true,
+    "hardware_fault": false,
+    "last_error": null,
+    "supervision_valid": true,
+    "supervision_age_ms": 10.062,
+    "watchdog_failed": false,
+    "watchdog_error": null,
+    "safety_enabled": true,
+    "permanent_fault": null,
+    "power_monitor": {
+      "running": true,
+      "healthy": true,
+      "fault": null,
+      "last_flags": "0x0",
+      "samples": 679,
+      "sample_age_ms": 23.2431650000251,
+      "interval_ms": 100.0
+    },
+    "safety_supervisor": {
+      "running": true,
+      "interval_ms": 10.0,
+      "cycles": 6631,
+      "overruns": 0,
+      "max_cycle_ms": 0.1375759999859838,
+      "last_error": null
+    },
+    "uptime_seconds": 67.893
+  },
+  "timestamp_boottime_ns": 7671886436249,
+  "navigation_authorized": false
+}
+
+MONITORING DISARMED STATE
+Sample 010 | State: DISARMED | RTT: 13.718 ms
+Sample 020 | State: DISARMED | RTT: 13.599 ms
+Sample 030 | State: DISARMED | RTT: 14.695 ms
+Sample 040 | State: DISARMED | RTT: 15.971 ms
+Sample 050 | State: DISARMED | RTT: 13.725 ms
+Sample 060 | State: DISARMED | RTT: 13.736 ms
+Sample 070 | State: DISARMED | RTT: 12.082 ms
+Sample 080 | State: DISARMED | RTT: 12.735 ms
+Sample 090 | State: DISARMED | RTT: 14.248 ms
+Sample 100 | State: DISARMED | RTT: 13.681 ms
+Sample 110 | State: DISARMED | RTT: 14.178 ms
+Sample 120 | State: DISARMED | RTT: 13.835 ms
+Sample 130 | State: DISARMED | RTT: 8.050 ms
+Sample 140 | State: DISARMED | RTT: 14.103 ms
+
+CLOSING DIAGNOSTIC SESSION
+
+============================================================
+SAMPLES: 141
+CHECKS: {'connection': True, 'initial_safety_status': True, 'physical_arm_blocked': True, 'physical_move_blocked': True, 'monitoring_completed': True, 'shutdown_call_completed': True}
+METRICS: {'samples': 141, 'min_rtt_ms': 5.769582, 'mean_rtt_ms': 13.427988262411347, 'p95_rtt_ms': 15.906188, 'max_rtt_ms': 39.613035}
+ERRORS: []
+RESULT: PASS_DIAGNOSTICS
+PHYSICAL MOVE COMMANDS SENT: 0
+NAVIGATION AUTHORIZED: FALSE
+REPORT: /dados/projetos/robotica/cooperative-navigation/evidencias/seguranca/metricas/V407_EXP27C2_20261206_175809_163656.json

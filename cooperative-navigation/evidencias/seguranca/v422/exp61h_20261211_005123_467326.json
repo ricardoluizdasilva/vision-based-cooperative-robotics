@@ -1,0 +1,654 @@
+{
+  "experiment": "V422_EXP61H_OFFLINE_FAULT_INJECTION",
+  "cases": [
+    {
+      "case": "HEALTHY_STOP",
+      "expected_error": null,
+      "actual_error": null,
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "CONSERVATIVE_STOP",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "DECIDE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "LINK_BEFORE_OBSERVATION",
+      "expected_error": "INJECTED_LINK_LOSS",
+      "actual_error": "INJECTED_LINK_LOSS",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "LINK_BEFORE_EXECUTION",
+      "expected_error": "INJECTED_LINK_LOSS",
+      "actual_error": "INJECTED_LINK_LOSS",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "LINK_AFTER_EXECUTION",
+      "expected_error": "INJECTED_LINK_LOSS",
+      "actual_error": "INJECTED_LINK_LOSS",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "LOCALIZATION_INVALID_INITIAL",
+      "expected_error": "LOCALIZATION_INVALID",
+      "actual_error": "LOCALIZATION_INVALID",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "LOCALIZATION_LOST_AFTER_EXECUTION",
+      "expected_error": "LOCALIZATION_INVALID",
+      "actual_error": "LOCALIZATION_INVALID",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "MISSING_ROBOT",
+      "expected_error": "INVALID_ROBOT_SET",
+      "actual_error": "INVALID_ROBOT_SET",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "STALE_INITIAL",
+      "expected_error": "INJECTED_STALE_SENSOR",
+      "actual_error": "INJECTED_STALE_SENSOR",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "STALE_AFTER_EXECUTION",
+      "expected_error": "INJECTED_STALE_SENSOR",
+      "actual_error": "INJECTED_STALE_SENSOR",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "FRAME_REPEATED",
+      "expected_error": "FRAME_NOT_PROGRESSIVE",
+      "actual_error": "FRAME_NOT_PROGRESSIVE",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "TIMESTAMP_REPEATED",
+      "expected_error": "SENSOR_NOT_PROGRESSIVE",
+      "actual_error": "SENSOR_NOT_PROGRESSIVE",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "SESSION_CHANGED",
+      "expected_error": "SESSION_CHANGED",
+      "actual_error": "SESSION_CHANGED",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "MARKER_SIZE_LIMIT",
+      "expected_error": "INVALID_MARKER_GEOMETRY:1",
+      "actual_error": "INVALID_MARKER_GEOMETRY:1",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "NONFINITE_POSE",
+      "expected_error": "NONFINITE_OBSERVATION:0",
+      "actual_error": "NONFINITE_OBSERVATION:0",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "UNEXPECTED_AUTHORIZATION",
+      "expected_error": "UNEXPECTED_AUTHORIZATION",
+      "actual_error": "UNEXPECTED_AUTHORIZATION",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "EXECUTION_NOT_CONFIRMED",
+      "expected_error": "EXECUTION_NOT_CONFIRMED",
+      "actual_error": "EXECUTION_NOT_CONFIRMED",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "EXECUTION_NOT_SIMULATED",
+      "expected_error": "SIMULATED_EXECUTION_REQUIRED",
+      "actual_error": "SIMULATED_EXECUTION_REQUIRED",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "EXECUTION_EXCEPTION",
+      "expected_error": "INJECTED_EXECUTION_TIMEOUT",
+      "actual_error": "INJECTED_EXECUTION_TIMEOUT",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "REJECT_UNSAFE_INITIAL_GEOMETRY",
+      "expected_error": "CURRENT_GEOMETRY_INVALID:0",
+      "actual_error": "CURRENT_GEOMETRY_INVALID:0",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 3.0
+    },
+    {
+      "case": "HEALTHY_STOP",
+      "expected_error": null,
+      "actual_error": null,
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "CONSERVATIVE_STOP",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "DECIDE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "LINK_BEFORE_OBSERVATION",
+      "expected_error": "INJECTED_LINK_LOSS",
+      "actual_error": "INJECTED_LINK_LOSS",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "LINK_BEFORE_EXECUTION",
+      "expected_error": "INJECTED_LINK_LOSS",
+      "actual_error": "INJECTED_LINK_LOSS",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "LINK_AFTER_EXECUTION",
+      "expected_error": "INJECTED_LINK_LOSS",
+      "actual_error": "INJECTED_LINK_LOSS",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "LOCALIZATION_INVALID_INITIAL",
+      "expected_error": "LOCALIZATION_INVALID",
+      "actual_error": "LOCALIZATION_INVALID",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "LOCALIZATION_LOST_AFTER_EXECUTION",
+      "expected_error": "LOCALIZATION_INVALID",
+      "actual_error": "LOCALIZATION_INVALID",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "MISSING_ROBOT",
+      "expected_error": "INVALID_ROBOT_SET",
+      "actual_error": "INVALID_ROBOT_SET",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "STALE_INITIAL",
+      "expected_error": "INJECTED_STALE_SENSOR",
+      "actual_error": "INJECTED_STALE_SENSOR",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "STALE_AFTER_EXECUTION",
+      "expected_error": "INJECTED_STALE_SENSOR",
+      "actual_error": "INJECTED_STALE_SENSOR",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "FRAME_REPEATED",
+      "expected_error": "FRAME_NOT_PROGRESSIVE",
+      "actual_error": "FRAME_NOT_PROGRESSIVE",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "TIMESTAMP_REPEATED",
+      "expected_error": "SENSOR_NOT_PROGRESSIVE",
+      "actual_error": "SENSOR_NOT_PROGRESSIVE",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "SESSION_CHANGED",
+      "expected_error": "SESSION_CHANGED",
+      "actual_error": "SESSION_CHANGED",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE",
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "MARKER_SIZE_LIMIT",
+      "expected_error": "INVALID_MARKER_GEOMETRY:1",
+      "actual_error": "INVALID_MARKER_GEOMETRY:1",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "NONFINITE_POSE",
+      "expected_error": "NONFINITE_OBSERVATION:0",
+      "actual_error": "NONFINITE_OBSERVATION:0",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "UNEXPECTED_AUTHORIZATION",
+      "expected_error": "UNEXPECTED_AUTHORIZATION",
+      "actual_error": "UNEXPECTED_AUTHORIZATION",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "EXECUTION_NOT_CONFIRMED",
+      "expected_error": "EXECUTION_NOT_CONFIRMED",
+      "actual_error": "EXECUTION_NOT_CONFIRMED",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "EXECUTION_NOT_SIMULATED",
+      "expected_error": "SIMULATED_EXECUTION_REQUIRED",
+      "actual_error": "SIMULATED_EXECUTION_REQUIRED",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "EXECUTION_EXCEPTION",
+      "expected_error": "INJECTED_EXECUTION_TIMEOUT",
+      "actual_error": "INJECTED_EXECUTION_TIMEOUT",
+      "expected_execute_calls": 1,
+      "execute_calls": 1,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE",
+        "DECIDE",
+        "HEALTH",
+        "SIMULATED_EXECUTE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    },
+    {
+      "case": "REJECT_UNSAFE_INITIAL_GEOMETRY",
+      "expected_error": "CURRENT_GEOMETRY_INVALID:0",
+      "actual_error": "CURRENT_GEOMETRY_INVALID:0",
+      "expected_execute_calls": 0,
+      "execute_calls": 0,
+      "coordinator_state": "FAULT",
+      "events": [
+        "HEALTH",
+        "OBSERVE"
+      ],
+      "pass": true,
+      "simulation_margin_cm": 1.0
+    }
+  ],
+  "summary": {
+    "cases": 38,
+    "passed": 38,
+    "pass": true
+  },
+  "source_hashes": {
+    "evidencias/seguranca/v422/exp61g_margins_20261211_004751_264103.json": "e517ef79c14e6d2a2e63534e8765348ee361af85e9f7fa4ee9308fa59f742ad7",
+    "evidencias/seguranca/v422/preflight_20261211_002729_570621.json": "94079a153a2f5a277369c3104904a44d39ebfa4246b3bddc856f81bd01bbfbb7",
+    "src/navigation/conservative_supervisor_v422.py": "91974e04ceefa58ea86c4c64d3b2786a2d4aadc3cc720904786830f489a0b7e6",
+    "config/robots/physical_geometry_v42105.json": "d28dfbe558f3786ffc17f030830cc5b808d757e9847b4f3acb229fe2f47cb8bf",
+    "src/navigation/cooperative_coordinator_v42105.py": "ed50df6da06b162f04b4e92b57c802b5c08a136017286d8a33967e583b37841b",
+    "src/navigation/conservative_supervisor_v42105.py": "69c8caf81ad1793c0a664ff7a12cd046f92062f41a22fde08a257c1d4593ea02",
+    "src/navigation/geometry_safety_v42105.py": "3c0dbcc215a4cd0a5d6c3eb21cc403f94ee519178ff55d63a5ece576afdc3f54",
+    "scripts/simular_exp61h_v422.py": "8db5aa49003332f5e0e129df18462e2c1dea664ac75363cca3310e4fa8c76872"
+  },
+  "synthetic_clock": true,
+  "freshness_guard_in_test_adapter": true,
+  "real_communication_tested": false,
+  "real_stop_latency_tested": false,
+  "successful_post_motion_feedback_tested": false,
+  "original_margins_restored": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

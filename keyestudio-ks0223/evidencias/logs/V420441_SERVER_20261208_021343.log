@@ -1,0 +1,44 @@
+=================================================================
+V420.4.4.1 DISTRIBUTED MISSION SERVER
+MODE: SIMULATION ONLY
+MISSION ID: distributed-smoke-1
+MAXIMUM SIMULATED PULSES: 10
+PHYSICAL MOTION ENABLED: False
+=================================================================
+Type SIMULATION ONLY to authorize this test: SAFETY INITIALIZATION: PASS
+SERVER STARTING: 127.0.0.1:18768
+Connect client within 30 seconds.
+{
+  "version": "V420.4.4.1",
+  "mode": "DISTRIBUTED_SIMULATION_ONLY",
+  "authorization": {
+    "version": "V420.4.2.1",
+    "mode": "AUTONOMOUS_AUTHORIZATION_MODEL_ONLY",
+    "mission_id": null,
+    "maximum_pulses": 10,
+    "completed_pulses": 0,
+    "authorization_pending": false,
+    "active_command": null,
+    "terminal": true,
+    "completed": false,
+    "fault_reason": "SUPERVISOR_STOPPED",
+    "physical_motion_enabled": false,
+    "navigation_authorized": false
+  },
+  "supervisor": {
+    "version": "V420.4.2.2.2",
+    "running": false,
+    "cycles": 0,
+    "interval_ms": 20.0,
+    "heartbeat_timeout_ms": 500.0,
+    "communication_valid": false,
+    "fault_reason": "SUPERVISOR_STOPPED",
+    "physical_motion_enabled": false,
+    "navigation_authorized": false
+  },
+  "mock_motor_move_calls": 0,
+  "physical_commands_sent": 0,
+  "physical_motion_enabled": false,
+  "navigation_authorized": false,
+  "result": "INCOMPLETE_OR_REVOKED"
+}

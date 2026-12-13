@@ -1,0 +1,39 @@
+{
+    "arena": {
+        "width_cm": 50.0,
+        "length_cm": 60.0,
+        "origin": "front_left",
+        "x_direction": "right",
+        "y_direction": "away_from_camera",
+        "grid_cell_cm": 5.0
+    },
+    "camera": {
+        "model": "IMX500",
+        "height_cm": 95.0,
+        "image_width_px": 4056,
+        "image_height_px": 3040
+    },
+    "aruco": {
+        "dictionary": "DICT_4X4_50",
+        "fixed_markers": {
+            "10": [50.0, 0.0, 0.0],
+            "11": [0.0, 0.0, 0.0],
+            "12": [50.0, 60.0, 0.0],
+            "13": [0.0, 60.0, 0.0]
+        },
+        "fixed_marker_total_size_cm": 2.5,
+        "fixed_marker_coded_size_cm": null
+    },
+    "robots": {
+        "thymio": {
+            "aruco_id": 0,
+            "marker_size_cm": 4.0,
+            "marker_height_cm": 5.9,
+            "marker_longitudinal_offset_cm": 2.0,
+            "marker_lateral_offset_cm": 0.0,
+            "marker_heading_offset_deg": null,
+            "width_cm": 11.0,
+            "length_cm": 10.8
+        }
+    }
+}

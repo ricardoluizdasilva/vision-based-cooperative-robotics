@@ -1,0 +1,4872 @@
+{
+  "version": "V420.4.5c",
+  "experiment": "EXP59_PREDICTIVE_COOPERATIVE",
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "level_cm": 0.0,
+  "heading_error_deg": 0.0,
+  "stochastic_motion": false,
+  "seed": 59,
+  "synthetic_uncertainty_cm": 0.0,
+  "initial_truth": {
+    "0": {
+      "x_cm": 25,
+      "y_cm": 30,
+      "heading_deg": 90
+    },
+    "1": {
+      "x_cm": 75,
+      "y_cm": 30,
+      "heading_deg": 90
+    }
+  },
+  "goals": {
+    "0": [
+      25,
+      85
+    ],
+    "1": [
+      75,
+      80
+    ]
+  },
+  "objects": [
+    {
+      "name": "cup",
+      "center_cm": [
+        25,
+        110
+      ],
+      "radius_cm": 8.75
+    },
+    {
+      "name": "bottle",
+      "center_cm": [
+        75,
+        110
+      ],
+      "radius_cm": 5.5
+    }
+  ],
+  "controller_result": "PASS",
+  "reason": null,
+  "result": "PASS",
+  "estimated_goals_reached": 2,
+  "true_goals_reached": 2,
+  "true_goal_errors_cm": {
+    "0": 1.3644744198059515,
+    "1": 1.1296404791776795
+  },
+  "estimated_goal_errors_cm": {
+    "0": 1.3644744198059515,
+    "1": 1.1296404791776795
+  },
+  "distance_travelled_cm": {
+    "0": 55.37297106389697,
+    "1": 49.34368340076839
+  },
+  "replanning_cycles": {
+    "0": 41,
+    "1": 42
+  },
+  "authorized_impulses": 81,
+  "confirmed_stops": 81,
+  "margin_violations": 0,
+  "minimum_robot_separation_cm": 49.9632252609067,
+  "required_separation_cm": 27.922657244846754,
+  "final_supervisor_state": "COMPLETED",
+  "final_truth": {
+    "0": {
+      "x_cm": 25.392845125496894,
+      "y_cm": 83.69330066592268,
+      "heading_deg": 107.1176813040374
+    },
+    "1": {
+      "x_cm": 75.36989758895331,
+      "y_cm": 78.93263718170282,
+      "heading_deg": 98.57109269959925
+    }
+  },
+  "history": [
+    {
+      "step": 1,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.0,
+          30.0
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25,
+        "y_cm": 30,
+        "heading_deg": 90
+      },
+      "truth_after": {
+        "x_cm": 25.051348583926824,
+        "y_cm": 31.424039637009784,
+        "heading_deg": 89.5649594690025
+      },
+      "estimate_before": {
+        "x_cm": 25.0,
+        "y_cm": 30.0,
+        "heading_deg": 90.0
+      },
+      "estimate_after": {
+        "x_cm": 25.051348583926824,
+        "y_cm": 31.424039637009784,
+        "heading_deg": 89.5649594690025
+      },
+      "predicted_pose": {
+        "x_cm": 25.051348583926824,
+        "y_cm": 31.424039637009784,
+        "heading_deg": 89.5649594690025
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 49.96894702885147,
+      "stop_confirmed": true
+    },
+    {
+      "step": 2,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.051348583926824,
+          31.424039637009784
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.051348583926824,
+        "y_cm": 31.424039637009784,
+        "heading_deg": 89.5649594690025
+      },
+      "truth_after": {
+        "x_cm": 25.113508159607758,
+        "y_cm": 32.847648344484355,
+        "heading_deg": 89.129918938005
+      },
+      "estimate_before": {
+        "x_cm": 25.051348583926824,
+        "y_cm": 31.424039637009784,
+        "heading_deg": 89.5649594690025
+      },
+      "estimate_after": {
+        "x_cm": 25.113508159607758,
+        "y_cm": 32.847648344484355,
+        "heading_deg": 89.129918938005
+      },
+      "predicted_pose": {
+        "x_cm": 25.113508159607758,
+        "y_cm": 32.847648344484355,
+        "heading_deg": 89.129918938005
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 49.9632252609067,
+      "stop_confirmed": true
+    },
+    {
+      "step": 3,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.113508159607758,
+          32.847648344484355
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.113508159607758,
+        "y_cm": 32.847648344484355,
+        "heading_deg": 89.129918938005
+      },
+      "truth_after": {
+        "x_cm": 25.186475143437825,
+        "y_cm": 34.27074404896701,
+        "heading_deg": 88.69487840700751
+      },
+      "estimate_before": {
+        "x_cm": 25.113508159607758,
+        "y_cm": 32.847648344484355,
+        "heading_deg": 89.129918938005
+      },
+      "estimate_after": {
+        "x_cm": 25.186475143437825,
+        "y_cm": 34.27074404896701,
+        "heading_deg": 88.69487840700751
+      },
+      "predicted_pose": {
+        "x_cm": 25.186475143437825,
+        "y_cm": 34.27074404896701,
+        "heading_deg": 88.69487840700751
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 49.96770126026777,
+      "stop_confirmed": true
+    },
+    {
+      "step": 4,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.186475143437825,
+          34.27074404896701
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.186475143437825,
+        "y_cm": 34.27074404896701,
+        "heading_deg": 88.69487840700751
+      },
+      "truth_after": {
+        "x_cm": 25.270245328746647,
+        "y_cm": 35.69324470657655,
+        "heading_deg": 88.25983787601001
+      },
+      "estimate_before": {
+        "x_cm": 25.186475143437825,
+        "y_cm": 34.27074404896701,
+        "heading_deg": 88.69487840700751
+      },
+      "estimate_after": {
+        "x_cm": 25.270245328746647,
+        "y_cm": 35.69324470657655,
+        "heading_deg": 88.25983787601001
+      },
+      "predicted_pose": {
+        "x_cm": 25.270245328746647,
+        "y_cm": 35.69324470657655,
+        "heading_deg": 88.25983787601001
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 49.99626499416856,
+      "stop_confirmed": true
+    },
+    {
+      "step": 5,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.270245328746647,
+          35.69324470657655
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.270245328746647,
+        "y_cm": 35.69324470657655,
+        "heading_deg": 88.25983787601001
+      },
+      "truth_after": {
+        "x_cm": 25.364813886040945,
+        "y_cm": 37.11506830773723,
+        "heading_deg": 87.82479734501251
+      },
+      "estimate_before": {
+        "x_cm": 25.270245328746647,
+        "y_cm": 35.69324470657655,
+        "heading_deg": 88.25983787601001
+      },
+      "estimate_after": {
+        "x_cm": 25.364813886040945,
+        "y_cm": 37.11506830773723,
+        "heading_deg": 87.82479734501251
+      },
+      "predicted_pose": {
+        "x_cm": 25.364813886040945,
+        "y_cm": 37.11506830773723,
+        "heading_deg": 87.82479734501251
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.05458555369334,
+      "stop_confirmed": true
+    },
+    {
+      "step": 6,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.364813886040945,
+          37.11506830773723
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.364813886040945,
+        "y_cm": 37.11506830773723,
+        "heading_deg": 87.82479734501251
+      },
+      "truth_after": {
+        "x_cm": 25.470175363282987,
+        "y_cm": 38.53613288190676,
+        "heading_deg": 87.38975681401502
+      },
+      "estimate_before": {
+        "x_cm": 25.364813886040945,
+        "y_cm": 37.11506830773723,
+        "heading_deg": 87.82479734501251
+      },
+      "estimate_after": {
+        "x_cm": 25.470175363282987,
+        "y_cm": 38.53613288190676,
+        "heading_deg": 87.38975681401502
+      },
+      "predicted_pose": {
+        "x_cm": 25.470175363282987,
+        "y_cm": 38.53613288190676,
+        "heading_deg": 87.38975681401502
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.14255575447985,
+      "stop_confirmed": true
+    },
+    {
+      "step": 7,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.470175363282987,
+          38.53613288190676
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.470175363282987,
+        "y_cm": 38.53613288190676,
+        "heading_deg": 87.38975681401502
+      },
+      "truth_after": {
+        "x_cm": 25.5863236862049,
+        "y_cm": 39.956356502302036,
+        "heading_deg": 86.95471628301752
+      },
+      "estimate_before": {
+        "x_cm": 25.470175363282987,
+        "y_cm": 38.53613288190676,
+        "heading_deg": 87.38975681401502
+      },
+      "estimate_after": {
+        "x_cm": 25.5863236862049,
+        "y_cm": 39.956356502302036,
+        "heading_deg": 86.95471628301752
+      },
+      "predicted_pose": {
+        "x_cm": 25.5863236862049,
+        "y_cm": 39.956356502302036,
+        "heading_deg": 86.95471628301752
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.26001485397223,
+      "stop_confirmed": true
+    },
+    {
+      "step": 8,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.5863236862049,
+          39.956356502302036
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.5863236862049,
+        "y_cm": 39.956356502302036,
+        "heading_deg": 86.95471628301752
+      },
+      "truth_after": {
+        "x_cm": 25.71325215865885,
+        "y_cm": 41.37565729062238,
+        "heading_deg": 86.51967575202002
+      },
+      "estimate_before": {
+        "x_cm": 25.5863236862049,
+        "y_cm": 39.956356502302036,
+        "heading_deg": 86.95471628301752
+      },
+      "estimate_after": {
+        "x_cm": 25.71325215865885,
+        "y_cm": 41.37565729062238,
+        "heading_deg": 86.51967575202002
+      },
+      "predicted_pose": {
+        "x_cm": 25.71325215865885,
+        "y_cm": 41.37565729062238,
+        "heading_deg": 86.51967575202002
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.40674996114555,
+      "stop_confirmed": true
+    },
+    {
+      "step": 9,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.71325215865885,
+          41.37565729062238
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.71325215865885,
+        "y_cm": 41.37565729062238,
+        "heading_deg": 86.51967575202002
+      },
+      "truth_after": {
+        "x_cm": 25.850953463003112,
+        "y_cm": 42.793953421769935,
+        "heading_deg": 86.08463522102252
+      },
+      "estimate_before": {
+        "x_cm": 25.71325215865885,
+        "y_cm": 41.37565729062238,
+        "heading_deg": 86.51967575202002
+      },
+      "estimate_after": {
+        "x_cm": 25.850953463003112,
+        "y_cm": 42.793953421769935,
+        "heading_deg": 86.08463522102252
+      },
+      "predicted_pose": {
+        "x_cm": 25.850953463003112,
+        "y_cm": 42.793953421769935,
+        "heading_deg": 86.08463522102252
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.58249787791857,
+      "stop_confirmed": true
+    },
+    {
+      "step": 10,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.850953463003112,
+          42.793953421769935
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.850953463003112,
+        "y_cm": 42.793953421769935,
+        "heading_deg": 86.08463522102252
+      },
+      "truth_after": {
+        "x_cm": 25.99941966052392,
+        "y_cm": 44.21116312856705,
+        "heading_deg": 85.64959469002503
+      },
+      "estimate_before": {
+        "x_cm": 25.850953463003112,
+        "y_cm": 42.793953421769935,
+        "heading_deg": 86.08463522102252
+      },
+      "estimate_after": {
+        "x_cm": 25.99941966052392,
+        "y_cm": 44.21116312856705,
+        "heading_deg": 85.64959469002503
+      },
+      "predicted_pose": {
+        "x_cm": 25.99941966052392,
+        "y_cm": 44.21116312856705,
+        "heading_deg": 85.64959469002503
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.786947335455245,
+      "stop_confirmed": true
+    },
+    {
+      "step": 11,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.99941966052392,
+          44.21116312856705
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.99941966052392,
+        "y_cm": 44.21116312856705,
+        "heading_deg": 85.64959469002503
+      },
+      "truth_after": {
+        "x_cm": 26.15864219189316,
+        "y_cm": 45.627204706470266,
+        "heading_deg": 85.21455415902753
+      },
+      "estimate_before": {
+        "x_cm": 25.99941966052392,
+        "y_cm": 44.21116312856705,
+        "heading_deg": 85.64959469002503
+      },
+      "estimate_after": {
+        "x_cm": 26.15864219189316,
+        "y_cm": 45.627204706470266,
+        "heading_deg": 85.21455415902753
+      },
+      "predicted_pose": {
+        "x_cm": 26.15864219189316,
+        "y_cm": 45.627204706470266,
+        "heading_deg": 85.21455415902753
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.01974158178571,
+      "stop_confirmed": true
+    },
+    {
+      "step": 12,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          26.15864219189316,
+          45.627204706470266
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 26.15864219189316,
+        "y_cm": 45.627204706470266,
+        "heading_deg": 85.21455415902753
+      },
+      "truth_after": {
+        "x_cm": 26.32861187766183,
+        "y_cm": 47.04199651828073,
+        "heading_deg": 84.77951362803003
+      },
+      "estimate_before": {
+        "x_cm": 26.15864219189316,
+        "y_cm": 45.627204706470266,
+        "heading_deg": 85.21455415902753
+      },
+      "estimate_after": {
+        "x_cm": 26.32861187766183,
+        "y_cm": 47.04199651828073,
+        "heading_deg": 84.77951362803003
+      },
+      "predicted_pose": {
+        "x_cm": 26.32861187766183,
+        "y_cm": 47.04199651828073,
+        "heading_deg": 84.77951362803003
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.28048127189764,
+      "stop_confirmed": true
+    },
+    {
+      "step": 13,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          26.32861187766183,
+          47.04199651828073
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 26.32861187766183,
+        "y_cm": 47.04199651828073,
+        "heading_deg": 84.77951362803003
+      },
+      "truth_after": {
+        "x_cm": 26.509318918789244,
+        "y_cm": 48.45545699885075,
+        "heading_deg": 84.34447309703253
+      },
+      "estimate_before": {
+        "x_cm": 26.32861187766183,
+        "y_cm": 47.04199651828073,
+        "heading_deg": 84.77951362803003
+      },
+      "estimate_after": {
+        "x_cm": 26.509318918789244,
+        "y_cm": 48.45545699885075,
+        "heading_deg": 84.34447309703253
+      },
+      "predicted_pose": {
+        "x_cm": 26.509318918789244,
+        "y_cm": 48.45545699885075,
+        "heading_deg": 84.34447309703253
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.568727607769944,
+      "stop_confirmed": true
+    },
+    {
+      "step": 14,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          26.509318918789244,
+          48.45545699885075
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 26.509318918789244,
+        "y_cm": 48.45545699885075,
+        "heading_deg": 84.34447309703253
+      },
+      "truth_after": {
+        "x_cm": 26.700752897207963,
+        "y_cm": 49.867504659786114,
+        "heading_deg": 83.90943256603504
+      },
+      "estimate_before": {
+        "x_cm": 26.509318918789244,
+        "y_cm": 48.45545699885075,
+        "heading_deg": 84.34447309703253
+      },
+      "estimate_after": {
+        "x_cm": 26.700752897207963,
+        "y_cm": 49.867504659786114,
+        "heading_deg": 83.90943256603504
+      },
+      "predicted_pose": {
+        "x_cm": 26.700752897207963,
+        "y_cm": 49.867504659786114,
+        "heading_deg": 83.90943256603504
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.8840056737731,
+      "stop_confirmed": true
+    },
+    {
+      "step": 15,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          26.700752897207963,
+          49.867504659786114
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 26.700752897207963,
+        "y_cm": 49.867504659786114,
+        "heading_deg": 83.90943256603504
+      },
+      "truth_after": {
+        "x_cm": 26.902902776424426,
+        "y_cm": 51.278058094144065,
+        "heading_deg": 83.47439203503754
+      },
+      "estimate_before": {
+        "x_cm": 26.700752897207963,
+        "y_cm": 49.867504659786114,
+        "heading_deg": 83.90943256603504
+      },
+      "estimate_after": {
+        "x_cm": 26.902902776424426,
+        "y_cm": 51.278058094144065,
+        "heading_deg": 83.47439203503754
+      },
+      "predicted_pose": {
+        "x_cm": 26.902902776424426,
+        "y_cm": 51.278058094144065,
+        "heading_deg": 83.47439203503754
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 52.225807912402736,
+      "stop_confirmed": true
+    },
+    {
+      "step": 16,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          26.902902776424426,
+          51.278058094144065
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 26.902902776424426,
+        "y_cm": 51.278058094144065,
+        "heading_deg": 83.47439203503754
+      },
+      "truth_after": {
+        "x_cm": 27.11575690215521,
+        "y_cm": 52.68703598112655,
+        "heading_deg": 83.03935150404004
+      },
+      "estimate_before": {
+        "x_cm": 26.902902776424426,
+        "y_cm": 51.278058094144065,
+        "heading_deg": 83.47439203503754
+      },
+      "estimate_after": {
+        "x_cm": 27.11575690215521,
+        "y_cm": 52.68703598112655,
+        "heading_deg": 83.03935150404004
+      },
+      "predicted_pose": {
+        "x_cm": 27.11575690215521,
+        "y_cm": 52.68703598112655,
+        "heading_deg": 83.03935150404004
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 52.59359768633299,
+      "stop_confirmed": true
+    },
+    {
+      "step": 17,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.11575690215521,
+          52.68703598112655
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.11575690215521,
+        "y_cm": 52.68703598112655,
+        "heading_deg": 83.03935150404004
+      },
+      "truth_after": {
+        "x_cm": 27.339303002998925,
+        "y_cm": 54.09435709076849,
+        "heading_deg": 82.60431097304254
+      },
+      "estimate_before": {
+        "x_cm": 27.11575690215521,
+        "y_cm": 52.68703598112655,
+        "heading_deg": 83.03935150404004
+      },
+      "estimate_after": {
+        "x_cm": 27.339303002998925,
+        "y_cm": 54.09435709076849,
+        "heading_deg": 82.60431097304254
+      },
+      "predicted_pose": {
+        "x_cm": 27.339303002998925,
+        "y_cm": 54.09435709076849,
+        "heading_deg": 82.60431097304254
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 52.98681287511476,
+      "stop_confirmed": true
+    },
+    {
+      "step": 18,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.339303002998925,
+          54.09435709076849
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.339303002998925,
+        "y_cm": 54.09435709076849,
+        "heading_deg": 82.60431097304254
+      },
+      "truth_after": {
+        "x_cm": 27.573528191143684,
+        "y_cm": 55.49994028862083,
+        "heading_deg": 82.16927044204505
+      },
+      "estimate_before": {
+        "x_cm": 27.339303002998925,
+        "y_cm": 54.09435709076849,
+        "heading_deg": 82.60431097304254
+      },
+      "estimate_after": {
+        "x_cm": 27.573528191143684,
+        "y_cm": 55.49994028862083,
+        "heading_deg": 82.16927044204505
+      },
+      "predicted_pose": {
+        "x_cm": 27.573528191143684,
+        "y_cm": 55.49994028862083,
+        "heading_deg": 82.16927044204505
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 53.4048694582939,
+      "stop_confirmed": true
+    },
+    {
+      "step": 19,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.573528191143684,
+          55.49994028862083
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.573528191143684,
+        "y_cm": 55.49994028862083,
+        "heading_deg": 82.16927044204505
+      },
+      "truth_after": {
+        "x_cm": 27.818418963110094,
+        "y_cm": 56.903704540428066,
+        "heading_deg": 81.73422991104755
+      },
+      "estimate_before": {
+        "x_cm": 27.573528191143684,
+        "y_cm": 55.49994028862083,
+        "heading_deg": 82.16927044204505
+      },
+      "estimate_after": {
+        "x_cm": 27.818418963110094,
+        "y_cm": 56.903704540428066,
+        "heading_deg": 81.73422991104755
+      },
+      "predicted_pose": {
+        "x_cm": 27.818418963110094,
+        "y_cm": 56.903704540428066,
+        "heading_deg": 81.73422991104755
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 53.847165041062944,
+      "stop_confirmed": true
+    },
+    {
+      "step": 20,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.818418963110094,
+          56.903704540428066
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.818418963110094,
+        "y_cm": 56.903704540428066,
+        "heading_deg": 81.73422991104755
+      },
+      "truth_after": {
+        "x_cm": 28.073961200529777,
+        "y_cm": 58.30556891680004,
+        "heading_deg": 81.29918938005005
+      },
+      "estimate_before": {
+        "x_cm": 27.818418963110094,
+        "y_cm": 56.903704540428066,
+        "heading_deg": 81.73422991104755
+      },
+      "estimate_after": {
+        "x_cm": 28.073961200529777,
+        "y_cm": 58.30556891680004,
+        "heading_deg": 81.29918938005005
+      },
+      "predicted_pose": {
+        "x_cm": 28.073961200529777,
+        "y_cm": 58.30556891680004,
+        "heading_deg": 81.29918938005005
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 54.313082283546194,
+      "stop_confirmed": true
+    },
+    {
+      "step": 21,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          28.073961200529777,
+          58.30556891680004
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 28.073961200529777,
+        "y_cm": 58.30556891680004,
+        "heading_deg": 81.29918938005005
+      },
+      "truth_after": {
+        "x_cm": 28.34014017095929,
+        "y_cm": 59.705452597877624,
+        "heading_deg": 80.86414884905255
+      },
+      "estimate_before": {
+        "x_cm": 28.073961200529777,
+        "y_cm": 58.30556891680004,
+        "heading_deg": 81.29918938005005
+      },
+      "estimate_after": {
+        "x_cm": 28.34014017095929,
+        "y_cm": 59.705452597877624,
+        "heading_deg": 80.86414884905255
+      },
+      "predicted_pose": {
+        "x_cm": 28.34014017095929,
+        "y_cm": 59.705452597877624,
+        "heading_deg": 80.86414884905255
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 54.801992200221164,
+      "stop_confirmed": true
+    },
+    {
+      "step": 22,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          28.34014017095929,
+          59.705452597877624
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 28.34014017095929,
+        "y_cm": 59.705452597877624,
+        "heading_deg": 80.86414884905255
+      },
+      "truth_after": {
+        "x_cm": 28.616940528729504,
+        "y_cm": 61.103274877992135,
+        "heading_deg": 80.42910831805506
+      },
+      "estimate_before": {
+        "x_cm": 28.34014017095929,
+        "y_cm": 59.705452597877624,
+        "heading_deg": 80.86414884905255
+      },
+      "estimate_after": {
+        "x_cm": 28.616940528729504,
+        "y_cm": 61.103274877992135,
+        "heading_deg": 80.42910831805506
+      },
+      "predicted_pose": {
+        "x_cm": 28.616940528729504,
+        "y_cm": 61.103274877992135,
+        "heading_deg": 80.42910831805506
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 55.31325730157718,
+      "stop_confirmed": true
+    },
+    {
+      "step": 23,
+      "robot_id": "0",
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          28.616940528729504,
+          61.103274877992135
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 28.616940528729504,
+        "y_cm": 61.103274877992135,
+        "heading_deg": 80.42910831805506
+      },
+      "truth_after": {
+        "x_cm": 28.0068385929569,
+        "y_cm": 61.153288295132796,
+        "heading_deg": 97.25371905902621
+      },
+      "estimate_before": {
+        "x_cm": 28.616940528729504,
+        "y_cm": 61.103274877992135,
+        "heading_deg": 80.42910831805506
+      },
+      "estimate_after": {
+        "x_cm": 28.0068385929569,
+        "y_cm": 61.153288295132796,
+        "heading_deg": 97.25371905902621
+      },
+      "predicted_pose": {
+        "x_cm": 28.0068385929569,
+        "y_cm": 61.153288295132796,
+        "heading_deg": 97.25371905902621
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 55.84623455570978,
+      "stop_confirmed": true
+    },
+    {
+      "step": 24,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          28.0068385929569,
+          61.153288295132796
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 28.0068385929569,
+        "y_cm": 61.153288295132796,
+        "heading_deg": 97.25371905902621
+      },
+      "truth_after": {
+        "x_cm": 27.8779721926709,
+        "y_cm": 62.57241444023885,
+        "heading_deg": 96.81867852802871
+      },
+      "estimate_before": {
+        "x_cm": 28.0068385929569,
+        "y_cm": 61.153288295132796,
+        "heading_deg": 97.25371905902621
+      },
+      "estimate_after": {
+        "x_cm": 27.8779721926709,
+        "y_cm": 62.57241444023885,
+        "heading_deg": 96.81867852802871
+      },
+      "predicted_pose": {
+        "x_cm": 27.8779721926709,
+        "y_cm": 62.57241444023885,
+        "heading_deg": 96.81867852802871
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 56.38159797866732,
+      "stop_confirmed": true
+    },
+    {
+      "step": 25,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.8779721926709,
+          62.57241444023885
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.8779721926709,
+        "y_cm": 62.57241444023885,
+        "heading_deg": 96.81867852802871
+      },
+      "truth_after": {
+        "x_cm": 27.75988467174544,
+        "y_cm": 63.99247813678487,
+        "heading_deg": 96.38363799703122
+      },
+      "estimate_before": {
+        "x_cm": 27.8779721926709,
+        "y_cm": 62.57241444023885,
+        "heading_deg": 96.81867852802871
+      },
+      "estimate_after": {
+        "x_cm": 27.75988467174544,
+        "y_cm": 63.99247813678487,
+        "heading_deg": 96.38363799703122
+      },
+      "predicted_pose": {
+        "x_cm": 27.75988467174544,
+        "y_cm": 63.99247813678487,
+        "heading_deg": 96.38363799703122
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 57.283921715795415,
+      "stop_confirmed": true
+    },
+    {
+      "step": 26,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.75988467174544,
+          63.99247813678487
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.75988467174544,
+        "y_cm": 63.99247813678487,
+        "heading_deg": 96.38363799703122
+      },
+      "truth_after": {
+        "x_cm": 27.652582838126403,
+        "y_cm": 65.41339751569004,
+        "heading_deg": 95.94859746603372
+      },
+      "estimate_before": {
+        "x_cm": 27.75988467174544,
+        "y_cm": 63.99247813678487,
+        "heading_deg": 96.38363799703122
+      },
+      "estimate_after": {
+        "x_cm": 27.652582838126403,
+        "y_cm": 65.41339751569004,
+        "heading_deg": 95.94859746603372
+      },
+      "predicted_pose": {
+        "x_cm": 27.652582838126403,
+        "y_cm": 65.41339751569004,
+        "heading_deg": 95.94859746603372
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 58.198943857312294,
+      "stop_confirmed": true
+    },
+    {
+      "step": 27,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.652582838126403,
+          65.41339751569004
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.652582838126403,
+        "y_cm": 65.41339751569004,
+        "heading_deg": 95.94859746603372
+      },
+      "truth_after": {
+        "x_cm": 27.556072877946505,
+        "y_cm": 66.83509065854201,
+        "heading_deg": 95.51355693503622
+      },
+      "estimate_before": {
+        "x_cm": 27.652582838126403,
+        "y_cm": 65.41339751569004,
+        "heading_deg": 95.94859746603372
+      },
+      "estimate_after": {
+        "x_cm": 27.556072877946505,
+        "y_cm": 66.83509065854201,
+        "heading_deg": 95.51355693503622
+      },
+      "predicted_pose": {
+        "x_cm": 27.556072877946505,
+        "y_cm": 66.83509065854201,
+        "heading_deg": 95.51355693503622
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 59.126023335793214,
+      "stop_confirmed": true
+    },
+    {
+      "step": 28,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.556072877946505,
+          66.83509065854201
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.556072877946505,
+        "y_cm": 66.83509065854201,
+        "heading_deg": 95.51355693503622
+      },
+      "truth_after": {
+        "x_cm": 27.470360355168644,
+        "y_cm": 68.25747560231964,
+        "heading_deg": 95.07851640403872
+      },
+      "estimate_before": {
+        "x_cm": 27.556072877946505,
+        "y_cm": 66.83509065854201,
+        "heading_deg": 95.51355693503622
+      },
+      "estimate_after": {
+        "x_cm": 27.470360355168644,
+        "y_cm": 68.25747560231964,
+        "heading_deg": 95.07851640403872
+      },
+      "predicted_pose": {
+        "x_cm": 27.470360355168644,
+        "y_cm": 68.25747560231964,
+        "heading_deg": 95.07851640403872
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 60.06454964940412,
+      "stop_confirmed": true
+    },
+    {
+      "step": 29,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.470360355168644,
+          68.25747560231964
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.470360355168644,
+        "y_cm": 68.25747560231964,
+        "heading_deg": 95.07851640403872
+      },
+      "truth_after": {
+        "x_cm": 27.395450211265146,
+        "y_cm": 69.68047034411829,
+        "heading_deg": 94.64347587304123
+      },
+      "estimate_before": {
+        "x_cm": 27.470360355168644,
+        "y_cm": 68.25747560231964,
+        "heading_deg": 95.07851640403872
+      },
+      "estimate_after": {
+        "x_cm": 27.395450211265146,
+        "y_cm": 69.68047034411829,
+        "heading_deg": 94.64347587304123
+      },
+      "predicted_pose": {
+        "x_cm": 27.395450211265146,
+        "y_cm": 69.68047034411829,
+        "heading_deg": 94.64347587304123
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 61.013941720147926,
+      "stop_confirmed": true
+    },
+    {
+      "step": 30,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.395450211265146,
+          69.68047034411829
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.395450211265146,
+        "y_cm": 69.68047034411829,
+        "heading_deg": 94.64347587304123
+      },
+      "truth_after": {
+        "x_cm": 27.33134676493287,
+        "y_cm": 71.10399284587741,
+        "heading_deg": 94.20843534204373
+      },
+      "estimate_before": {
+        "x_cm": 27.395450211265146,
+        "y_cm": 69.68047034411829,
+        "heading_deg": 94.64347587304123
+      },
+      "estimate_after": {
+        "x_cm": 27.33134676493287,
+        "y_cm": 71.10399284587741,
+        "heading_deg": 94.20843534204373
+      },
+      "predicted_pose": {
+        "x_cm": 27.33134676493287,
+        "y_cm": 71.10399284587741,
+        "heading_deg": 94.20843534204373
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 61.973646716314725,
+      "stop_confirmed": true
+    },
+    {
+      "step": 31,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.33134676493287,
+          71.10399284587741
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.33134676493287,
+        "y_cm": 71.10399284587741,
+        "heading_deg": 94.20843534204373
+      },
+      "truth_after": {
+        "x_cm": 27.278053711844226,
+        "y_cm": 72.52796103911024,
+        "heading_deg": 93.77339481104623
+      },
+      "estimate_before": {
+        "x_cm": 27.33134676493287,
+        "y_cm": 71.10399284587741,
+        "heading_deg": 94.20843534204373
+      },
+      "estimate_after": {
+        "x_cm": 27.278053711844226,
+        "y_cm": 72.52796103911024,
+        "heading_deg": 93.77339481104623
+      },
+      "predicted_pose": {
+        "x_cm": 27.278053711844226,
+        "y_cm": 72.52796103911024,
+        "heading_deg": 93.77339481104623
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 62.94313885658243,
+      "stop_confirmed": true
+    },
+    {
+      "step": 32,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.278053711844226,
+          72.52796103911024
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.278053711844226,
+        "y_cm": 72.52796103911024,
+        "heading_deg": 93.77339481104623
+      },
+      "truth_after": {
+        "x_cm": 27.235574124434123,
+        "y_cm": 73.95229282963508,
+        "heading_deg": 93.33835428004873
+      },
+      "estimate_before": {
+        "x_cm": 27.278053711844226,
+        "y_cm": 72.52796103911024,
+        "heading_deg": 93.77339481104623
+      },
+      "estimate_after": {
+        "x_cm": 27.235574124434123,
+        "y_cm": 73.95229282963508,
+        "heading_deg": 93.33835428004873
+      },
+      "predicted_pose": {
+        "x_cm": 27.235574124434123,
+        "y_cm": 73.95229282963508,
+        "heading_deg": 93.33835428004873
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 63.92191821021725,
+      "stop_confirmed": true
+    },
+    {
+      "step": 33,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.235574124434123,
+          73.95229282963508
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.235574124434123,
+        "y_cm": 73.95229282963508,
+        "heading_deg": 93.33835428004873
+      },
+      "truth_after": {
+        "x_cm": 27.203910451722827,
+        "y_cm": 75.3769061023083,
+        "heading_deg": 92.90331374905124
+      },
+      "estimate_before": {
+        "x_cm": 27.235574124434123,
+        "y_cm": 73.95229282963508,
+        "heading_deg": 93.33835428004873
+      },
+      "estimate_after": {
+        "x_cm": 27.203910451722827,
+        "y_cm": 75.3769061023083,
+        "heading_deg": 92.90331374905124
+      },
+      "predicted_pose": {
+        "x_cm": 27.203910451722827,
+        "y_cm": 75.3769061023083,
+        "heading_deg": 92.90331374905124
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 64.90950950519053,
+      "stop_confirmed": true
+    },
+    {
+      "step": 34,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.203910451722827,
+          75.3769061023083
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.203910451722827,
+        "y_cm": 75.3769061023083,
+        "heading_deg": 92.90331374905124
+      },
+      "truth_after": {
+        "x_cm": 27.183064519174774,
+        "y_cm": 76.80171872575829,
+        "heading_deg": 92.46827321805374
+      },
+      "estimate_before": {
+        "x_cm": 27.203910451722827,
+        "y_cm": 75.3769061023083,
+        "heading_deg": 92.90331374905124
+      },
+      "estimate_after": {
+        "x_cm": 27.183064519174774,
+        "y_cm": 76.80171872575829,
+        "heading_deg": 92.46827321805374
+      },
+      "predicted_pose": {
+        "x_cm": 27.183064519174774,
+        "y_cm": 76.80171872575829,
+        "heading_deg": 92.46827321805374
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 65.90546095373762,
+      "stop_confirmed": true
+    },
+    {
+      "step": 35,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.183064519174774,
+          76.80171872575829
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.183064519174774,
+        "y_cm": 76.80171872575829,
+        "heading_deg": 92.46827321805374
+      },
+      "truth_after": {
+        "x_cm": 27.173037528593337,
+        "y_cm": 78.22664855712057,
+        "heading_deg": 92.03323268705624
+      },
+      "estimate_before": {
+        "x_cm": 27.183064519174774,
+        "y_cm": 76.80171872575829,
+        "heading_deg": 92.46827321805374
+      },
+      "estimate_after": {
+        "x_cm": 27.173037528593337,
+        "y_cm": 78.22664855712057,
+        "heading_deg": 92.03323268705624
+      },
+      "predicted_pose": {
+        "x_cm": 27.173037528593337,
+        "y_cm": 78.22664855712057,
+        "heading_deg": 92.03323268705624
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 66.909343102906,
+      "stop_confirmed": true
+    },
+    {
+      "step": 36,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          27.173037528593337,
+          78.22664855712057
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.173037528593337,
+        "y_cm": 78.22664855712057,
+        "heading_deg": 92.03323268705624
+      },
+      "truth_after": {
+        "x_cm": 27.173830058051532,
+        "y_cm": 79.6516134467734,
+        "heading_deg": 91.59819215605874
+      },
+      "estimate_before": {
+        "x_cm": 27.173037528593337,
+        "y_cm": 78.22664855712057,
+        "heading_deg": 92.03323268705624
+      },
+      "estimate_after": {
+        "x_cm": 27.173830058051532,
+        "y_cm": 79.6516134467734,
+        "heading_deg": 91.59819215605874
+      },
+      "predicted_pose": {
+        "x_cm": 27.173830058051532,
+        "y_cm": 79.6516134467734,
+        "heading_deg": 91.59819215605874
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 67.9207477159473,
+      "stop_confirmed": true
+    },
+    {
+      "step": 37,
+      "robot_id": "0",
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          27.173830058051532,
+          79.6516134467734
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 27.173830058051532,
+        "y_cm": 79.6516134467734,
+        "heading_deg": 91.59819215605874
+      },
+      "truth_after": {
+        "x_cm": 26.56559571374086,
+        "y_cm": 79.58249979885544,
+        "heading_deg": 108.4228028970299
+      },
+      "estimate_before": {
+        "x_cm": 27.173830058051532,
+        "y_cm": 79.6516134467734,
+        "heading_deg": 91.59819215605874
+      },
+      "estimate_after": {
+        "x_cm": 26.56559571374086,
+        "y_cm": 79.58249979885544,
+        "heading_deg": 108.4228028970299
+      },
+      "predicted_pose": {
+        "x_cm": 26.56559571374086,
+        "y_cm": 79.58249979885544,
+        "heading_deg": 108.4228028970299
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 68.93928668896962,
+      "stop_confirmed": true
+    },
+    {
+      "step": 38,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          26.56559571374086,
+          79.58249979885544
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 26.56559571374086,
+        "y_cm": 79.58249979885544,
+        "heading_deg": 108.4228028970299
+      },
+      "truth_after": {
+        "x_cm": 26.16427822148311,
+        "y_cm": 80.94978537080235,
+        "heading_deg": 107.9877623660324
+      },
+      "estimate_before": {
+        "x_cm": 26.56559571374086,
+        "y_cm": 79.58249979885544,
+        "heading_deg": 108.4228028970299
+      },
+      "estimate_after": {
+        "x_cm": 26.16427822148311,
+        "y_cm": 80.94978537080235,
+        "heading_deg": 107.9877623660324
+      },
+      "predicted_pose": {
+        "x_cm": 26.16427822148311,
+        "y_cm": 80.94978537080235,
+        "heading_deg": 107.9877623660324
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 69.31317194349351,
+      "stop_confirmed": true
+    },
+    {
+      "step": 39,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          26.16427822148311,
+          80.94978537080235
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 26.16427822148311,
+        "y_cm": 80.94978537080235,
+        "heading_deg": 107.9877623660324
+      },
+      "truth_after": {
+        "x_cm": 25.773353846250682,
+        "y_cm": 82.32007865973556,
+        "heading_deg": 107.5527218350349
+      },
+      "estimate_before": {
+        "x_cm": 26.16427822148311,
+        "y_cm": 80.94978537080235,
+        "heading_deg": 107.9877623660324
+      },
+      "estimate_after": {
+        "x_cm": 25.773353846250682,
+        "y_cm": 82.32007865973556,
+        "heading_deg": 107.5527218350349
+      },
+      "predicted_pose": {
+        "x_cm": 25.773353846250682,
+        "y_cm": 82.32007865973556,
+        "heading_deg": 107.5527218350349
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 70.57484219578201,
+      "stop_confirmed": true
+    },
+    {
+      "step": 40,
+      "robot_id": "0",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          25.773353846250682,
+          82.32007865973556
+        ],
+        [
+          25,
+          85
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 25.773353846250682,
+        "y_cm": 82.32007865973556,
+        "heading_deg": 107.5527218350349
+      },
+      "truth_after": {
+        "x_cm": 25.392845125496894,
+        "y_cm": 83.69330066592268,
+        "heading_deg": 107.1176813040374
+      },
+      "estimate_before": {
+        "x_cm": 25.773353846250682,
+        "y_cm": 82.32007865973556,
+        "heading_deg": 107.5527218350349
+      },
+      "estimate_after": {
+        "x_cm": 25.392845125496894,
+        "y_cm": 83.69330066592268,
+        "heading_deg": 107.1176813040374
+      },
+      "predicted_pose": {
+        "x_cm": 25.392845125496894,
+        "y_cm": 83.69330066592268,
+        "heading_deg": 107.1176813040374
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          -0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 71.83768734102844,
+      "stop_confirmed": true
+    },
+    {
+      "step": 41,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.0,
+          30.0
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75,
+        "y_cm": 30,
+        "heading_deg": 90
+      },
+      "truth_after": {
+        "x_cm": 75.03533126192659,
+        "y_cm": 31.326976713140102,
+        "heading_deg": 89.93193109642685
+      },
+      "estimate_before": {
+        "x_cm": 75.0,
+        "y_cm": 30.0,
+        "heading_deg": 90.0
+      },
+      "estimate_after": {
+        "x_cm": 75.03533126192659,
+        "y_cm": 31.326976713140102,
+        "heading_deg": 89.93193109642685
+      },
+      "predicted_pose": {
+        "x_cm": 75.03533126192659,
+        "y_cm": 31.326976713140102,
+        "heading_deg": 89.93193109642685
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 72.15683137536864,
+      "stop_confirmed": true
+    },
+    {
+      "step": 42,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.03533126192659,
+          31.326976713140102
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.03533126192659,
+        "y_cm": 31.326976713140102,
+        "heading_deg": 89.93193109642685
+      },
+      "truth_after": {
+        "x_cm": 75.07223898202989,
+        "y_cm": 32.65391051536319,
+        "heading_deg": 89.8638621928537
+      },
+      "estimate_before": {
+        "x_cm": 75.03533126192659,
+        "y_cm": 31.326976713140102,
+        "heading_deg": 89.93193109642685
+      },
+      "estimate_after": {
+        "x_cm": 75.07223898202989,
+        "y_cm": 32.65391051536319,
+        "heading_deg": 89.8638621928537
+      },
+      "predicted_pose": {
+        "x_cm": 75.07223898202989,
+        "y_cm": 32.65391051536319,
+        "heading_deg": 89.8638621928537
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 71.22542748831738,
+      "stop_confirmed": true
+    },
+    {
+      "step": 43,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.07223898202989,
+          32.65391051536319
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.07223898202989,
+        "y_cm": 32.65391051536319,
+        "heading_deg": 89.8638621928537
+      },
+      "truth_after": {
+        "x_cm": 75.1107231082181,
+        "y_cm": 33.98079953382591,
+        "heading_deg": 89.79579328928055
+      },
+      "estimate_before": {
+        "x_cm": 75.07223898202989,
+        "y_cm": 32.65391051536319,
+        "heading_deg": 89.8638621928537
+      },
+      "estimate_after": {
+        "x_cm": 75.1107231082181,
+        "y_cm": 33.98079953382591,
+        "heading_deg": 89.79579328928055
+      },
+      "predicted_pose": {
+        "x_cm": 75.1107231082181,
+        "y_cm": 33.98079953382591,
+        "heading_deg": 89.79579328928055
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 70.30789543083677,
+      "stop_confirmed": true
+    },
+    {
+      "step": 44,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.1107231082181,
+          33.98079953382591
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.1107231082181,
+        "y_cm": 33.98079953382591,
+        "heading_deg": 89.79579328928055
+      },
+      "truth_after": {
+        "x_cm": 75.15078358617447,
+        "y_cm": 35.307641895748134,
+        "heading_deg": 89.7277243857074
+      },
+      "estimate_before": {
+        "x_cm": 75.1107231082181,
+        "y_cm": 33.98079953382591,
+        "heading_deg": 89.79579328928055
+      },
+      "estimate_after": {
+        "x_cm": 75.15078358617447,
+        "y_cm": 35.307641895748134,
+        "heading_deg": 89.7277243857074
+      },
+      "predicted_pose": {
+        "x_cm": 75.15078358617447,
+        "y_cm": 35.307641895748134,
+        "heading_deg": 89.7277243857074
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 69.40478668276667,
+      "stop_confirmed": true
+    },
+    {
+      "step": 45,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.15078358617447,
+          35.307641895748134
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.15078358617447,
+        "y_cm": 35.307641895748134,
+        "heading_deg": 89.7277243857074
+      },
+      "truth_after": {
+        "x_cm": 75.19242035935736,
+        "y_cm": 36.634435728415575,
+        "heading_deg": 89.65965548213426
+      },
+      "estimate_before": {
+        "x_cm": 75.15078358617447,
+        "y_cm": 35.307641895748134,
+        "heading_deg": 89.7277243857074
+      },
+      "estimate_after": {
+        "x_cm": 75.19242035935736,
+        "y_cm": 36.634435728415575,
+        "heading_deg": 89.65965548213426
+      },
+      "predicted_pose": {
+        "x_cm": 75.19242035935736,
+        "y_cm": 36.634435728415575,
+        "heading_deg": 89.65965548213426
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 68.51667288098179,
+      "stop_confirmed": true
+    },
+    {
+      "step": 46,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.19242035935736,
+          36.634435728415575
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.19242035935736,
+        "y_cm": 36.634435728415575,
+        "heading_deg": 89.65965548213426
+      },
+      "truth_after": {
+        "x_cm": 75.23563336900035,
+        "y_cm": 37.961179159182436,
+        "heading_deg": 89.5915865785611
+      },
+      "estimate_before": {
+        "x_cm": 75.19242035935736,
+        "y_cm": 36.634435728415575,
+        "heading_deg": 89.65965548213426
+      },
+      "estimate_after": {
+        "x_cm": 75.23563336900035,
+        "y_cm": 37.961179159182436,
+        "heading_deg": 89.5915865785611
+      },
+      "predicted_pose": {
+        "x_cm": 75.23563336900035,
+        "y_cm": 37.961179159182436,
+        "heading_deg": 89.5915865785611
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 67.64414592109195,
+      "stop_confirmed": true
+    },
+    {
+      "step": 47,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.23563336900035,
+          37.961179159182436
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.23563336900035,
+        "y_cm": 37.961179159182436,
+        "heading_deg": 89.5915865785611
+      },
+      "truth_after": {
+        "x_cm": 75.28042255411232,
+        "y_cm": 39.28787031547407,
+        "heading_deg": 89.52351767498796
+      },
+      "estimate_before": {
+        "x_cm": 75.23563336900035,
+        "y_cm": 37.961179159182436,
+        "heading_deg": 89.5915865785611
+      },
+      "estimate_after": {
+        "x_cm": 75.28042255411232,
+        "y_cm": 39.28787031547407,
+        "heading_deg": 89.52351767498796
+      },
+      "predicted_pose": {
+        "x_cm": 75.28042255411232,
+        "y_cm": 39.28787031547407,
+        "heading_deg": 89.52351767498796
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 66.7878179483702,
+      "stop_confirmed": true
+    },
+    {
+      "step": 48,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.28042255411232,
+          39.28787031547407
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.28042255411232,
+        "y_cm": 39.28787031547407,
+        "heading_deg": 89.52351767498796
+      },
+      "truth_after": {
+        "x_cm": 75.32678785147749,
+        "y_cm": 40.614507324789614,
+        "heading_deg": 89.45544877141481
+      },
+      "estimate_before": {
+        "x_cm": 75.28042255411232,
+        "y_cm": 39.28787031547407,
+        "heading_deg": 89.52351767498796
+      },
+      "estimate_after": {
+        "x_cm": 75.32678785147749,
+        "y_cm": 40.614507324789614,
+        "heading_deg": 89.45544877141481
+      },
+      "predicted_pose": {
+        "x_cm": 75.32678785147749,
+        "y_cm": 40.614507324789614,
+        "heading_deg": 89.45544877141481
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 65.94832122116196,
+      "stop_confirmed": true
+    },
+    {
+      "step": 49,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.32678785147749,
+          40.614507324789614
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.32678785147749,
+        "y_cm": 40.614507324789614,
+        "heading_deg": 89.45544877141481
+      },
+      "truth_after": {
+        "x_cm": 75.37472919565558,
+        "y_cm": 41.9410883147046,
+        "heading_deg": 89.38737986784166
+      },
+      "estimate_before": {
+        "x_cm": 75.32678785147749,
+        "y_cm": 40.614507324789614,
+        "heading_deg": 89.45544877141481
+      },
+      "estimate_after": {
+        "x_cm": 75.37472919565558,
+        "y_cm": 41.9410883147046,
+        "heading_deg": 89.38737986784166
+      },
+      "predicted_pose": {
+        "x_cm": 75.37472919565558,
+        "y_cm": 41.9410883147046,
+        "heading_deg": 89.38737986784166
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 65.126307828895,
+      "stop_confirmed": true
+    },
+    {
+      "step": 50,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.37472919565558,
+          41.9410883147046
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.37472919565558,
+        "y_cm": 41.9410883147046,
+        "heading_deg": 89.38737986784166
+      },
+      "truth_after": {
+        "x_cm": 75.42424651898183,
+        "y_cm": 43.26761141287366,
+        "heading_deg": 89.31931096426851
+      },
+      "estimate_before": {
+        "x_cm": 75.37472919565558,
+        "y_cm": 41.9410883147046,
+        "heading_deg": 89.38737986784166
+      },
+      "estimate_after": {
+        "x_cm": 75.42424651898183,
+        "y_cm": 43.26761141287366,
+        "heading_deg": 89.31931096426851
+      },
+      "predicted_pose": {
+        "x_cm": 75.42424651898183,
+        "y_cm": 43.26761141287366,
+        "heading_deg": 89.31931096426851
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 64.32244924581222,
+      "stop_confirmed": true
+    },
+    {
+      "step": 51,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.42424651898183,
+          43.26761141287366
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.42424651898183,
+        "y_cm": 43.26761141287366,
+        "heading_deg": 89.31931096426851
+      },
+      "truth_after": {
+        "x_cm": 75.47533975156718,
+        "y_cm": 44.59407474703312,
+        "heading_deg": 89.25124206069536
+      },
+      "estimate_before": {
+        "x_cm": 75.42424651898183,
+        "y_cm": 43.26761141287366,
+        "heading_deg": 89.31931096426851
+      },
+      "estimate_after": {
+        "x_cm": 75.47533975156718,
+        "y_cm": 44.59407474703312,
+        "heading_deg": 89.25124206069536
+      },
+      "predicted_pose": {
+        "x_cm": 75.47533975156718,
+        "y_cm": 44.59407474703312,
+        "heading_deg": 89.25124206069536
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 63.5374357007483,
+      "stop_confirmed": true
+    },
+    {
+      "step": 52,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.47533975156718,
+          44.59407474703312
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.47533975156718,
+        "y_cm": 44.59407474703312,
+        "heading_deg": 89.25124206069536
+      },
+      "truth_after": {
+        "x_cm": 75.52800882129829,
+        "y_cm": 45.920476445003644,
+        "heading_deg": 89.18317315712221
+      },
+      "estimate_before": {
+        "x_cm": 75.47533975156718,
+        "y_cm": 44.59407474703312,
+        "heading_deg": 89.25124206069536
+      },
+      "estimate_after": {
+        "x_cm": 75.52800882129829,
+        "y_cm": 45.920476445003644,
+        "heading_deg": 89.18317315712221
+      },
+      "predicted_pose": {
+        "x_cm": 75.52800882129829,
+        "y_cm": 45.920476445003644,
+        "heading_deg": 89.18317315712221
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 62.77197534273754,
+      "stop_confirmed": true
+    },
+    {
+      "step": 53,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.52800882129829,
+          45.920476445003644
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.52800882129829,
+        "y_cm": 45.920476445003644,
+        "heading_deg": 89.18317315712221
+      },
+      "truth_after": {
+        "x_cm": 75.58225365383767,
+        "y_cm": 47.24681463469291,
+        "heading_deg": 89.11510425354906
+      },
+      "estimate_before": {
+        "x_cm": 75.52800882129829,
+        "y_cm": 45.920476445003644,
+        "heading_deg": 89.18317315712221
+      },
+      "estimate_after": {
+        "x_cm": 75.58225365383767,
+        "y_cm": 47.24681463469291,
+        "heading_deg": 89.11510425354906
+      },
+      "predicted_pose": {
+        "x_cm": 75.58225365383767,
+        "y_cm": 47.24681463469291,
+        "heading_deg": 89.11510425354906
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 62.0267931820541,
+      "stop_confirmed": true
+    },
+    {
+      "step": 54,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.58225365383767,
+          47.24681463469291
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.58225365383767,
+        "y_cm": 47.24681463469291,
+        "heading_deg": 89.11510425354906
+      },
+      "truth_after": {
+        "x_cm": 75.6380741726238,
+        "y_cm": 48.57308744409823,
+        "heading_deg": 89.04703534997591
+      },
+      "estimate_before": {
+        "x_cm": 75.58225365383767,
+        "y_cm": 47.24681463469291,
+        "heading_deg": 89.11510425354906
+      },
+      "estimate_after": {
+        "x_cm": 75.6380741726238,
+        "y_cm": 48.57308744409823,
+        "heading_deg": 89.04703534997591
+      },
+      "predicted_pose": {
+        "x_cm": 75.6380741726238,
+        "y_cm": 48.57308744409823,
+        "heading_deg": 89.04703534997591
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 61.30262978653248,
+      "stop_confirmed": true
+    },
+    {
+      "step": 55,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.6380741726238,
+          48.57308744409823
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.6380741726238,
+        "y_cm": 48.57308744409823,
+        "heading_deg": 89.04703534997591
+      },
+      "truth_after": {
+        "x_cm": 75.69547029887123,
+        "y_cm": 49.89929300130918,
+        "heading_deg": 88.97896644640277
+      },
+      "estimate_before": {
+        "x_cm": 75.6380741726238,
+        "y_cm": 48.57308744409823,
+        "heading_deg": 89.04703534997591
+      },
+      "estimate_after": {
+        "x_cm": 75.69547029887123,
+        "y_cm": 49.89929300130918,
+        "heading_deg": 88.97896644640277
+      },
+      "predicted_pose": {
+        "x_cm": 75.69547029887123,
+        "y_cm": 49.89929300130918,
+        "heading_deg": 88.97896644640277
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 60.60023971379114,
+      "stop_confirmed": true
+    },
+    {
+      "step": 56,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.69547029887123,
+          49.89929300130918
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.69547029887123,
+        "y_cm": 49.89929300130918,
+        "heading_deg": 88.97896644640277
+      },
+      "truth_after": {
+        "x_cm": 75.75444195157067,
+        "y_cm": 51.22542943451028,
+        "heading_deg": 88.91089754282962
+      },
+      "estimate_before": {
+        "x_cm": 75.69547029887123,
+        "y_cm": 49.89929300130918,
+        "heading_deg": 88.97896644640277
+      },
+      "estimate_after": {
+        "x_cm": 75.75444195157067,
+        "y_cm": 51.22542943451028,
+        "heading_deg": 88.91089754282962
+      },
+      "predicted_pose": {
+        "x_cm": 75.75444195157067,
+        "y_cm": 51.22542943451028,
+        "heading_deg": 88.91089754282962
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 59.920389661379716,
+      "stop_confirmed": true
+    },
+    {
+      "step": 57,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.75444195157067,
+          51.22542943451028
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.75444195157067,
+        "y_cm": 51.22542943451028,
+        "heading_deg": 88.91089754282962
+      },
+      "truth_after": {
+        "x_cm": 75.81498904748914,
+        "y_cm": 52.55149487198359,
+        "heading_deg": 88.84282863925647
+      },
+      "estimate_before": {
+        "x_cm": 75.75444195157067,
+        "y_cm": 51.22542943451028,
+        "heading_deg": 88.91089754282962
+      },
+      "estimate_after": {
+        "x_cm": 75.81498904748914,
+        "y_cm": 52.55149487198359,
+        "heading_deg": 88.84282863925647
+      },
+      "predicted_pose": {
+        "x_cm": 75.81498904748914,
+        "y_cm": 52.55149487198359,
+        "heading_deg": 88.84282863925647
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 59.263856318986846,
+      "stop_confirmed": true
+    },
+    {
+      "step": 58,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.81498904748914,
+          52.55149487198359
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.81498904748914,
+        "y_cm": 52.55149487198359,
+        "heading_deg": 88.84282863925647
+      },
+      "truth_after": {
+        "x_cm": 75.87711150117005,
+        "y_cm": 53.87748744211138,
+        "heading_deg": 88.77475973568332
+      },
+      "estimate_before": {
+        "x_cm": 75.81498904748914,
+        "y_cm": 52.55149487198359,
+        "heading_deg": 88.84282863925647
+      },
+      "estimate_after": {
+        "x_cm": 75.87711150117005,
+        "y_cm": 53.87748744211138,
+        "heading_deg": 88.77475973568332
+      },
+      "predicted_pose": {
+        "x_cm": 75.87711150117005,
+        "y_cm": 53.87748744211138,
+        "heading_deg": 88.77475973568332
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 58.63142390976979,
+      "stop_confirmed": true
+    },
+    {
+      "step": 59,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.87711150117005,
+          53.87748744211138
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.87711150117005,
+        "y_cm": 53.87748744211138,
+        "heading_deg": 88.77475973568332
+      },
+      "truth_after": {
+        "x_cm": 75.94080922493336,
+        "y_cm": 55.20340527337877,
+        "heading_deg": 88.70669083211017
+      },
+      "estimate_before": {
+        "x_cm": 75.87711150117005,
+        "y_cm": 53.87748744211138,
+        "heading_deg": 88.77475973568332
+      },
+      "estimate_after": {
+        "x_cm": 75.94080922493336,
+        "y_cm": 55.20340527337877,
+        "heading_deg": 88.70669083211017
+      },
+      "predicted_pose": {
+        "x_cm": 75.94080922493336,
+        "y_cm": 55.20340527337877,
+        "heading_deg": 88.70669083211017
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 58.02388141167405,
+      "stop_confirmed": true
+    },
+    {
+      "step": 60,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.94080922493336,
+          55.20340527337877
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.94080922493336,
+        "y_cm": 55.20340527337877,
+        "heading_deg": 88.70669083211017
+      },
+      "truth_after": {
+        "x_cm": 76.00608212887566,
+        "y_cm": 56.52924649437636,
+        "heading_deg": 88.63862192853702
+      },
+      "estimate_before": {
+        "x_cm": 75.94080922493336,
+        "y_cm": 55.20340527337877,
+        "heading_deg": 88.70669083211017
+      },
+      "estimate_after": {
+        "x_cm": 76.00608212887566,
+        "y_cm": 56.52924649437636,
+        "heading_deg": 88.63862192853702
+      },
+      "predicted_pose": {
+        "x_cm": 76.00608212887566,
+        "y_cm": 56.52924649437636,
+        "heading_deg": 88.63862192853702
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 57.44201945435844,
+      "stop_confirmed": true
+    },
+    {
+      "step": 61,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.00608212887566,
+          56.52924649437636
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.00608212887566,
+        "y_cm": 56.52924649437636,
+        "heading_deg": 88.63862192853702
+      },
+      "truth_after": {
+        "x_cm": 76.07293012087034,
+        "y_cm": 57.85500923380288,
+        "heading_deg": 88.57055302496387
+      },
+      "estimate_before": {
+        "x_cm": 76.00608212887566,
+        "y_cm": 56.52924649437636,
+        "heading_deg": 88.63862192853702
+      },
+      "estimate_after": {
+        "x_cm": 76.07293012087034,
+        "y_cm": 57.85500923380288,
+        "heading_deg": 88.57055302496387
+      },
+      "predicted_pose": {
+        "x_cm": 76.07293012087034,
+        "y_cm": 57.85500923380288,
+        "heading_deg": 88.57055302496387
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 56.8866268930531,
+      "stop_confirmed": true
+    },
+    {
+      "step": 62,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.07293012087034,
+          57.85500923380288
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.07293012087034,
+        "y_cm": 57.85500923380288,
+        "heading_deg": 88.57055302496387
+      },
+      "truth_after": {
+        "x_cm": 76.14135310656768,
+        "y_cm": 59.18069162046784,
+        "heading_deg": 88.50248412139072
+      },
+      "estimate_before": {
+        "x_cm": 76.07293012087034,
+        "y_cm": 57.85500923380288,
+        "heading_deg": 88.57055302496387
+      },
+      "estimate_after": {
+        "x_cm": 76.14135310656768,
+        "y_cm": 59.18069162046784,
+        "heading_deg": 88.50248412139072
+      },
+      "predicted_pose": {
+        "x_cm": 76.14135310656768,
+        "y_cm": 59.18069162046784,
+        "heading_deg": 88.50248412139072
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 56.35848706734523,
+      "stop_confirmed": true
+    },
+    {
+      "step": 63,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.14135310656768,
+          59.18069162046784
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.14135310656768,
+        "y_cm": 59.18069162046784,
+        "heading_deg": 88.50248412139072
+      },
+      "truth_after": {
+        "x_cm": 76.21135098939503,
+        "y_cm": 60.506291783294145,
+        "heading_deg": 88.43441521781757
+      },
+      "estimate_before": {
+        "x_cm": 76.14135310656768,
+        "y_cm": 59.18069162046784,
+        "heading_deg": 88.50248412139072
+      },
+      "estimate_after": {
+        "x_cm": 76.21135098939503,
+        "y_cm": 60.506291783294145,
+        "heading_deg": 88.43441521781757
+      },
+      "predicted_pose": {
+        "x_cm": 76.21135098939503,
+        "y_cm": 60.506291783294145,
+        "heading_deg": 88.43441521781757
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 55.858373760450135,
+      "stop_confirmed": true
+    },
+    {
+      "step": 64,
+      "robot_id": "1",
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          76.21135098939503,
+          60.506291783294145
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.21135098939503,
+        "y_cm": 60.506291783294145,
+        "heading_deg": 88.43441521781757
+      },
+      "truth_after": {
+        "x_cm": 76.16185289090473,
+        "y_cm": 60.47795326054395,
+        "heading_deg": 91.20682575076901
+      },
+      "estimate_before": {
+        "x_cm": 76.21135098939503,
+        "y_cm": 60.506291783294145,
+        "heading_deg": 88.43441521781757
+      },
+      "estimate_after": {
+        "x_cm": 76.16185289090473,
+        "y_cm": 60.47795326054395,
+        "heading_deg": 91.20682575076901
+      },
+      "predicted_pose": {
+        "x_cm": 76.16185289090473,
+        "y_cm": 60.47795326054395,
+        "heading_deg": 91.20682575076901
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 55.82512431366782,
+      "stop_confirmed": true
+    },
+    {
+      "step": 65,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.16185289090473,
+          60.47795326054395
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.16185289090473,
+        "y_cm": 60.47795326054395,
+        "heading_deg": 91.20682575076901
+      },
+      "truth_after": {
+        "x_cm": 76.16922816191168,
+        "y_cm": 61.80537975593381,
+        "heading_deg": 91.13875684719586
+      },
+      "estimate_before": {
+        "x_cm": 76.16185289090473,
+        "y_cm": 60.47795326054395,
+        "heading_deg": 91.20682575076901
+      },
+      "estimate_after": {
+        "x_cm": 76.16922816191168,
+        "y_cm": 61.80537975593381,
+        "heading_deg": 91.13875684719586
+      },
+      "predicted_pose": {
+        "x_cm": 76.16922816191168,
+        "y_cm": 61.80537975593381,
+        "heading_deg": 91.13875684719586
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 55.29305703271107,
+      "stop_confirmed": true
+    },
+    {
+      "step": 66,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.16922816191168,
+          61.80537975593381
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.16922816191168,
+        "y_cm": 61.80537975593381,
+        "heading_deg": 91.13875684719586
+      },
+      "truth_after": {
+        "x_cm": 76.17818044517708,
+        "y_cm": 63.13279655253907,
+        "heading_deg": 91.07068794362272
+      },
+      "estimate_before": {
+        "x_cm": 76.16922816191168,
+        "y_cm": 61.80537975593381,
+        "heading_deg": 91.13875684719586
+      },
+      "estimate_after": {
+        "x_cm": 76.17818044517708,
+        "y_cm": 63.13279655253907,
+        "heading_deg": 91.07068794362272
+      },
+      "predicted_pose": {
+        "x_cm": 76.17818044517708,
+        "y_cm": 63.13279655253907,
+        "heading_deg": 91.07068794362272
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 54.78945713299978,
+      "stop_confirmed": true
+    },
+    {
+      "step": 67,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.17818044517708,
+          63.13279655253907
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.17818044517708,
+        "y_cm": 63.13279655253907,
+        "heading_deg": 91.07068794362272
+      },
+      "truth_after": {
+        "x_cm": 76.18870972806562,
+        "y_cm": 64.46020177683468,
+        "heading_deg": 91.00261904004957
+      },
+      "estimate_before": {
+        "x_cm": 76.17818044517708,
+        "y_cm": 63.13279655253907,
+        "heading_deg": 91.07068794362272
+      },
+      "estimate_after": {
+        "x_cm": 76.18870972806562,
+        "y_cm": 64.46020177683468,
+        "heading_deg": 91.00261904004957
+      },
+      "predicted_pose": {
+        "x_cm": 76.18870972806562,
+        "y_cm": 64.46020177683468,
+        "heading_deg": 91.00261904004957
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 54.31511717376602,
+      "stop_confirmed": true
+    },
+    {
+      "step": 68,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.18870972806562,
+          64.46020177683468
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.18870972806562,
+        "y_cm": 64.46020177683468,
+        "heading_deg": 91.00261904004957
+      },
+      "truth_after": {
+        "x_cm": 76.2008159957162,
+        "y_cm": 65.78759355531193,
+        "heading_deg": 90.93455013647642
+      },
+      "estimate_before": {
+        "x_cm": 76.18870972806562,
+        "y_cm": 64.46020177683468,
+        "heading_deg": 91.00261904004957
+      },
+      "estimate_after": {
+        "x_cm": 76.2008159957162,
+        "y_cm": 65.78759355531193,
+        "heading_deg": 90.93455013647642
+      },
+      "predicted_pose": {
+        "x_cm": 76.2008159957162,
+        "y_cm": 65.78759355531193,
+        "heading_deg": 90.93455013647642
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 53.87081075202071,
+      "stop_confirmed": true
+    },
+    {
+      "step": 69,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.2008159957162,
+          65.78759355531193
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.2008159957162,
+        "y_cm": 65.78759355531193,
+        "heading_deg": 90.93455013647642
+      },
+      "truth_after": {
+        "x_cm": 76.21449923104196,
+        "y_cm": 67.11497001448109,
+        "heading_deg": 90.86648123290327
+      },
+      "estimate_before": {
+        "x_cm": 76.2008159957162,
+        "y_cm": 65.78759355531193,
+        "heading_deg": 90.93455013647642
+      },
+      "estimate_after": {
+        "x_cm": 76.21449923104196,
+        "y_cm": 67.11497001448109,
+        "heading_deg": 90.86648123290327
+      },
+      "predicted_pose": {
+        "x_cm": 76.21449923104196,
+        "y_cm": 67.11497001448109,
+        "heading_deg": 90.86648123290327
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 53.457287372370416,
+      "stop_confirmed": true
+    },
+    {
+      "step": 70,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.21449923104196,
+          67.11497001448109
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.21449923104196,
+        "y_cm": 67.11497001448109,
+        "heading_deg": 90.86648123290327
+      },
+      "truth_after": {
+        "x_cm": 76.22975941473027,
+        "y_cm": 68.44232928087403,
+        "heading_deg": 90.79841232933012
+      },
+      "estimate_before": {
+        "x_cm": 76.21449923104196,
+        "y_cm": 67.11497001448109,
+        "heading_deg": 90.86648123290327
+      },
+      "estimate_after": {
+        "x_cm": 76.22975941473027,
+        "y_cm": 68.44232928087403,
+        "heading_deg": 90.79841232933012
+      },
+      "predicted_pose": {
+        "x_cm": 76.22975941473027,
+        "y_cm": 68.44232928087403,
+        "heading_deg": 90.79841232933012
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 53.07526714618056,
+      "stop_confirmed": true
+    },
+    {
+      "step": 71,
+      "robot_id": "1",
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          76.22975941473027,
+          68.44232928087403
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.22975941473027,
+        "y_cm": 68.44232928087403,
+        "heading_deg": 90.79841232933012
+      },
+      "truth_after": {
+        "x_cm": 76.18147234428939,
+        "y_cm": 68.41197318669087,
+        "heading_deg": 93.57082286228156
+      },
+      "estimate_before": {
+        "x_cm": 76.22975941473027,
+        "y_cm": 68.44232928087403,
+        "heading_deg": 90.79841232933012
+      },
+      "estimate_after": {
+        "x_cm": 76.18147234428939,
+        "y_cm": 68.41197318669087,
+        "heading_deg": 93.57082286228156
+      },
+      "predicted_pose": {
+        "x_cm": 76.18147234428939,
+        "y_cm": 68.41197318669087,
+        "heading_deg": 93.57082286228156
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 53.03775659185629,
+      "stop_confirmed": true
+    },
+    {
+      "step": 72,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.18147234428939,
+          68.41197318669087
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.18147234428939,
+        "y_cm": 68.41197318669087,
+        "heading_deg": 93.57082286228156
+      },
+      "truth_after": {
+        "x_cm": 76.13408787911764,
+        "y_cm": 69.7385741846348,
+        "heading_deg": 93.50275395870841
+      },
+      "estimate_before": {
+        "x_cm": 76.18147234428939,
+        "y_cm": 68.41197318669087,
+        "heading_deg": 93.57082286228156
+      },
+      "estimate_after": {
+        "x_cm": 76.13408787911764,
+        "y_cm": 69.7385741846348,
+        "heading_deg": 93.50275395870841
+      },
+      "predicted_pose": {
+        "x_cm": 76.13408787911764,
+        "y_cm": 69.7385741846348,
+        "heading_deg": 93.50275395870841
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 52.62516610282031,
+      "stop_confirmed": true
+    },
+    {
+      "step": 73,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.13408787911764,
+          69.7385741846348
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.13408787911764,
+        "y_cm": 69.7385741846348,
+        "heading_deg": 93.50275395870841
+      },
+      "truth_after": {
+        "x_cm": 76.08827948413588,
+        "y_cm": 71.06523054037831,
+        "heading_deg": 93.43468505513526
+      },
+      "estimate_before": {
+        "x_cm": 76.13408787911764,
+        "y_cm": 69.7385741846348,
+        "heading_deg": 93.50275395870841
+      },
+      "estimate_after": {
+        "x_cm": 76.08827948413588,
+        "y_cm": 71.06523054037831,
+        "heading_deg": 93.43468505513526
+      },
+      "predicted_pose": {
+        "x_cm": 76.08827948413588,
+        "y_cm": 71.06523054037831,
+        "heading_deg": 93.43468505513526
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 52.24457120033373,
+      "stop_confirmed": true
+    },
+    {
+      "step": 74,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.08827948413588,
+          71.06523054037831
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.08827948413588,
+        "y_cm": 71.06523054037831,
+        "heading_deg": 93.43468505513526
+      },
+      "truth_after": {
+        "x_cm": 76.04404722399839,
+        "y_cm": 72.39194038146964,
+        "heading_deg": 93.36661615156211
+      },
+      "estimate_before": {
+        "x_cm": 76.08827948413588,
+        "y_cm": 71.06523054037831,
+        "heading_deg": 93.43468505513526
+      },
+      "estimate_after": {
+        "x_cm": 76.04404722399839,
+        "y_cm": 72.39194038146964,
+        "heading_deg": 93.36661615156211
+      },
+      "predicted_pose": {
+        "x_cm": 76.04404722399839,
+        "y_cm": 72.39194038146964,
+        "heading_deg": 93.36661615156211
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.89667637047921,
+      "stop_confirmed": true
+    },
+    {
+      "step": 75,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          76.04404722399839,
+          72.39194038146964
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.04404722399839,
+        "y_cm": 72.39194038146964,
+        "heading_deg": 93.36661615156211
+      },
+      "truth_after": {
+        "x_cm": 76.00139116113486,
+        "y_cm": 73.71870183538154,
+        "heading_deg": 93.29854724798896
+      },
+      "estimate_before": {
+        "x_cm": 76.04404722399839,
+        "y_cm": 72.39194038146964,
+        "heading_deg": 93.36661615156211
+      },
+      "estimate_after": {
+        "x_cm": 76.00139116113486,
+        "y_cm": 73.71870183538154,
+        "heading_deg": 93.29854724798896
+      },
+      "predicted_pose": {
+        "x_cm": 76.00139116113486,
+        "y_cm": 73.71870183538154,
+        "heading_deg": 93.29854724798896
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.58214374831198,
+      "stop_confirmed": true
+    },
+    {
+      "step": 76,
+      "robot_id": "1",
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          76.00139116113486,
+          73.71870183538154
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 76.00139116113486,
+        "y_cm": 73.71870183538154,
+        "heading_deg": 93.29854724798896
+      },
+      "truth_after": {
+        "x_cm": 75.95447423989019,
+        "y_cm": 73.68626827056451,
+        "heading_deg": 96.0709577809404
+      },
+      "estimate_before": {
+        "x_cm": 76.00139116113486,
+        "y_cm": 73.71870183538154,
+        "heading_deg": 93.29854724798896
+      },
+      "estimate_after": {
+        "x_cm": 75.95447423989019,
+        "y_cm": 73.68626827056451,
+        "heading_deg": 96.0709577809404
+      },
+      "predicted_pose": {
+        "x_cm": 75.95447423989019,
+        "y_cm": 73.68626827056451,
+        "heading_deg": 96.0709577809404
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.542400371569926,
+      "stop_confirmed": true
+    },
+    {
+      "step": 77,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.95447423989019,
+          73.68626827056451
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.95447423989019,
+        "y_cm": 73.68626827056451,
+        "heading_deg": 96.0709577809404
+      },
+      "truth_after": {
+        "x_cm": 75.8492662354151,
+        "y_cm": 75.0095395092302,
+        "heading_deg": 96.00288887736725
+      },
+      "estimate_before": {
+        "x_cm": 75.95447423989019,
+        "y_cm": 73.68626827056451,
+        "heading_deg": 96.0709577809404
+      },
+      "estimate_after": {
+        "x_cm": 75.8492662354151,
+        "y_cm": 75.0095395092302,
+        "heading_deg": 96.00288887736725
+      },
+      "predicted_pose": {
+        "x_cm": 75.8492662354151,
+        "y_cm": 75.0095395092302,
+        "heading_deg": 96.00288887736725
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 51.19822398333638,
+      "stop_confirmed": true
+    },
+    {
+      "step": 78,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.8492662354151,
+          75.0095395092302
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.8492662354151,
+        "y_cm": 75.0095395092302,
+        "heading_deg": 96.00288887736725
+      },
+      "truth_after": {
+        "x_cm": 75.74563038609499,
+        "y_cm": 76.3329348039253,
+        "heading_deg": 95.9348199737941
+      },
+      "estimate_before": {
+        "x_cm": 75.8492662354151,
+        "y_cm": 75.0095395092302,
+        "heading_deg": 96.00288887736725
+      },
+      "estimate_after": {
+        "x_cm": 75.74563038609499,
+        "y_cm": 76.3329348039253,
+        "heading_deg": 95.9348199737941
+      },
+      "predicted_pose": {
+        "x_cm": 75.74563038609499,
+        "y_cm": 76.3329348039253,
+        "heading_deg": 95.9348199737941
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.88789609644283,
+      "stop_confirmed": true
+    },
+    {
+      "step": 79,
+      "robot_id": "1",
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          75.74563038609499,
+          76.3329348039253
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.74563038609499,
+        "y_cm": 76.3329348039253,
+        "heading_deg": 95.9348199737941
+      },
+      "truth_after": {
+        "x_cm": 75.70025491428888,
+        "y_cm": 76.2983776022997,
+        "heading_deg": 98.70723050674555
+      },
+      "estimate_before": {
+        "x_cm": 75.74563038609499,
+        "y_cm": 76.3329348039253,
+        "heading_deg": 95.9348199737941
+      },
+      "estimate_after": {
+        "x_cm": 75.70025491428888,
+        "y_cm": 76.2983776022997,
+        "heading_deg": 98.70723050674555
+      },
+      "predicted_pose": {
+        "x_cm": 75.70025491428888,
+        "y_cm": 76.2983776022997,
+        "heading_deg": 98.70723050674555
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          -0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.84801241714711,
+      "stop_confirmed": true
+    },
+    {
+      "step": 80,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.70025491428888,
+          76.2983776022997
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.70025491428888,
+        "y_cm": 76.2983776022997,
+        "heading_deg": 98.70723050674555
+      },
+      "truth_after": {
+        "x_cm": 75.53429385899152,
+        "y_cm": 77.61540927367666,
+        "heading_deg": 98.6391616031724
+      },
+      "estimate_before": {
+        "x_cm": 75.70025491428888,
+        "y_cm": 76.2983776022997,
+        "heading_deg": 98.70723050674555
+      },
+      "estimate_after": {
+        "x_cm": 75.53429385899152,
+        "y_cm": 77.61540927367666,
+        "heading_deg": 98.6391616031724
+      },
+      "predicted_pose": {
+        "x_cm": 75.53429385899152,
+        "y_cm": 77.61540927367666,
+        "heading_deg": 98.6391616031724
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.50847102090508,
+      "stop_confirmed": true
+    },
+    {
+      "step": 81,
+      "robot_id": "1",
+      "action": "FORWARD",
+      "planned_path_cm": [
+        [
+          75.53429385899152,
+          77.61540927367666
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "truth_before": {
+        "x_cm": 75.53429385899152,
+        "y_cm": 77.61540927367666,
+        "heading_deg": 98.6391616031724
+      },
+      "truth_after": {
+        "x_cm": 75.36989758895331,
+        "y_cm": 78.93263718170282,
+        "heading_deg": 98.57109269959925
+      },
+      "estimate_before": {
+        "x_cm": 75.53429385899152,
+        "y_cm": 77.61540927367666,
+        "heading_deg": 98.6391616031724
+      },
+      "estimate_after": {
+        "x_cm": 75.36989758895331,
+        "y_cm": 78.93263718170282,
+        "heading_deg": 98.57109269959925
+      },
+      "predicted_pose": {
+        "x_cm": 75.36989758895331,
+        "y_cm": 78.93263718170282,
+        "heading_deg": 98.57109269959925
+      },
+      "position_residual_cm": 0.0,
+      "heading_residual_deg": 0.0,
+      "observation": {
+        "inside_sampled_region": false,
+        "bias_cm": [
+          0.0,
+          -0.0
+        ],
+        "random_position_error_cm": [
+          0.0,
+          -0.0
+        ],
+        "heading_error_deg": 0.0,
+        "position_error_cm": 0.0,
+        "physical_position_validated": false
+      },
+      "true_segment_free": true,
+      "minimum_separation_cm": 50.203283655006665,
+      "stop_confirmed": true
+    }
+  ]
+}

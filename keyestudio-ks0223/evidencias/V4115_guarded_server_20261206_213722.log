@@ -1,0 +1,113 @@
+=================================================================
+V411.5 - GUARDED INCREMENTAL SERVER
+MODE: SIMULATION_ONLY
+GPIO BACKEND: SimulatedGPIO
+POWER MONITOR: REAL
+PRIMARY WATCHDOG: ACTIVE
+SECONDARY SUPERVISOR: ACTIVE
+MAXIMUM PULSES: 10
+NAVIGATION AUTHORIZED: FALSE
+=================================================================
+2026-12-06 21:37:22,304 | incremental-krcp | INFO | Listening on ('127.0.0.1', 18771)
+SERVER READY: ('127.0.0.1', 18771)
+2026-12-06 21:38:03,365 | incremental-krcp | INFO | Client connected: ('127.0.0.1', 56622)
+2026-12-06 21:38:03,431 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:03,431 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:03,431 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:03,431 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:03,511 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:03,511 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:03,511 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:03,511 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:03,512 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"335a554f31bb4db287e6bb2c24137cd5","left":30,"right":30,"duration_ms":100,"accepted_ns":13402365461082,"pwm_first_on_ns":13402386367175,"pwm_all_on_ns":13402386938297,"cancel_requested_ns":13402465785358,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13402466972325,"stop_completed_ns":13402466992380,"stop_confirmed_ns":13402467060361,"activation_latency_ms":20.906093,"pwm_setup_ms":0.571122,"pwm_active_interval_ms":80.60515,"cancel_to_pwm_zero_ms":1.186967,"cancel_to_stop_ms":1.207022,"cancel_to_confirmed_ms":1.275003,"total_execution_ms":101.599279}
+2026-12-06 21:38:03,570 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:03,571 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:03,571 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:03,571 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:03,655 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:03,655 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:03,656 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:03,656 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:03,656 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"7c99a70d69764f75867465d7f5093c12","left":30,"right":30,"duration_ms":100,"accepted_ns":13402505277073,"pwm_first_on_ns":13402526067056,"pwm_all_on_ns":13402526609642,"cancel_requested_ns":13402609895129,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13402611521461,"stop_completed_ns":13402611543035,"stop_confirmed_ns":13402611615663,"activation_latency_ms":20.789983,"pwm_setup_ms":0.542586,"pwm_active_interval_ms":85.454405,"cancel_to_pwm_zero_ms":1.626332,"cancel_to_stop_ms":1.647906,"cancel_to_confirmed_ms":1.720534,"total_execution_ms":106.33859}
+2026-12-06 21:38:03,703 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:03,703 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:03,703 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:03,703 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:03,787 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:03,787 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:03,787 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:03,788 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:03,788 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"3b40b4d5009a4f7784b4cee504387cc0","left":-30,"right":30,"duration_ms":100,"accepted_ns":13402637601341,"pwm_first_on_ns":13402658382158,"pwm_all_on_ns":13402658921744,"cancel_requested_ns":13402742082474,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13402743114627,"stop_completed_ns":13402743133627,"stop_confirmed_ns":13402743191145,"activation_latency_ms":20.780817,"pwm_setup_ms":0.539586,"pwm_active_interval_ms":84.732469,"cancel_to_pwm_zero_ms":1.032153,"cancel_to_stop_ms":1.051153,"cancel_to_confirmed_ms":1.108671,"total_execution_ms":105.589804}
+2026-12-06 21:38:03,843 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:03,843 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:03,843 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:03,843 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:03,923 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:03,923 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:03,924 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:03,924 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:03,924 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"947a0a08c6a54be192458575e6bc895b","left":30,"right":30,"duration_ms":100,"accepted_ns":13402777610219,"pwm_first_on_ns":13402798371258,"pwm_all_on_ns":13402798893603,"cancel_requested_ns":13402878413285,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13402879325867,"stop_completed_ns":13402879345163,"stop_confirmed_ns":13402879401755,"activation_latency_ms":20.761039,"pwm_setup_ms":0.522345,"pwm_active_interval_ms":80.954609,"cancel_to_pwm_zero_ms":0.912582,"cancel_to_stop_ms":0.931878,"cancel_to_confirmed_ms":0.98847,"total_execution_ms":101.791536}
+2026-12-06 21:38:03,987 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:03,987 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:03,987 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:03,988 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:04,071 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:04,071 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:04,071 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:04,071 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:04,072 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"4699209d40a7455e97706b0e8aa55f15","left":30,"right":-30,"duration_ms":100,"accepted_ns":13402921831526,"pwm_first_on_ns":13402942649360,"pwm_all_on_ns":13402943244094,"cancel_requested_ns":13403025899589,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13403027078555,"stop_completed_ns":13403027095259,"stop_confirmed_ns":13403027145943,"activation_latency_ms":20.817834,"pwm_setup_ms":0.594734,"pwm_active_interval_ms":84.429195,"cancel_to_pwm_zero_ms":1.178966,"cancel_to_stop_ms":1.19567,"cancel_to_confirmed_ms":1.246354,"total_execution_ms":105.314417}
+2026-12-06 21:38:04,121 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:04,121 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:04,122 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:04,122 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:04,205 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:04,205 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:04,206 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:04,206 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:04,206 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"678a4cb180ee48ef90058e62d778fe18","left":30,"right":30,"duration_ms":100,"accepted_ns":13403056199010,"pwm_first_on_ns":13403076881568,"pwm_all_on_ns":13403077361099,"cancel_requested_ns":13403160276961,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13403161315337,"stop_completed_ns":13403161332911,"stop_confirmed_ns":13403161382818,"activation_latency_ms":20.682558,"pwm_setup_ms":0.479531,"pwm_active_interval_ms":84.433769,"cancel_to_pwm_zero_ms":1.038376,"cancel_to_stop_ms":1.05595,"cancel_to_confirmed_ms":1.105857,"total_execution_ms":105.183808}
+2026-12-06 21:38:04,259 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:04,260 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:04,260 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:04,260 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:04,339 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:04,339 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:04,340 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:04,340 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:04,340 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"53ec9628fc7b419c9583a18f873ece0d","left":-30,"right":30,"duration_ms":100,"accepted_ns":13403194462297,"pwm_first_on_ns":13403215228521,"pwm_all_on_ns":13403215736274,"cancel_requested_ns":13403294402615,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13403295348066,"stop_completed_ns":13403295369344,"stop_confirmed_ns":13403295426769,"activation_latency_ms":20.766224,"pwm_setup_ms":0.507753,"pwm_active_interval_ms":80.119545,"cancel_to_pwm_zero_ms":0.945451,"cancel_to_stop_ms":0.966729,"cancel_to_confirmed_ms":1.024154,"total_execution_ms":100.964472}
+2026-12-06 21:38:04,395 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:04,396 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:04,396 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:04,396 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:04,483 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:04,483 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:04,484 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:04,484 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:04,484 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"dc1cc10b90904ee3b2597f47058b2cd0","left":30,"right":-30,"duration_ms":100,"accepted_ns":13403330242819,"pwm_first_on_ns":13403351037061,"pwm_all_on_ns":13403351590110,"cancel_requested_ns":13403437955596,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13403439329190,"stop_completed_ns":13403439345690,"stop_confirmed_ns":13403439398689,"activation_latency_ms":20.794242,"pwm_setup_ms":0.553049,"pwm_active_interval_ms":88.292129,"cancel_to_pwm_zero_ms":1.373594,"cancel_to_stop_ms":1.390094,"cancel_to_confirmed_ms":1.443093,"total_execution_ms":109.15587}
+2026-12-06 21:38:04,569 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:04,570 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:04,570 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:04,570 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:04,649 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:04,650 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:04,650 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:04,650 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:04,650 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"254f0e5967a24ef1bf00f409fffb3e00","left":30,"right":30,"duration_ms":100,"accepted_ns":13403504189035,"pwm_first_on_ns":13403524946704,"pwm_all_on_ns":13403525489216,"cancel_requested_ns":13403604550644,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13403605523817,"stop_completed_ns":13403605543446,"stop_confirmed_ns":13403605599409,"activation_latency_ms":20.757669,"pwm_setup_ms":0.542512,"pwm_active_interval_ms":80.577113,"cancel_to_pwm_zero_ms":0.973173,"cancel_to_stop_ms":0.992802,"cancel_to_confirmed_ms":1.048765,"total_execution_ms":101.410374}
+2026-12-06 21:38:04,708 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 0% -> 30%
+2026-12-06 21:38:04,709 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 0% -> 30%
+2026-12-06 21:38:04,709 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 0% -> 30%
+2026-12-06 21:38:04,709 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 0% -> 30%
+2026-12-06 21:38:04,790 | keyestudio-motor-worker | INFO | SIM PWM GPIO 1: 30% -> 0%
+2026-12-06 21:38:04,790 | keyestudio-motor-worker | INFO | SIM PWM GPIO 0: 30% -> 0%
+2026-12-06 21:38:04,790 | keyestudio-motor-worker | INFO | SIM PWM GPIO 12: 30% -> 0%
+2026-12-06 21:38:04,790 | keyestudio-motor-worker | INFO | SIM PWM GPIO 13: 30% -> 0%
+2026-12-06 21:38:04,791 | keyestudio-motor-worker | INFO | MOVEMENT_TRACE {"trace_id":"a5f88c3f44654bca845b8920f85a3bfe","left":30,"right":30,"duration_ms":100,"accepted_ns":13403642817577,"pwm_first_on_ns":13403663964963,"pwm_all_on_ns":13403664617085,"cancel_requested_ns":13403744845943,"cancel_reason":"SUPERVISION_OR_DEADLINE","pwm_all_zero_ns":13403745809264,"stop_completed_ns":13403745828505,"stop_confirmed_ns":13403745883819,"activation_latency_ms":21.147386,"pwm_setup_ms":0.652122,"pwm_active_interval_ms":81.844301,"cancel_to_pwm_zero_ms":0.963321,"cancel_to_stop_ms":0.982562,"cancel_to_confirmed_ms":1.037876,"total_execution_ms":103.066242}
+2026-12-06 21:38:04,851 | incremental-krcp | INFO | Client disconnected
+SESSION FINISHED
+FINAL POLICY: {'mode': 'SIMULATION_ONLY', 'armed': False, 'terminal': True, 'pulses': 10, 'max_pulses': 10, 'pending_command': None, 'completed_commands': 10, 'fault_reason': 'COMMUNICATION_LOST', 'physical_motion_enabled': False, 'navigation_authorized': False}
+FINAL SIMULATED GPIO: {1: 0, 0: 0, 12: 0, 13: 0, 22: 0, 23: 0, 20: 0, 21: 0, 24: 0, 25: 0, 26: 0, 27: 0}
+ALL SIMULATED OUTPUTS LOW: PASS
+PHYSICAL COMMANDS SENT: 0
+SHUTDOWN: PASS
+PRIMARY WATCHDOG: {'running': False, 'interval_ms': 10.0, 'cycles': 4168, 'overruns': 0, 'max_cycle_ms': 0.17851700067694765, 'last_error': None}
+SECONDARY SUPERVISOR: {'running': False, 'interval_ms': 10.0, 'cycles': 4170, 'overruns': 0, 'max_cycle_ms': 0.15349900058936328, 'last_error': None}
+POWER MONITOR: {'running': False, 'healthy': True, 'fault': None, 'last_flags': '0x0', 'samples': 426, 'sample_age_ms': 95.03880400006892, 'interval_ms': 100.0}

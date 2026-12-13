@@ -1,0 +1,74 @@
+[
+    {
+        "status": "error",
+        "error": "Command '['/dados/ambientes/miniforge3/envs/thymio/bin/python', '/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/src/localizacao/localizar_thymio_horizontal.py', '--image', '/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T114204_667286Z/iteracao_001/arena.jpg', '--config', '/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/config/arena/arena_95cm.json', '--camera-x', '25.0', '--camera-y', '-60.0', '--heading-offset', '-90.0', '--output-dir', '/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T114204_667286Z/iteracao_001/thymio']' returned non-zero exit status 1.",
+        "comando_final": "STOP",
+        "motores_acionados": false,
+        "autorizacao_fisica": false,
+        "iteracao": 1
+    },
+    {
+        "status": "simulation_only",
+        "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T114204_667286Z/iteracao_002/arena.jpg",
+        "decisao": {
+            "status": "simulation_only",
+            "robot_position_cm": [
+                24.30601163462985,
+                32.363089331623435
+            ],
+            "robot_heading_deg": 56.882228120699324,
+            "target_class": "cup",
+            "target_confidence": 0.35075643658638,
+            "target_position_cm": [
+                39.482607102312116,
+                10.525288526740875
+            ],
+            "delta_x_cm": 15.176595467682265,
+            "delta_y_cm": -21.837800804882562,
+            "distance_to_target_cm": 26.59358181936768,
+            "target_heading_deg": -55.20189561675905,
+            "heading_error_deg": -112.08412373745838,
+            "stop_distance_cm": 22.0,
+            "angle_tolerance_deg": 10.0,
+            "decision": "TURN_RIGHT",
+            "impulse": {
+                "motor_esquerdo": 100,
+                "motor_direito": -100,
+                "duracao_s": 0.5
+            },
+            "motores_acionados": false,
+            "autorizacao_fisica": false
+        },
+        "verificacao": {
+            "centro_inicial_cm": [
+                24.30601163462985,
+                32.363089331623435
+            ],
+            "centro_previsto_cm": [
+                24.30601163462985,
+                32.363089331623435
+            ],
+            "seguranca": {
+                "status": "simulation_only",
+                "geometria_aceite": true,
+                "autorizacao_fisica": false,
+                "raio_total_cm": 15.0,
+                "motivos": [],
+                "aviso": "Margem hipotética; não garante segurança física nem deteção de obstáculos."
+            }
+        },
+        "tempo_percecao_s": 11.132134351999866,
+        "comando_final": "TURN_RIGHT",
+        "motores_acionados": false,
+        "autorizacao_fisica": false,
+        "iteracao": 2
+    },
+    {
+        "status": "error",
+        "error": "Esperado um alvo unico; encontrados: 0",
+        "comando_final": "STOP",
+        "motores_acionados": false,
+        "autorizacao_fisica": false,
+        "iteracao": 3
+    }
+]

@@ -1,0 +1,23 @@
+=================================================================
+V411.9.6 - GUARDED INCREMENTAL SERVER
+MODE: SIMULATION_ONLY
+GPIO BACKEND: SimulatedGPIO
+POWER MONITOR: REAL
+PRIMARY WATCHDOG: ACTIVE
+SECONDARY SUPERVISOR: ACTIVE
+MAXIMUM PULSES: 3
+NAVIGATION AUTHORIZED: FALSE
+=================================================================
+2026-12-07 12:29:15,880 | incremental-krcp | INFO | Listening on ('127.0.0.1', 18772)
+SERVER READY: ('127.0.0.1', 18772)
+2026-12-07 12:29:58,411 | incremental-krcp | INFO | Client connected: ('127.0.0.1', 37424)
+2026-12-07 12:29:58,721 | incremental-krcp | INFO | Client disconnected
+SESSION FINISHED
+FINAL POLICY: {'mode': 'SIMULATION_ONLY', 'armed': False, 'terminal': True, 'pulses': 0, 'max_pulses': 3, 'pending_command': None, 'completed_commands': 0, 'fault_reason': 'COMMUNICATION_LOST', 'physical_motion_enabled': False, 'navigation_authorized': False}
+FINAL SIMULATED GPIO: {1: 0, 0: 0, 12: 0, 13: 0, 22: 0, 23: 0, 20: 0, 21: 0, 24: 0, 25: 0, 26: 0, 27: 0}
+ALL SIMULATED OUTPUTS LOW: PASS
+PHYSICAL COMMANDS SENT: 0
+SHUTDOWN: PASS
+PRIMARY WATCHDOG: {'running': False, 'interval_ms': 10.0, 'cycles': 4208, 'overruns': 0, 'max_cycle_ms': 0.17075799996746355, 'last_error': None}
+SECONDARY SUPERVISOR: {'running': False, 'interval_ms': 10.0, 'cycles': 4206, 'overruns': 0, 'max_cycle_ms': 0.16490500001964392, 'last_error': None}
+POWER MONITOR: {'running': False, 'healthy': True, 'fault': None, 'last_flags': '0x0', 'samples': 429, 'sample_age_ms': 89.92087699994045, 'interval_ms': 100.0}

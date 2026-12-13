@@ -1,0 +1,127 @@
+{
+  "version": "V418.4.1",
+  "experiment": "EXP48",
+  "image": "/dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V42105_MISSION_20261209_224727_082541433.jpg",
+  "model": "/dados/projetos/robotica/cooperative-navigation/recursos/models/yolov8n.pt",
+  "device": "cpu",
+  "inference_image_size": 2048,
+  "inference_elapsed_ms": 8222.01782999764,
+  "geometry_source": "/dados/projetos/robotica/cooperative-navigation/evidencias/localizacao/V42105_MISSION_20261209_224727_082541433_geometric_localization.json",
+  "fixed_references": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "reference_rms_cm": 1.0820328068948868,
+  "objects_detected": 1,
+  "target_candidates": 1,
+  "objects": [
+    {
+      "object_id": 0,
+      "class_id": 41,
+      "class_name": "cup",
+      "confidence": 0.7641410231590271,
+      "bbox_px": [
+        1619.4124755859375,
+        695.268798828125,
+        1841.1524658203125,
+        881.055419921875
+      ],
+      "contact_point_px": [
+        1730.282470703125,
+        881.055419921875
+      ],
+      "position_cm": [
+        30.79619886572795,
+        83.01557897427298
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    }
+  ],
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "marker_height_cm": 5.0,
+      "height_correction_factor": 0.9523809523809523,
+      "ground_projection_cm": [
+        24.70638724226776,
+        62.919847552865996
+      ],
+      "marker_position_cm": [
+        26.26162990643793,
+        57.33305404109512
+      ],
+      "marker_edge_angle_deg": 174.87440649419545,
+      "marker_corners_cm": [
+        [
+          30.849070048130077,
+          51.808803456803254
+        ],
+        [
+          21.237150755875632,
+          52.67097232890634
+        ],
+        [
+          21.80516592004392,
+          62.699581564140125
+        ],
+        [
+          31.393173898294144,
+          62.094478396303764
+        ]
+      ],
+      "recovered_marker_sides_cm": [
+        9.650509190961722,
+        10.044682395165191,
+        9.607083159560739,
+        10.300056211537497
+      ],
+      "inside_arena": true
+    },
+    "1": {
+      "name": "Keyestudio",
+      "marker_height_cm": 20.0,
+      "height_correction_factor": 0.8095238095238095,
+      "ground_projection_cm": [
+        74.0290523591607,
+        77.7709108220488
+      ],
+      "marker_position_cm": [
+        70.85522966024271,
+        52.594962818930476
+      ],
+      "marker_edge_angle_deg": 267.15537951152504,
+      "marker_corners_cm": [
+        [
+          76.02160481843399,
+          57.18454332114057
+        ],
+        [
+          75.50603229255395,
+          46.80851793859882
+        ],
+        [
+          65.541285268079,
+          47.874288298530196
+        ],
+        [
+          66.09644617107357,
+          58.51575553677245
+        ]
+      ],
+      "recovered_marker_sides_cm": [
+        10.388826582852998,
+        10.021579202994447,
+        10.655938654609317,
+        10.014035157633552
+      ],
+      "inside_arena": true
+    }
+  },
+  "contact_estimation": "bbox_bottom_center",
+  "physical_validation_completed": false,
+  "navigation_authorized": false
+}

@@ -1,0 +1,119 @@
+{
+  "version": "V406.3",
+  "experiment": "EXP21",
+  "mode": "LIVE_PERCEPTION_PLANNING_ONLY",
+  "source_session": "20261205_235647",
+  "source_frame": 292,
+  "source_timestamp_unix": 1796515082.5250835,
+  "source_state_age_s": 0.260237217,
+  "initial_positions_cm": {
+    "0": [
+      73.3729039967242,
+      52.72502641586133
+    ],
+    "1": [
+      38.51450580491739,
+      78.594691166746
+    ]
+  },
+  "goals_cm": {
+    "0": [
+      75.0,
+      35.0
+    ],
+    "1": [
+      35.0,
+      105.0
+    ]
+  },
+  "planning_order": [
+    "0",
+    "1"
+  ],
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "start_cm": [
+        73.3729039967242,
+        52.72502641586133
+      ],
+      "goal_cm": [
+        75.0,
+        35.0
+      ],
+      "heading_deg": 181.20136920559332,
+      "obstacles": [
+        {
+          "name": "Keyestudio",
+          "center_cm": [
+            38.51450580491739,
+            78.594691166746
+          ],
+          "radius_cm": 17.2148689758295
+        }
+      ],
+      "waypoints_cm": [
+        [
+          73.3729039967242,
+          52.72502641586133
+        ],
+        [
+          75.0,
+          35.0
+        ]
+      ],
+      "path_length_cm": 17.799550636093542,
+      "planning_time_ms": 5.072152001957875,
+      "collision_free_in_model": true
+    },
+    "1": {
+      "name": "Keyestudio",
+      "start_cm": [
+        38.51450580491739,
+        78.594691166746
+      ],
+      "goal_cm": [
+        35.0,
+        105.0
+      ],
+      "heading_deg": 181.55620470824246,
+      "obstacles": [
+        {
+          "name": "Thymio",
+          "center_cm": [
+            75.0,
+            35.0
+          ],
+          "radius_cm": 10.707788269017254
+        }
+      ],
+      "waypoints_cm": [
+        [
+          38.51450580491739,
+          78.594691166746
+        ],
+        [
+          35.0,
+          105.0
+        ]
+      ],
+      "path_length_cm": 26.638169712506894,
+      "planning_time_ms": 4.965689000528073,
+      "collision_free_in_model": true
+    }
+  },
+  "position_reference": "marker_center",
+  "navigation_authorized": false,
+  "status": "PLAN_AVAILABLE",
+  "simulated_final_positions_cm": {
+    "0": [
+      75.0,
+      35.0
+    ],
+    "1": [
+      35.0,
+      105.0
+    ]
+  },
+  "requires_replanning_before_execution": true
+}

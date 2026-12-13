@@ -1,0 +1,80 @@
+{
+  "version": "V421.0.5-experimental",
+  "experiment": "COORDINATOR_INTEGRATION_VALIDATION",
+  "scenarios": {
+    "none": {
+      "state": "CONSERVATIVE_STOP",
+      "attempts": 36,
+      "completed_actions": {
+        "0": 18,
+        "1": 18
+      },
+      "error": null,
+      "test_pass": true,
+      "source": "evidencias/validacao/aproximacao_v42105/COORDINATOR_INTEGRATION_none.json"
+    },
+    "localization": {
+      "state": "FAULT",
+      "attempts": 3,
+      "completed_actions": {
+        "0": 1,
+        "1": 1
+      },
+      "error": "LOCALIZATION_INVALID",
+      "test_pass": true,
+      "source": "evidencias/validacao/aproximacao_v42105/COORDINATOR_INTEGRATION_localization.json"
+    },
+    "session": {
+      "state": "FAULT",
+      "attempts": 3,
+      "completed_actions": {
+        "0": 1,
+        "1": 1
+      },
+      "error": "SESSION_CHANGED",
+      "test_pass": true,
+      "source": "evidencias/validacao/aproximacao_v42105/COORDINATOR_INTEGRATION_session.json"
+    },
+    "communication": {
+      "state": "FAULT",
+      "attempts": 3,
+      "completed_actions": {
+        "0": 1,
+        "1": 1
+      },
+      "error": "INJECTED_COMMUNICATION_FAULT",
+      "test_pass": true,
+      "source": "evidencias/validacao/aproximacao_v42105/COORDINATOR_INTEGRATION_communication.json"
+    },
+    "execution": {
+      "state": "FAULT",
+      "attempts": 3,
+      "completed_actions": {
+        "0": 1,
+        "1": 1
+      },
+      "error": "EXECUTION_NOT_CONFIRMED",
+      "test_pass": true,
+      "source": "evidencias/validacao/aproximacao_v42105/COORDINATOR_INTEGRATION_execution.json"
+    },
+    "unexpected_motion": {
+      "state": "FAULT",
+      "attempts": 3,
+      "completed_actions": {
+        "0": 1,
+        "1": 1
+      },
+      "error": "UNAUTHORIZED_ROBOT_MOVEMENT",
+      "test_pass": true,
+      "source": "evidencias/validacao/aproximacao_v42105/COORDINATOR_INTEGRATION_unexpected_motion.json"
+    }
+  },
+  "total_scenarios": 6,
+  "passed_scenarios": 6,
+  "all_scenarios_pass": true,
+  "simulation_only": true,
+  "physical_adapter_validated": false,
+  "physical_stopping_bound_validated": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

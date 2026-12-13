@@ -1,0 +1,88 @@
+{
+    "status": "simulation_only",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T155053_627704Z/iteracao_009/tentativa_01/arena.jpg",
+    "decisao": {
+        "status": "simulation_only",
+        "robot_position_cm": [
+            30.00931419223621,
+            27.588546333944628
+        ],
+        "robot_heading_deg": 64.82567573203403,
+        "target_class": "bottle",
+        "target_id": "lata_01",
+        "target_confidence": 0.6926712393760681,
+        "target_position_cm": [
+            42.27272822716209,
+            50.91803462592793
+        ],
+        "delta_x_cm": 12.26341403492588,
+        "delta_y_cm": 23.329488291983303,
+        "distance_to_target_cm": 26.356334110756052,
+        "target_heading_deg": 62.270823014293846,
+        "heading_error_deg": -2.554852717740175,
+        "stop_distance_cm": 22.0,
+        "angle_tolerance_deg": 10.0,
+        "decision": "MOVE_FORWARD",
+        "impulse": {
+            "motor_esquerdo": 200,
+            "motor_direito": 200,
+            "duracao_s": 0.5
+        },
+        "motores_acionados": false,
+        "autorizacao_fisica": false
+    },
+    "verificacao": {
+        "centro_inicial_cm": [
+            30.00931419223621,
+            27.588546333944628
+        ],
+        "centro_previsto_cm": [
+            33.199617484059544,
+            34.37617956697816
+        ],
+        "deslocamento_previsto_cm": 7.5,
+        "seguranca": {
+            "status": "simulation_only",
+            "geometria_aceite": true,
+            "autorizacao_fisica": false,
+            "motivos": [],
+            "margem_cm": 5.5,
+            "giro_maximo_hipotetico_deg": 0.0,
+            "aviso": "Modelo experimental; deriva e erros nao limitados por validacao independente."
+        }
+    },
+    "tempo_percecao_s": 11.405557227000827,
+    "comando_final": "MOVE_FORWARD",
+    "motores_acionados": true,
+    "autorizacao_fisica": false,
+    "inicio_observacao_monotonic_s": 18451.788463009,
+    "tentativa_percecao": 1,
+    "autonomo": true,
+    "iteracao": 9,
+    "impulso_solicitado": true,
+    "impulso_concluido": true,
+    "comunicacao": {
+        "node_id": 58360,
+        "communication_ok": true,
+        "last_message_age_s": 0.4206373691558838
+    },
+    "watchdog": {
+        "sequence": 9,
+        "command": 1,
+        "ack_received": true,
+        "done_received": true,
+        "ack_latency_s": 0.08310744199843612,
+        "ack_to_done_s": 0.5041717099993548,
+        "final_state": {
+            "left_target": 0,
+            "right_target": 0,
+            "left_speed": 0,
+            "right_speed": 0,
+            "timer_period": [
+                0,
+                50
+            ],
+            "button_center": 0
+        }
+    }
+}

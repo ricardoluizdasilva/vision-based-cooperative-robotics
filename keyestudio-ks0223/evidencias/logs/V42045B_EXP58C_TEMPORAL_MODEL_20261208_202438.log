@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 22 items
+
+tests/test_live_temporal_authorization.py::test_valid_authorization[0] PASSED [  4%]
+tests/test_live_temporal_authorization.py::test_valid_authorization[100] PASSED [  9%]
+tests/test_live_temporal_authorization.py::test_valid_authorization[499] PASSED [ 13%]
+tests/test_live_temporal_authorization.py::test_expired_authorization[500] PASSED [ 18%]
+tests/test_live_temporal_authorization.py::test_expired_authorization[501] PASSED [ 22%]
+tests/test_live_temporal_authorization.py::test_expired_authorization[1000] PASSED [ 27%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[mission_id-other-mission-AUTHORIZATION_MISMATCH] PASSED [ 31%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[action-TURN_LEFT-AUTHORIZATION_MISMATCH] PASSED [ 36%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[nonce-wrong-nonce-AUTHORIZATION_MISMATCH] PASSED [ 40%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[command_id--INVALID_COMMAND_ID] PASSED [ 45%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[visual_session--INVALID_VISUAL_SESSION] PASSED [ 50%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[frame_id-0-INVALID_FRAME_ID] PASSED [ 54%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[frame_id-True-INVALID_FRAME_ID] PASSED [ 59%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[simulated_perception_valid-False-INVALID_PERCEPTION] PASSED [ 63%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[healthy-False-UNSAFE_EXECUTOR_STATE] PASSED [ 68%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[disarmed-False-UNSAFE_EXECUTOR_STATE] PASSED [ 72%]
+tests/test_live_temporal_authorization.py::test_replay_rejected PASSED   [ 77%]
+tests/test_live_temporal_authorization.py::test_clock_regression PASSED  [ 81%]
+tests/test_live_temporal_authorization.py::test_deadline_without_consumption PASSED [ 86%]
+tests/test_live_temporal_authorization.py::test_disconnect_revokes_authorization PASSED [ 90%]
+tests/test_live_temporal_authorization.py::test_missing_local_confirmation PASSED [ 95%]
+tests/test_live_temporal_authorization.py::test_physical_operation_disabled PASSED [100%]
+
+============================== 22 passed in 0.17s ==============================

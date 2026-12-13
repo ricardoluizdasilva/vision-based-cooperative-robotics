@@ -1,0 +1,263 @@
+{
+  "experiment": "EXP66T_LIVE_OBJECT_PREFLIGHT",
+  "result": "OBSERVED_DYNAMIC_SCENE",
+  "error": null,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0,
+  "mission_goal_verified": false,
+  "object_positions_from_current_frames": true,
+  "target_geometry_validated": false,
+  "current_poses": {
+    "0": {
+      "x_cm": 22.532496267012416,
+      "y_cm": 49.26691970626378,
+      "robot_heading_deg": 93.03405742129331,
+      "marker_size_max_error_percent": 4.279152610169135,
+      "marker_sides_cm": [
+        9.723005203154617,
+        9.802379010278042,
+        9.706929982850806,
+        9.572084738983087
+      ],
+      "inside_arena": true,
+      "position_reference": "marker_center",
+      "model": "M4_DIRECT_RAW_HEIGHT"
+    },
+    "1": {
+      "x_cm": 72.6940323299516,
+      "y_cm": 52.21155492032676,
+      "robot_heading_deg": 91.81905030511257,
+      "marker_size_max_error_percent": 6.460914097970805,
+      "marker_sides_cm": [
+        10.943184647640976,
+        10.262362349083473,
+        11.178395980286934,
+        10.291286458178408
+      ],
+      "inside_arena": true,
+      "position_reference": "marker_center",
+      "model": "M4_DIRECT_RAW_HEIGHT"
+    }
+  },
+  "targets": {
+    "coca_cola": {
+      "class_name": "bottle",
+      "assigned_robot": "0",
+      "raw_contact_cm": [
+        28.203879183473173,
+        81.55071982705111
+      ],
+      "historical_calibration_offset_cm": [
+        0.5509181982125426,
+        3.990843956490721
+      ],
+      "estimated_center_cm": [
+        28.754797381685716,
+        85.54156378354183
+      ],
+      "nominal_radius_cm": 2.75,
+      "temporal_max_cm": 0.015064030462155036,
+      "minimum_detection_confidence": 0.3760819435119629,
+      "physical_center_validated": false,
+      "samples": 5
+    },
+    "cup": {
+      "class_name": "cup",
+      "assigned_robot": "1",
+      "raw_contact_cm": [
+        78.81963640073928,
+        90.18042168685584
+      ],
+      "historical_calibration_offset_cm": [
+        -1.0908629989179275,
+        3.4353686547289044
+      ],
+      "estimated_center_cm": [
+        77.72877340182136,
+        93.61579034158474
+      ],
+      "nominal_radius_cm": 5.75,
+      "temporal_max_cm": 0.09630260605676375,
+      "minimum_detection_confidence": 0.41562625765800476,
+      "physical_center_validated": false,
+      "samples": 5
+    }
+  },
+  "distances": {
+    "0": {
+      "target": "coca_cola",
+      "raw_contact_hypothesis_gap_cm": 23.65481915162437,
+      "corrected_center_gap_cm": 27.658709150659394,
+      "hypothesis_range_cm": [
+        23.65481915162437,
+        27.658709150659394
+      ],
+      "phase": "NORMAL_NAVIGATION",
+      "gap_certified": false
+    },
+    "1": {
+      "target": "cup",
+      "raw_contact_hypothesis_gap_cm": 21.20528722313873,
+      "corrected_center_gap_cm": 24.673552018393583,
+      "hypothesis_range_cm": [
+        21.20528722313873,
+        24.673552018393583
+      ],
+      "phase": "NORMAL_NAVIGATION",
+      "gap_certified": false
+    }
+  },
+  "dynamic_scene": {
+    "coca_cola": {
+      "measured_center_cm": [
+        28.754797381685716,
+        85.54156378354183
+      ],
+      "nominal_radius_cm": 2.75
+    },
+    "cup": {
+      "measured_center_cm": [
+        77.72877340182136,
+        93.61579034158474
+      ],
+      "nominal_radius_cm": 5.75
+    }
+  },
+  "raw_contact_scene": {
+    "coca_cola": {
+      "measured_center_cm": [
+        28.203879183473173,
+        81.55071982705111
+      ],
+      "nominal_radius_cm": 2.75
+    },
+    "cup": {
+      "measured_center_cm": [
+        78.81963640073928,
+        90.18042168685584
+      ],
+      "nominal_radius_cm": 5.75
+    }
+  },
+  "historical_calibration_sha256": "22151f9ea6ada73b417a7d544f9e66e2ff677b356efe49e94681b4217bc71998",
+  "measured_geometry_sha256": "1a94bf48227d1b83bb3df2d1956701f3b69ced5d3746123a2961e712d57708a2",
+  "acquisition_sha256": "bc4bba956a1cce90ff98d6f94f0a012ba4fe414ee4008ef3beab35134201c6cb",
+  "detections_sha256": "e13f062eb1f027431c65c6aac84953f1698bdcb969b05a2561c5dc063efd95ee",
+  "notes": [
+    "Historical offsets are local experimental calibration, not certified accuracy.",
+    "Bounding-box contact point is not physical center.",
+    "No automatic motor dispatch; object geometry and other obstacles require review.",
+    "Both gap hypotheses use freshly detected objects. No old target position is used as current."
+  ],
+  "other_detections": [
+    {
+      "frame_id": 1,
+      "objects": [
+        {
+          "class_name": "tv",
+          "confidence": 0.16431942582130432,
+          "bbox_px": [
+            1381.3076171875,
+            1317.483642578125,
+            1664.61474609375,
+            1559.810546875
+          ],
+          "contact_cm": [
+            22.424075373878942,
+            43.81149327464058
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.2026417851448059,
+          "bbox_px": [
+            2532.86962890625,
+            831.8646850585938,
+            2700.771484375,
+            1003.9395141601562
+          ],
+          "contact_cm": [
+            78.81389921745793,
+            90.34616261686716
+          ]
+        },
+        {
+          "class_name": "tv",
+          "confidence": 0.15033698081970215,
+          "bbox_px": [
+            1381.136474609375,
+            1317.68115234375,
+            1664.37353515625,
+            1560.33203125
+          ],
+          "contact_cm": [
+            22.419029906569108,
+            43.77783519172412
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 3,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.17818085849285126,
+          "bbox_px": [
+            2532.999267578125,
+            832.1610717773438,
+            2700.81689453125,
+            1003.3211059570312
+          ],
+          "contact_cm": [
+            78.82593455622423,
+            90.40627243590525
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.19809560477733612,
+          "bbox_px": [
+            2533.138427734375,
+            832.1903686523438,
+            2701.150390625,
+            1003.0457153320312
+          ],
+          "contact_cm": [
+            78.84273281586748,
+            90.4337191444101
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 5,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.18686296045780182,
+          "bbox_px": [
+            2533.013916015625,
+            832.1317138671875,
+            2701.1796875,
+            1003.3548583984375
+          ],
+          "contact_cm": [
+            78.83648961106901,
+            90.40364685031207
+          ]
+        }
+      ]
+    }
+  ]
+}

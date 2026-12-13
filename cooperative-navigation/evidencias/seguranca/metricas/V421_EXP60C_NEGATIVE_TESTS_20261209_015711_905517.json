@@ -1,0 +1,484 @@
+{
+  "version": "V421.0-experimental",
+  "experiment": "EXP60C_INTEGRATED_NEGATIVE_TESTS",
+  "simulation_only": true,
+  "synthetic_perception": true,
+  "tests": [
+    {
+      "test": "N01_MISSING_REFERENCE",
+      "fault_injection_rejected": true,
+      "fault_reason": "INSUFFICIENT_REFERENCES",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 0,
+      "accepted_commands": 0,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N01_MISSING_REFERENCE"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "FAULT",
+            "reason": "INSUFFICIENT_REFERENCES",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": true,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N01_MISSING_REFERENCE"
+          }
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1000000000,
+          "reason": "INSUFFICIENT_REFERENCES"
+        }
+      ]
+    },
+    {
+      "test": "N02_STALE_PERCEPTION",
+      "fault_injection_rejected": true,
+      "fault_reason": "STALE_PERCEPTION",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 0,
+      "accepted_commands": 0,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N02_STALE_PERCEPTION"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "FAULT",
+            "reason": "STALE_PERCEPTION",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": true,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N02_STALE_PERCEPTION"
+          }
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1000000000,
+          "reason": "STALE_PERCEPTION"
+        }
+      ]
+    },
+    {
+      "test": "N03_REPEATED_FRAME",
+      "fault_injection_rejected": true,
+      "fault_reason": "FRAME_NOT_NEW",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 1,
+      "accepted_commands": 1,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N03_REPEATED_FRAME"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "EXECUTING_KEYESTUDIO",
+            "reason": "SIMULATED_MOTION_ACCEPTED",
+            "simulated_motion_authorized": true,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": "1",
+            "frame_id": 2,
+            "session": "N03_REPEATED_FRAME"
+          }
+        },
+        {
+          "event": "SIMULATED_COMMAND_ACCEPTED",
+          "timestamp_ns": 1000000000,
+          "robot_id": "1",
+          "command_id": "V421-SIM-000001",
+          "duration_ms": 100
+        },
+        {
+          "event": "SIMULATED_STOP_CONFIRMED",
+          "timestamp_ns": 1100000000,
+          "robot_id": "1"
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1100000000,
+          "decision": {
+            "state": "FAULT",
+            "reason": "FRAME_NOT_NEW",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": true,
+            "robot_id": null,
+            "frame_id": 2,
+            "session": "N03_REPEATED_FRAME"
+          }
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1100000000,
+          "reason": "FRAME_NOT_NEW"
+        }
+      ]
+    },
+    {
+      "test": "N04_CONCURRENT_REQUEST",
+      "fault_injection_rejected": true,
+      "fault_reason": "CONCURRENT_EXECUTION_REQUEST",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 1,
+      "accepted_commands": 1,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N04_CONCURRENT_REQUEST"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "EXECUTING_THYMIO",
+            "reason": "SIMULATED_MOTION_ACCEPTED",
+            "simulated_motion_authorized": true,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": "0",
+            "frame_id": 2,
+            "session": "N04_CONCURRENT_REQUEST"
+          }
+        },
+        {
+          "event": "SIMULATED_COMMAND_ACCEPTED",
+          "timestamp_ns": 1000000000,
+          "robot_id": "0",
+          "command_id": "V421-SIM-000001",
+          "duration_ms": 500
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1000000000,
+          "reason": "CONCURRENT_EXECUTION_REQUEST"
+        }
+      ]
+    },
+    {
+      "test": "N05_COMMUNICATION_LOSS",
+      "fault_injection_rejected": true,
+      "fault_reason": "EXECUTOR_FAULT_OR_DISCONNECTED",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 1,
+      "accepted_commands": 1,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N05_COMMUNICATION_LOSS"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "EXECUTING_KEYESTUDIO",
+            "reason": "SIMULATED_MOTION_ACCEPTED",
+            "simulated_motion_authorized": true,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": "1",
+            "frame_id": 2,
+            "session": "N05_COMMUNICATION_LOSS"
+          }
+        },
+        {
+          "event": "SIMULATED_COMMAND_ACCEPTED",
+          "timestamp_ns": 1000000000,
+          "robot_id": "1",
+          "command_id": "V421-SIM-000001",
+          "duration_ms": 100
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1000000000,
+          "reason": "EXECUTOR_FAULT_OR_DISCONNECTED"
+        }
+      ]
+    },
+    {
+      "test": "N06_WATCHDOG_EXPIRATION",
+      "fault_injection_rejected": true,
+      "fault_reason": "EXECUTOR_FAULT_OR_DISCONNECTED",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 1,
+      "accepted_commands": 1,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N06_WATCHDOG_EXPIRATION"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "EXECUTING_KEYESTUDIO",
+            "reason": "SIMULATED_MOTION_ACCEPTED",
+            "simulated_motion_authorized": true,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": "1",
+            "frame_id": 2,
+            "session": "N06_WATCHDOG_EXPIRATION"
+          }
+        },
+        {
+          "event": "SIMULATED_COMMAND_ACCEPTED",
+          "timestamp_ns": 1000000000,
+          "robot_id": "1",
+          "command_id": "V421-SIM-000001",
+          "duration_ms": 100
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1501000000,
+          "reason": "EXECUTOR_FAULT_OR_DISCONNECTED"
+        }
+      ]
+    },
+    {
+      "test": "N07_EXCESSIVE_DISPLACEMENT",
+      "fault_injection_rejected": true,
+      "fault_reason": "STEP_TOO_LONG",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 0,
+      "accepted_commands": 0,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N07_EXCESSIVE_DISPLACEMENT"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "FAULT",
+            "reason": "STEP_TOO_LONG",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": true,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N07_EXCESSIVE_DISPLACEMENT"
+          }
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1000000000,
+          "reason": "STEP_TOO_LONG"
+        }
+      ]
+    },
+    {
+      "test": "N08_CHANGED_SESSION",
+      "fault_injection_rejected": true,
+      "fault_reason": "PERCEPTION_SESSION_CHANGED",
+      "both_stopped": true,
+      "both_faulted": true,
+      "fault_latched": true,
+      "retry_blocked": true,
+      "expected_accepted_commands": 1,
+      "accepted_commands": 1,
+      "physical_motion_disabled": true,
+      "result": "PASS",
+      "events": [
+        {
+          "event": "EXECUTORS_INITIALIZED",
+          "timestamp_ns": 1000000000
+        },
+        {
+          "event": "SUPERVISOR_ARM",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "READY",
+            "reason": "SIMULATED_ARM_ACCEPTED",
+            "simulated_motion_authorized": false,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": null,
+            "frame_id": 0,
+            "session": "N08_CHANGED_SESSION"
+          }
+        },
+        {
+          "event": "SUPERVISOR_DECISION",
+          "timestamp_ns": 1000000000,
+          "decision": {
+            "state": "EXECUTING_THYMIO",
+            "reason": "SIMULATED_MOTION_ACCEPTED",
+            "simulated_motion_authorized": true,
+            "navigation_authorized": false,
+            "stop_required": false,
+            "robot_id": "0",
+            "frame_id": 2,
+            "session": "N08_CHANGED_SESSION"
+          }
+        },
+        {
+          "event": "SIMULATED_COMMAND_ACCEPTED",
+          "timestamp_ns": 1000000000,
+          "robot_id": "0",
+          "command_id": "V421-SIM-000001",
+          "duration_ms": 500
+        },
+        {
+          "event": "EMERGENCY_STOP_ALL",
+          "timestamp_ns": 1000000000,
+          "reason": "PERCEPTION_SESSION_CHANGED"
+        }
+      ]
+    }
+  ],
+  "total_tests": 8,
+  "passed_tests": 8,
+  "failed_tests": 0,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "PASS"
+}

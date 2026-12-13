@@ -1,0 +1,228 @@
+{
+  "version": "V421.0-experimental",
+  "experiment": "EXP60D_DISTRIBUTED_COOPERATIVE",
+  "mission_id": "exp60d-cooperative-01",
+  "distributed_simulation": true,
+  "remote_robot_id": "1",
+  "remote_action_verified": true,
+  "remote_session_closed": true,
+  "simulation_only": true,
+  "real_robot_perception": true,
+  "virtual_objects": true,
+  "objects": [
+    {
+      "name": "cup",
+      "center_cm": [
+        25.0,
+        110.0
+      ],
+      "radius_cm": 8.75
+    },
+    {
+      "name": "bottle",
+      "center_cm": [
+        75.0,
+        110.0
+      ],
+      "radius_cm": 5.5
+    }
+  ],
+  "geometry_validated": false,
+  "mechanical_stop_verified": false,
+  "physical_motion_enabled": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "goal_completion_claimed": false,
+  "actions": [
+    {
+      "robot_id": "0",
+      "visual_session": "20261209_141026",
+      "frame_id": 12,
+      "sensor_age_at_dispatch_ms": 215.381597,
+      "observed_pose": {
+        "x_cm": 75.04910501098254,
+        "y_cm": 32.71642187096591,
+        "heading_deg": 90.98959075466303
+      },
+      "predicted_pose": {
+        "x_cm": 74.44017086142117,
+        "y_cm": 32.653772725516625,
+        "heading_deg": 107.81420149563418
+      },
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          75.04910501098254,
+          32.71642187096591
+        ],
+        [
+          47.5,
+          67.5
+        ],
+        [
+          28.0,
+          85.0
+        ]
+      ],
+      "duration_ms": 500,
+      "simulated_command_accepted": true,
+      "simulated_stop_confirmed": true,
+      "physical_motion_verified": false
+    }
+  ],
+  "result": "PASS",
+  "remote_result": {
+    "version": "V420.4.5b",
+    "mode": "LIVE_TEMPORAL_SIMULATION",
+    "mission_id": "exp60d-cooperative-01",
+    "visual_session": "20261209_141026",
+    "frame_id": 20,
+    "action": "TURN_RIGHT",
+    "command_id": "56b7b35d8c6d484e9d4380e188ab1529",
+    "observation_and_decision": {
+      "version": "V421.0-exp60d",
+      "robot_id": "1",
+      "session": "20261209_141026",
+      "frame_id": 20,
+      "sensor_timestamp_ns": 1903107196000,
+      "after_stop_ns": 1903015558153,
+      "pose": {
+        "x_cm": 26.238274516524466,
+        "y_cm": 30.819559982623822,
+        "heading_deg": 94.18884546717209
+      },
+      "thymio_position_cm": [
+        75.05238041999748,
+        32.721647635808615
+      ],
+      "decision": {
+        "action": "TURN_RIGHT",
+        "predicted_pose": {
+          "x_cm": 26.25533212007806,
+          "y_cm": 30.89859392438535,
+          "heading_deg": 92.67255762068568
+        },
+        "planned_path_cm": [
+          [
+            26.238274516524466,
+            30.819559982623822
+          ],
+          [
+            52.5,
+            67.5
+          ],
+          [
+            72.0,
+            80.0
+          ]
+        ],
+        "predicted_displacement_cm": 0.08085373083139627,
+        "navigation_authorized": false
+      },
+      "local_simulated_stop_confirmed": true,
+      "physical_commands_sent": 0,
+      "physical_motion_authorized": false,
+      "navigation_authorized": false,
+      "geometry_validated": false
+    },
+    "challenge_roundtrip_ms": 7.365866,
+    "post_challenge_capture_wait_ms": 91.637847,
+    "observation_and_planning_ms": 315.944843,
+    "sensor_age_at_decision_ms": 224.313589,
+    "action_roundtrip_ms": 14.62775,
+    "challenge_to_action_ack_ms": 337.947496,
+    "local_remaining_budget_ms": 162.052504,
+    "post_challenge_observation": true,
+    "simulated_action_verified": true,
+    "mechanical_stop_verified": false,
+    "physical_commands_sent": 0,
+    "physical_motion_enabled": false,
+    "navigation_authorized": false,
+    "goal_completion_claimed": false,
+    "result": "PASS"
+  },
+  "local_accepted_commands": 1,
+  "remote_accepted_commands": 1,
+  "accepted_commands": 2,
+  "local_confirmed_stops": 1,
+  "remote_verified_actions": 1,
+  "confirmed_stops": 2,
+  "supervisor_state": "COMPLETED",
+  "fault_reason": null,
+  "final_executor_statuses": {
+    "0": {
+      "robot_id": "0",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": "V421-SIM-000001",
+      "simulated": true,
+      "physical_motion_authorized": false
+    },
+    "1": {
+      "robot_id": "1",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": null,
+      "simulated": true,
+      "physical_motion_authorized": false
+    }
+  },
+  "execution_events": [
+    {
+      "event": "EXECUTORS_INITIALIZED",
+      "timestamp_ns": 1902138791668
+    },
+    {
+      "event": "SUPERVISOR_ARM",
+      "timestamp_ns": 1902138910150,
+      "decision": {
+        "state": "READY",
+        "reason": "SIMULATED_ARM_ACCEPTED",
+        "simulated_motion_authorized": false,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": null,
+        "frame_id": 9,
+        "session": "20261209_141026"
+      }
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1902422711950,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 12,
+        "session": "20261209_141026"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1902422733042,
+      "robot_id": "0",
+      "command_id": "V421-SIM-000001",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1902934348591,
+      "robot_id": "0"
+    },
+    {
+      "event": "SIMULATION_COMPLETED",
+      "timestamp_ns": 1903361911147
+    }
+  ],
+  "camera_log": "/dados/projetos/robotica/cooperative-navigation/evidencias/logs/V421_EXP60D_CAMERA_20261209_141025_500816.log",
+  "camera_process_exit_code": 0
+}

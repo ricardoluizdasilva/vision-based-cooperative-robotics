@@ -1,0 +1,122 @@
+{
+  "version": "V421.0.5-experimental",
+  "experiment": "NEW_LAYOUT_CORRIDOR",
+  "geometry_model": "GROUND_RAW_DYNAMIC",
+  "keyestudio_marker_height_cm": 19.45,
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "P1": {
+        "measured": [
+          25,
+          30
+        ],
+        "estimated": [
+          24.693491,
+          32.28352
+        ],
+        "marker_error": 1.306235,
+        "position_error_cm": 2.30399899250868
+      },
+      "P2": {
+        "measured": [
+          25,
+          45
+        ],
+        "estimated": [
+          24.880371,
+          45.186732
+        ],
+        "marker_error": 2.260963,
+        "clearance_cm": 30,
+        "position_error_cm": 0.22176550107038664
+      },
+      "P3": {
+        "measured": [
+          25,
+          65
+        ],
+        "estimated": [
+          28.177047,
+          64.641453
+        ],
+        "marker_error": 2.204012,
+        "clearance_cm": 11,
+        "position_error_cm": 3.197214974226477
+      },
+      "position_rmse_cm": 2.2788721542584778,
+      "position_max_error_cm": 3.197214974226477,
+      "dimension_pass": true,
+      "position_pass": false,
+      "clearance_model": {
+        "slope": -0.9766267015599968,
+        "intercept": 74.13056902743556,
+        "training_positions": [
+          "P2",
+          "P3"
+        ],
+        "independently_validated": false,
+        "target_clearance_cm": 11.0,
+        "candidate_goal_y_cm": 64.641453
+      }
+    },
+    "1": {
+      "name": "Keyestudio",
+      "P1": {
+        "measured": [
+          75,
+          30
+        ],
+        "estimated": [
+          75.599422,
+          28.103646
+        ],
+        "marker_error": 1.164612,
+        "position_error_cm": 1.9888351433439626
+      },
+      "P2": {
+        "measured": [
+          70,
+          45
+        ],
+        "estimated": [
+          69.782924,
+          43.247453
+        ],
+        "marker_error": 1.444528,
+        "clearance_cm": 26,
+        "position_error_cm": 1.7659396866781725
+      },
+      "P3": {
+        "measured": [
+          70,
+          61
+        ],
+        "estimated": [
+          73.170741,
+          59.127816
+        ],
+        "marker_error": 2.949987,
+        "clearance_cm": 10,
+        "position_error_cm": 3.6822101269396663
+      },
+      "position_rmse_cm": 2.622510223896311,
+      "position_max_error_cm": 3.6822101269396663,
+      "dimension_pass": true,
+      "position_pass": false,
+      "clearance_model": {
+        "slope": -1.007533643909777,
+        "intercept": 69.57326391090682,
+        "training_positions": [
+          "P2",
+          "P3"
+        ],
+        "independently_validated": false,
+        "target_clearance_cm": 11.0,
+        "candidate_goal_y_cm": 58.135293312499996
+      }
+    }
+  },
+  "navigation_authorized": false,
+  "physical_move_attempts": 0
+}

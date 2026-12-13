@@ -1,0 +1,39 @@
+============================================================
+EXP-PHY-REMOTE-09
+PHYSICAL BENCH VALIDATION
+HEARTBEAT_TIMEOUT
+============================================================
+Wheels suspended, area clear, batteries protected and sufficiently charged, USB-C disconnected, power switch accessible and operator present? Type YES: STATUS       | ACK   | RTT=19.110 ms
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor available
+[PASS] Power flags normal
+[PASS] Power reading valid
+[FAIL] Recoverable communication fault
+STOP         | ACK   | RTT=5.918 ms
+Traceback (most recent call last):
+  File "/dados/projetos/robotica/keyestudio-client/scripts/test_remote_cancellation.py", line 470, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/dados/projetos/robotica/keyestudio-client/scripts/test_remote_cancellation.py", line 445, in main
+    operation()
+    ~~~~~~~~~^^
+  File "/dados/projetos/robotica/keyestudio-client/scripts/test_remote_cancellation.py", line 359, in test_heartbeat_timeout
+    prepare_robot(conn, stream)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/dados/projetos/robotica/keyestudio-client/scripts/test_remote_cancellation.py", line 188, in prepare_robot
+    require(
+    ~~~~~~~^
+        current["fault_reason"]
+        ^^^^^^^^^^^^^^^^^^^^^^^
+        == "COMMUNICATION_LOST",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        "Recoverable communication fault",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/dados/projetos/robotica/keyestudio-client/scripts/test_remote_cancellation.py", line 33, in require
+    raise RuntimeError(description)
+RuntimeError: Recoverable communication fault

@@ -1,0 +1,302 @@
+BLE001 Do not catch blind exception: `Exception`
+   --> scripts/run_distributed_mission_smoke_test.py:104:12
+    |
+102 |         result = "PASS"
+103 |
+104 |     except Exception as exc:
+    |            ^^^^^^^^^
+105 |
+106 |         failure = str(exc)
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> scripts/run_distributed_model_mission.py:8:1
+   |
+ 6 |   """
+ 7 |
+ 8 | / import argparse
+ 9 | | import json
+10 | | import math
+11 | | import statistics
+12 | | import time
+13 | |
+14 | | from dataclasses import asdict
+15 | | from datetime import datetime
+16 | | from pathlib import Path
+17 | |
+18 | | from src.execution.autonomous_mission_client import (
+19 | |     AutonomousMissionClient,
+20 | | )
+21 | | from src.execution.autonomous_mission_heartbeat import (
+22 | |     AutonomousMissionHeartbeat,
+23 | | )
+24 | | from src.execution.autonomous_mission_session import (
+25 | |     AutonomousMissionSession,
+26 | | )
+27 | | from src.execution.autonomous_model_runner import (
+28 | |     AutonomousModelRunner,
+29 | | )
+30 | | from src.navigation.autonomous_mission_v420 import (
+31 | |     AutonomousMission,
+32 | | )
+33 | | from src.navigation.experimental_motion_model import (
+34 | |     ExperimentalMotionModel,
+35 | | )
+36 | | from src.navigation.incremental_controller import Pose
+   | |______________________________________________________^
+help: Organize imports
+   |
+12 | import time
+   -
+13 | from dataclasses import asdict
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scripts/run_distributed_model_mission.py:144:12
+    |
+142 |         result = "PASS"
+143 |
+144 |     except Exception as exc:
+    |            ^^^^^^^^^
+145 |
+146 |         failure = str(exc)
+    |
+
+RUF012 Mutable default value for class attribute
+  --> src/execution/autonomous_mission_codec.py:15:22
+   |
+13 |   class AutonomousMissionCodec(KRCPMessageCodec):
+14 |
+15 |       PAYLOAD_FIELDS = {
+   |  ______________________^
+16 | |         "PING": frozenset(),
+17 | |         "STATUS": frozenset(),
+18 | |         "HEARTBEAT": frozenset(),
+19 | |         "STOP": frozenset(),
+20 | |         "MISSION_START": frozenset({
+21 | |             "mission_id",
+22 | |         }),
+23 | |         "MISSION_ACTION": frozenset({
+24 | |             "mission_id",
+25 | |             "action",
+26 | |             "simulated_perception_valid",
+27 | |         }),
+28 | |         "MISSION_VERIFY": frozenset({
+29 | |             "mission_id",
+30 | |             "action_command_id",
+31 | |             "simulated_stop_verified",
+32 | |         }),
+33 | |         "MISSION_COMPLETE": frozenset({
+34 | |             "mission_id",
+35 | |             "simulated_goal_verified",
+36 | |         }),
+37 | |     }
+   | |_____^
+38 |
+39 |       ALLOWED_COMMANDS = frozenset(PAYLOAD_FIELDS)
+   |
+help: Consider initializing in `__init__` or annotating with `typing.ClassVar`
+
+TRY004 Prefer `TypeError` exception for invalid type
+  --> src/execution/autonomous_mission_codec.py:65:13
+   |
+64 |         if not isinstance(payload, dict):
+65 |             raise RuntimeError("INVALID_PAYLOAD")
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+66 |
+67 |         if set(payload) != self.PAYLOAD_FIELDS[command]:
+   |
+
+TRY004 Prefer `TypeError` exception for invalid type
+   --> src/execution/autonomous_mission_codec.py:173:13
+    |
+172 |         if not isinstance(response, dict):
+173 |             raise RuntimeError("INVALID_RESPONSE_SCHEMA")
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+174 |
+175 |         if set(response) != {
+    |
+
+TRY004 Prefer `TypeError` exception for invalid type
+   --> src/execution/autonomous_mission_codec.py:204:13
+    |
+203 |         if not isinstance(payload, dict):
+204 |             raise RuntimeError("INVALID_RESPONSE_PAYLOAD")
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+205 |
+206 |         if payload.get("simulated") is not True:
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/execution/autonomous_mission_heartbeat.py:91:16
+   |
+89 |                 self.stop_event.wait(self.interval_s)
+90 |
+91 |         except Exception as exc:
+   |                ^^^^^^^^^
+92 |
+93 |             self.fail(
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/navigation/autonomous_mission_v420.py:7:1
+   |
+ 5 |   """
+ 6 |
+ 7 | / import math
+ 8 | |
+ 9 | | from src.planning.astar import (
+10 | |     OccupancyGrid,
+11 | |     astar,
+12 | |     simplify_path,
+13 | | )
+14 | |
+15 | | from src.planning.object_approach import (
+16 | |     plan_object_approach,
+17 | | )
+18 | |
+19 | | from src.navigation.incremental_controller import (
+20 | |     Action,
+21 | |     Waypoint,
+22 | |     normalize_angle,
+23 | | )
+24 | |
+25 | | from src.navigation.keyestudio_step import (
+26 | |     KeyestudioNavigationStep,
+27 | | )
+28 | |
+29 | | from src.execution.action_mapper import prepare_command
+30 | | from dataclasses import asdict
+   | |______________________________^
+help: Organize imports
+   |
+7  | import math
+8  + from dataclasses import asdict
+9  |
+10 + from src.execution.action_mapper import prepare_command
+11 + from src.navigation.incremental_controller import (
+12 +     Action,
+13 +     Waypoint,
+14 +     normalize_angle,
+15 + )
+16 + from src.navigation.keyestudio_step import (
+17 +     KeyestudioNavigationStep,
+18 + )
+19 | from src.planning.astar import (
+--------------------------------------------------------------------------------
+23 | )
+   -
+24 | from src.planning.object_approach import (
+25 |     plan_object_approach,
+26 | )
+   -
+   - from src.navigation.incremental_controller import (
+   -     Action,
+   -     Waypoint,
+   -     normalize_angle,
+   - )
+   -
+   - from src.navigation.keyestudio_step import (
+   -     KeyestudioNavigationStep,
+   - )
+   -
+   - from src.execution.action_mapper import prepare_command
+   - from dataclasses import asdict
+27 |
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> tests/test_autonomous_mission_client.py:108:16
+    |
+106 |             pass
+107 |
+108 |         except Exception as exc:
+    |                ^^^^^^^^^
+109 |
+110 |             self.errors.append(exc)
+    |
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> tests/test_autonomous_mission_codec.py:113:13
+    |
+111 |           for command in ("ARM", "MOVE", "DISARM", "RESET"):
+112 |
+113 | /             with self.subTest(command=command):
+114 | |
+115 | |                 with self.assertRaises(RuntimeError):
+    | |_____________________________________________________^
+116 |
+117 |                       self.codec.prepare_request(command)
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> tests/test_autonomous_mission_codec.py:262:13
+    |
+260 |           ):
+261 |
+262 | /             with self.subTest(raw=raw[:20]):
+263 | |
+264 | |                 with self.assertRaises(RuntimeError):
+    | |_____________________________________________________^
+265 |
+266 |                       self.codec.validate_response(
+    |
+help: Combine `with` statements
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_autonomous_mission_heartbeat.py:3:1
+   |
+ 1 |   """V420.4.3.3 - Independent heartbeat tests."""
+ 2 |
+ 3 | / import time
+ 4 | | import unittest
+ 5 | |
+ 6 | | from concurrent.futures import ThreadPoolExecutor
+ 7 | |
+ 8 | | import test_autonomous_mission_client as client_tests
+ 9 | |
+10 | | from src.execution.autonomous_mission_heartbeat import (
+11 | |     AutonomousMissionHeartbeat,
+12 | | )
+   | |_^
+help: Organize imports
+  |
+4 | import unittest
+  -
+5 | from concurrent.futures import ThreadPoolExecutor
+  |
+
+SIM117 [*] Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> tests/test_autonomous_mission_runner.py:224:13
+    |
+222 |           for value in (0, 101, -1, True, 10.5):
+223 |
+224 | /             with self.subTest(value=value):
+225 | |
+226 | |                 with self.assertRaises(ValueError):
+    | |___________________________________________________^
+227 |
+228 |                       AutonomousModelRunner(
+    |
+help: Combine `with` statements
+    |
+223 |
+    -             with self.subTest(value=value):
+224 +             with self.subTest(value=value), self.assertRaises(ValueError):
+225 |
+    -                 with self.assertRaises(ValueError):
+    -
+    -                     AutonomousModelRunner(
+    -                         self.session,
+    -                         maximum_actions=value,
+    -                     )
+226 +                 AutonomousModelRunner(
+227 +                     self.session,
+228 +                     maximum_actions=value,
+229 +                 )
+230 |
+    |
+
+Found 14 errors.
+[*] 4 fixable with `--fix`.

@@ -1,0 +1,72 @@
+{
+    "version": "V421.0.5-experimental",
+    "units": "cm",
+    "position_reference": "aruco_marker_center",
+    "arena": {
+        "width_cm": 100.0,
+        "length_cm": 130.0
+    },
+    "robots": {
+        "0": {
+            "name": "Thymio",
+            "width_cm": 11.0,
+            "length_cm": 10.8,
+            "front_cm": 5.6,
+            "rear_cm": 5.2,
+            "left_cm": 5.5,
+            "right_cm": 5.5,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "lateral_symmetry_assumed": true
+        },
+        "1": {
+            "name": "Keyestudio",
+            "width_cm": 16.0,
+            "length_cm": 23.5,
+            "front_cm": 10.8,
+            "rear_cm": 12.7,
+            "left_cm": 8.0,
+            "right_cm": 8.0,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "lateral_symmetry_assumed": false
+        }
+    },
+    "targets": {
+        "0": {
+            "name": "cup",
+            "source_detection_id": 0,
+            "measured_center_cm": [29.0, 84.0],
+            "nominal_radius_cm": 5.75
+        },
+        "1": {
+            "name": "coca_cola",
+            "source_detection_id": 9,
+            "measured_center_cm": [74.0, 84.0],
+            "nominal_radius_cm": 2.6
+        }
+    },
+    "approach": {
+        "desired_clearance_cm": 11.0,
+        "desired_interval_cm": [8.0, 12.0],
+        "forward_only": true,
+        "sequential_execution": true
+    },
+    "safety": {
+        "position_uncertainty_allowance_cm": 5.0,
+        "uncertainty_certified": false,
+        "extra_clearance_cm": 2.0,
+        "maximum_nominal_step_cm": 2.5,
+        "maximum_marker_error_percent": 5.0,
+        "maximum_sensor_age_ms": 500.0
+    },
+    "validation": {
+        "target_centers_measured": true,
+        "target_footprints_validated": false,
+        "heading_independently_validated": false,
+        "clearance_model_p4_validated": true,
+        "full_corridor_validated": false,
+        "stopping_error_bound_certified": false,
+        "navigation_authorized": false
+    }
+}

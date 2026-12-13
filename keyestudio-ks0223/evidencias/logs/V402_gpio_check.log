@@ -1,0 +1,68 @@
+============================================================
+V402 - GPIO INFRASTRUCTURE CHECK
+============================================================
+
+Python interpreter: /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+User ID: 1000
+
+--- PYTHON LIBRARY CHECK ---
+[OK] RPi.GPIO
+     Version: 0.6
+     Path: /usr/lib/python3/dist-packages/RPi/GPIO/__init__.py
+[OK] lgpio
+     Version: 0.2.2.0
+     Path: /usr/lib/python3/dist-packages/lgpio.py
+[OK] gpiozero
+     Version: 2.0.1
+     Path: /usr/lib/python3/dist-packages/gpiozero/__init__.py
+[OK] gpiod
+     Version: 2.2.0
+     Path: /usr/lib/python3/dist-packages/gpiod/__init__.py
+[OK] smbus2
+     Version: 0.4.3
+     Path: /usr/lib/python3/dist-packages/smbus2/__init__.py
+[OK] spidev
+     Version: 3.6
+     Path: /usr/lib/python3/dist-packages/spidev.cpython-313-aarch64-linux-gnu.so
+
+--- GPIO API CHECK ---
+[OK] GPIO.setmode
+[OK] GPIO.getmode
+[OK] GPIO.setup
+[OK] GPIO.output
+[OK] GPIO.input
+[OK] GPIO.PWM
+[OK] GPIO.cleanup
+[OK] GPIO.BCM
+[OK] GPIO.OUT
+[OK] GPIO.IN
+[OK] GPIO.LOW
+[OK] GPIO.HIGH
+
+--- PWM API CHECK ---
+[OK] GPIO.PWM.start
+[OK] GPIO.PWM.stop
+[OK] GPIO.PWM.ChangeDutyCycle
+[OK] GPIO.PWM.ChangeFrequency
+
+--- DEVICE PERMISSION CHECK ---
+[OK] Read/write permissions: /dev/gpiochip0
+
+--- GPIO CONTROLLER ACCESS ---
+[OK] GPIO controller opened: [0, 58, 'gpiochip0', 'pinctrl-bcm2711']
+[OK] GPIO controller closed
+
+--- KEYESTUDIO MOTOR PIN MAPPING ---
+M1: {'IN1': 22, 'IN2': 23, 'PWM': 1}
+M2: {'IN1': 20, 'IN2': 21, 'PWM': 0}
+M3: {'IN1': 24, 'IN2': 25, 'PWM': 12}
+M4: {'IN1': 26, 'IN2': 27, 'PWM': 13}
+
+Unique GPIO assignments: True
+Valid BCM range: True
+
+============================================================
+RESULT: PASS
+No GPIO outputs or PWM signals were configured.
+Physical hardware compatibility not yet validated.
+============================================================

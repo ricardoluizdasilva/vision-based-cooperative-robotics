@@ -1,0 +1,29 @@
+test_controlled_shutdown (test_power_monitor.PowerMonitorTests.test_controlled_shutdown) ... ok
+test_current_undervoltage (test_power_monitor.PowerMonitorTests.test_current_undervoltage) ... POWER FAULT: POWER_FAULT: 0x1
+ok
+test_fault_latched (test_power_monitor.PowerMonitorTests.test_fault_latched) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_historical_undervoltage (test_power_monitor.PowerMonitorTests.test_historical_undervoltage) ... POWER FAULT: POWER_FAULT: 0x10000
+ok
+test_incident_0x50000 (test_power_monitor.PowerMonitorTests.test_incident_0x50000) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_initial_status_not_healthy (test_power_monitor.PowerMonitorTests.test_initial_status_not_healthy) ... ok
+test_invalid_flags (test_power_monitor.PowerMonitorTests.test_invalid_flags) ... POWER FAULT: POWER_MONITOR_ERROR: Invalid power flags
+ok
+test_invalid_interval (test_power_monitor.PowerMonitorTests.test_invalid_interval) ... ok
+test_normal_power (test_power_monitor.PowerMonitorTests.test_normal_power) ... ok
+test_parse_invalid_response (test_power_monitor.PowerMonitorTests.test_parse_invalid_response) ... ok
+test_parse_valid_response (test_power_monitor.PowerMonitorTests.test_parse_valid_response) ... ok
+test_periodic_fault_detection (test_power_monitor.PowerMonitorTests.test_periodic_fault_detection) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_reader_failure (test_power_monitor.PowerMonitorTests.test_reader_failure) ... POWER FAULT: POWER_MONITOR_ERROR: Read failure
+ok
+test_reader_timeout (test_power_monitor.PowerMonitorTests.test_reader_timeout) ... POWER FAULT: POWER_MONITOR_ERROR: Command 'vcgencmd' timed out after 0.25 seconds
+ok
+test_start_rejects_power_fault (test_power_monitor.PowerMonitorTests.test_start_rejects_power_fault) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.033s
+
+OK

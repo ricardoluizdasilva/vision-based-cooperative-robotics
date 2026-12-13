@@ -1,0 +1,59 @@
+{
+    "version": "V405",
+    "status": "PRELIMINARY",
+    "units": "cm",
+    "arena": {
+        "width_cm": 100.0,
+        "length_cm": 130.0,
+        "origin": "front_left",
+        "x_direction": "right",
+        "y_direction": "away_from_camera",
+        "grid_cell_cm": 5.0
+    },
+    "camera": {
+        "model": "IMX500",
+        "height_cm": 105.0,
+        "mount": "inclined",
+        "inclination_deg": null,
+        "image_width_px": 2028,
+        "image_height_px": 1520
+    },
+    "aruco": {
+        "dictionary": "DICT_4X4_50",
+        "fixed_marker_ids": [10, 11, 12, 13],
+        "fixed_marker_coded_size_cm": 8.0,
+        "fixed_marker_total_size_cm": 10.0,
+        "fixed_marker_placement": "outside_arena",
+        "fixed_marker_centers_cm": null
+    },
+    "robots": {
+        "thymio": {
+            "baseline": "V308",
+            "aruco_id": 0,
+            "marker_size_cm": 6.0,
+            "marker_height_cm": 5.0,
+            "marker_longitudinal_offset_cm": null,
+            "marker_lateral_offset_cm": null,
+            "marker_heading_offset_deg": null,
+            "width_cm": 11.0,
+            "length_cm": 10.8
+        },
+        "keyestudio": {
+            "baseline": "V404",
+            "aruco_id": 1,
+            "marker_size_cm": 8.0,
+            "marker_height_cm": 20.0,
+            "marker_longitudinal_offset_cm": null,
+            "marker_lateral_offset_cm": null,
+            "marker_heading_offset_deg": null,
+            "width_cm": 16.0,
+            "length_cm": 23.5
+        }
+    },
+    "calibration": {
+        "intrinsics_validated": false,
+        "extrinsics_validated": false,
+        "height_compensation_required": true,
+        "navigation_authorized": false
+    }
+}

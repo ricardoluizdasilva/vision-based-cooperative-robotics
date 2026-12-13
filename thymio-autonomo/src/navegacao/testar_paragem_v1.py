@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Teste sem movimento: handshake Thymio Wireless e envio de velocidades zero.
+
+Requer thymiodirect 0.1.2. Não oferece comandos de movimento.
+"""
+import argparse
+import asyncio
+import concurrent.futures
+import threading
+import time
+
+from thymiodirect import Connection
+from thymiodirect.connection import InputThread
+
+
+def input_run_threadsafe(self):
+    while self.running:
+        try:
+            msg = self.read_message()
+            msg.decode()
+            if self.loop is not None and self.handle_msg is not None:
+                coro = self.handle_msg(msg)
+                try:
+                    asyncio.run_coroutine_threadsafe(coro, self.loop)
+                except RuntimeError:
+                    coro.close()
+                    if self.running:
+                        raise
+        except TimeoutError:
+            continue
+        except Exception as exc:
+            if self.running:
+                print(f"Erro na leitura: {exc!r}", flush=True)
+            break
+
+
+async def drain_tasks():
+    current = asyncio.current_task()
+    tasks = [task for task in asyncio.all_tasks() if task is not current]
+    for task in tasks:
+        task.cancel()
+    if tasks:
+        await asyncio.gather(*tasks, return_exceptions=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Handshake e paragem, sem movimentos")
+    parser.add_argument('--porta', default='/dev/ttyACM0')
+    parser.add_argument('--timeout', type=float, default=10.0)
+    args = parser.parse_args()
+    if args.timeout <= 0:
+        parser.error('--timeout deve ser positivo')
+
+    InputThread.run = input_run_threadsafe
+    loop = asyncio.new_event_loop()
+    started = threading.Event()
+
+    def run_loop():
+        asyncio.set_event_loop(loop)
+        started.set()
+        loop.run_forever()
+
+    worker = threading.Thread(target=run_loop, name='thymio-asyncio', daemon=True)
+    worker.start()
+    started.wait(timeout=2)
+    conn = None
+    try:
+        print('=== THYMIO — TESTE DE PARAGEM SEM MOVIMENTO ===', flush=True)
+        conn = Connection.serial(port=args.porta, loop=loop)
+        print('Porta aberta:', args.porta, flush=True)
+        conn.handshake()
+        deadline = time.monotonic() + args.timeout
+        node_id = None
+        while time.monotonic() < deadline:
+            with conn.input_lock:
+                if conn.remote_node_set:
+                    node_id = next(iter(conn.remote_node_set))
+            if node_id is not None:
+                break
+            time.sleep(0.1)
+        if node_id is None:
+            raise TimeoutError('Handshake não concluído dentro do prazo')
+        print('Handshake concluído; nó:', node_id, flush=True)
+        # Comandos zero apenas; nenhuma instrução para movimento.
+        conn.set_var(node_id, 'motor.left.target', 0)
+        conn.set_var(node_id, 'motor.right.target', 0)
+        print('Comandos zero enviados. Confirmar visualmente rodas paradas.', flush=True)
+        print('Nota: envio sem erro não comprova receção nem paragem física.', flush=True)
+    except Exception as exc:
+        print(f'ERRO: {type(exc).__name__}: {exc}', flush=True)
+    finally:
+        if conn is not None:
+            # Sinalizar fim de leitura, esperar antes de fechar a porta.
+            conn.shutdown()
+            conn.input_thread.join(timeout=3)
+            if conn.input_thread.is_alive():
+                print('AVISO: thread de leitura não terminou; não fechar porta em corrida.', flush=True)
+            else:
+                # Processar/cancelar callbacks enquanto a porta ainda está aberta.
+                coro = drain_tasks()
+                try:
+                    future = asyncio.run_coroutine_threadsafe(coro, loop)
+                except RuntimeError:
+                    coro.close()
+                else:
+                    try:
+                        future.result(timeout=3)
+                    except (TimeoutError, concurrent.futures.TimeoutError) as exc:
+                        future.cancel()
+                        print('AVISO: cancelamento de tarefas excedeu o tempo.', flush=True)
+                    except Exception as exc:
+                        print(f'AVISO: cancelamento: {exc!r}', flush=True)
+                conn.close()
+        if loop.is_running():
+            loop.call_soon_threadsafe(loop.stop)
+        worker.join(timeout=3)
+        if not worker.is_alive():
+            loop.close()
+        else:
+            print('AVISO: ciclo de eventos ainda ativo.', flush=True)
+        print('Diagnóstico terminado.', flush=True)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,155 @@
+{
+  "version": "V421.0-experimental",
+  "experiment": "EXP60D_DISTRIBUTED_COOPERATIVE",
+  "mission_id": "exp60d-cooperative-01",
+  "distributed_simulation": true,
+  "remote_robot_id": "1",
+  "remote_action_verified": false,
+  "remote_session_closed": false,
+  "simulation_only": true,
+  "real_robot_perception": true,
+  "virtual_objects": true,
+  "objects": [
+    {
+      "name": "cup",
+      "center_cm": [
+        25.0,
+        110.0
+      ],
+      "radius_cm": 8.75
+    },
+    {
+      "name": "bottle",
+      "center_cm": [
+        75.0,
+        110.0
+      ],
+      "radius_cm": 5.5
+    }
+  ],
+  "geometry_validated": false,
+  "mechanical_stop_verified": false,
+  "physical_motion_enabled": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "goal_completion_claimed": false,
+  "actions": [
+    {
+      "robot_id": "0",
+      "visual_session": "20261209_140839",
+      "frame_id": 12,
+      "sensor_age_at_dispatch_ms": 224.364093,
+      "observed_pose": {
+        "x_cm": 75.0150994221044,
+        "y_cm": 32.77377006709401,
+        "heading_deg": 91.07255851606214
+      },
+      "predicted_pose": {
+        "x_cm": 74.40625663070172,
+        "y_cm": 32.71023921408103,
+        "heading_deg": 107.8971692570333
+      },
+      "action": "TURN_LEFT",
+      "planned_path_cm": [
+        [
+          75.0150994221044,
+          32.77377006709401
+        ],
+        [
+          47.5,
+          67.5
+        ],
+        [
+          28.0,
+          85.0
+        ]
+      ],
+      "duration_ms": 500,
+      "simulated_command_accepted": true,
+      "simulated_stop_confirmed": true,
+      "physical_motion_verified": false
+    }
+  ],
+  "result": "FAIL",
+  "error": "timed out",
+  "error_type": "TimeoutError",
+  "supervisor_state": "FAULT",
+  "fault_reason": "LIVE_INTEGRATION_FAILED",
+  "final_executor_statuses": {
+    "0": {
+      "robot_id": "0",
+      "state": "FAULT",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": "EMERGENCY_STOP",
+      "last_command_id": "V421-SIM-000001",
+      "simulated": true,
+      "physical_motion_authorized": false
+    },
+    "1": {
+      "robot_id": "1",
+      "state": "FAULT",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": "EMERGENCY_STOP",
+      "last_command_id": null,
+      "simulated": true,
+      "physical_motion_authorized": false
+    }
+  },
+  "execution_events": [
+    {
+      "event": "EXECUTORS_INITIALIZED",
+      "timestamp_ns": 1795738610698
+    },
+    {
+      "event": "SUPERVISOR_ARM",
+      "timestamp_ns": 1795738728309,
+      "decision": {
+        "state": "READY",
+        "reason": "SIMULATED_ARM_ACCEPTED",
+        "simulated_motion_authorized": false,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": null,
+        "frame_id": 9,
+        "session": "20261209_140839"
+      }
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1796005089020,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 12,
+        "session": "20261209_140839"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1796005206446,
+      "robot_id": "0",
+      "command_id": "V421-SIM-000001",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1796525638883,
+      "robot_id": "0"
+    },
+    {
+      "event": "EMERGENCY_STOP_ALL",
+      "timestamp_ns": 1796756081007,
+      "reason": "LIVE_INTEGRATION_FAILED"
+    }
+  ],
+  "camera_log": "/dados/projetos/robotica/cooperative-navigation/evidencias/logs/V421_EXP60D_CAMERA_20261209_140837_062502.log",
+  "camera_process_exit_code": 0
+}

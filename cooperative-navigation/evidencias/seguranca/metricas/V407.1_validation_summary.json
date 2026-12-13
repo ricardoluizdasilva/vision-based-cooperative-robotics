@@ -1,0 +1,65 @@
+{
+  "version": "V407.1",
+  "implementation_revision": "V407.1.4",
+  "date": "2026-12-06T16:27:51.781825",
+  "mode": "SIMULATION_ONLY",
+  "physical_motion_enabled": false,
+  "physical_commands_sent": 0,
+  "tests": {
+    "safety_supervisor": {
+      "total": 31,
+      "passed": 31,
+      "failed": 0
+    },
+    "simulated_executors": {
+      "total": 26,
+      "passed": 26,
+      "failed": 0
+    },
+    "execution_coordinator": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    "regression": {
+      "total": 69,
+      "passed": 69,
+      "failed": 0,
+      "elapsed_s": 0.019
+    }
+  },
+  "live_perception": {
+    "experiment": "EXP25",
+    "attempts": 4,
+    "completed": 3,
+    "safety_abort": 1,
+    "abort_reason": "INSUFFICIENT_REFERENCES",
+    "completion_rate": 0.75
+  },
+  "executor_contracts": {
+    "thymio": {
+      "baseline": "V308",
+      "fixed_duration_ms": 500
+    },
+    "keyestudio": {
+      "baseline": "V404",
+      "initial_max_duration_ms": 100,
+      "max_duty_cycle": 30
+    }
+  },
+  "physical_validation_pending": [
+    "Kinematic centre offsets",
+    "Heading validation at multiple orientations",
+    "Actual sensor acquisition freshness",
+    "Object metric position validation",
+    "Intermittent fixed reference detection",
+    "Physical displacement per motor command",
+    "Physical rotation per motor command",
+    "Continuous motion envelope validation",
+    "Inactive robot displacement monitoring",
+    "Communication and stopping latency",
+    "Physical executor integration"
+  ],
+  "result": "PASS_SIMULATION_VALIDATION",
+  "navigation_authorized": false
+}

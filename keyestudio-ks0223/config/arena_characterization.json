@@ -1,0 +1,35 @@
+{
+    "version": "V404.13",
+    "mode": "PHYSICAL_CHARACTERIZATION",
+    "physical_motion_enabled": false,
+    "navigation_authorized": false,
+    "host": "127.0.0.1",
+    "port": 18767,
+    "allowed_action": "FORWARD",
+    "left_duty": 30,
+    "right_duty": 30,
+    "duration_ms": 100,
+    "maximum_pulses": 1,
+    "automatic_rearm": false,
+    "automatic_retry": false,
+    "operator_confirmation_required": true,
+    "physical_containment_required": true,
+    "physical_power_cutoff_required": true,
+    "actions": {
+        "FORWARD": {
+            "left_duty": 30,
+            "right_duty": 30,
+            "duration_ms": 100
+        },
+        "TURN_LEFT": {
+            "left_duty": -30,
+            "right_duty": 30,
+            "duration_ms": 100
+        },
+        "TURN_RIGHT": {
+            "left_duty": 30,
+            "right_duty": -30,
+            "duration_ms": 100
+        }
+    }
+}

@@ -1,0 +1,37 @@
+==========================================================================================
+V405 - INTRINSIC CALIBRATION BEFORE / AFTER
+==========================================================================================
+MODEL                      OLD TRAIN   NEW TRAIN   OLD VALID   NEW VALID    CHANGE %
+A_radial_k1                   1.7355      1.4949      4.0302      4.0263      -0.10%
+B_radial_k1_k2                1.7331      1.4904      4.0371      4.0317      -0.14%
+C_radial_k1_k2_k3             1.7344      1.4905      4.0376      4.0314      -0.15%
+D_standard                    1.7307      1.4813      4.0002      3.9872      -0.32%
+
+==========================================================================================
+SPATIAL COVERAGE
+==========================================================================================
+
+Dataset: metricas
+Training images: 18
+Horizontal span: 56.06%
+Vertical span: 56.55%
+Minimum area: 0.20%
+Maximum area: 0.80%
+
+Dataset: metricas_expanded
+Training images: 26
+Horizontal span: 62.20%
+Vertical span: 72.37%
+Minimum area: 0.18%
+Maximum area: 0.98%
+
+==========================================================================================
+NEW MODEL RANKING
+==========================================================================================
+1 D_standard 3.987234715156263
+2 A_radial_k1 4.026262178145004
+3 C_radial_k1_k2_k3 4.031398833966732
+4 B_radial_k1_k2 4.0316774334967365
+
+Report: evidencias/calibracao_intrinseca/metricas_expanded/before_after.json
+RESULT: PASS

@@ -1,0 +1,128 @@
+{
+  "version": "V421.0.5-experimental",
+  "experiment": "SUPERVISED_TWO_PULSE_TRIAL",
+  "maximum_pulses": {
+    "0": 1,
+    "1": 1
+  },
+  "physical_move_attempts": {
+    "0": 0,
+    "1": 0
+  },
+  "actions": [],
+  "trial_state": "FAULT",
+  "navigation_authorized": false,
+  "estimated_goals_reached": false,
+  "physical_motion_bound_certified": false,
+  "result": "FAIL",
+  "initial_observation": {
+    "version": "V421.0.2-experimental",
+    "model": "GROUND_RAW_DYNAMIC",
+    "session": "20261210_151253_476410",
+    "frame_id": 5350,
+    "timestamp_monotonic_ns": 24852518697889,
+    "geometry_experimental": true,
+    "physical_position_validated": false,
+    "orientation_validated": false,
+    "navigation_authorized": false,
+    "physical_commands_sent": 0,
+    "sensor_timestamp_ns": 24852356773000,
+    "sensor_age_ms": 161.914407,
+    "localization_valid": true,
+    "fixed_references": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "robots": {
+      "0": {
+        "x_cm": 22.060107640693516,
+        "y_cm": 30.76039965137819,
+        "robot_heading_deg": 93.66475778228019,
+        "marker_height_cm": 5.0,
+        "marker_size_cm": 10.0,
+        "marker_sides_cm": [
+          9.83586111856885,
+          10.219129927808352,
+          9.825968683687995,
+          10.271589270136081
+        ],
+        "observed_marker_size_cm": 10.03813725005032,
+        "marker_size_max_error_percent": 2.7158927013608114,
+        "inside_arena": true,
+        "position_reference": "marker_center"
+      },
+      "1": {
+        "x_cm": 71.56333359340957,
+        "y_cm": 30.714924074669703,
+        "robot_heading_deg": 89.536907195422,
+        "marker_height_cm": 19.45,
+        "marker_size_cm": 10.5,
+        "marker_sides_cm": [
+          10.71612698881924,
+          10.335473542456429,
+          10.903978770350099,
+          10.36816092890841
+        ],
+        "observed_marker_size_cm": 10.580935057633544,
+        "marker_size_max_error_percent": 3.8474168604771375,
+        "inside_arena": true,
+        "position_reference": "marker_center"
+      }
+    },
+    "reference_metrics": {
+      "10": {
+        "mean_size_cm": 10.64770015542596,
+        "size_max_error_percent": 8.056968239754925
+      },
+      "11": {
+        "mean_size_cm": 10.708076938259575,
+        "size_max_error_percent": 8.120389680560303
+      },
+      "12": {
+        "mean_size_cm": 10.711389432824163,
+        "size_max_error_percent": 10.30097217412238
+      },
+      "13": {
+        "mean_size_cm": 10.708606314376663,
+        "size_max_error_percent": 8.961596826174123
+      }
+    },
+    "homography_image_to_ground": [
+      [
+        0.07463203576321076,
+        0.024718897083735335,
+        -110.60680053280814
+      ],
+      [
+        0.003469317154432604,
+        -0.0840523178767985,
+        195.3454529209826
+      ],
+      [
+        -6.929377569726884e-05,
+        0.0005178928906109195,
+        1.0
+      ]
+    ],
+    "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+  },
+  "initial_safety": {
+    "constraints_cm": {
+      "0:BOUNDARY": 3.0286560260886652,
+      "0:ROBOT_SEPARATION": 6.144379505389139,
+      "0:OBJECT:cup": 23.39932877825137,
+      "0:OBJECT:coca_cola": 45.760965624015725,
+      "1:BOUNDARY": 4.141254990019743,
+      "1:ROBOT_SEPARATION": 6.144379505389139,
+      "1:OBJECT:cup": 30.214707038746354,
+      "1:OBJECT:coca_cola": 21.093604935465255
+    },
+    "dominant_constraint": "0:BOUNDARY",
+    "minimum_margin_cm": 3.0286560260886652,
+    "conservative_pass": true,
+    "physical_motion_authorized": false
+  },
+  "error": "Nenhum Thymio compat\u00edvel e est\u00e1vel encontrado"
+}

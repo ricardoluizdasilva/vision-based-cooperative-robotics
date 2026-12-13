@@ -1,0 +1,51 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 42 items
+
+tests/test_live_temporal_authorization.py::test_valid_authorization[0] PASSED [  2%]
+tests/test_live_temporal_authorization.py::test_valid_authorization[100] PASSED [  4%]
+tests/test_live_temporal_authorization.py::test_valid_authorization[499] PASSED [  7%]
+tests/test_live_temporal_authorization.py::test_expired_authorization[500] PASSED [  9%]
+tests/test_live_temporal_authorization.py::test_expired_authorization[501] PASSED [ 11%]
+tests/test_live_temporal_authorization.py::test_expired_authorization[1000] PASSED [ 14%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[mission_id-other-mission-AUTHORIZATION_MISMATCH] PASSED [ 16%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[action-TURN_LEFT-AUTHORIZATION_MISMATCH] PASSED [ 19%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[nonce-wrong-nonce-AUTHORIZATION_MISMATCH] PASSED [ 21%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[command_id--INVALID_COMMAND_ID] PASSED [ 23%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[visual_session--INVALID_VISUAL_SESSION] PASSED [ 26%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[frame_id-0-INVALID_FRAME_ID] PASSED [ 28%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[frame_id-True-INVALID_FRAME_ID] PASSED [ 30%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[simulated_perception_valid-False-INVALID_PERCEPTION] PASSED [ 33%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[healthy-False-UNSAFE_EXECUTOR_STATE] PASSED [ 35%]
+tests/test_live_temporal_authorization.py::test_invalid_authorization[disarmed-False-UNSAFE_EXECUTOR_STATE] PASSED [ 38%]
+tests/test_live_temporal_authorization.py::test_replay_rejected PASSED   [ 40%]
+tests/test_live_temporal_authorization.py::test_clock_regression PASSED  [ 42%]
+tests/test_live_temporal_authorization.py::test_deadline_without_consumption PASSED [ 45%]
+tests/test_live_temporal_authorization.py::test_disconnect_revokes_authorization PASSED [ 47%]
+tests/test_live_temporal_authorization.py::test_missing_local_confirmation PASSED [ 50%]
+tests/test_live_temporal_authorization.py::test_physical_operation_disabled PASSED [ 52%]
+tests/test_live_temporal_action_scope.py::test_autonomous_selection[FORWARD] PASSED [ 54%]
+tests/test_live_temporal_action_scope.py::test_autonomous_selection[TURN_LEFT] PASSED [ 57%]
+tests/test_live_temporal_action_scope.py::test_autonomous_selection[TURN_RIGHT] PASSED [ 59%]
+tests/test_live_temporal_action_scope.py::test_action_outside_scope[FORWARD] PASSED [ 61%]
+tests/test_live_temporal_action_scope.py::test_action_outside_scope[TURN_LEFT] PASSED [ 64%]
+tests/test_live_temporal_action_scope.py::test_action_outside_scope[INVALID] PASSED [ 66%]
+tests/test_live_temporal_action_scope.py::test_action_outside_scope[True] PASSED [ 69%]
+tests/test_live_temporal_action_scope.py::test_action_outside_scope[None] PASSED [ 71%]
+tests/test_live_temporal_action_scope.py::test_action_outside_scope[action5] PASSED [ 73%]
+tests/test_live_temporal_action_scope.py::test_invalid_scope[scope0] PASSED [ 76%]
+tests/test_live_temporal_action_scope.py::test_invalid_scope[scope1] PASSED [ 78%]
+tests/test_live_temporal_action_scope.py::test_invalid_scope[scope2] PASSED [ 80%]
+tests/test_live_temporal_action_scope.py::test_invalid_scope[scope3] PASSED [ 83%]
+tests/test_live_temporal_action_scope.py::test_invalid_scope[scope4] PASSED [ 85%]
+tests/test_live_temporal_action_scope.py::test_invalid_scope[FORWARD] PASSED [ 88%]
+tests/test_live_temporal_action_scope.py::test_invalid_scope[scope6] PASSED [ 90%]
+tests/test_live_temporal_action_scope.py::test_ambiguous_scope PASSED    [ 92%]
+tests/test_live_temporal_action_scope.py::test_scope_copied_at_authorization PASSED [ 95%]
+tests/test_live_temporal_action_scope.py::test_scope_does_not_allow_second_action PASSED [ 97%]
+tests/test_live_temporal_action_scope.py::test_scope_requires_local_confirmation PASSED [100%]
+
+============================== 42 passed in 0.29s ==============================

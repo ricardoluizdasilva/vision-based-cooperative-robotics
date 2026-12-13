@@ -1,0 +1,2564 @@
+........................................................................ [  7%]
+........................................................................ [ 14%]
+........F.......FFFFFFFFFFF..FFFF..FFFFFFF....FF...FFFF................. [ 22%]
+.F.....FFFFFFFFFFF..FFFF..FFFFFFF....FF...FFFF..................FFF.FFFF [ 29%]
+.F..FFFFFFFFFF..........FFF.FFFF.F..FFFFFFFFFF........FFF............... [ 37%]
+..FFFFFFFFFF..FFFFFFFFFFF.........FFFFFF..........FFFF..FFF............. [ 44%]
+....FFFFFFFFFF..........FFFFFFFFFFFF..FFFF....FFFFFFF....FF...FFFF...... [ 52%]
+................FFFFFFFFFFFF..FFFF..FFFFFFF....FF...FFFF..........FFFFFF [ 59%]
+FFFFF.........FFFFFF..........FFFF.FFFFFFF....................... [ 66%]
+...................................................FFF.........FFFFFFFFF [ 73%]
+F........................................................... [ 80%]
+.......................................................................................FFF.........FFFFFFFFFF......... [ 92%]
+.......................................................... [ 98%]
+...............                                                          [100%]
+=================================== FAILURES ===================================
+_____ CommunicationFreshnessTests.test_communication_fault_is_recoverable ______
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ CommunicationFreshnessTests.test_healthy_safety_allows_arm __________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ CommunicationFreshnessTests.test_healthy_safety_allows_move __________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ CommunicationFreshnessTests.test_incremental_01_initial_state _________
+tests/test_incremental_safety_protocol.py:110: in test_incremental_01_initial_state
+    state["state"],
+    ^^^^^^^^^^^^^^
+E   KeyError: 'state'
+__________ CommunicationFreshnessTests.test_incremental_02_ten_pulses __________
+tests/test_incremental_safety_protocol.py:123: in test_incremental_02_ten_pulses
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '232ff0dc92c647c98d5247b9f3b4bef6', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_______ CommunicationFreshnessTests.test_incremental_03_concurrent_move ________
+tests/test_incremental_safety_protocol.py:164: in test_incremental_03_concurrent_move
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'bc5c349cb5394269a0867b8d6598e646', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_________ CommunicationFreshnessTests.test_incremental_04_power_fault __________
+tests/test_incremental_safety_protocol.py:184: in test_incremental_04_power_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '1dce2fe65f04444d83c199efc0564ed6', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+__________ CommunicationFreshnessTests.test_incremental_05_disconnect __________
+tests/test_incremental_safety_protocol.py:212: in test_incremental_05_disconnect
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'fc3270a7783c40ae9bd1cbc4b95afdb1', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_______ CommunicationFreshnessTests.test_incremental_06_reset_forbidden ________
+tests/test_incremental_safety_protocol.py:239: in test_incremental_06_reset_forbidden
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '4a195fef0def4870b76508455fc1cdbd', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+________ CommunicationFreshnessTests.test_incremental_07_secondary_loss ________
+tests/test_incremental_safety_protocol.py:254: in test_incremental_07_secondary_loss
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'c8a1d74f7fb44b8597e61851e6f95ded', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_______ CommunicationFreshnessTests.test_incremental_08_stop_after_fault _______
+tests/test_incremental_safety_protocol.py:282: in test_incremental_08_stop_after_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '489b9a51354941138ea36c914133253e', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+__________ CommunicationFreshnessTests.test_lifecycle_01_three_pulses __________
+tests/test_bench_lifecycle_guarded.py:110: in test_lifecycle_01_three_pulses
+    self.assertTrue(accepted, reason)
+E   AssertionError: False is not true : COMMUNICATION_EXPIRED_BEFORE_MOVE
+_____ CommunicationFreshnessTests.test_lifecycle_04_disconnect_during_move _____
+tests/test_bench_lifecycle_guarded.py:157: in test_lifecycle_04_disconnect_during_move
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+__________ CommunicationFreshnessTests.test_lifecycle_05_power_fault ___________
+tests/test_bench_lifecycle_guarded.py:177: in test_lifecycle_05_power_fault
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_____ CommunicationFreshnessTests.test_lifecycle_06_operator_rejects_stop ______
+tests/test_bench_lifecycle_guarded.py:203: in test_lifecycle_06_operator_rejects_stop
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_ CommunicationFreshnessTests.test_lifecycle_07_no_second_pulse_before_verification _
+tests/test_bench_lifecycle_guarded.py:224: in test_lifecycle_07_no_second_pulse_before_verification
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_______ CommunicationFreshnessTests.test_power_fault_cancels_active_move _______
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___ CommunicationFreshnessTests.test_power_monitor_shutdown_blocks_operation ___
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ CommunicationFreshnessTests.test_power_recovery_does_not_clear_fault _____
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ CommunicationFreshnessTests.test_power_sample_age_available __________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ CommunicationFreshnessTests.test_primary_detects_secondary_stall _______
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ CommunicationFreshnessTests.test_primary_supervision_stall __________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ CommunicationFreshnessTests.test_protocol_01_complete_sequence ________
+tests/test_bench_lifecycle_protocol.py:124: in test_protocol_01_complete_sequence
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+_________ CommunicationFreshnessTests.test_protocol_06_duplicate_move __________
+tests/test_bench_lifecycle_protocol.py:190: in test_protocol_06_duplicate_move
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+___________ CommunicationFreshnessTests.test_protocol_07_remote_stop ___________
+tests/test_bench_lifecycle_protocol.py:214: in test_protocol_07_remote_stop
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+________ CommunicationFreshnessTests.test_secondary_supervisor_shutdown ________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ CommunicationFreshnessTests.test_stale_power_sample_blocks_movement ______
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___ CommunicationFreshnessTests.test_stale_power_sample_cancels_active_move ____
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ CommunicationFreshnessTests.test_stop_after_permanent_fault __________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ FinalCommunicationGuardTests.test_communication_fault_is_recoverable _____
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ FinalCommunicationGuardTests.test_healthy_safety_allows_arm __________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ FinalCommunicationGuardTests.test_healthy_safety_allows_move _________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ FinalCommunicationGuardTests.test_incremental_01_initial_state ________
+tests/test_incremental_safety_protocol.py:110: in test_incremental_01_initial_state
+    state["state"],
+    ^^^^^^^^^^^^^^
+E   KeyError: 'state'
+_________ FinalCommunicationGuardTests.test_incremental_02_ten_pulses __________
+tests/test_incremental_safety_protocol.py:123: in test_incremental_02_ten_pulses
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '742753457986472097da15b487e5ad6d', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_______ FinalCommunicationGuardTests.test_incremental_03_concurrent_move _______
+tests/test_incremental_safety_protocol.py:164: in test_incremental_03_concurrent_move
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'e1b8a5f92ccf4f3ead259fa85ed8c45c', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_________ FinalCommunicationGuardTests.test_incremental_04_power_fault _________
+tests/test_incremental_safety_protocol.py:184: in test_incremental_04_power_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '8a4c9cfe856149fdbd8689666e1480d6', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_________ FinalCommunicationGuardTests.test_incremental_05_disconnect __________
+tests/test_incremental_safety_protocol.py:212: in test_incremental_05_disconnect
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '3194b7fac47f41d7b52df85477af5140', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_______ FinalCommunicationGuardTests.test_incremental_06_reset_forbidden _______
+tests/test_incremental_safety_protocol.py:239: in test_incremental_06_reset_forbidden
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '388b8a822d1b4c6fbbe74063e3724a7d', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_______ FinalCommunicationGuardTests.test_incremental_07_secondary_loss ________
+tests/test_incremental_safety_protocol.py:254: in test_incremental_07_secondary_loss
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'c1fd6054cee34b659ddf49df8cbd7a5d', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+______ FinalCommunicationGuardTests.test_incremental_08_stop_after_fault _______
+tests/test_incremental_safety_protocol.py:282: in test_incremental_08_stop_after_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '4ce4733b32214f3e8412794022ac118c', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_________ FinalCommunicationGuardTests.test_lifecycle_01_three_pulses __________
+tests/test_bench_lifecycle_guarded.py:110: in test_lifecycle_01_three_pulses
+    self.assertTrue(accepted, reason)
+E   AssertionError: False is not true : COMMUNICATION_EXPIRED_BEFORE_MOVE
+____ FinalCommunicationGuardTests.test_lifecycle_04_disconnect_during_move _____
+tests/test_bench_lifecycle_guarded.py:157: in test_lifecycle_04_disconnect_during_move
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+__________ FinalCommunicationGuardTests.test_lifecycle_05_power_fault __________
+tests/test_bench_lifecycle_guarded.py:177: in test_lifecycle_05_power_fault
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_____ FinalCommunicationGuardTests.test_lifecycle_06_operator_rejects_stop _____
+tests/test_bench_lifecycle_guarded.py:203: in test_lifecycle_06_operator_rejects_stop
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_ FinalCommunicationGuardTests.test_lifecycle_07_no_second_pulse_before_verification _
+tests/test_bench_lifecycle_guarded.py:224: in test_lifecycle_07_no_second_pulse_before_verification
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+______ FinalCommunicationGuardTests.test_power_fault_cancels_active_move _______
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__ FinalCommunicationGuardTests.test_power_monitor_shutdown_blocks_operation ___
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____ FinalCommunicationGuardTests.test_power_recovery_does_not_clear_fault _____
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ FinalCommunicationGuardTests.test_power_sample_age_available _________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______ FinalCommunicationGuardTests.test_primary_detects_secondary_stall _______
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ FinalCommunicationGuardTests.test_primary_supervision_stall __________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ FinalCommunicationGuardTests.test_protocol_01_complete_sequence ________
+tests/test_bench_lifecycle_protocol.py:124: in test_protocol_01_complete_sequence
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+_________ FinalCommunicationGuardTests.test_protocol_06_duplicate_move _________
+tests/test_bench_lifecycle_protocol.py:190: in test_protocol_06_duplicate_move
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+__________ FinalCommunicationGuardTests.test_protocol_07_remote_stop ___________
+tests/test_bench_lifecycle_protocol.py:214: in test_protocol_07_remote_stop
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+_______ FinalCommunicationGuardTests.test_secondary_supervisor_shutdown ________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ FinalCommunicationGuardTests.test_stale_power_sample_blocks_movement _____
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___ FinalCommunicationGuardTests.test_stale_power_sample_cancels_active_move ___
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ FinalCommunicationGuardTests.test_stop_after_permanent_fault _________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ GuardedBenchTests.test_communication_fault_is_recoverable ___________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______________ GuardedBenchTests.test_healthy_safety_allows_arm _______________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ GuardedBenchTests.test_healthy_safety_allows_move _______________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______________ GuardedBenchTests.test_incremental_02_ten_pulses _______________
+tests/test_incremental_safety_protocol.py:137: in test_incremental_02_ten_pulses
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+____________ GuardedBenchTests.test_incremental_03_concurrent_move _____________
+tests/test_incremental_safety_protocol.py:166: in test_incremental_03_concurrent_move
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+______________ GuardedBenchTests.test_incremental_04_power_fault _______________
+tests/test_incremental_safety_protocol.py:188: in test_incremental_04_power_fault
+    self.assertTrue(
+E   AssertionError: False is not true
+_______________ GuardedBenchTests.test_incremental_05_disconnect _______________
+tests/test_incremental_safety_protocol.py:216: in test_incremental_05_disconnect
+    self.assertTrue(
+E   AssertionError: False is not true
+_____________ GuardedBenchTests.test_incremental_07_secondary_loss _____________
+tests/test_incremental_safety_protocol.py:258: in test_incremental_07_secondary_loss
+    self.assertTrue(
+E   AssertionError: False is not true
+____________ GuardedBenchTests.test_power_fault_cancels_active_move ____________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ GuardedBenchTests.test_power_monitor_shutdown_blocks_operation ________
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ GuardedBenchTests.test_power_recovery_does_not_clear_fault __________
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ GuardedBenchTests.test_power_sample_age_available _______________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ GuardedBenchTests.test_primary_detects_secondary_stall ____________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______________ GuardedBenchTests.test_primary_supervision_stall _______________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedBenchTests.test_secondary_supervisor_shutdown _____________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ GuardedBenchTests.test_stale_power_sample_blocks_movement ___________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ GuardedBenchTests.test_stale_power_sample_cancels_active_move _________
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ GuardedBenchTests.test_stop_after_permanent_fault _______________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ GuardedBenchTCPTests.test_communication_fault_is_recoverable _________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedBenchTCPTests.test_healthy_safety_allows_arm ______________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedBenchTCPTests.test_healthy_safety_allows_move _____________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedBenchTCPTests.test_incremental_02_ten_pulses ______________
+tests/test_incremental_safety_protocol.py:137: in test_incremental_02_ten_pulses
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+___________ GuardedBenchTCPTests.test_incremental_03_concurrent_move ___________
+tests/test_incremental_safety_protocol.py:166: in test_incremental_03_concurrent_move
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+_____________ GuardedBenchTCPTests.test_incremental_04_power_fault _____________
+tests/test_incremental_safety_protocol.py:188: in test_incremental_04_power_fault
+    self.assertTrue(
+E   AssertionError: False is not true
+_____________ GuardedBenchTCPTests.test_incremental_05_disconnect ______________
+tests/test_incremental_safety_protocol.py:216: in test_incremental_05_disconnect
+    self.assertTrue(
+E   AssertionError: False is not true
+___________ GuardedBenchTCPTests.test_incremental_07_secondary_loss ____________
+tests/test_incremental_safety_protocol.py:258: in test_incremental_07_secondary_loss
+    self.assertTrue(
+E   AssertionError: False is not true
+__________ GuardedBenchTCPTests.test_power_fault_cancels_active_move ___________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______ GuardedBenchTCPTests.test_power_monitor_shutdown_blocks_operation _______
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ GuardedBenchTCPTests.test_power_recovery_does_not_clear_fault _________
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedBenchTCPTests.test_power_sample_age_available _____________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ GuardedBenchTCPTests.test_primary_detects_secondary_stall ___________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedBenchTCPTests.test_primary_supervision_stall ______________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ GuardedBenchTCPTests.test_secondary_supervisor_shutdown ____________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ GuardedBenchTCPTests.test_stale_power_sample_blocks_movement _________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ GuardedBenchTCPTests.test_stale_power_sample_cancels_active_move _______
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedBenchTCPTests.test_stop_after_permanent_fault _____________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ GuardedLifecycleTests.test_communication_fault_is_recoverable _________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedLifecycleTests.test_healthy_safety_allows_arm _____________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ GuardedLifecycleTests.test_healthy_safety_allows_move _____________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ GuardedLifecycleTests.test_power_fault_cancels_active_move __________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______ GuardedLifecycleTests.test_power_monitor_shutdown_blocks_operation ______
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ GuardedLifecycleTests.test_power_recovery_does_not_clear_fault ________
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ GuardedLifecycleTests.test_power_sample_age_available _____________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ GuardedLifecycleTests.test_primary_detects_secondary_stall __________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ GuardedLifecycleTests.test_primary_supervision_stall _____________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ GuardedLifecycleTests.test_secondary_supervisor_shutdown ___________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ GuardedLifecycleTests.test_stale_power_sample_blocks_movement _________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______ GuardedLifecycleTests.test_stale_power_sample_cancels_active_move _______
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ GuardedLifecycleTests.test_stop_after_permanent_fault _____________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ LifecycleProtocolTests.test_communication_fault_is_recoverable ________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ LifecycleProtocolTests.test_healthy_safety_allows_arm _____________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ LifecycleProtocolTests.test_healthy_safety_allows_move ____________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ LifecycleProtocolTests.test_incremental_01_initial_state ___________
+tests/test_incremental_safety_protocol.py:110: in test_incremental_01_initial_state
+    state["state"],
+    ^^^^^^^^^^^^^^
+E   KeyError: 'state'
+____________ LifecycleProtocolTests.test_incremental_02_ten_pulses _____________
+tests/test_incremental_safety_protocol.py:123: in test_incremental_02_ten_pulses
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '68c3e28a8aa04b0f85d4b0227798555e', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+__________ LifecycleProtocolTests.test_incremental_03_concurrent_move __________
+tests/test_incremental_safety_protocol.py:164: in test_incremental_03_concurrent_move
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'b2e46a9524fb4218a1e8bc9cd2c466f5', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+____________ LifecycleProtocolTests.test_incremental_04_power_fault ____________
+tests/test_incremental_safety_protocol.py:184: in test_incremental_04_power_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '17d48b5e054242e28ccc72c426b4b018', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+____________ LifecycleProtocolTests.test_incremental_05_disconnect _____________
+tests/test_incremental_safety_protocol.py:212: in test_incremental_05_disconnect
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '2a6635cf479c4970aff8166327831869', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+__________ LifecycleProtocolTests.test_incremental_06_reset_forbidden __________
+tests/test_incremental_safety_protocol.py:239: in test_incremental_06_reset_forbidden
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'f17a29112f2b4688a0fbfe83b54757ae', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+__________ LifecycleProtocolTests.test_incremental_07_secondary_loss ___________
+tests/test_incremental_safety_protocol.py:254: in test_incremental_07_secondary_loss
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '0923664ebf4841db9e033ff16cbebbda', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+_________ LifecycleProtocolTests.test_incremental_08_stop_after_fault __________
+tests/test_incremental_safety_protocol.py:282: in test_incremental_08_stop_after_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'effb85349fc64c95809686cb939550be', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+_________ LifecycleProtocolTests.test_power_fault_cancels_active_move __________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ LifecycleProtocolTests.test_power_monitor_shutdown_blocks_operation ______
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ LifecycleProtocolTests.test_power_recovery_does_not_clear_fault ________
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ LifecycleProtocolTests.test_power_sample_age_available ____________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ LifecycleProtocolTests.test_primary_detects_secondary_stall __________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ LifecycleProtocolTests.test_primary_supervision_stall _____________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ LifecycleProtocolTests.test_secondary_supervisor_shutdown ___________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ LifecycleProtocolTests.test_stale_power_sample_blocks_movement ________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______ LifecycleProtocolTests.test_stale_power_sample_cancels_active_move ______
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ LifecycleProtocolTests.test_stop_after_permanent_fault ____________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ LifecycleSupervisorTests.test_communication_fault_is_recoverable _______
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ LifecycleSupervisorTests.test_healthy_safety_allows_arm ____________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ LifecycleSupervisorTests.test_healthy_safety_allows_move ___________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ LifecycleSupervisorTests.test_power_fault_cancels_active_move _________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____ LifecycleSupervisorTests.test_power_monitor_shutdown_blocks_operation _____
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______ LifecycleSupervisorTests.test_power_recovery_does_not_clear_fault _______
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ LifecycleSupervisorTests.test_power_sample_age_available ___________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ LifecycleSupervisorTests.test_primary_detects_secondary_stall _________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ LifecycleSupervisorTests.test_primary_supervision_stall ____________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ LifecycleSupervisorTests.test_secondary_supervisor_shutdown __________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ LifecycleSupervisorTests.test_stale_power_sample_blocks_movement _______
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ LifecycleSupervisorTests.test_stale_power_sample_cancels_active_move _____
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ LifecycleSupervisorTests.test_stop_after_permanent_fault ___________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ BenchLockOrderTests.test_communication_fault_is_recoverable __________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ BenchLockOrderTests.test_healthy_safety_allows_arm ______________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ BenchLockOrderTests.test_healthy_safety_allows_move ______________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ BenchLockOrderTests.test_incremental_01_initial_state _____________
+tests/test_incremental_safety_protocol.py:110: in test_incremental_01_initial_state
+    state["state"],
+    ^^^^^^^^^^^^^^
+E   KeyError: 'state'
+______________ BenchLockOrderTests.test_incremental_02_ten_pulses ______________
+tests/test_incremental_safety_protocol.py:123: in test_incremental_02_ten_pulses
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'e508530f17f2464fa1182be207ae7bef', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+___________ BenchLockOrderTests.test_incremental_03_concurrent_move ____________
+tests/test_incremental_safety_protocol.py:164: in test_incremental_03_concurrent_move
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '4096ec376e7e4466bf24093c32113263', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_____________ BenchLockOrderTests.test_incremental_04_power_fault ______________
+tests/test_incremental_safety_protocol.py:184: in test_incremental_04_power_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '50b8d6eaabbd4333bee8691a185ca04f', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+______________ BenchLockOrderTests.test_incremental_05_disconnect ______________
+tests/test_incremental_safety_protocol.py:212: in test_incremental_05_disconnect
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '993b89f262394b359a8d7ede5e06f81b', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+___________ BenchLockOrderTests.test_incremental_06_reset_forbidden ____________
+tests/test_incremental_safety_protocol.py:239: in test_incremental_06_reset_forbidden
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'c90bdc8a43f54c1ba55ca675965a03a3', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+____________ BenchLockOrderTests.test_incremental_07_secondary_loss ____________
+tests/test_incremental_safety_protocol.py:254: in test_incremental_07_secondary_loss
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '4ccfddb7137844729c18b1a1c3b43b13', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+___________ BenchLockOrderTests.test_incremental_08_stop_after_fault ___________
+tests/test_incremental_safety_protocol.py:282: in test_incremental_08_stop_after_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '37aa8432f329432595f6adc2a6596b37', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+______________ BenchLockOrderTests.test_lifecycle_01_three_pulses ______________
+tests/test_bench_lifecycle_guarded.py:110: in test_lifecycle_01_three_pulses
+    self.assertTrue(accepted, reason)
+E   AssertionError: False is not true : COMMUNICATION_EXPIRED_BEFORE_MOVE
+_________ BenchLockOrderTests.test_lifecycle_04_disconnect_during_move _________
+tests/test_bench_lifecycle_guarded.py:157: in test_lifecycle_04_disconnect_during_move
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+______________ BenchLockOrderTests.test_lifecycle_05_power_fault _______________
+tests/test_bench_lifecycle_guarded.py:177: in test_lifecycle_05_power_fault
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_________ BenchLockOrderTests.test_lifecycle_06_operator_rejects_stop __________
+tests/test_bench_lifecycle_guarded.py:203: in test_lifecycle_06_operator_rejects_stop
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+__ BenchLockOrderTests.test_lifecycle_07_no_second_pulse_before_verification ___
+tests/test_bench_lifecycle_guarded.py:224: in test_lifecycle_07_no_second_pulse_before_verification
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+___________ BenchLockOrderTests.test_power_fault_cancels_active_move ___________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ BenchLockOrderTests.test_power_monitor_shutdown_blocks_operation _______
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ BenchLockOrderTests.test_power_recovery_does_not_clear_fault _________
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ BenchLockOrderTests.test_power_sample_age_available ______________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ BenchLockOrderTests.test_primary_detects_secondary_stall ___________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ BenchLockOrderTests.test_primary_supervision_stall ______________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ BenchLockOrderTests.test_protocol_01_complete_sequence ____________
+tests/test_bench_lifecycle_protocol.py:124: in test_protocol_01_complete_sequence
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+_____________ BenchLockOrderTests.test_protocol_06_duplicate_move ______________
+tests/test_bench_lifecycle_protocol.py:190: in test_protocol_06_duplicate_move
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+_______________ BenchLockOrderTests.test_protocol_07_remote_stop _______________
+tests/test_bench_lifecycle_protocol.py:214: in test_protocol_07_remote_stop
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+____________ BenchLockOrderTests.test_secondary_supervisor_shutdown ____________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ BenchLockOrderTests.test_stale_power_sample_blocks_movement __________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ BenchLockOrderTests.test_stale_power_sample_cancels_active_move ________
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ BenchLockOrderTests.test_stop_after_permanent_fault ______________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ SupervisedProtocolTests.test_communication_fault_is_recoverable ________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ SupervisedProtocolTests.test_healthy_safety_allows_arm ____________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ SupervisedProtocolTests.test_healthy_safety_allows_move ____________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ SupervisedProtocolTests.test_incremental_01_initial_state ___________
+tests/test_incremental_safety_protocol.py:110: in test_incremental_01_initial_state
+    state["state"],
+    ^^^^^^^^^^^^^^
+E   KeyError: 'state'
+____________ SupervisedProtocolTests.test_incremental_02_ten_pulses ____________
+tests/test_incremental_safety_protocol.py:123: in test_incremental_02_ten_pulses
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '1fa5c1436ceb469783dca1f5d6d0480e', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_________ SupervisedProtocolTests.test_incremental_03_concurrent_move __________
+tests/test_incremental_safety_protocol.py:164: in test_incremental_03_concurrent_move
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '45eb8ebbf236472bbca4f3bac10f4d5c', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+___________ SupervisedProtocolTests.test_incremental_04_power_fault ____________
+tests/test_incremental_safety_protocol.py:184: in test_incremental_04_power_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'e69ff5d030c848c49409a1b2bb634348', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+____________ SupervisedProtocolTests.test_incremental_05_disconnect ____________
+tests/test_incremental_safety_protocol.py:212: in test_incremental_05_disconnect
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '945047ebc6874bc187303a65ea5a8461', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_________ SupervisedProtocolTests.test_incremental_06_reset_forbidden __________
+tests/test_incremental_safety_protocol.py:239: in test_incremental_06_reset_forbidden
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '11c3f16f912d49218fa9cfb6d66ed23f', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+__________ SupervisedProtocolTests.test_incremental_07_secondary_loss __________
+tests/test_incremental_safety_protocol.py:254: in test_incremental_07_secondary_loss
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '2ef895bdbbd141bb8498249c11bb6310', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+_________ SupervisedProtocolTests.test_incremental_08_stop_after_fault _________
+tests/test_incremental_safety_protocol.py:282: in test_incremental_08_stop_after_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:65: in arm_protocol
+    self.ack("HEARTBEAT")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '5d17e655d96c4015a695f7ef8b09d127', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'LIFECYCLE_SUPERVISOR_UNAVAILABLE'}}
+____________ SupervisedProtocolTests.test_lifecycle_01_three_pulses ____________
+tests/test_bench_lifecycle_guarded.py:110: in test_lifecycle_01_three_pulses
+    self.assertTrue(accepted, reason)
+E   AssertionError: False is not true : COMMUNICATION_EXPIRED_BEFORE_MOVE
+_______ SupervisedProtocolTests.test_lifecycle_04_disconnect_during_move _______
+tests/test_bench_lifecycle_guarded.py:157: in test_lifecycle_04_disconnect_during_move
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+____________ SupervisedProtocolTests.test_lifecycle_05_power_fault _____________
+tests/test_bench_lifecycle_guarded.py:177: in test_lifecycle_05_power_fault
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_______ SupervisedProtocolTests.test_lifecycle_06_operator_rejects_stop ________
+tests/test_bench_lifecycle_guarded.py:203: in test_lifecycle_06_operator_rejects_stop
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_ SupervisedProtocolTests.test_lifecycle_07_no_second_pulse_before_verification _
+tests/test_bench_lifecycle_guarded.py:224: in test_lifecycle_07_no_second_pulse_before_verification
+    self.assertTrue(self.execute()[0])
+E   AssertionError: False is not true
+_________ SupervisedProtocolTests.test_power_fault_cancels_active_move _________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ SupervisedProtocolTests.test_power_monitor_shutdown_blocks_operation _____
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ SupervisedProtocolTests.test_power_recovery_does_not_clear_fault _______
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ SupervisedProtocolTests.test_power_sample_age_available ____________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ SupervisedProtocolTests.test_primary_detects_secondary_stall _________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ SupervisedProtocolTests.test_primary_supervision_stall ____________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ SupervisedProtocolTests.test_protocol_01_complete_sequence __________
+tests/test_bench_lifecycle_protocol.py:124: in test_protocol_01_complete_sequence
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+___________ SupervisedProtocolTests.test_protocol_06_duplicate_move ____________
+tests/test_bench_lifecycle_protocol.py:190: in test_protocol_06_duplicate_move
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+_____________ SupervisedProtocolTests.test_protocol_07_remote_stop _____________
+tests/test_bench_lifecycle_protocol.py:214: in test_protocol_07_remote_stop
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+__________ SupervisedProtocolTests.test_secondary_supervisor_shutdown __________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ SupervisedProtocolTests.test_stale_power_sample_blocks_movement ________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ SupervisedProtocolTests.test_stale_power_sample_cancels_active_move ______
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ SupervisedProtocolTests.test_stop_after_permanent_fault ____________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ SupervisedTCPTests.test_communication_fault_is_recoverable __________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ SupervisedTCPTests.test_healthy_safety_allows_arm _______________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ SupervisedTCPTests.test_healthy_safety_allows_move ______________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____________ SupervisedTCPTests.test_incremental_01_initial_state _____________
+tests/test_incremental_safety_protocol.py:110: in test_incremental_01_initial_state
+    state["state"],
+    ^^^^^^^^^^^^^^
+E   KeyError: 'state'
+______________ SupervisedTCPTests.test_incremental_02_ten_pulses _______________
+tests/test_incremental_safety_protocol.py:123: in test_incremental_02_ten_pulses
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'ab78901e4eb148fc99fce140301fdf71', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+____________ SupervisedTCPTests.test_incremental_03_concurrent_move ____________
+tests/test_incremental_safety_protocol.py:164: in test_incremental_03_concurrent_move
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '5a226679d91347918674a0e18cf84f0c', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+______________ SupervisedTCPTests.test_incremental_04_power_fault ______________
+tests/test_incremental_safety_protocol.py:184: in test_incremental_04_power_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'e83375196dc04ac8a3241fee9f120c71', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+______________ SupervisedTCPTests.test_incremental_05_disconnect _______________
+tests/test_incremental_safety_protocol.py:212: in test_incremental_05_disconnect
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '4dbea980201f4cd3b6b5e7da17179c1d', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+____________ SupervisedTCPTests.test_incremental_06_reset_forbidden ____________
+tests/test_incremental_safety_protocol.py:239: in test_incremental_06_reset_forbidden
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': '96541a9f9e924d3386938352cb2a134d', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+____________ SupervisedTCPTests.test_incremental_07_secondary_loss _____________
+tests/test_incremental_safety_protocol.py:254: in test_incremental_07_secondary_loss
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'ed9bf1d6c71645bfbbf1bde00c6920df', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+___________ SupervisedTCPTests.test_incremental_08_stop_after_fault ____________
+tests/test_incremental_safety_protocol.py:282: in test_incremental_08_stop_after_fault
+    self.arm_protocol()
+tests/test_incremental_safety_protocol.py:66: in arm_protocol
+    self.ack("ARM")
+tests/test_incremental_safety_protocol.py:55: in ack
+    self.assertEqual(
+E   AssertionError: 'ERROR' != 'ACK'
+E   - ERROR
+E   + ACK
+E    : {'protocol_version': 1, 'command_id': 'b72ae890ee104c03afa18184f4d5dd8c', 'robot_id': 'keyestudio', 'status': 'ERROR', 'payload': {'code': 'BENCH_COMMAND_REJECTED', 'message': 'REMOTE_STATE_TRANSITION_FORBIDDEN'}}
+___________ SupervisedTCPTests.test_power_fault_cancels_active_move ____________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ SupervisedTCPTests.test_power_monitor_shutdown_blocks_operation ________
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ SupervisedTCPTests.test_power_recovery_does_not_clear_fault __________
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ SupervisedTCPTests.test_power_sample_age_available ______________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ SupervisedTCPTests.test_primary_detects_secondary_stall ____________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ SupervisedTCPTests.test_primary_supervision_stall _______________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ SupervisedTCPTests.test_secondary_supervisor_shutdown _____________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ SupervisedTCPTests.test_stale_power_sample_blocks_movement __________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ SupervisedTCPTests.test_stale_power_sample_cancels_active_move ________
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______________ SupervisedTCPTests.test_stop_after_permanent_fault ______________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___________ SupervisedTCPTests.test_supervised_01_complete_sequence ____________
+tests/test_bench_supervised_protocol.py:45: in test_supervised_01_complete_sequence
+    self.supervisor.start()
+src/communication/bench_lifecycle_supervisor.py:131: in start
+    raise RuntimeError(
+E   RuntimeError: SUPERVISOR_RESTART_FORBIDDEN
+_____ SupervisedTCPTests.test_supervised_02_heartbeat_keeps_session_alive ______
+tests/test_bench_supervised_protocol.py:56: in test_supervised_02_heartbeat_keeps_session_alive
+    self.supervisor.start()
+src/communication/bench_lifecycle_supervisor.py:131: in start
+    raise RuntimeError(
+E   RuntimeError: SUPERVISOR_RESTART_FORBIDDEN
+__________ SupervisedTCPTests.test_supervised_03_no_heartbeat_timeout __________
+tests/test_bench_supervised_protocol.py:81: in test_supervised_03_no_heartbeat_timeout
+    self.supervisor.start()
+src/communication/bench_lifecycle_supervisor.py:131: in start
+    raise RuntimeError(
+E   RuntimeError: SUPERVISOR_RESTART_FORBIDDEN
+______ SupervisedTCPTests.test_supervised_04_movement_without_supervisor _______
+tests/test_bench_supervised_protocol.py:110: in test_supervised_04_movement_without_supervisor
+    self.assertEqual(
+E   AssertionError: 'ACK' != 'ERROR'
+E   - ACK
+E   + ERROR
+______________ SupervisedTCPTests.test_supervised_05_remote_stop _______________
+tests/test_bench_supervised_protocol.py:119: in test_supervised_05_remote_stop
+    self.supervisor.start()
+src/communication/bench_lifecycle_supervisor.py:131: in start
+    raise RuntimeError(
+E   RuntimeError: SUPERVISOR_RESTART_FORBIDDEN
+_______________ SupervisedTCPTests.test_supervised_06_disconnect _______________
+tests/test_bench_supervised_protocol.py:125: in test_supervised_06_disconnect
+    self.supervisor.start()
+src/communication/bench_lifecycle_supervisor.py:131: in start
+    raise RuntimeError(
+E   RuntimeError: SUPERVISOR_RESTART_FORBIDDEN
+_________________ SupervisedTCPTests.test_supervised_07_status _________________
+tests/test_bench_supervised_protocol.py:131: in test_supervised_07_status
+    self.supervisor.start()
+src/communication/bench_lifecycle_supervisor.py:131: in start
+    raise RuntimeError(
+E   RuntimeError: SUPERVISOR_RESTART_FORBIDDEN
+________ IncrementalSafetyTests.test_communication_fault_is_recoverable ________
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ IncrementalSafetyTests.test_healthy_safety_allows_arm _____________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ IncrementalSafetyTests.test_healthy_safety_allows_move ____________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ IncrementalSafetyTests.test_power_fault_cancels_active_move __________
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ IncrementalSafetyTests.test_power_monitor_shutdown_blocks_operation ______
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ IncrementalSafetyTests.test_power_recovery_does_not_clear_fault ________
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ IncrementalSafetyTests.test_power_sample_age_available ____________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ IncrementalSafetyTests.test_primary_detects_secondary_stall __________
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ IncrementalSafetyTests.test_primary_supervision_stall _____________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ IncrementalSafetyTests.test_secondary_supervisor_shutdown ___________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ IncrementalSafetyTests.test_stale_power_sample_blocks_movement ________
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+______ IncrementalSafetyTests.test_stale_power_sample_cancels_active_move ______
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+____________ IncrementalSafetyTests.test_stop_after_permanent_fault ____________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ RestrictedBenchAdapterTests.test_communication_fault_is_recoverable ______
+tests/test_safety_executor.py:253: in test_communication_fault_is_recoverable
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ RestrictedBenchAdapterTests.test_healthy_safety_allows_arm __________
+tests/test_safety_executor.py:127: in test_healthy_safety_allows_arm
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ RestrictedBenchAdapterTests.test_healthy_safety_allows_move __________
+tests/test_safety_executor.py:135: in test_healthy_safety_allows_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ RestrictedBenchAdapterTests.test_power_fault_cancels_active_move _______
+tests/test_safety_executor.py:148: in test_power_fault_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___ RestrictedBenchAdapterTests.test_power_monitor_shutdown_blocks_operation ___
+tests/test_safety_executor.py:189: in test_power_monitor_shutdown_blocks_operation
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ RestrictedBenchAdapterTests.test_power_recovery_does_not_clear_fault _____
+tests/test_safety_executor.py:173: in test_power_recovery_does_not_clear_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ RestrictedBenchAdapterTests.test_power_sample_age_available __________
+tests/test_safety_executor.py:386: in test_power_sample_age_available
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_______ RestrictedBenchAdapterTests.test_primary_detects_secondary_stall _______
+tests/test_safety_executor.py:294: in test_primary_detects_secondary_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+__________ RestrictedBenchAdapterTests.test_primary_supervision_stall __________
+tests/test_safety_executor.py:228: in test_primary_supervision_stall
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+________ RestrictedBenchAdapterTests.test_secondary_supervisor_shutdown ________
+tests/test_safety_executor.py:207: in test_secondary_supervisor_shutdown
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_____ RestrictedBenchAdapterTests.test_stale_power_sample_blocks_movement ______
+tests/test_safety_executor.py:314: in test_stale_power_sample_blocks_movement
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+___ RestrictedBenchAdapterTests.test_stale_power_sample_cancels_active_move ____
+tests/test_safety_executor.py:351: in test_stale_power_sample_cancels_active_move
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+_________ RestrictedBenchAdapterTests.test_stop_after_permanent_fault __________
+tests/test_safety_executor.py:280: in test_stop_after_permanent_fault
+    self.prepare_robot()
+tests/test_safety_executor.py:93: in prepare_robot
+    self.enable()
+tests/test_safety_executor.py:87: in enable
+    self.executor.enable_safety(
+src/control/safety_executor.py:54: in enable_safety
+    raise RuntimeError("Safety already enabled")
+E   RuntimeError: Safety already enabled
+=========================== short test summary info ============================
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_01_initial_state
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_04_power_fault
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_05_disconnect
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_06_reset_forbidden
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_incremental_08_stop_after_fault
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_lifecycle_01_three_pulses
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_lifecycle_04_disconnect_during_move
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_lifecycle_05_power_fault
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_lifecycle_06_operator_rejects_stop
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_lifecycle_07_no_second_pulse_before_verification
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_power_sample_age_available
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_primary_supervision_stall
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_protocol_01_complete_sequence
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_protocol_06_duplicate_move
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_protocol_07_remote_stop
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_communication_freshness.py::CommunicationFreshnessTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_01_initial_state
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_04_power_fault
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_05_disconnect
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_06_reset_forbidden
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_incremental_08_stop_after_fault
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_lifecycle_01_three_pulses
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_lifecycle_04_disconnect_during_move
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_lifecycle_05_power_fault
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_lifecycle_06_operator_rejects_stop
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_lifecycle_07_no_second_pulse_before_verification
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_power_sample_age_available
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_primary_supervision_stall
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_protocol_01_complete_sequence
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_protocol_06_duplicate_move
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_protocol_07_remote_stop
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_final_communication_guard.py::FinalCommunicationGuardTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_incremental_04_power_fault
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_incremental_05_disconnect
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_power_sample_age_available
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_primary_supervision_stall
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_guarded_protocol.py::GuardedBenchTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_incremental_04_power_fault
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_incremental_05_disconnect
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_power_sample_age_available
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_primary_supervision_stall
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_guarded_tcp.py::GuardedBenchTCPTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_power_sample_age_available
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_primary_supervision_stall
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_lifecycle_guarded.py::GuardedLifecycleTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_01_initial_state
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_04_power_fault
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_05_disconnect
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_06_reset_forbidden
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_incremental_08_stop_after_fault
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_power_sample_age_available
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_primary_supervision_stall
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_lifecycle_protocol.py::LifecycleProtocolTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_power_sample_age_available
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_primary_supervision_stall
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_lifecycle_supervisor.py::LifecycleSupervisorTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_01_initial_state
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_04_power_fault
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_05_disconnect
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_06_reset_forbidden
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_incremental_08_stop_after_fault
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_lifecycle_01_three_pulses
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_lifecycle_04_disconnect_during_move
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_lifecycle_05_power_fault
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_lifecycle_06_operator_rejects_stop
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_lifecycle_07_no_second_pulse_before_verification
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_power_sample_age_available
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_primary_supervision_stall
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_protocol_01_complete_sequence
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_protocol_06_duplicate_move
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_protocol_07_remote_stop
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_lock_order.py::BenchLockOrderTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_01_initial_state
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_04_power_fault
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_05_disconnect
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_06_reset_forbidden
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_incremental_08_stop_after_fault
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_lifecycle_01_three_pulses
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_lifecycle_04_disconnect_during_move
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_lifecycle_05_power_fault
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_lifecycle_06_operator_rejects_stop
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_lifecycle_07_no_second_pulse_before_verification
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_power_sample_age_available
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_primary_supervision_stall
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_protocol_01_complete_sequence
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_protocol_06_duplicate_move
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_protocol_07_remote_stop
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_supervised_protocol.py::SupervisedProtocolTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_communication_fault_is_recoverable
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_healthy_safety_allows_arm
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_healthy_safety_allows_move
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_01_initial_state
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_02_ten_pulses
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_03_concurrent_move
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_04_power_fault
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_05_disconnect
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_06_reset_forbidden
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_07_secondary_loss
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_incremental_08_stop_after_fault
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_power_fault_cancels_active_move
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_power_sample_age_available
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_primary_detects_secondary_stall
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_primary_supervision_stall
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_secondary_supervisor_shutdown
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_stop_after_permanent_fault
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_supervised_01_complete_sequence
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_supervised_02_heartbeat_keeps_session_alive
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_supervised_03_no_heartbeat_timeout
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_supervised_04_movement_without_supervisor
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_supervised_05_remote_stop
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_supervised_06_disconnect
+FAILED tests/test_bench_supervised_tcp.py::SupervisedTCPTests::test_supervised_07_status
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_communication_fault_is_recoverable
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_healthy_safety_allows_arm
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_healthy_safety_allows_move
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_power_fault_cancels_active_move
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_power_sample_age_available
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_primary_detects_secondary_stall
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_primary_supervision_stall
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_secondary_supervisor_shutdown
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_incremental_safety_protocol.py::IncrementalSafetyTests::test_stop_after_permanent_fault
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_communication_fault_is_recoverable
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_healthy_safety_allows_arm
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_healthy_safety_allows_move
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_power_fault_cancels_active_move
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_power_monitor_shutdown_blocks_operation
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_power_recovery_does_not_clear_fault
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_power_sample_age_available
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_primary_detects_secondary_stall
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_primary_supervision_stall
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_secondary_supervisor_shutdown
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_stale_power_sample_blocks_movement
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_stale_power_sample_cancels_active_move
+FAILED tests/test_restricted_bench_adapter.py::RestrictedBenchAdapterTests::test_stop_after_permanent_fault
+253 failed, 711 passed, 59 subtests passed in 40.52s

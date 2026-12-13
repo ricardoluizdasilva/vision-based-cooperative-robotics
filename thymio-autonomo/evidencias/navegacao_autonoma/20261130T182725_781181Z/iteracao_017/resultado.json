@@ -1,0 +1,95 @@
+{
+    "status": "simulation_only",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T182725_781181Z/iteracao_017/tentativa_01/arena.jpg",
+    "decisao": {
+        "status": "simulation_only",
+        "robot_position_cm": [
+            26.495360817928134,
+            22.49237174021947
+        ],
+        "robot_heading_deg": -50.3329733246365,
+        "target_class": "cup",
+        "target_id": "chavena_01",
+        "target_confidence": 0.8994437456130981,
+        "target_position_cm": [
+            40.02566410297125,
+            4.553551623817798
+        ],
+        "delta_x_cm": 13.530303285043114,
+        "delta_y_cm": -17.938820116401672,
+        "distance_to_target_cm": 22.469320731919463,
+        "target_heading_deg": -52.974680921176265,
+        "heading_error_deg": -2.64170759653976,
+        "stop_distance_cm": 20.8,
+        "target_radius_cm": 5.0,
+        "nominal_clearance_cm": 9.669320731919463,
+        "desired_clearance_cm": 8.0,
+        "clearance_validated": false,
+        "angle_tolerance_deg": 10.0,
+        "decision": "MOVE_FORWARD_SLOW",
+        "impulse": {
+            "motor_esquerdo": 100,
+            "motor_direito": 100,
+            "duracao_s": 0.5
+        },
+        "motores_acionados": false,
+        "autorizacao_fisica": false
+    },
+    "verificacao": {
+        "centro_inicial_cm": [
+            26.495360817928134,
+            22.49237174021947
+        ],
+        "centro_previsto_cm": [
+            27.77201067321351,
+            20.952837672067737
+        ],
+        "deslocamento_previsto_cm": 2.0,
+        "seguranca": {
+            "status": "simulation_only",
+            "geometria_aceite": true,
+            "autorizacao_fisica": false,
+            "motivos": [],
+            "margem_cm": 5.5,
+            "giro_maximo_hipotetico_deg": 0.0,
+            "aviso": "Modelo experimental; deriva e erros nao limitados por validacao independente."
+        },
+        "alternativa_v200": {
+            "centro_inicial_cm": [
+                26.495360817928134,
+                22.49237174021947
+            ],
+            "centro_previsto_cm": [
+                31.2827977752483,
+                16.71911898465047
+            ],
+            "deslocamento_previsto_cm": 7.5,
+            "seguranca": {
+                "status": "simulation_only",
+                "geometria_aceite": false,
+                "autorizacao_fisica": false,
+                "motivos": [
+                    "Intersecao com zona de exclusao de objeto"
+                ],
+                "margem_cm": 5.5,
+                "giro_maximo_hipotetico_deg": 0.0,
+                "aviso": "Modelo experimental; deriva e erros nao limitados por validacao independente."
+            }
+        }
+    },
+    "tempo_percecao_s": 12.164462589000095,
+    "comando_final": "MOVE_FORWARD_SLOW",
+    "motores_acionados": false,
+    "autorizacao_fisica": false,
+    "inicio_observacao_monotonic_s": 1955.912042355,
+    "tentativa_percecao": 1,
+    "autonomo": true,
+    "iteracao": 17,
+    "impulso_solicitado": true,
+    "impulso_concluido": false,
+    "comunicacao": {
+        "node_id": 58360,
+        "communication_ok": true,
+        "last_message_age_s": 0.3244762420654297
+    }
+}

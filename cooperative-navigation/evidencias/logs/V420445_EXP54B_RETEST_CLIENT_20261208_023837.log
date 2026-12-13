@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_distributed_disconnect.py", line 157, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_distributed_disconnect.py", line 62, in main
+    session.connect()
+    ~~~~~~~~~~~~~~~^^
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_session.py", line 96, in connect
+    response = self.client.connect()
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_client.py", line 127, in connect
+    self.request("PING")
+    ~~~~~~~~~~~~^^^^^^^^
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_client.py", line 222, in request
+    raw = self._read_frame(deadline)
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_client.py", line 181, in _read_frame
+    chunk = self.connection.recv(
+        self.MAX_MESSAGE_SIZE + 1
+        - len(self.buffer)
+    )
+ConnectionResetError: [Errno 104] Connection reset by peer

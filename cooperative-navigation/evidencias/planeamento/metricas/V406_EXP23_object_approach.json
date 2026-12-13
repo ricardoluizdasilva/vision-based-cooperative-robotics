@@ -1,0 +1,191 @@
+{
+  "version": "V406.5",
+  "experiment": "EXP23",
+  "mode": "STATIC_SCENE_PLANNING_ONLY",
+  "source_image": "/dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V406_EXP22_objects.jpg",
+  "initial_positions_cm": {
+    "0": [
+      73.33442398219209,
+      53.541947417896914
+    ],
+    "1": [
+      38.331963059317516,
+      79.13324092635554
+    ]
+  },
+  "objects": {
+    "1": {
+      "name": "Coca-Cola can",
+      "center_cm": [
+        91.44062518744077,
+        91.74593963183811
+      ],
+      "physical_radius_cm": 2.6,
+      "radius_cm": 5.6,
+      "assigned_robot_id": "0"
+    },
+    "2": {
+      "name": "Cup",
+      "center_cm": [
+        25.95116704233743,
+        38.28639230294463
+      ],
+      "physical_radius_cm": 5.75,
+      "radius_cm": 8.75,
+      "assigned_robot_id": "1"
+    }
+  },
+  "planning_order": [
+    "0",
+    "1"
+  ],
+  "robots": {
+    "0": {
+      "robot_id": "0",
+      "name": "Thymio",
+      "target_id": "1",
+      "target_name": "Coca-Cola can",
+      "target_center_cm": [
+        91.44062518744077,
+        91.74593963183811
+      ],
+      "start_cm": [
+        73.33442398219209,
+        53.541947417896914
+      ],
+      "robot_safety_radius_cm": 10.707788269017254,
+      "approach_distance_cm": 18.30778826901725,
+      "candidate_count": 36,
+      "valid_candidates": 17,
+      "rejected_candidates": 19,
+      "obstacles": [
+        {
+          "name": "Coca-Cola can",
+          "center_cm": [
+            91.44062518744077,
+            91.74593963183811
+          ],
+          "radius_cm": 5.6
+        },
+        {
+          "name": "Cup",
+          "center_cm": [
+            25.95116704233743,
+            38.28639230294463
+          ],
+          "radius_cm": 8.75
+        },
+        {
+          "name": "Keyestudio",
+          "center_cm": [
+            38.331963059317516,
+            79.13324092635554
+          ],
+          "radius_cm": 17.2148689758295
+        }
+      ],
+      "selected_approach": {
+        "approach_angle_deg": 240,
+        "goal_cm": [
+          82.28673105293214,
+          75.89092990376244
+        ],
+        "final_heading_deg": 59.999999999999986,
+        "waypoints_cm": [
+          [
+            73.33442398219209,
+            53.541947417896914
+          ],
+          [
+            82.28673105293214,
+            75.89092990376244
+          ]
+        ],
+        "path_length_cm": 24.075315575135175,
+        "expanded_nodes": 12
+      },
+      "collision_free_in_model": true,
+      "planning_time_ms": 143.80684499701601
+    },
+    "1": {
+      "robot_id": "1",
+      "name": "Keyestudio",
+      "target_id": "2",
+      "target_name": "Cup",
+      "target_center_cm": [
+        25.95116704233743,
+        38.28639230294463
+      ],
+      "start_cm": [
+        38.331963059317516,
+        79.13324092635554
+      ],
+      "robot_safety_radius_cm": 17.2148689758295,
+      "approach_distance_cm": 27.9648689758295,
+      "candidate_count": 36,
+      "valid_candidates": 15,
+      "rejected_candidates": 21,
+      "obstacles": [
+        {
+          "name": "Coca-Cola can",
+          "center_cm": [
+            91.44062518744077,
+            91.74593963183811
+          ],
+          "radius_cm": 5.6
+        },
+        {
+          "name": "Cup",
+          "center_cm": [
+            25.95116704233743,
+            38.28639230294463
+          ],
+          "radius_cm": 8.75
+        },
+        {
+          "name": "Thymio",
+          "center_cm": [
+            82.28673105293214,
+            75.89092990376244
+          ],
+          "radius_cm": 10.707788269017254
+        }
+      ],
+      "selected_approach": {
+        "approach_angle_deg": 70,
+        "goal_cm": [
+          35.515715537534184,
+          64.5647733207764
+        ],
+        "final_heading_deg": 250.0,
+        "waypoints_cm": [
+          [
+            38.331963059317516,
+            79.13324092635554
+          ],
+          [
+            35.515715537534184,
+            64.5647733207764
+          ]
+        ],
+        "path_length_cm": 14.83817706050038,
+        "expanded_nodes": 4
+      },
+      "collision_free_in_model": true,
+      "planning_time_ms": 91.08314600234735
+    }
+  },
+  "navigation_authorized": false,
+  "requires_live_replanning": true,
+  "simulated_final_positions_cm": {
+    "0": [
+      82.28673105293214,
+      75.89092990376244
+    ],
+    "1": [
+      35.515715537534184,
+      64.5647733207764
+    ]
+  },
+  "result": "PASS_PLANNING"
+}

@@ -1,0 +1,76 @@
+{
+  "experiment": "EXP66V_FINAL_LOCAL_POINT_VALIDATION",
+  "result": "OPERATOR_REFERENCE_COMPARISON_ONLY",
+  "source_report": "exp64_exp66v_r2_1_execute_20261213_173814_786059/summary.json",
+  "source_report_sha256": "32ca704424fac43911c5d035c10b2eb99628e923b81fc865617d431a00712f4b",
+  "source_final_audit_sha256": "f696929e19833f0316473b773b23182c166bc568057fc422ddc4fb91c5d0de78",
+  "robots": {
+    "0": {
+      "estimated_pose": {
+        "x_cm": 22.404949573071445,
+        "y_cm": 53.681353420883774,
+        "robot_heading_deg": 92.95127016098348
+      },
+      "operator_reference": {
+        "x_cm": 22.5,
+        "y_cm": 53.8,
+        "measured_gap_cm": 23.0
+      },
+      "position_error_observed_cm": 0.15202497951087807,
+      "signed_error_estimated_minus_reference_cm": [
+        -0.09505042692855525,
+        -0.11864657911622345
+      ],
+      "gap_estimates_cm": {
+        "raw": 19.25165213475085,
+        "corrected": 23.259696836500513,
+        "rim_reviewed": 22.425594236751746
+      },
+      "absolute_gap_errors_observed_cm": {
+        "raw": 3.7483478652491513,
+        "corrected": 0.25969683650051323,
+        "rim_reviewed": 0.5744057632482544
+      }
+    },
+    "1": {
+      "estimated_pose": {
+        "x_cm": 72.68978925021622,
+        "y_cm": 52.20441997845181,
+        "robot_heading_deg": 91.8077688505
+      },
+      "operator_reference": {
+        "x_cm": 72.7,
+        "y_cm": 52.4,
+        "measured_gap_cm": 24.0
+      },
+      "position_error_observed_cm": 0.19584637918515857,
+      "signed_error_estimated_minus_reference_cm": [
+        -0.01021074978378067,
+        -0.19558002154818865
+      ],
+      "gap_estimates_cm": {
+        "raw": 21.21372685496858,
+        "corrected": 24.681798373542552,
+        "rim_reviewed": 24.3919152613767
+      },
+      "absolute_gap_errors_observed_cm": {
+        "raw": 2.7862731450314193,
+        "corrected": 0.6817983735425521,
+        "rim_reviewed": 0.39191526137669896
+      }
+    }
+  },
+  "mean_position_error_observed_cm": 0.17393567934801832,
+  "reference_measurement_uncertainty_cm": null,
+  "heading_reference_measured": false,
+  "continuous_corridor_validated": false,
+  "continuous_motion_bound_validated": false,
+  "physical_release_blocked": true,
+  "navigation_authorized": false,
+  "mission_goal_verified": false,
+  "physical_commands_sent": 0,
+  "notes": [
+    "Operator supplied independent local coordinates and gaps; source report and final audit values transcribed from terminal output.",
+    "This file is not a motion authorization, calibration update, or validated uncertainty bound."
+  ]
+}

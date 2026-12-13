@@ -1,0 +1,164 @@
+{
+  "version": "V420.4.5c",
+  "experiment": "EXP59B",
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "spatial_bias": {
+    "Q1": {
+      "point_cm": [
+        35,
+        45
+      ],
+      "dx_cm": -0.6692141666015843,
+      "dy_cm": 0.7396894818560966,
+      "error_cm": 0.997490917426717,
+      "inside_sampled_region": true
+    },
+    "Q2": {
+      "point_cm": [
+        65,
+        45
+      ],
+      "dx_cm": 0.7275447383359079,
+      "dy_cm": 0.4888617068057144,
+      "error_cm": 0.8765312970232501,
+      "inside_sampled_region": true
+    },
+    "Q3": {
+      "point_cm": [
+        65,
+        85
+      ],
+      "dx_cm": 0.6946884502290658,
+      "dy_cm": -0.9056825286370014,
+      "error_cm": 1.1414258125519916,
+      "inside_sampled_region": true
+    },
+    "Q4": {
+      "point_cm": [
+        35,
+        85
+      ],
+      "dx_cm": -1.1672186511771727,
+      "dy_cm": -0.738707068263281,
+      "error_cm": 1.3813354090726806,
+      "inside_sampled_region": true
+    },
+    "CENTER": {
+      "point_cm": [
+        50,
+        65
+      ],
+      "dx_cm": -0.10354990730344582,
+      "dy_cm": -0.10395960205961785,
+      "error_cm": 0.1467316672124539,
+      "inside_sampled_region": true
+    },
+    "OUTSIDE": {
+      "point_cm": [
+        20,
+        20
+      ],
+      "dx_cm": -0.6692141666015843,
+      "dy_cm": 0.7396894818560966,
+      "error_cm": 0.997490917426717,
+      "inside_sampled_region": false
+    }
+  },
+  "perception_tests": [
+    {
+      "level_cm": 1,
+      "samples": 1000,
+      "mean_error_cm": 0.6937659973669313,
+      "rmse_cm": 0.7368964692116428,
+      "maximum_error_cm": 1.1429592347870274,
+      "result": "PASS"
+    },
+    {
+      "level_cm": 2,
+      "samples": 1000,
+      "mean_error_cm": 1.3671749825056092,
+      "rmse_cm": 1.4480235186293595,
+      "maximum_error_cm": 2.1395178002168023,
+      "result": "PASS"
+    },
+    {
+      "level_cm": 3,
+      "samples": 1000,
+      "mean_error_cm": 2.0440651864766806,
+      "rmse_cm": 2.163977193656265,
+      "maximum_error_cm": 3.136091834966201,
+      "result": "PASS"
+    },
+    {
+      "level_cm": 5,
+      "samples": 1000,
+      "mean_error_cm": 3.3999099185559163,
+      "rmse_cm": 3.5988409388255005,
+      "maximum_error_cm": 5.129250245566963,
+      "result": "PASS"
+    },
+    {
+      "level_cm": 9,
+      "samples": 1000,
+      "mean_error_cm": 6.1134329493845465,
+      "rmse_cm": 6.471213756281943,
+      "maximum_error_cm": 9.115576775405588,
+      "result": "PASS"
+    }
+  ],
+  "motion_tests": [
+    {
+      "robot": "Thymio",
+      "action": "FORWARD",
+      "samples": 100,
+      "unique_motions": 3,
+      "nominal_prediction_match": true,
+      "result": "PASS"
+    },
+    {
+      "robot": "Thymio",
+      "action": "TURN_LEFT",
+      "samples": 100,
+      "unique_motions": 3,
+      "nominal_prediction_match": true,
+      "result": "PASS"
+    },
+    {
+      "robot": "Thymio",
+      "action": "TURN_RIGHT",
+      "samples": 100,
+      "unique_motions": 3,
+      "nominal_prediction_match": true,
+      "result": "PASS"
+    },
+    {
+      "robot": "Keyestudio",
+      "action": "FORWARD",
+      "samples": 100,
+      "unique_motions": 3,
+      "nominal_prediction_match": true,
+      "result": "PASS"
+    },
+    {
+      "robot": "Keyestudio",
+      "action": "TURN_LEFT",
+      "samples": 100,
+      "unique_motions": 3,
+      "nominal_prediction_match": true,
+      "result": "PASS"
+    },
+    {
+      "robot": "Keyestudio",
+      "action": "TURN_RIGHT",
+      "samples": 100,
+      "unique_motions": 3,
+      "nominal_prediction_match": true,
+      "result": "PASS"
+    }
+  ],
+  "reproducibility": "PASS",
+  "ideal_perception": "PASS",
+  "result": "PASS"
+}

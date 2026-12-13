@@ -1,0 +1,953 @@
+{
+  "version": "V421.0-experimental",
+  "experiment": "EXP60B_ELEVATED_HOMOGRAPHIES",
+  "opencv_version": "4.10.0",
+  "source_files": [
+    "V421_EXP60B_PLANE_A01_20261209_010649_849657.json",
+    "V421_EXP60B_PLANE_A02_20261209_010742_206979.json",
+    "V421_EXP60B_PLANE_A03_20261209_010823_376695.json",
+    "V421_EXP60B_PLANE_A04_20261209_010901_222349.json",
+    "V421_EXP60B_PLANE_A05_20261209_010934_081366.json",
+    "V421_EXP60B_PLANE_A06_20261209_011104_131271.json"
+  ],
+  "reference_stability": {
+    "rms_px": 0.831719924121448,
+    "max_px": 2.016166609220261
+  },
+  "reference_median_corners_px": [
+    [
+      [
+        230.4918212890625,
+        2331.619873046875
+      ],
+      [
+        530.4845581054688,
+        2332.088134765625
+      ],
+      [
+        434.9007110595703,
+        2619.59033203125
+      ],
+      [
+        118.20901489257812,
+        2626.4803466796875
+      ]
+    ],
+    [
+      [
+        3408.926025390625,
+        2391.7744140625
+      ],
+      [
+        3696.6309814453125,
+        2384.7154541015625
+      ],
+      [
+        3819.5787353515625,
+        2676.754638671875
+      ],
+      [
+        3510.9256591796875,
+        2682.97412109375
+      ]
+    ],
+    [
+      [
+        2997.0233154296875,
+        477.7483367919922
+      ],
+      [
+        2833.943115234375,
+        477.5087890625
+      ],
+      [
+        2808.7467041015625,
+        393.6418762207031
+      ],
+      [
+        2965.964111328125,
+        394.0846862792969
+      ]
+    ],
+    [
+      [
+        1238.532958984375,
+        446.5337677001953
+      ],
+      [
+        1073.5953369140625,
+        441.96258544921875
+      ],
+      [
+        1104.3976440429688,
+        361.4554138183594
+      ],
+      [
+        1262.9783325195312,
+        363.711181640625
+      ]
+    ]
+  ],
+  "calibration_points": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "validation_points": [
+    "P5"
+  ],
+  "physical_placement_operator_confirmed": true,
+  "height_compensation_required": false,
+  "results": {
+    "0": {
+      "RAW": {
+        "homography_image_to_plane": [
+          [
+            0.08412796212378555,
+            0.03418924880740503,
+            -121.59939337473726
+          ],
+          [
+            0.003366049682771392,
+            -0.08948346026617633,
+            197.3991367420094
+          ],
+          [
+            1.463765801564871e-05,
+            0.000600164924349504,
+            1.0
+          ]
+        ],
+        "optical_model": "RAW",
+        "marker_height_cm": 5.0,
+        "fit_rmse_cm": 3.983885270724857e-06,
+        "validation_error_cm": 0.8397278770903012,
+        "validation_heading_error_deg": 0.6052706481004861,
+        "central_position_pass": true,
+        "central_heading_pass": true,
+        "checks": {
+          "P1": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              30.0
+            ],
+            "estimated_cm": [
+              24.99999776202874,
+              30.00000304407268
+            ],
+            "position_error_cm": 3.778213048974181e-06,
+            "heading_deg": 93.14961041914248,
+            "heading_error_deg": 3.1496104191424763,
+            "marker_sides_cm": [
+              10.060459800935606,
+              9.854543001081579,
+              10.064406039058182,
+              9.914624866399997
+            ],
+            "mean_marker_size_cm": 9.973508426868841,
+            "marker_size_error_percent": -0.26491573131158797
+          },
+          "P2": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              30.0
+            ],
+            "estimated_cm": [
+              74.99999508874905,
+              30.000000283335833
+            ],
+            "position_error_cm": 4.919417153588464e-06,
+            "heading_deg": 93.03193977340558,
+            "heading_error_deg": 3.0319397734055826,
+            "marker_sides_cm": [
+              9.554650794786896,
+              9.691688180997112,
+              9.624429866319607,
+              9.727052022361736
+            ],
+            "mean_marker_size_cm": 9.649455216116337,
+            "marker_size_error_percent": -3.5054478388366284
+          },
+          "P3": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              100.0
+            ],
+            "estimated_cm": [
+              75.00000422931554,
+              100.0000004742079
+            ],
+            "position_error_cm": 4.255817551320221e-06,
+            "heading_deg": 89.99961065647847,
+            "heading_error_deg": 0.00038934352153319196,
+            "marker_sides_cm": [
+              9.842205506396967,
+              10.024020741814898,
+              9.932400730240735,
+              10.379384101185732
+            ],
+            "mean_marker_size_cm": 10.044502769909585,
+            "marker_size_error_percent": 0.4450276990958457
+          },
+          "P4": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              100.0
+            ],
+            "estimated_cm": [
+              25.00000058332582,
+              99.99999743922739
+            ],
+            "position_error_cm": 2.6263711460129623e-06,
+            "heading_deg": 90.42783430697108,
+            "heading_error_deg": 0.4278343069710786,
+            "marker_sides_cm": [
+              10.283565569376108,
+              10.629158067375114,
+              10.339159650262856,
+              10.557913921243642
+            ],
+            "mean_marker_size_cm": 10.45244930206443,
+            "marker_size_error_percent": 4.524493020644305
+          },
+          "P5": {
+            "role": "VALIDATION",
+            "expected_cm": [
+              50.0,
+              65.0
+            ],
+            "estimated_cm": [
+              50.83055144751727,
+              65.12380307180982
+            ],
+            "position_error_cm": 0.8397278770903012,
+            "heading_deg": 89.39472935189951,
+            "heading_error_deg": 0.6052706481004861,
+            "marker_sides_cm": [
+              9.895436673179045,
+              10.170727421370449,
+              9.951569598340551,
+              10.13691739162291
+            ],
+            "mean_marker_size_cm": 10.038662771128239,
+            "marker_size_error_percent": 0.3866277112823946
+          }
+        }
+      },
+      "A_radial_k1": {
+        "homography_image_to_plane": [
+          [
+            0.08642214496402892,
+            0.03591098428498902,
+            -126.43709113251658
+          ],
+          [
+            0.003418037113895956,
+            -0.0916646164767523,
+            202.3573316056613
+          ],
+          [
+            1.344623225298549e-05,
+            0.0006325015621915317,
+            1.0
+          ]
+        ],
+        "optical_model": "A_radial_k1",
+        "marker_height_cm": 5.0,
+        "fit_rmse_cm": 3.5140477425150573e-06,
+        "validation_error_cm": 0.8849464332955964,
+        "validation_heading_error_deg": 0.6070387261972883,
+        "central_position_pass": true,
+        "central_heading_pass": true,
+        "checks": {
+          "P1": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              30.0
+            ],
+            "estimated_cm": [
+              24.999998659036763,
+              30.000002929617345
+            ],
+            "position_error_cm": 3.221931127904133e-06,
+            "heading_deg": 93.19588371865203,
+            "heading_error_deg": 3.195883718652027,
+            "marker_sides_cm": [
+              9.991138182579395,
+              9.851473255059275,
+              10.008724423049014,
+              9.933999864290087
+            ],
+            "mean_marker_size_cm": 9.946333931244443,
+            "marker_size_error_percent": -0.536660687555579
+          },
+          "P2": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              30.0
+            ],
+            "estimated_cm": [
+              75.00000377471963,
+              30.000003026256504
+            ],
+            "position_error_cm": 4.838050921080893e-06,
+            "heading_deg": 92.99209583183236,
+            "heading_error_deg": 2.9920958318323585,
+            "marker_sides_cm": [
+              9.498254453956916,
+              9.71298893415599,
+              9.58348968936955,
+              9.729278429574661
+            ],
+            "mean_marker_size_cm": 9.63100287676428,
+            "marker_size_error_percent": -3.689971232357203
+          },
+          "P3": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              100.0
+            ],
+            "estimated_cm": [
+              74.99999919416103,
+              99.99999736709223
+            ],
+            "position_error_cm": 2.75346685836984e-06,
+            "heading_deg": 89.31558607969299,
+            "heading_error_deg": 0.6844139203070085,
+            "marker_sides_cm": [
+              9.812435590000593,
+              9.958397314088584,
+              9.890354305440656,
+              10.300189580063877
+            ],
+            "mean_marker_size_cm": 9.990344197398427,
+            "marker_size_error_percent": -0.09655802601573615
+          },
+          "P4": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              100.0
+            ],
+            "estimated_cm": [
+              24.999998726250915,
+              99.99999746967734
+            ],
+            "position_error_cm": 2.8328377113118092e-06,
+            "heading_deg": 91.10363941486423,
+            "heading_error_deg": 1.103639414864233,
+            "marker_sides_cm": [
+              10.244479274287237,
+              10.541452267514522,
+              10.288897531169608,
+              10.485284502926575
+            ],
+            "mean_marker_size_cm": 10.390028393974486,
+            "marker_size_error_percent": 3.900283939744864
+          },
+          "P5": {
+            "role": "VALIDATION",
+            "expected_cm": [
+              50.0,
+              65.0
+            ],
+            "estimated_cm": [
+              50.82975243564616,
+              65.30763791271862
+            ],
+            "position_error_cm": 0.8849464332955964,
+            "heading_deg": 89.39296127380271,
+            "heading_error_deg": 0.6070387261972883,
+            "marker_sides_cm": [
+              9.939006601022205,
+              10.204063702769465,
+              9.993151100815124,
+              10.170168543570934
+            ],
+            "mean_marker_size_cm": 10.076597487044431,
+            "marker_size_error_percent": 0.7659748704443192
+          }
+        }
+      },
+      "D_standard": {
+        "homography_image_to_plane": [
+          [
+            0.09584810363270295,
+            0.042699247069119484,
+            -145.45593690977535
+          ],
+          [
+            0.004051122956948433,
+            -0.0998797179461218,
+            221.33683789454716
+          ],
+          [
+            1.789934521953979e-05,
+            0.00075956395733322,
+            1.0
+          ]
+        ],
+        "optical_model": "D_standard",
+        "marker_height_cm": 5.0,
+        "fit_rmse_cm": 3.3352038163580588e-06,
+        "validation_error_cm": 1.154046911486467,
+        "validation_heading_error_deg": 0.6302719502600667,
+        "central_position_pass": false,
+        "central_heading_pass": true,
+        "checks": {
+          "P1": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              30.0
+            ],
+            "estimated_cm": [
+              25.00000257261379,
+              29.99999898810606
+            ],
+            "position_error_cm": 2.7644657827046125e-06,
+            "heading_deg": 94.12776508195594,
+            "heading_error_deg": 4.127765081955943,
+            "marker_sides_cm": [
+              9.850074120529847,
+              9.920873512329226,
+              9.890272273411373,
+              10.036335771726543
+            ],
+            "mean_marker_size_cm": 9.924388919499247,
+            "marker_size_error_percent": -0.756110805007526
+          },
+          "P2": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              30.0
+            ],
+            "estimated_cm": [
+              75.000002524509,
+              29.999999094816193
+            ],
+            "position_error_cm": 2.6818843032310427e-06,
+            "heading_deg": 92.05098260816169,
+            "heading_error_deg": 2.0509826081616893,
+            "marker_sides_cm": [
+              9.428734700169622,
+              9.82860078674461,
+              9.534971585532364,
+              9.820837128373451
+            ],
+            "mean_marker_size_cm": 9.653286050205011,
+            "marker_size_error_percent": -3.4671394979498893
+          },
+          "P3": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              100.0
+            ],
+            "estimated_cm": [
+              74.99999477484775,
+              100.00000117675638
+            ],
+            "position_error_cm": 5.356021996716902e-06,
+            "heading_deg": 87.8016374002899,
+            "heading_error_deg": 2.1983625997100944,
+            "marker_sides_cm": [
+              9.802174087748307,
+              9.825689332543964,
+              9.866119723666293,
+              10.163864996454034
+            ],
+            "mean_marker_size_cm": 9.91446203510315,
+            "marker_size_error_percent": -0.8553796489685128
+          },
+          "P4": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              100.0
+            ],
+            "estimated_cm": [
+              24.99999903684158,
+              99.99999978806196
+            ],
+            "position_error_cm": 9.862007288683365e-07,
+            "heading_deg": 92.63004027209243,
+            "heading_error_deg": 2.6300402720924296,
+            "marker_sides_cm": [
+              10.171543773943291,
+              10.381276992222508,
+              10.207215764859882,
+              10.332164405891058
+            ],
+            "mean_marker_size_cm": 10.273050234229185,
+            "marker_size_error_percent": 2.7305023422918406
+          },
+          "P5": {
+            "role": "VALIDATION",
+            "expected_cm": [
+              50.0,
+              65.0
+            ],
+            "estimated_cm": [
+              50.77850172699346,
+              65.85191509845738
+            ],
+            "position_error_cm": 1.154046911486467,
+            "heading_deg": 89.36972804973993,
+            "heading_error_deg": 0.6302719502600667,
+            "marker_sides_cm": [
+              10.008726319549146,
+              10.226551540209872,
+              10.05659962882123,
+              10.1929588174245
+            ],
+            "mean_marker_size_cm": 10.121209076501188,
+            "marker_size_error_percent": 1.212090765011875
+          }
+        }
+      }
+    },
+    "1": {
+      "RAW": {
+        "homography_image_to_plane": [
+          [
+            0.0738565782617686,
+            0.028717517147488776,
+            -95.186475258873
+          ],
+          [
+            0.007753862935262209,
+            -0.08961596030837204,
+            161.0907752771168
+          ],
+          [
+            5.736585108292044e-05,
+            0.0005145982771949019,
+            1.0
+          ]
+        ],
+        "optical_model": "RAW",
+        "marker_height_cm": 20.0,
+        "fit_rmse_cm": 3.1795944442188883e-06,
+        "validation_error_cm": 0.44141423908163135,
+        "validation_heading_error_deg": 1.5785013314534808,
+        "central_position_pass": true,
+        "central_heading_pass": true,
+        "checks": {
+          "P1": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              30.0
+            ],
+            "estimated_cm": [
+              25.000001445429124,
+              29.999996926783318
+            ],
+            "position_error_cm": 3.396163442332654e-06,
+            "heading_deg": 91.25053525480025,
+            "heading_error_deg": 1.2505352548002406,
+            "marker_sides_cm": [
+              10.598567901793333,
+              11.081381162941781,
+              10.979324354636262,
+              11.018433346762631
+            ],
+            "mean_marker_size_cm": 10.919426691533502,
+            "marker_size_error_percent": -9.004777570554145
+          },
+          "P2": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              30.0
+            ],
+            "estimated_cm": [
+              74.99999575163658,
+              29.99999991077319
+            ],
+            "position_error_cm": 4.249300320170665e-06,
+            "heading_deg": 93.23085998676581,
+            "heading_error_deg": 3.2308599867658074,
+            "marker_sides_cm": [
+              10.087118737204326,
+              10.344586389941428,
+              10.408032884552624,
+              10.15273269291625
+            ],
+            "mean_marker_size_cm": 10.248117676153658,
+            "marker_size_error_percent": -14.599019365386178
+          },
+          "P3": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              100.0
+            ],
+            "estimated_cm": [
+              74.99999875241728,
+              100.0000009823766
+            ],
+            "position_error_cm": 1.5879314934320743e-06,
+            "heading_deg": 95.56491024366356,
+            "heading_error_deg": 5.564910243663576,
+            "marker_sides_cm": [
+              9.126425949694669,
+              10.209841840006636,
+              9.59015089527578,
+              10.000814246262996
+            ],
+            "mean_marker_size_cm": 9.73180823281002,
+            "marker_size_error_percent": -18.901598059916502
+          },
+          "P4": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              100.0
+            ],
+            "estimated_cm": [
+              24.999997136704305,
+              100.00000035890851
+            ],
+            "position_error_cm": 2.8857022633940893e-06,
+            "heading_deg": 90.942462252341,
+            "heading_error_deg": 0.942462252340988,
+            "marker_sides_cm": [
+              9.570141815104353,
+              10.814379184872093,
+              10.15473012010904,
+              10.782792683017169
+            ],
+            "mean_marker_size_cm": 10.330510950775663,
+            "marker_size_error_percent": -13.912408743536142
+          },
+          "P5": {
+            "role": "VALIDATION",
+            "expected_cm": [
+              50.0,
+              65.0
+            ],
+            "estimated_cm": [
+              49.916226557044276,
+              65.43339190200021
+            ],
+            "position_error_cm": 0.44141423908163135,
+            "heading_deg": 91.57850133145347,
+            "heading_error_deg": 1.5785013314534808,
+            "marker_sides_cm": [
+              11.660045685158206,
+              10.424170041542506,
+              12.094323812076263,
+              10.467722058474687
+            ],
+            "mean_marker_size_cm": 11.161565399312915,
+            "marker_size_error_percent": -6.986955005725715
+          }
+        }
+      },
+      "A_radial_k1": {
+        "homography_image_to_plane": [
+          [
+            0.07634053237370303,
+            0.03078087636150724,
+            -100.24686483695146
+          ],
+          [
+            0.008004251912399814,
+            -0.09253469488750433,
+            166.38197250380927
+          ],
+          [
+            5.758665911813211e-05,
+            0.0005537864809786666,
+            1.0
+          ]
+        ],
+        "optical_model": "A_radial_k1",
+        "marker_height_cm": 20.0,
+        "fit_rmse_cm": 3.4323344025137384e-06,
+        "validation_error_cm": 0.703749126581078,
+        "validation_heading_error_deg": 1.582903855703563,
+        "central_position_pass": true,
+        "central_heading_pass": true,
+        "checks": {
+          "P1": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              30.0
+            ],
+            "estimated_cm": [
+              25.00000170792213,
+              30.000002715939818
+            ],
+            "position_error_cm": 3.208321539313131e-06,
+            "heading_deg": 91.38711244002879,
+            "heading_error_deg": 1.3871124400287727,
+            "marker_sides_cm": [
+              10.639413188370016,
+              10.997790762286273,
+              10.990669344628268,
+              10.95846454942034
+            ],
+            "mean_marker_size_cm": 10.896584461176225,
+            "marker_size_error_percent": -9.195129490198129
+          },
+          "P2": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              30.0
+            ],
+            "estimated_cm": [
+              75.00000351820655,
+              29.999997279348563
+            ],
+            "position_error_cm": 4.4474398933050654e-06,
+            "heading_deg": 93.00315495057067,
+            "heading_error_deg": 3.0031549505706607,
+            "marker_sides_cm": [
+              10.101300493957929,
+              10.264861565109896,
+              10.44760648062426,
+              10.089231471155902
+            ],
+            "mean_marker_size_cm": 10.225750002711997,
+            "marker_size_error_percent": -14.785416644066684
+          },
+          "P3": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              100.0
+            ],
+            "estimated_cm": [
+              74.99999820559522,
+              99.99999844833933
+            ],
+            "position_error_cm": 2.372243529912407e-06,
+            "heading_deg": 95.7129782346436,
+            "heading_error_deg": 5.7129782346436,
+            "marker_sides_cm": [
+              9.05432545807985,
+              10.140687204624495,
+              9.523320264676649,
+              9.936408617900195
+            ],
+            "mean_marker_size_cm": 9.663685386320296,
+            "marker_size_error_percent": -19.469288447330868
+          },
+          "P4": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              100.0
+            ],
+            "estimated_cm": [
+              24.999996757012635,
+              99.99999904809523
+            ],
+            "position_error_cm": 3.3798061680108426e-06,
+            "heading_deg": 90.82822170270859,
+            "heading_error_deg": 0.8282217027085892,
+            "marker_sides_cm": [
+              9.506331690937255,
+              10.779527548843163,
+              10.07893484857877,
+              10.733087108559163
+            ],
+            "mean_marker_size_cm": 10.274470299229588,
+            "marker_size_error_percent": -14.379414173086769
+          },
+          "P5": {
+            "role": "VALIDATION",
+            "expected_cm": [
+              50.0,
+              65.0
+            ],
+            "estimated_cm": [
+              49.91504640817751,
+              65.69860269137764
+            ],
+            "position_error_cm": 0.703749126581078,
+            "heading_deg": 91.58290385570356,
+            "heading_error_deg": 1.582903855703563,
+            "marker_sides_cm": [
+              11.697880836013915,
+              10.475465892122426,
+              12.135609212312923,
+              10.51621466849821
+            ],
+            "mean_marker_size_cm": 11.206292652236868,
+            "marker_size_error_percent": -6.614227898026092
+          }
+        }
+      },
+      "D_standard": {
+        "homography_image_to_plane": [
+          [
+            0.08542596362509114,
+            0.03770431731047882,
+            -117.89427014141108
+          ],
+          [
+            0.009244645420637037,
+            -0.10281689329158661,
+            184.67374690386117
+          ],
+          [
+            6.826049122560281e-05,
+            0.0006837171541329474,
+            1.0
+          ]
+        ],
+        "optical_model": "D_standard",
+        "marker_height_cm": 20.0,
+        "fit_rmse_cm": 2.973336725768087e-06,
+        "validation_error_cm": 1.3149457296907208,
+        "validation_heading_error_deg": 1.581746073083508,
+        "central_position_pass": false,
+        "central_heading_pass": true,
+        "checks": {
+          "P1": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              30.0
+            ],
+            "estimated_cm": [
+              25.000001974012076,
+              30.000000755186306
+            ],
+            "position_error_cm": 2.1135349611186145e-06,
+            "heading_deg": 91.6095195279412,
+            "heading_error_deg": 1.6095195279411882,
+            "marker_sides_cm": [
+              10.765499804051904,
+              10.864609422785525,
+              11.088444041321367,
+              10.854307823079502
+            ],
+            "mean_marker_size_cm": 10.893215272809575,
+            "marker_size_error_percent": -9.223206059920209
+          },
+          "P2": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              30.0
+            ],
+            "estimated_cm": [
+              74.99999960342038,
+              29.999999458999078
+            ],
+            "position_error_cm": 6.707886365115867e-07,
+            "heading_deg": 92.80123685365689,
+            "heading_error_deg": 2.8012368536568886,
+            "marker_sides_cm": [
+              10.191443455319362,
+              10.15358096905119,
+              10.568115667263815,
+              10.006462207541528
+            ],
+            "mean_marker_size_cm": 10.229900574793973,
+            "marker_size_error_percent": -14.750828543383554
+          },
+          "P3": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              75.0,
+              100.0
+            ],
+            "estimated_cm": [
+              74.99999527803065,
+              99.99999723368808
+            ],
+            "position_error_cm": 5.4726114578131485e-06,
+            "heading_deg": 95.74488598117273,
+            "heading_error_deg": 5.744885981172729,
+            "marker_sides_cm": [
+              8.97624724011839,
+              10.081165724903007,
+              9.425078301890158,
+              9.896269187929615
+            ],
+            "mean_marker_size_cm": 9.594690113710293,
+            "marker_size_error_percent": -20.04424905241423
+          },
+          "P4": {
+            "role": "CALIBRATION",
+            "expected_cm": [
+              25.0,
+              100.0
+            ],
+            "estimated_cm": [
+              24.99999966775137,
+              99.99999937865276
+            ],
+            "position_error_cm": 7.046002726891703e-07,
+            "heading_deg": 90.68462943227763,
+            "heading_error_deg": 0.6846294322776316,
+            "marker_sides_cm": [
+              9.412443616238404,
+              10.738490640457105,
+              9.991713284881522,
+              10.67703856679028
+            ],
+            "mean_marker_size_cm": 10.204921527091827,
+            "marker_size_error_percent": -14.958987274234781
+          },
+          "P5": {
+            "role": "VALIDATION",
+            "expected_cm": [
+              50.0,
+              65.0
+            ],
+            "estimated_cm": [
+              49.872309645152896,
+              66.30873123494126
+            ],
+            "position_error_cm": 1.3149457296907208,
+            "heading_deg": 91.58174607308351,
+            "heading_error_deg": 1.581746073083508,
+            "marker_sides_cm": [
+              11.699877977817128,
+              10.543659412180723,
+              12.144673148094158,
+              10.57584308291993
+            ],
+            "mean_marker_size_cm": 11.241013405252986,
+            "marker_size_error_percent": -6.32488828955845
+          }
+        }
+      }
+    }
+  },
+  "ranking": {
+    "RAW": {
+      "central_rmse_cm": 0.6708164570233051,
+      "central_max_error_cm": 0.8397278770903012
+    },
+    "A_radial_k1": {
+      "central_rmse_cm": 0.799497661962256,
+      "central_max_error_cm": 0.8849464332955964
+    },
+    "D_standard": {
+      "central_rmse_cm": 1.2371148988560674,
+      "central_max_error_cm": 1.3149457296907208
+    }
+  },
+  "physical_validation_completed": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

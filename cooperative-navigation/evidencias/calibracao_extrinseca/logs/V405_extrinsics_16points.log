@@ -1,0 +1,119 @@
+==========================================================================================
+V405.4.8 - EXTRINSIC CALIBRATION - 16 POINTS
+==========================================================================================
+Marker side: 10.0 cm
+Expected camera height: 105.0 cm
+Marker rotation: 7.431407971172511 deg
+World points: 16
+
+======================================================================
+MODEL: A_radial_k1
+======================================================================
+CAPTURE           RMS PX     HEIGHT CM    HEIGHT ERR
+1                 27.710        93.566        11.434
+3                 26.714        93.423        11.577
+4                 26.846        93.502        11.498
+5                 27.059        93.515        11.485
+
+MEDIAN OBSERVATIONS
+Camera position: [ 57.435 -53.948  93.509]
+RMS: 26.798 px
+ID 10 | Dispersion: 2.636 px | RMS: 31.066 px
+ID 11 | Dispersion: 0.331 px | RMS: 35.207 px
+ID 12 | Dispersion: 5.902 px | RMS: 21.813 px
+ID 13 | Dispersion: 2.828 px | RMS: 13.858 px
+
+======================================================================
+MODEL: D_standard
+======================================================================
+CAPTURE           RMS PX     HEIGHT CM    HEIGHT ERR
+1                 26.839        96.062         8.938
+3                 26.313        95.921         9.079
+4                 25.981        95.997         9.003
+5                 26.252        96.009         8.991
+
+MEDIAN OBSERVATIONS
+Camera position: [ 57.366 -54.403  96.004]
+RMS: 25.99 px
+ID 10 | Dispersion: 2.636 px | RMS: 27.798 px
+ID 11 | Dispersion: 0.331 px | RMS: 32.832 px
+ID 12 | Dispersion: 5.902 px | RMS: 24.922 px
+ID 13 | Dispersion: 2.828 px | RMS: 15.171 px
+
+==========================================================================================
+FINAL COMPARISON - 16 POINTS
+==========================================================================================
+{
+  "A_radial_k1": {
+    "camera_position_cm": [
+      57.435223230655765,
+      -53.94780356464238,
+      93.50853586004759
+    ],
+    "camera_height_cm": 93.50853586004759,
+    "height_error_cm": 11.491464139952413,
+    "tilt_deg": 37.52314728617592,
+    "rms_px": 26.79796438561429,
+    "max_error_px": 50.292540649714795,
+    "marker_metrics": {
+      "10": {
+        "mean_dispersion_px": 2.635653663939089,
+        "max_dispersion_px": 9.247602957652294,
+        "reprojection_rms_px": 31.066467912769983
+      },
+      "11": {
+        "mean_dispersion_px": 0.3308938551177878,
+        "max_dispersion_px": 0.7071067811865476,
+        "reprojection_rms_px": 35.2071937967267
+      },
+      "12": {
+        "mean_dispersion_px": 5.902308873925492,
+        "max_dispersion_px": 6.808357739762587,
+        "reprojection_rms_px": 21.81301778123869
+      },
+      "13": {
+        "mean_dispersion_px": 2.82789183470997,
+        "max_dispersion_px": 10.158575581488732,
+        "reprojection_rms_px": 13.857990926196132
+      }
+    }
+  },
+  "D_standard": {
+    "camera_position_cm": [
+      57.36648318984127,
+      -54.40281619432243,
+      96.0037802145224
+    ],
+    "camera_height_cm": 96.0037802145224,
+    "height_error_cm": 8.996219785477606,
+    "tilt_deg": 42.464526994987956,
+    "rms_px": 25.989887963326677,
+    "max_error_px": 50.48659151168964,
+    "marker_metrics": {
+      "10": {
+        "mean_dispersion_px": 2.635653663939089,
+        "max_dispersion_px": 9.247602957652294,
+        "reprojection_rms_px": 27.797931798644328
+      },
+      "11": {
+        "mean_dispersion_px": 0.3308938551177878,
+        "max_dispersion_px": 0.7071067811865476,
+        "reprojection_rms_px": 32.831826776971106
+      },
+      "12": {
+        "mean_dispersion_px": 5.902308873925492,
+        "max_dispersion_px": 6.808357739762587,
+        "reprojection_rms_px": 24.921663276117837
+      },
+      "13": {
+        "mean_dispersion_px": 2.82789183470997,
+        "max_dispersion_px": 10.158575581488732,
+        "reprojection_rms_px": 15.170825394215456
+      }
+    }
+  }
+}
+
+RESULT: COMPUTATION COMPLETED
+PHYSICAL VALIDATION: PENDING
+NAVIGATION AUTHORIZED: FALSE

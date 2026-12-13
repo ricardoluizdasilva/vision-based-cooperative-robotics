@@ -1,0 +1,170 @@
+{
+  "version": "V407.1.2",
+  "experiment": "EXP25",
+  "mode": "LIVE_PERCEPTION_SIMULATED_EXECUTION",
+  "communication_simulated": true,
+  "stop_confirmation_simulated": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "obstacle_source": "EXP23_STATIC_SCENE",
+  "events": [
+    {
+      "event": "SIMULATED_ARM",
+      "timestamp_monotonic_ns": 1586191601425,
+      "state": "READY",
+      "reason": "SIMULATED_ARM_ACCEPTED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": null,
+      "frame_id": 596,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "REQUEST_ROBOT_0",
+      "timestamp_monotonic_ns": 1586199736252,
+      "state": "EXECUTING_THYMIO",
+      "reason": "SIMULATED_MOTION_ACCEPTED",
+      "simulated_motion_authorized": true,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": "0",
+      "frame_id": 597,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "SIMULATED_STOP_REQUEST",
+      "timestamp_monotonic_ns": 1586303496858,
+      "state": "STOPPING",
+      "reason": "MOVE_DURATION_EXPIRED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": true,
+      "robot_id": "0",
+      "frame_id": 597,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMATION",
+      "timestamp_monotonic_ns": 1586303931273,
+      "state": "READY",
+      "reason": "SIMULATED_STOP_CONFIRMED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": null,
+      "frame_id": 597,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "REQUEST_ROBOT_1",
+      "timestamp_monotonic_ns": 1586505673252,
+      "state": "EXECUTING_KEYESTUDIO",
+      "reason": "SIMULATED_MOTION_ACCEPTED",
+      "simulated_motion_authorized": true,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": "1",
+      "frame_id": 598,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "SIMULATED_STOP_REQUEST",
+      "timestamp_monotonic_ns": 1586611975569,
+      "state": "STOPPING",
+      "reason": "MOVE_DURATION_EXPIRED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": true,
+      "robot_id": "1",
+      "frame_id": 598,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMATION",
+      "timestamp_monotonic_ns": 1586612129238,
+      "state": "READY",
+      "reason": "SIMULATED_STOP_CONFIRMED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": null,
+      "frame_id": 598,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "DRY_RUN_COMPLETED",
+      "timestamp_monotonic_ns": 1586612182017,
+      "state": "COMPLETED",
+      "reason": "SIMULATED_MISSION_COMPLETED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": null,
+      "frame_id": 598,
+      "session": "20261206_161331"
+    }
+  ],
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "observed_start_cm": [
+        71.97942603364719,
+        54.02706852127414
+      ],
+      "mission_goal_cm": [
+        82.28673105293214,
+        75.89092990376244
+      ],
+      "planned_waypoints_cm": [
+        [
+          71.97942603364719,
+          54.02706852127414
+        ],
+        [
+          82.28673105293214,
+          75.89092990376244
+        ]
+      ],
+      "simulated_step_cm": 0.5,
+      "simulated_target_cm": [
+        72.19263659862979,
+        54.479330895322434
+      ],
+      "source_frame": 597,
+      "physical_motion_executed": false,
+      "result": "PASS"
+    },
+    "1": {
+      "name": "Keyestudio",
+      "observed_start_cm": [
+        42.86725369022393,
+        76.12883862796556
+      ],
+      "mission_goal_cm": [
+        35.515715537534184,
+        64.5647733207764
+      ],
+      "planned_waypoints_cm": [
+        [
+          42.86725369022393,
+          76.12883862796556
+        ],
+        [
+          35.515715537534184,
+          64.5647733207764
+        ]
+      ],
+      "simulated_step_cm": 0.5,
+      "simulated_target_cm": [
+        42.59900848272938,
+        75.7068854212516
+      ],
+      "source_frame": 598,
+      "physical_motion_executed": false,
+      "result": "PASS"
+    }
+  },
+  "source_session": "20261206_161331",
+  "result": "PASS_DRY_RUN"
+}

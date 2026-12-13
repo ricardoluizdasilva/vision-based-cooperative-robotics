@@ -1,0 +1,51 @@
+[8:13:50.830976003] [297525]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[8:13:50.839555756] [297536]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[8:13:50.848845343] [297536]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx500.json
+[8:13:50.856141817] [297536]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a' for pipeline handler rpi/pisp
+[8:13:50.856175002] [297536]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a to CFE device /dev/media0 and ISP device /dev/media1 using PiSP variant BCM2712_D0
+[8:13:50.858525024] [297536]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[8:13:50.858539580] [297536]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[8:13:50.858915895] [297525]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/sRGB (1) 2028x1520-RGGB_PISP_COMP1/RAW
+[8:13:50.858998173] [297536]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 2028x1520-SRGGB10_1X10/RAW - Selected CFE format: 2028x1520-PC1R/RAW
+[8:13:50.863413272] [297536]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[8:13:50.863445846] [297536]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[8:13:50.863856754] [297525]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/sRGB (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[8:13:50.863944514] [297536]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+[8:13:50.874300103] [297536]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[8:13:50.874321843] [297536]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[8:13:50.874667103] [297525]  INFO Camera camera.cpp:1216 configuring streams: (0) 4056x3040-RGB888/Rec709/Rec709/None/Full (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[8:13:50.874739974] [297536]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+Camera configuration:
+{'use_case': 'video', 'transform': <libcamera.Transform 'identity'>, 'colour_space': <libcamera.ColorSpace 'Rec709'>, 'buffer_count': 3, 'queue': False, 'main': {'format': 'RGB888', 'size': (4056, 3040), 'preserve_ar': True, 'stride': 12224, 'framesize': 37160960}, 'lores': None, 'raw': {'format': 'RGGB_PISP_COMP1', 'size': (4056, 3040), 'stride': 4096, 'framesize': 12451840}, 'controls': {'NoiseReductionMode': <NoiseReductionModeEnum.Fast: 1>, 'FrameDurationLimits': (33333, 33333), 'FrameRate': 10.0}, 'sensor': {'bit_depth': 10, 'output_size': (4056, 3040)}, 'display': None, 'encode': 'main'}
+
+======================================================================
+V421 EXP60C - EXPERIMENTAL LOCALIZATION
+======================================================================
+OpenCV: 4.10.0
+Resolution: 4056 x 3040
+Frames: 600
+Model: D_standard
+Motor control: DISABLED
+Frame 001 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 002 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 003 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 004 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 005 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 006 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 007 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 008 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 009 | INVALID | HOMOGRAPHY_INITIALIZING
+Stable homography initialized
+Frame 010 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.22 | K_heading=89.35 | RMS=1.094 | 109.3 ms
+Frame 011 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.21 | K_heading=89.36 | RMS=1.093 | 180.6 ms
+Frame 012 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.21 | K_heading=89.38 | RMS=1.093 | 101.5 ms
+Frame 013 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.22 | K_heading=89.37 | RMS=1.092 | 195.7 ms
+Frame 014 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.22 | K_heading=89.37 | RMS=1.094 | 99.1 ms
+Frame 015 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.22 | K_heading=89.36 | RMS=1.094 | 99.3 ms
+Frame 016 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.23 | K_heading=89.37 | RMS=1.094 | 114.9 ms
+Frame 017 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.23 | K_heading=89.36 | RMS=1.092 | 163.8 ms
+Frame 018 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.22 | K_heading=89.37 | RMS=1.092 | 120.8 ms
+Frame 019 | T=(25.44,31.56) | K=(73.93,29.72) | T_heading=90.22 | K_heading=89.38 | RMS=1.090 | 104.6 ms
+
+Session interrupted.
+NAVIGATION AUTHORIZED: FALSE

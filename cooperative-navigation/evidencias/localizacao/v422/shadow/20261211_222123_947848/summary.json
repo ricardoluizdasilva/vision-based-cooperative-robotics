@@ -1,0 +1,96 @@
+{
+  "experiment": "V422_M4_LIVE_SHADOW",
+  "candidate": "evidencias/calibracao/v422/session_recovery/candidate_20261211_221810_505787.json",
+  "candidate_sha256": "eb25fe223e5f396fb72add7db3bbc25d2bbc8fc66757c4705050a36f709f9d08",
+  "physical_geometry_sha256": "d28dfbe558f3786ffc17f030830cc5b808d757e9847b4f3acb229fe2f47cb8bf",
+  "supervisor_scope": "ARENA_AND_ROBOT_SEPARATION_ONLY_NO_OBJECTS",
+  "ground_metric_validation_pending": true,
+  "continuous_corridor_validated": false,
+  "uncertainty_bound_certified": false,
+  "opencv": "4.10.0",
+  "requested_frames": 60,
+  "warmup": [
+    {
+      "sensor_timestamp_ns": 37328960887000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 37329760999000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 37330561117000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 37331261214000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    },
+    {
+      "sensor_timestamp_ns": 37332061328000,
+      "scaler_crop": "(8, 16, 4056, 3040)"
+    }
+  ],
+  "summary": {
+    "frames": 60,
+    "estimates": 60,
+    "fresh_frames": 60,
+    "experimental_geometry_pass_frames": 0,
+    "historical_alert_frames": 60,
+    "marker_size_pass_frames": 0,
+    "inside_arena_frames": 60,
+    "fps": 3.3432273205709104,
+    "robots": {
+      "0": {
+        "mean_xy_cm": [
+          24.974806493051606,
+          55.558966024443436
+        ],
+        "position_temporal_rms_cm": 0.0037334525794557897,
+        "position_temporal_max_cm": 0.00738241739516203,
+        "mean_heading_deg": 85.3313374133814,
+        "heading_temporal_max_deg": 0.03709868528812876,
+        "marker_size_max_error_percent": 3.8160525909175624,
+        "marker_size_failed_frames": 0
+      },
+      "1": {
+        "mean_xy_cm": [
+          70.08483366180737,
+          46.50587020931387
+        ],
+        "position_temporal_rms_cm": 0.003562812709261375,
+        "position_temporal_max_cm": 0.006326103267101349,
+        "mean_heading_deg": 90.38713839970733,
+        "heading_temporal_max_deg": 0.02583742776954523,
+        "marker_size_max_error_percent": 6.612021336797103,
+        "marker_size_failed_frames": 60
+      }
+    },
+    "sensor_age_ms": {
+      "median": 325.447205,
+      "p95": 361.3371365,
+      "max": 382.441315
+    },
+    "processing_ms": {
+      "median": 211.7517595,
+      "p95": 244.54955465,
+      "max": 264.91664
+    },
+    "observation_complete": true,
+    "recovered_geometry_pass_frames": 0,
+    "shadow_point_checks_pass_frames": 0,
+    "static_supervisor_pass_frames": 60,
+    "joint_shadow_checks_pass_frames": 0,
+    "static_minimum_margin_cm": 2.642146374306499,
+    "dominant_constraints": [
+      "0:ROBOT_SEPARATION"
+    ],
+    "session_rms_max_px": 29.427186460260035,
+    "session_corner_max_px": 36.86187110212549,
+    "shadow_checks_pass": false
+  },
+  "error": null,
+  "localization_valid": false,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0
+}

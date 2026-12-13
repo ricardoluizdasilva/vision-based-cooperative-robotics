@@ -1,0 +1,109 @@
+{
+  "version": "V417.2",
+  "experiment": "EXP44_KEYESTUDIO_INDIVIDUAL",
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "initial_perception": "REAL_CAMERA_SNAPSHOT",
+  "subsequent_perception": "VIRTUAL_WORLD",
+  "source_plan": "/dados/projetos/robotica/cooperative-navigation/evidencias/planeamento/metricas/V4124_EXP40B_REAL_POSE_PLANNING_20261207_125912_311782.json",
+  "source_session": "20261207_125427",
+  "source_frame": 953,
+  "initial_poses": {
+    "0": {
+      "x_cm": 76.66985498448744,
+      "y_cm": 32.957090714652686,
+      "heading_deg": 86.56105996052071
+    },
+    "1": {
+      "x_cm": 26.14617366715506,
+      "y_cm": 33.194252709176375,
+      "heading_deg": 93.95763611515702
+    }
+  },
+  "goals": {
+    "1": [
+      55.0,
+      25.0
+    ]
+  },
+  "execution_order": [
+    "1"
+  ],
+  "stationary_robots": [
+    "0"
+  ],
+  "target_type": "VIRTUAL_WAYPOINT",
+  "missions": [],
+  "history": [],
+  "authorized_impulses": 0,
+  "confirmed_stops": 0,
+  "nominal_motor_duration_ms": 0,
+  "result": "FAIL",
+  "error": "Unsafe physical point: (55.0, 25.0)",
+  "minimum_robot_separation_cm": 50.52423794246686,
+  "required_separation_cm": 27.922657244846754,
+  "final_supervisor_state": "FAULT",
+  "coordinator_events": [
+    {
+      "event": "EXECUTORS_INITIALIZED",
+      "timestamp_ns": 1000000000
+    },
+    {
+      "event": "SUPERVISOR_ARM",
+      "timestamp_ns": 1000000000,
+      "decision": {
+        "state": "READY",
+        "reason": "SIMULATED_ARM_ACCEPTED",
+        "simulated_motion_authorized": false,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": null,
+        "frame_id": 0,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "EMERGENCY_STOP_ALL",
+      "timestamp_ns": 1000000000,
+      "reason": "Unsafe physical point: (55.0, 25.0)"
+    }
+  ],
+  "final_poses": {
+    "0": {
+      "x_cm": 76.66985498448744,
+      "y_cm": 32.957090714652686,
+      "heading_deg": 86.56105996052071
+    },
+    "1": {
+      "x_cm": 26.14617366715506,
+      "y_cm": 33.194252709176375,
+      "heading_deg": 93.95763611515702
+    }
+  },
+  "final_executor_status": {
+    "0": {
+      "robot_id": "0",
+      "state": "FAULT",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": "EMERGENCY_STOP",
+      "last_command_id": null,
+      "simulated": true,
+      "physical_motion_authorized": false
+    },
+    "1": {
+      "robot_id": "1",
+      "state": "FAULT",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": "EMERGENCY_STOP",
+      "last_command_id": null,
+      "simulated": true,
+      "physical_motion_authorized": false
+    }
+  },
+  "elapsed_computation_seconds": 0.0029069299998809583
+}

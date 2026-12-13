@@ -1,0 +1,64 @@
+{
+    "validation_type": "held_out_chessboard_images",
+    "training_images": "xadrez_01 a xadrez_18",
+    "validation_images": [
+        "xadrez_19.jpg",
+        "xadrez_20.jpg",
+        "xadrez_21.jpg",
+        "xadrez_22.jpg"
+    ],
+    "models_file": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/config/camera/comparacao_intrinsecos_20261123.json",
+    "results": {
+        "A_atual": {
+            "global_rms_reprojection_px": 0.5971994196872754,
+            "images": {
+                "xadrez_19.jpg": {
+                    "rms_reprojection_px": 0.6999704726702279
+                },
+                "xadrez_20.jpg": {
+                    "rms_reprojection_px": 0.6029952831830081
+                },
+                "xadrez_21.jpg": {
+                    "rms_reprojection_px": 0.733117268277155
+                },
+                "xadrez_22.jpg": {
+                    "rms_reprojection_px": 0.18858866429872678
+                }
+            }
+        },
+        "B_k1": {
+            "global_rms_reprojection_px": 0.2724471223890764,
+            "images": {
+                "xadrez_19.jpg": {
+                    "rms_reprojection_px": 0.39818459872383605
+                },
+                "xadrez_20.jpg": {
+                    "rms_reprojection_px": 0.2531691245187841
+                },
+                "xadrez_21.jpg": {
+                    "rms_reprojection_px": 0.24365451148673764
+                },
+                "xadrez_22.jpg": {
+                    "rms_reprojection_px": 0.12205177898762022
+                }
+            }
+        },
+        "C_standard": {
+            "global_rms_reprojection_px": 0.3064965820952393,
+            "images": {
+                "xadrez_19.jpg": {
+                    "rms_reprojection_px": 0.33289245050550836
+                },
+                "xadrez_20.jpg": {
+                    "rms_reprojection_px": 0.338778824428479
+                },
+                "xadrez_21.jpg": {
+                    "rms_reprojection_px": 0.3580763826099148
+                },
+                "xadrez_22.jpg": {
+                    "rms_reprojection_px": 0.1481669601380429
+                }
+            }
+        }
+    }
+}

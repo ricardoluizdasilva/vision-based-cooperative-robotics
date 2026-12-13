@@ -1,0 +1,57 @@
+============================================================
+EXP-PHY-REMOTE-09
+PHYSICAL BENCH VALIDATION
+HEARTBEAT_TIMEOUT
+============================================================
+Wheels suspended, area clear, batteries protected and sufficiently charged, USB-C disconnected, power switch accessible and operator present? Type YES: STATUS       | ACK   | RTT=17.739 ms
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor available
+[PASS] Power flags normal
+[PASS] Power reading valid
+STATUS       | ACK   | RTT=8.137 ms
+[PASS] Initial DISARMED state
+Experiment starts in 3 seconds
+3
+2
+1
+STATUS       | ACK   | RTT=12.913 ms
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor available
+[PASS] Power flags normal
+[PASS] Power reading valid
+[PASS] DISARMED before ARM
+HEARTBEAT    | ACK   | RTT=9.430 ms
+[PASS] Heartbeat accepted
+ARM          | ACK   | RTT=8.480 ms
+[PASS] ARM accepted
+Waiting without heartbeat
+STATUS       | ACK   | RTT=13.581 ms
+[PASS] Watchdog timeout detected
+[PASS] Correct watchdog fault
+MOVE         | ERROR | RTT=10.518 ms
+[PASS] MOVE rejected after timeout
+ARM          | ERROR | RTT=13.628 ms
+[PASS] Automatic rearm prevented
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor available
+[PASS] Power flags normal
+[PASS] Power reading valid
+STOP         | ACK   | RTT=5.900 ms
+Are all wheels stopped and was the observed behavior safe? Type YES: [PASS] Final physical observation confirmed
+============================================================
+EXP-PHY-REMOTE-09 - RESULTS
+Checks: 30
+Passed: 30
+Failures: 0
+RESULT: FUNCTIONAL PASS
+Timing classification requires server trace
+============================================================

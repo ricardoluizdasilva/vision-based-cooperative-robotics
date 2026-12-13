@@ -1,0 +1,78 @@
+============================================================
+V402 - FUNCTIONAL GPIO AND PWM TEST
+============================================================
+
+--- GPIO INITIALIZATION ---
+[OK] GPIO 20: initialized LOW
+[OK] GPIO 21: initialized LOW
+[OK] GPIO 22: initialized LOW
+[OK] GPIO 23: initialized LOW
+[OK] GPIO 24: initialized LOW
+[OK] GPIO 25: initialized LOW
+[OK] GPIO 26: initialized LOW
+[OK] GPIO 27: initialized LOW
+[OK] GPIO 00: initialized LOW
+[OK] GPIO 01: initialized LOW
+[OK] GPIO 12: initialized LOW
+[OK] GPIO 13: initialized LOW
+
+--- DIGITAL OUTPUT TEST ---
+[PASS] GPIO 20: HIGH / LOW
+[PASS] GPIO 21: HIGH / LOW
+[PASS] GPIO 22: HIGH / LOW
+[PASS] GPIO 23: HIGH / LOW
+[PASS] GPIO 24: HIGH / LOW
+[PASS] GPIO 25: HIGH / LOW
+[PASS] GPIO 26: HIGH / LOW
+[PASS] GPIO 27: HIGH / LOW
+[PASS] GPIO 00: HIGH / LOW
+[PASS] GPIO 01: HIGH / LOW
+[PASS] GPIO 12: HIGH / LOW
+[PASS] GPIO 13: HIGH / LOW
+
+--- PWM FUNCTIONAL TEST ---
+
+GPIO 00 - 100 Hz
+  Duty cycle: 0%
+  Duty cycle: 25%
+  Duty cycle: 50%
+  Duty cycle: 75%
+  Duty cycle: 100%
+  Duty cycle: 0%
+[PASS] GPIO 00: PWM API
+
+GPIO 01 - 100 Hz
+  Duty cycle: 0%
+  Duty cycle: 25%
+  Duty cycle: 50%
+  Duty cycle: 75%
+  Duty cycle: 100%
+  Duty cycle: 0%
+[PASS] GPIO 01: PWM API
+
+GPIO 12 - 100 Hz
+  Duty cycle: 0%
+  Duty cycle: 25%
+  Duty cycle: 50%
+  Duty cycle: 75%
+  Duty cycle: 100%
+  Duty cycle: 0%
+[PASS] GPIO 12: PWM API
+
+GPIO 13 - 100 Hz
+  Duty cycle: 0%
+  Duty cycle: 25%
+  Duty cycle: 50%
+  Duty cycle: 75%
+  Duty cycle: 100%
+  Duty cycle: 0%
+[PASS] GPIO 13: PWM API
+
+--- GPIO CLEANUP ---
+[OK] GPIO resources released
+
+============================================================
+RESULT: PASS
+Motor driver and motors were not tested.
+PWM waveform was not independently measured.
+============================================================

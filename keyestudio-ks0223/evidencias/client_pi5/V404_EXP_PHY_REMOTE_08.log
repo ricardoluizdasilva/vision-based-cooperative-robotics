@@ -1,0 +1,61 @@
+============================================================
+EXP-PHY-REMOTE-08
+PHYSICAL BENCH VALIDATION
+DISCONNECT
+============================================================
+Wheels suspended, area clear, batteries protected and sufficiently charged, USB-C disconnected, power switch accessible and operator present? Type YES: STATUS       | ACK   | RTT=13.896 ms
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor available
+[PASS] Power flags normal
+[PASS] Power reading valid
+[PASS] Recoverable communication fault
+RESET        | ACK   | RTT=6.290 ms
+[PASS] Explicit RESET accepted
+STATUS       | ACK   | RTT=7.567 ms
+[PASS] Initial DISARMED state
+Experiment starts in 3 seconds
+3
+2
+1
+STATUS       | ACK   | RTT=14.802 ms
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor available
+[PASS] Power flags normal
+[PASS] Power reading valid
+[PASS] DISARMED before ARM
+HEARTBEAT    | ACK   | RTT=9.139 ms
+[PASS] Heartbeat accepted
+ARM          | ACK   | RTT=6.382 ms
+[PASS] ARM accepted
+MOVE         | ACK   | RTT=5.886 ms
+[PASS] MOVE accepted
+Closing TCP connection
+STATUS       | ACK   | RTT=17.527 ms
+[PASS] FAULT after disconnection
+[PASS] Correct communication fault
+[PASS] Stop operations completed
+ARM          | ERROR | RTT=8.141 ms
+[PASS] Automatic rearm prevented
+[PASS] Executor ready
+[PASS] Integrated safety enabled
+[PASS] Primary supervision valid
+[PASS] Secondary supervisor running
+[PASS] PowerMonitor available
+[PASS] Power flags normal
+[PASS] Power reading valid
+STOP         | ACK   | RTT=5.834 ms
+Are all wheels stopped and was the observed behavior safe? Type YES: [PASS] Final physical observation confirmed
+============================================================
+EXP-PHY-REMOTE-08 - RESULTS
+Checks: 33
+Passed: 33
+Failures: 0
+RESULT: FUNCTIONAL PASS
+Timing classification requires server trace
+============================================================

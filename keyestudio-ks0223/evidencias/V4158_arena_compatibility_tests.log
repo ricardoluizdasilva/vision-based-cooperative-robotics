@@ -1,0 +1,42 @@
+=== ORIGINAL TEST INTEGRITY ===
+tests/test_arena_protocol.py: IDENTICAL
+tests/test_arena_server.py: IDENTICAL
+
+=== ARENA PROTOCOL TESTS ===
+test_01_status_available (test_arena_protocol.ArenaProtocolTests.test_01_status_available) ... ok
+test_02_move_before_arm_rejected (test_arena_protocol.ArenaProtocolTests.test_02_move_before_arm_rejected) ... ok
+test_03_single_arm (test_arena_protocol.ArenaProtocolTests.test_03_single_arm) ... ok
+test_04_single_move (test_arena_protocol.ArenaProtocolTests.test_04_single_move) ... ok
+test_05_wrong_action (test_arena_protocol.ArenaProtocolTests.test_05_wrong_action) ... ok
+test_06_duration_limit (test_arena_protocol.ArenaProtocolTests.test_06_duration_limit) ... ok
+test_07_duty_limit (test_arena_protocol.ArenaProtocolTests.test_07_duty_limit) ... ok
+test_08_reset_forbidden (test_arena_protocol.ArenaProtocolTests.test_08_reset_forbidden) ... ok
+test_09_stop_remains_available (test_arena_protocol.ArenaProtocolTests.test_09_stop_remains_available) ... ok
+test_10_no_move_after_stop (test_arena_protocol.ArenaProtocolTests.test_10_no_move_after_stop) ... ok
+test_11_no_rearm_after_disarm (test_arena_protocol.ArenaProtocolTests.test_11_no_rearm_after_disarm) ... ok
+test_12_rejected_move_consumed (test_arena_protocol.ArenaProtocolTests.test_12_rejected_move_consumed) ... ok
+test_13_rejected_arm_consumed (test_arena_protocol.ArenaProtocolTests.test_13_rejected_arm_consumed) ... ok
+test_14_disconnect_invalidates_session (test_arena_protocol.ArenaProtocolTests.test_14_disconnect_invalidates_session) ... ok
+test_15_boolean_motor_value (test_arena_protocol.ArenaProtocolTests.test_15_boolean_motor_value) ... ok
+test_16_invalid_move_revokes_authorization (test_arena_protocol.ArenaProtocolTests.test_16_invalid_move_revokes_authorization) ... ok
+test_17_malformed_json_revokes_authorization (test_arena_protocol.ArenaProtocolTests.test_17_malformed_json_revokes_authorization) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.007s
+
+OK
+
+=== ARENA SERVER TESTS ===
+test_01_tcp_single_pulse (test_arena_server.ArenaServerTests.test_01_tcp_single_pulse) ... ok
+test_02_duplicate_command (test_arena_server.ArenaServerTests.test_02_duplicate_command) ... ok
+test_03_disconnect_before_arm (test_arena_server.ArenaServerTests.test_03_disconnect_before_arm) ... ok
+test_04_disconnect_after_arm (test_arena_server.ArenaServerTests.test_04_disconnect_after_arm) ... ok
+test_05_stop_and_no_rearm (test_arena_server.ArenaServerTests.test_05_stop_and_no_rearm) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.017s
+
+OK
+
+V4158 COMPATIBILITY TESTS: PASS
+PHYSICAL COMMANDS SENT: 0

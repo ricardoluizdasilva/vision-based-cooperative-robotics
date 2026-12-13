@@ -1,0 +1,225 @@
+{
+  "experiment": "V422_CONSTRAINED_HOMOGRAPHY",
+  "step": "355.74.5",
+  "comparison_sha256": "ed4c5a2b45b5006726557b717e18833a828903d7b928b72ae59277f56abdf80a",
+  "validation_sha256": "c86c9d05c3932b6ed588b0ffebf2ace24c4801e76c6306ddd466a68e307badf4",
+  "training": [
+    "A01",
+    "A02",
+    "A03",
+    "A04"
+  ],
+  "position_limit_cm": 2.0,
+  "heading_limit_deg": 5.0,
+  "marker_size_limit_percent": 5.0,
+  "physical_marker_dimensions_pending": true,
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "base_model": "ELEVATED_A",
+      "candidate_homography": [
+        [
+          0.08382036392884759,
+          0.030833009178267475,
+          -121.79400340235614
+        ],
+        [
+          0.0032457239049839895,
+          -0.09292738201589981,
+          210.16612802402233
+        ],
+        [
+          4.633650605442489e-06,
+          0.0005927845259115033,
+          1.0
+        ]
+      ],
+      "candidate_heading_offset_deg": -92.78906654080049,
+      "nominal_marker_size_cm": 10.0,
+      "training_results": {
+        "P1": {
+          "position_rmse_cm": 0.09348739331868629,
+          "position_max_cm": 0.09539232959426272,
+          "heading_max_deg": 1.0728390081177395,
+          "marker_size_max_error_percent": 2.328679719885418,
+          "marker_size_failed_frames": 0
+        },
+        "P2": {
+          "position_rmse_cm": 0.048493404063404626,
+          "position_max_cm": 0.05231629117342038,
+          "heading_max_deg": 1.0606618909709482,
+          "marker_size_max_error_percent": 2.632041235117877,
+          "marker_size_failed_frames": 0
+        },
+        "P3": {
+          "position_rmse_cm": 0.07858737367527198,
+          "position_max_cm": 0.08689710521379301,
+          "heading_max_deg": 0.22556050637024327,
+          "marker_size_max_error_percent": 3.200416632716796,
+          "marker_size_failed_frames": 0
+        },
+        "P4": {
+          "position_rmse_cm": 0.1514267666867317,
+          "position_max_cm": 0.15695353328046596,
+          "heading_max_deg": 0.2331751405513387,
+          "marker_size_max_error_percent": 2.9541800937307183,
+          "marker_size_failed_frames": 0
+        }
+      },
+      "p5_screening": {
+        "position_rmse_cm": 1.1661075194110597,
+        "position_max_cm": 1.1729004983728875,
+        "heading_max_deg": 0.4437632722538183,
+        "marker_size_max_error_percent": 1.8295340607001664,
+        "marker_size_failed_frames": 0
+      },
+      "q_validation": {
+        "V01": {
+          "position_rmse_cm": 1.8180068337114343,
+          "position_max_cm": 1.8216349016834503,
+          "heading_max_deg": 3.9901799431978304,
+          "marker_size_max_error_percent": 6.840139531321421,
+          "marker_size_failed_frames": 10
+        },
+        "V02": {
+          "position_rmse_cm": 0.9652406202180237,
+          "position_max_cm": 0.9673593747227276,
+          "heading_max_deg": 1.2698639415119146,
+          "marker_size_max_error_percent": 9.465351920620858,
+          "marker_size_failed_frames": 10
+        },
+        "V03": {
+          "position_rmse_cm": 0.94099908410122,
+          "position_max_cm": 0.9498386572805768,
+          "heading_max_deg": 3.8710968232951473,
+          "marker_size_max_error_percent": 6.168816605623095,
+          "marker_size_failed_frames": 10
+        },
+        "V04": {
+          "position_rmse_cm": 0.8010718424076307,
+          "position_max_cm": 0.8042078313694094,
+          "heading_max_deg": 2.5489011445177994,
+          "marker_size_max_error_percent": 7.325706605666893,
+          "marker_size_failed_frames": 10
+        }
+      },
+      "v04_physical_position": null,
+      "summary": {
+        "position_max_cm": 1.8216349016834503,
+        "heading_max_deg": 3.9901799431978304,
+        "marker_size_max_error_percent": 9.465351920620858
+      },
+      "static_metrics_pass": false
+    },
+    "1": {
+      "name": "Keyestudio",
+      "base_model": "ELEVATED_RAW",
+      "candidate_homography": [
+        [
+          0.06766902512474628,
+          0.02735905454383181,
+          -89.09226192946882
+        ],
+        [
+          0.004499961165576424,
+          -0.08089754601252072,
+          163.31850409748992
+        ],
+        [
+          -5.935590374378855e-06,
+          0.0005449400924184902,
+          1.0
+        ]
+      ],
+      "candidate_heading_offset_deg": -177.3147422435378,
+      "nominal_marker_size_cm": 10.5,
+      "training_results": {
+        "P2": {
+          "position_rmse_cm": 0.11720013785809517,
+          "position_max_cm": 0.11872074722324213,
+          "heading_max_deg": 1.1242983110250862,
+          "marker_size_max_error_percent": 6.139752374547003,
+          "marker_size_failed_frames": 10
+        },
+        "P3": {
+          "position_rmse_cm": 0.022276941880923974,
+          "position_max_cm": 0.025143745799895492,
+          "heading_max_deg": 0.4938780385497239,
+          "marker_size_max_error_percent": 10.774766084183419,
+          "marker_size_failed_frames": 10
+        },
+        "P4": {
+          "position_rmse_cm": 0.22331271914102782,
+          "position_max_cm": 0.22668839043485742,
+          "heading_max_deg": 0.6192227849717256,
+          "marker_size_max_error_percent": 11.904999814068319,
+          "marker_size_failed_frames": 10
+        },
+        "P1": {
+          "position_rmse_cm": 0.09292904727655286,
+          "position_max_cm": 0.09770549939209626,
+          "heading_max_deg": 1.0064084967272038,
+          "marker_size_max_error_percent": 7.536838615841779,
+          "marker_size_failed_frames": 10
+        }
+      },
+      "p5_screening": {
+        "position_rmse_cm": 0.8245467941592358,
+        "position_max_cm": 0.8298415701220978,
+        "heading_max_deg": 2.2605997979381414,
+        "marker_size_max_error_percent": 8.762917179274353,
+        "marker_size_failed_frames": 10
+      },
+      "q_validation": {
+        "V01": {
+          "position_rmse_cm": 1.2332543177147253,
+          "position_max_cm": 1.2382206185362503,
+          "heading_max_deg": 5.230491996117621,
+          "marker_size_max_error_percent": 12.71353238792614,
+          "marker_size_failed_frames": 10
+        },
+        "V02": {
+          "position_rmse_cm": 0.8095903052658953,
+          "position_max_cm": 0.8145856386703325,
+          "heading_max_deg": 0.4660977805027642,
+          "marker_size_max_error_percent": 10.93619213356478,
+          "marker_size_failed_frames": 10
+        },
+        "V03": {
+          "position_rmse_cm": 1.7265032890035588,
+          "position_max_cm": 1.7306563499632124,
+          "heading_max_deg": 2.761601122488173,
+          "marker_size_max_error_percent": 2.4054349329509783,
+          "marker_size_failed_frames": 0
+        },
+        "V04": {
+          "position_rmse_cm": 2.318833064814775,
+          "position_max_cm": 2.32267547445437,
+          "heading_max_deg": 4.196384578757488,
+          "marker_size_max_error_percent": 3.4428277284132003,
+          "marker_size_failed_frames": 0
+        }
+      },
+      "v04_physical_position": {
+        "position_rmse_cm": 2.8794214509903644,
+        "position_max_cm": 2.8824873062026515,
+        "heading_max_deg": 4.196384578757488,
+        "marker_size_max_error_percent": 3.4428277284132003,
+        "marker_size_failed_frames": 0
+      },
+      "summary": {
+        "position_max_cm": 2.8824873062026515,
+        "heading_max_deg": 5.230491996117621,
+        "marker_size_max_error_percent": 12.71353238792614
+      },
+      "static_metrics_pass": false
+    }
+  },
+  "candidate_only": true,
+  "existing_models_replaced": false,
+  "fresh_holdout_validation_pending": true,
+  "historical_baseline_alert": true,
+  "safety_limits_modified": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

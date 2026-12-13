@@ -1,0 +1,103 @@
+============================================================
+MOVEMENT TRACE ANALYSIS
+============================================================
+
+--- Movement 1 ---
+{
+  "trace_id": "f80a62f9ec404b31b5f42823dab54e0f",
+  "left": 30,
+  "right": 30,
+  "duration_ms": 100,
+  "accepted_ns": 3931343948608,
+  "pwm_first_on_ns": 3931364758296,
+  "pwm_all_on_ns": 3931365010404,
+  "cancel_requested_ns": 3931445821829,
+  "cancel_reason": "SUPERVISION_OR_DEADLINE",
+  "pwm_all_zero_ns": 3931446290750,
+  "stop_completed_ns": 3931446303046,
+  "stop_confirmed_ns": 3931446340360,
+  "activation_latency_ms": 20.809688,
+  "pwm_setup_ms": 0.252108,
+  "pwm_active_interval_ms": 81.532454,
+  "cancel_to_pwm_zero_ms": 0.468921,
+  "cancel_to_stop_ms": 0.481217,
+  "cancel_to_confirmed_ms": 0.518531,
+  "total_execution_ms": 102.391752
+}
+Classification: SUPERVISION_OR_DEADLINE_STOP
+
+--- Movement 2 ---
+{
+  "trace_id": "c79c742499ab4e9e8ca5d339cae7b474",
+  "left": 30,
+  "right": 30,
+  "duration_ms": 100,
+  "accepted_ns": 3931549240033,
+  "pwm_first_on_ns": 3931569705557,
+  "pwm_all_on_ns": 3931569943722,
+  "cancel_requested_ns": 3931589448997,
+  "cancel_reason": "EXPLICIT_STOP",
+  "pwm_all_zero_ns": 3931590172638,
+  "stop_completed_ns": 3931590182526,
+  "stop_confirmed_ns": 3931590215137,
+  "activation_latency_ms": 20.465524,
+  "pwm_setup_ms": 0.238165,
+  "pwm_active_interval_ms": 20.467081,
+  "cancel_to_pwm_zero_ms": 0.723641,
+  "cancel_to_stop_ms": 0.733529,
+  "cancel_to_confirmed_ms": 0.76614,
+  "total_execution_ms": 40.975104
+}
+Classification: EARLY_CANCELLATION_OBSERVED
+
+--- Movement 3 ---
+{
+  "trace_id": "a90e7cafe31b4ca898b111f68f890c41",
+  "left": 30,
+  "right": 30,
+  "duration_ms": 100,
+  "accepted_ns": 3931693257197,
+  "pwm_first_on_ns": 3931713756444,
+  "pwm_all_on_ns": 3931713988163,
+  "cancel_requested_ns": 3931733449736,
+  "cancel_reason": "COMMUNICATION_LOST",
+  "pwm_all_zero_ns": 3931733902286,
+  "stop_completed_ns": 3931733911416,
+  "stop_confirmed_ns": 3931733933101,
+  "activation_latency_ms": 20.499247,
+  "pwm_setup_ms": 0.231719,
+  "pwm_active_interval_ms": 20.145842,
+  "cancel_to_pwm_zero_ms": 0.45255,
+  "cancel_to_stop_ms": 0.46168,
+  "cancel_to_confirmed_ms": 0.483365,
+  "total_execution_ms": 40.675904
+}
+Classification: EARLY_CANCELLATION_OBSERVED
+
+--- Movement 4 ---
+{
+  "trace_id": "5d63189bcfc946caba2b85c7d89da4e4",
+  "left": 30,
+  "right": 30,
+  "duration_ms": 100,
+  "accepted_ns": 3931837267973,
+  "pwm_first_on_ns": null,
+  "pwm_all_on_ns": null,
+  "cancel_requested_ns": 3931837392934,
+  "cancel_reason": "EXPLICIT_STOP",
+  "pwm_all_zero_ns": null,
+  "stop_completed_ns": null,
+  "stop_confirmed_ns": 3931837680913,
+  "activation_latency_ms": null,
+  "pwm_setup_ms": null,
+  "pwm_active_interval_ms": null,
+  "cancel_to_pwm_zero_ms": null,
+  "cancel_to_stop_ms": null,
+  "cancel_to_confirmed_ms": 0.287979,
+  "total_execution_ms": 0.41294
+}
+Classification: CANCELLED_BEFORE_PWM
+
+============================================================
+Movement traces found: 4
+============================================================

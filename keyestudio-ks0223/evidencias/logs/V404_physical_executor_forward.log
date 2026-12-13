@@ -1,0 +1,37 @@
+2026-12-04 23:18:44,479 | INFO | MainThread | ============================================================
+2026-12-04 23:18:44,480 | INFO | MainThread | V404.11.1 - PHYSICAL EXECUTOR TEST
+2026-12-04 23:18:44,480 | INFO | MainThread | PHYSICAL GPIO ENABLED
+2026-12-04 23:18:44,480 | INFO | MainThread | TCP communication disabled
+2026-12-04 23:18:44,480 | INFO | MainThread | Movement: forward
+2026-12-04 23:18:44,480 | INFO | MainThread | ============================================================
+2026-12-04 23:18:44,482 | INFO | MainThread | [PASS] Initial power status
+Wheels suspended, area clear and power switch accessible? Type YES: 2026-12-04 23:18:46,949 | INFO | MainThread | [PASS] Initial DISARMED state
+2026-12-04 23:18:46,949 | INFO | MainThread | [PASS] MOVE without ARM rejected
+2026-12-04 23:18:46,950 | INFO | MainThread | Test starts in 3 seconds
+2026-12-04 23:18:46,950 | INFO | MainThread | 3
+2026-12-04 23:18:47,950 | INFO | MainThread | 2
+2026-12-04 23:18:48,950 | INFO | MainThread | 1
+2026-12-04 23:18:49,955 | INFO | MainThread | [PASS] Power status before test
+2026-12-04 23:18:49,955 | INFO | MainThread | [PASS] Heartbeat accepted
+2026-12-04 23:18:49,955 | INFO | MainThread | [PASS] ARM accepted
+2026-12-04 23:18:49,956 | INFO | MainThread | [PASS] Forward MOVE accepted
+2026-12-04 23:18:50,065 | INFO | MainThread | [PASS] Movement operations completed
+2026-12-04 23:18:50,065 | INFO | MainThread | [PASS] Explicit STOP accepted
+2026-12-04 23:18:50,071 | INFO | MainThread | [PASS] DISARM accepted
+2026-12-04 23:18:50,075 | ERROR | MainThread | Physical test failure
+Traceback (most recent call last):
+  File "/home/madrlds/projetos/robotica/keyestudio/scripts/test_physical_executor.py", line 199, in main
+    require(
+    ~~~~~~~^
+        power_status() == "throttled=0x0",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "Power status after test",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/madrlds/projetos/robotica/keyestudio/scripts/test_physical_executor.py", line 35, in require
+    raise RuntimeError(description)
+RuntimeError: Power status after test
+2026-12-04 23:18:50,084 | INFO | MainThread | Final watchdog status: {'running': False, 'interval_ms': 10.0, 'cycles': 311, 'overruns': 0, 'max_cycle_ms': 0.0724990004528081, 'last_error': None}
+2026-12-04 23:18:50,085 | INFO | MainThread | RESULT: FAIL
+2026-12-04 23:18:50,085 | INFO | MainThread | Physical validation requires observation

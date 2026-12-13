@@ -1,0 +1,64 @@
+{
+    "status": "experimental_object_detection",
+    "model": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/modelos/yolo/yolov8n.pt",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T154644_356111Z/iteracao_014/tentativa_01/arena.jpg",
+    "device": "cpu",
+    "image_resolution_px": [
+        4056,
+        3040
+    ],
+    "inference_image_size": 1600,
+    "processing_time_s": 5.133267886001704,
+    "total_objects": 2,
+    "target_class": "cup",
+    "target_classes": [
+        "cup"
+    ],
+    "target_detected": true,
+    "target_count": 1,
+    "objects": [
+        {
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.9045542478561401,
+            "bounding_box_px": [
+                2151.9654541015625,
+                2116.5921630859375,
+                2384.6796875,
+                2452.2005615234375
+            ],
+            "center_px": [
+                2268.3225708007812,
+                2284.3963623046875
+            ],
+            "ground_reference_px": [
+                2268.3225708007812,
+                2452.2005615234375
+            ],
+            "is_target": true
+        },
+        {
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.7116740942001343,
+            "bounding_box_px": [
+                2198.75048828125,
+                1445.2675476074219,
+                2332.18359375,
+                1739.7214965820312
+            ],
+            "center_px": [
+                2265.467041015625,
+                1592.4945220947266
+            ],
+            "ground_reference_px": [
+                2265.467041015625,
+                1739.7214965820312
+            ],
+            "is_target": false
+        }
+    ],
+    "ground_reference_validated": false,
+    "motores_acionados": false,
+    "autorizacao_fisica": false
+}

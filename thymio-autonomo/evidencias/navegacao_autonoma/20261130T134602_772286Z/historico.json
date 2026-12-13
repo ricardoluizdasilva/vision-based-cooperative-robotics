@@ -1,0 +1,64 @@
+[
+    {
+        "status": "simulation_only",
+        "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T134602_772286Z/iteracao_001/tentativa_01/arena.jpg",
+        "decisao": {
+            "status": "simulation_only",
+            "robot_position_cm": [
+                23.04651126076367,
+                48.76071123664748
+            ],
+            "robot_heading_deg": -65.80957116972913,
+            "target_class": "cup",
+            "target_confidence": 0.30037328600883484,
+            "target_position_cm": [
+                35.17657998259884,
+                9.048004991994453
+            ],
+            "delta_x_cm": 12.130068721835169,
+            "delta_y_cm": -39.71270624465303,
+            "distance_to_target_cm": 41.52394013663139,
+            "target_heading_deg": -73.0149424241286,
+            "heading_error_deg": -7.205371254399495,
+            "stop_distance_cm": 22.0,
+            "angle_tolerance_deg": 10.0,
+            "decision": "MOVE_FORWARD",
+            "impulse": {
+                "motor_esquerdo": 200,
+                "motor_direito": 200,
+                "duracao_s": 0.5
+            },
+            "motores_acionados": false,
+            "autorizacao_fisica": false
+        },
+        "verificacao": {
+            "centro_inicial_cm": [
+                23.04651126076367,
+                48.76071123664748
+            ],
+            "centro_previsto_cm": [
+                26.11979120996822,
+                41.91929688332716
+            ],
+            "deslocamento_previsto_cm": 7.5,
+            "seguranca": {
+                "status": "simulation_only",
+                "geometria_aceite": false,
+                "autorizacao_fisica": false,
+                "raio_total_cm": 15.0,
+                "motivos": [
+                    "inicio: envolvente fora da zona permitida"
+                ],
+                "aviso": "Margem hipotética; não garante segurança física nem deteção de obstáculos."
+            }
+        },
+        "tempo_percecao_s": 10.453964973999973,
+        "comando_final": "STOP_SECURITY",
+        "motores_acionados": false,
+        "autorizacao_fisica": false,
+        "tentativa_percecao": 1,
+        "iteracao": 1,
+        "impulso_solicitado": false,
+        "impulso_concluido": false
+    }
+]

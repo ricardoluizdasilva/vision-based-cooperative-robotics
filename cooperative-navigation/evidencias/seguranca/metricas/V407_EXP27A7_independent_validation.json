@@ -1,0 +1,157 @@
+{
+  "experiment": "EXP27A.7",
+  "version": "V407.2",
+  "method": "INDEPENDENT_INTERMEDIATE_HEADINGS",
+  "navigation_authorized": false,
+  "orientations": {
+    "45": {
+      "source": "evidencias/seguranca/orientacoes/EXP27A7/orientation_45.jsonl",
+      "frames": 30,
+      "valid_frames": 21,
+      "availability": 1.0,
+      "reasons": {
+        "HOMOGRAPHY_INITIALIZING": 9,
+        "ESTIMATE_AVAILABLE": 21
+      },
+      "robots": {
+        "0": {
+          "mean_heading_deg": 32.13553538289941,
+          "signed_error_deg": -12.864464617100595,
+          "mae_deg": 12.864464617151574,
+          "max_error_deg": 12.900785772392794
+        },
+        "1": {
+          "mean_heading_deg": 37.57512581469418,
+          "signed_error_deg": -7.424874185305811,
+          "mae_deg": 7.4248741852678215,
+          "max_error_deg": 7.444448477220703
+        }
+      }
+    },
+    "135": {
+      "source": "evidencias/seguranca/orientacoes/EXP27A7/orientation_135.jsonl",
+      "frames": 30,
+      "valid_frames": 21,
+      "availability": 1.0,
+      "reasons": {
+        "HOMOGRAPHY_INITIALIZING": 9,
+        "ESTIMATE_AVAILABLE": 21
+      },
+      "robots": {
+        "0": {
+          "mean_heading_deg": 127.51593042523321,
+          "signed_error_deg": -7.4840695747668065,
+          "mae_deg": 7.484069574739738,
+          "max_error_deg": 7.513703803844805
+        },
+        "1": {
+          "mean_heading_deg": 133.29548057440374,
+          "signed_error_deg": -1.70451942559626,
+          "mae_deg": 1.704519425349033,
+          "max_error_deg": 1.7323535092116344
+        }
+      }
+    },
+    "225": {
+      "source": "evidencias/seguranca/orientacoes/EXP27A7/orientation_225.jsonl",
+      "frames": 30,
+      "valid_frames": 21,
+      "availability": 1.0,
+      "reasons": {
+        "HOMOGRAPHY_INITIALIZING": 9,
+        "ESTIMATE_AVAILABLE": 21
+      },
+      "robots": {
+        "0": {
+          "mean_heading_deg": 221.65598005567796,
+          "signed_error_deg": -3.344019944322042,
+          "mae_deg": 3.3440199442708587,
+          "max_error_deg": 3.3680369608901515
+        },
+        "1": {
+          "mean_heading_deg": 227.2392943474989,
+          "signed_error_deg": 2.2392943474989124,
+          "mae_deg": 2.239294346904348,
+          "max_error_deg": 2.3240375204304087
+        }
+      }
+    },
+    "315": {
+      "source": "evidencias/seguranca/orientacoes/EXP27A7/orientation_315.jsonl",
+      "frames": 30,
+      "valid_frames": 21,
+      "availability": 1.0,
+      "reasons": {
+        "HOMOGRAPHY_INITIALIZING": 9,
+        "ESTIMATE_AVAILABLE": 21
+      },
+      "robots": {
+        "0": {
+          "mean_heading_deg": 304.17077864693886,
+          "signed_error_deg": -10.829221353061143,
+          "mae_deg": 10.82922135317368,
+          "max_error_deg": 10.877062784774012
+        },
+        "1": {
+          "mean_heading_deg": 310.7325119995801,
+          "signed_error_deg": -4.267488000419917,
+          "mae_deg": 4.267488000360892,
+          "max_error_deg": 4.286186020102491
+        }
+      }
+    }
+  },
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "coverage": 4,
+      "observations": 84,
+      "bias_deg": -8.630443872333963,
+      "mae_deg": 8.630443872333963,
+      "rmse_deg": 9.353625649234193,
+      "max_error_deg": 12.900785772392794,
+      "result": "FAIL"
+    },
+    "1": {
+      "name": "Keyestudio",
+      "coverage": 4,
+      "observations": 84,
+      "bias_deg": -2.7893968160183498,
+      "mae_deg": 3.9090439894705233,
+      "rmse_deg": 4.507316464777453,
+      "max_error_deg": 7.444448477220703,
+      "result": "PASS"
+    }
+  },
+  "timing": {
+    "sensor_to_publication_raw_difference": {
+      "samples": 84,
+      "min_ms": 282.602902,
+      "mean_ms": 302.9895345595238,
+      "p95_ms": 315.453385,
+      "max_ms": 322.349513
+    },
+    "processing": {
+      "samples": 84,
+      "min_ms": 182.7676929997324,
+      "mean_ms": 190.1735016309712,
+      "p95_ms": 201.41907499964873,
+      "max_ms": 206.48401200014632
+    },
+    "cycle": {
+      "samples": 84,
+      "min_ms": 202.4825709995639,
+      "mean_ms": 269.7090223808746,
+      "p95_ms": 307.1893469996212,
+      "max_ms": 312.02509200011264
+    },
+    "clock_domain_validation_pending": true
+  },
+  "aggregate": {
+    "total_frames": 120,
+    "valid_frames": 84,
+    "operational_frames": 84,
+    "availability": 1.0
+  },
+  "result": "FAIL_ANGULAR_VALIDATION"
+}

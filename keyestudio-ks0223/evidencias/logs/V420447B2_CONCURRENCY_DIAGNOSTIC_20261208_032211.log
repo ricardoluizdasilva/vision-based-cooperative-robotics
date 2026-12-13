@@ -1,0 +1,147 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 3 items
+
+tests/test_autonomous_mission_concurrency.py::test_exp55c_communication_expires_before_action FAILED [ 33%]
+tests/test_autonomous_mission_concurrency.py::test_exp55d_communication_expires_before_completion FAILED [ 66%]
+tests/test_autonomous_mission_concurrency.py::test_exp55e_fault_reason_consistency FAILED [100%]
+
+=================================== FAILURES ===================================
+_______________ test_exp55c_communication_expires_before_action ________________
+
+request = <FixtureRequest for <Function test_exp55c_communication_expires_before_action>>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f88f1c9d0>
+
+    def test_exp55c_communication_expires_before_action(
+        request, monkeypatch
+    ):
+        simulated = request.getfixturevalue("system")
+
+        mission = create_supervised_mission(
+            simulated, request
+        )
+
+        begin_supervised_mission(mission)
+
+        original = mission.check_active_session
+
+        def expire_after_validation():
+
+            result = original()
+
+            assert result[0]
+
+            with mission.supervisor.lock:
+                mission.supervisor.last_heartbeat -= 1.0
+
+            return result
+
+        monkeypatch.setattr(
+            mission,
+            "check_active_session",
+            expire_after_validation,
+        )
+
+        accepted, _ = mission.request_action(
+            "mission-1",
+            "cmd-1",
+            "FORWARD",
+            simulated_perception_valid=True,
+        )
+
+>       assert accepted is False
+E       assert True is False
+
+tests/test_autonomous_mission_concurrency.py:52: AssertionError
+_____________ test_exp55d_communication_expires_before_completion ______________
+
+request = <FixtureRequest for <Function test_exp55d_communication_expires_before_completion>>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89270770>
+
+    def test_exp55d_communication_expires_before_completion(
+        request, monkeypatch
+    ):
+        simulated = request.getfixturevalue("system")
+
+        mission = create_supervised_mission(
+            simulated, request
+        )
+
+        begin_supervised_mission(mission)
+
+        original = mission.check_active_session
+
+        def expire_after_validation():
+
+            result = original()
+
+            assert result[0]
+
+            with mission.supervisor.lock:
+                mission.supervisor.last_heartbeat -= 1.0
+
+            return result
+
+        monkeypatch.setattr(
+            mission,
+            "check_active_session",
+            expire_after_validation,
+        )
+
+        accepted, _ = mission.complete_mission(
+            "mission-1",
+            simulated_goal_verified=True,
+        )
+
+>       assert accepted is False
+E       assert True is False
+
+tests/test_autonomous_mission_concurrency.py:92: AssertionError
+_____________________ test_exp55e_fault_reason_consistency _____________________
+
+request = <FixtureRequest for <Function test_exp55e_fault_reason_consistency>>
+
+    def test_exp55e_fault_reason_consistency(request):
+
+        simulated = request.getfixturevalue("system")
+
+        mission = create_supervised_mission(
+            simulated, request
+        )
+
+        begin_supervised_mission(mission)
+
+        simulated["authorization"].fail(
+            "FIRST_FAULT"
+        )
+
+        mission.supervisor.fail(
+            "SECOND_FAULT"
+        )
+
+        assert (
+            simulated["authorization"].fault_reason
+            == "FIRST_FAULT"
+        )
+
+>       assert (
+            mission.supervisor.fault_reason
+            == "FIRST_FAULT"
+        )
+E       AssertionError: assert 'SECOND_FAULT' == 'FIRST_FAULT'
+E
+E         - FIRST_FAULT
+E         + SECOND_FAULT
+
+tests/test_autonomous_mission_concurrency.py:124: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_autonomous_mission_concurrency.py::test_exp55c_communication_expires_before_action - assert True is False
+FAILED tests/test_autonomous_mission_concurrency.py::test_exp55d_communication_expires_before_completion - assert True is False
+FAILED tests/test_autonomous_mission_concurrency.py::test_exp55e_fault_reason_consistency - AssertionError: assert 'SECOND_FAULT' == 'FIRST_FAULT'
+
+  - FIRST_FAULT
+  + SECOND_FAULT
+============================== 3 failed in 0.30s ===============================

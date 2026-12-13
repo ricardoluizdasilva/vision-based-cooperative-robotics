@@ -1,0 +1,1502 @@
+{
+  "experiment": "EXP66V_R4_ACTION_INTEGRATION_REPLAY",
+  "result": "OFFLINE_INTEGRATION_PASS",
+  "source_sha256": "5e4707300dd1902ee37263e33cb545cbd5dc98554e08da8b47c478120f55489b",
+  "rotation_report_sha256": "2935ba79e00639bceb3ee2f3e098e9fe60d6d1dc535eb594b6b1de455094d027",
+  "scenarios": {
+    "nominal": {
+      "result": "REPLAY_VERIFIED",
+      "error": null,
+      "counts": {
+        "0": 5,
+        "1": 5
+      },
+      "attempts": {
+        "0": 5,
+        "1": 5
+      },
+      "actions": [
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 1,
+          "margin_cm": 3.442341703969416,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-1",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.327446983982952,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401027,
+            "lateral_cm": -0.03533126192658022,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 37.19881862986314,
+            "CORRECTED_CENTER_HYPOTHESIS": 40.650814658929136
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 3,
+          "margin_cm": 3.7934487177127894,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-3",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829486,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131400994,
+            "lateral_cm": -0.03533126192658091,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 35.87996056711914,
+            "CORRECTED_CENTER_HYPOTHESIS": 39.3307221229133
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 5,
+          "margin_cm": 3.6640921910497317,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.424965110045242,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097843,
+            "lateral_cm": -0.05134858392682462,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 48.72846634788282,
+            "CORRECTED_CENTER_HYPOTHESIS": 52.74506933212753
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 7,
+          "margin_cm": 3.6620082145942705,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-7",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.327446983982951,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401016,
+            "lateral_cm": -0.03533126192659265,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 34.56098746636101,
+            "CORRECTED_CENTER_HYPOTHESIS": 38.010509678455136
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 9,
+          "margin_cm": 3.523777184075704,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.4249651100452423,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097845,
+            "lateral_cm": -0.0513485839268252,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 47.283547785090356,
+            "CORRECTED_CENTER_HYPOTHESIS": 51.30240276329163
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 11,
+          "margin_cm": 3.522034810594552,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-11",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.32744698398295,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.326976713140101,
+            "lateral_cm": -0.0353312619265813,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 33.24190118919633,
+            "CORRECTED_CENTER_HYPOTHESIS": 36.69017918891144
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 13,
+          "margin_cm": 3.909078837752919,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-13",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829508,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401013,
+            "lateral_cm": -0.035331261926594096,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 31.9227035973924,
+            "CORRECTED_CENTER_HYPOTHESIS": 35.36973251780559
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 15,
+          "margin_cm": 3.760700437818783,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.42496511004524,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097825,
+            "lateral_cm": -0.05134858392682623,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 45.83507302266828,
+            "CORRECTED_CENTER_HYPOTHESIS": 49.855948301019886
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 17,
+          "margin_cm": 3.2176101552384244,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.424965110045241,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097834,
+            "lateral_cm": -0.051348583926823885,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 44.38312556764354,
+            "CORRECTED_CENTER_HYPOTHESIS": 48.4057893358655
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 19,
+          "margin_cm": 2.701988230993144,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.42496511004524,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097823,
+            "lateral_cm": -0.05134858392682613,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 42.927789127249696,
+            "CORRECTED_CENTER_HYPOTHESIS": 46.95200947195257
+          }
+        }
+      ],
+      "action_counts": {
+        "1:FORWARD": 5,
+        "0:FORWARD": 5
+      },
+      "final_poses": {
+        "0": {
+          "x_cm": 27.827083915091748,
+          "y_cm": 29.874153851319054,
+          "robot_heading_deg": 84.83955611154151,
+          "marker_size_max_error_percent": 3.178141280829916,
+          "marker_sides_cm": [
+            9.80286458075531,
+            10.083113660136851,
+            9.87573976446593,
+            9.682185871917008
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.68125922626699,
+          "y_cm": 40.766638441226824,
+          "robot_heading_deg": 90.62311909118209,
+          "marker_size_max_error_percent": 4.56785376221347,
+          "marker_sides_cm": [
+            10.782106668616361,
+            10.320633553027792,
+            10.979624645032414,
+            10.322103231435307
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "remote_verified": 5,
+      "pending": null,
+      "physical_commands_sent": 0,
+      "navigation_authorized": false,
+      "simulation_only": true,
+      "expected_counts": {
+        "0": 5,
+        "1": 5
+      },
+      "pass": true
+    },
+    "heading_plus_6": {
+      "result": "REPLAY_VERIFIED",
+      "error": null,
+      "counts": {
+        "0": 5,
+        "1": 5
+      },
+      "attempts": {
+        "0": 5,
+        "1": 5
+      },
+      "actions": [
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 1,
+          "margin_cm": 3.225720533681056,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-1",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829532,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.326976713140104,
+            "lateral_cm": -0.03533126192658333,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 36.42602762132241,
+            "CORRECTED_CENTER_HYPOTHESIS": 39.884953495722684
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 3,
+          "margin_cm": 3.327566486708114,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.424965110045243,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097854,
+            "lateral_cm": -0.05134858392682608,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 48.66372646053661,
+            "CORRECTED_CENTER_HYPOTHESIS": 52.62572947701322
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 5,
+          "margin_cm": 3.3182649964273847,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-5",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829548,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401053,
+            "lateral_cm": -0.035331261926593624,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 35.11132772862553,
+            "CORRECTED_CENTER_HYPOTHESIS": 38.56831214288698
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 7,
+          "margin_cm": 3.503440453833492,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-7",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829481,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.326976713140099,
+            "lateral_cm": -0.03533126192659346,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 33.79674929624869,
+            "CORRECTED_CENTER_HYPOTHESIS": 37.251692884466905
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 9,
+          "margin_cm": 3.4075818955891597,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.42496511004524,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.424039637009782,
+            "lateral_cm": -0.05134858392682692,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 47.26534322580271,
+            "CORRECTED_CENTER_HYPOTHESIS": 51.232774678258195
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 11,
+          "margin_cm": 3.4001640120350314,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-11",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829548,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401056,
+            "lateral_cm": -0.03533126192658935,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 32.48230680415063,
+            "CORRECTED_CENTER_HYPOTHESIS": 35.9350997603364
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 13,
+          "margin_cm": 3.265065320741221,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.4249651100452405,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097828,
+            "lateral_cm": -0.05134858392682448,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 45.863404840962914,
+            "CORRECTED_CENTER_HYPOTHESIS": 49.83603600024454
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 15,
+          "margin_cm": 3.257985598989987,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-15",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829495,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401002,
+            "lateral_cm": -0.03533126192658556,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 31.168016726822295,
+            "CORRECTED_CENTER_HYPOTHESIS": 34.61853727670875
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 17,
+          "margin_cm": 3.113766634827093,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.4249651100452414,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097834,
+            "lateral_cm": -0.05134858392682685,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 44.45799213014308,
+            "CORRECTED_CENTER_HYPOTHESIS": 48.43559396732616
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 19,
+          "margin_cm": 2.7414425081599196,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.4249651100452412,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097834,
+            "lateral_cm": -0.05134858392682619,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 43.04918611776982,
+            "CORRECTED_CENTER_HYPOTHESIS": 47.03152931736168
+          }
+        }
+      ],
+      "action_counts": {
+        "1:FORWARD": 5,
+        "0:FORWARD": 5
+      },
+      "final_poses": {
+        "0": {
+          "x_cm": 27.08232629632485,
+          "y_cm": 29.912147778312985,
+          "robot_heading_deg": 90.83955611154151,
+          "marker_size_max_error_percent": 3.178141280829916,
+          "marker_sides_cm": [
+            9.80286458075531,
+            10.083113660136851,
+            9.87573976446593,
+            9.682185871917008
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 71.98708886647279,
+          "y_cm": 40.73873141766464,
+          "robot_heading_deg": 96.62311909118209,
+          "marker_size_max_error_percent": 4.56785376221347,
+          "marker_sides_cm": [
+            10.782106668616361,
+            10.320633553027792,
+            10.979624645032414,
+            10.322103231435307
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "remote_verified": 5,
+      "pending": null,
+      "physical_commands_sent": 0,
+      "navigation_authorized": false,
+      "simulation_only": true,
+      "expected_counts": {
+        "0": 5,
+        "1": 5
+      },
+      "pass": true
+    },
+    "heading_minus_6": {
+      "result": "REPLAY_VERIFIED",
+      "error": null,
+      "counts": {
+        "0": 5,
+        "1": 5
+      },
+      "attempts": {
+        "0": 5,
+        "1": 5
+      },
+      "actions": [
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 1,
+          "margin_cm": 3.442341703969416,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-1",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829512,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.326976713140102,
+            "lateral_cm": -0.035331261926582314,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 37.62190313229961,
+            "CORRECTED_CENTER_HYPOTHESIS": 40.94658799737998
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 3,
+          "margin_cm": 3.386776451165333,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-3",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829515,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.326976713140102,
+            "lateral_cm": -0.035331261926590335,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 36.2961601858817,
+            "CORRECTED_CENTER_HYPOTHESIS": 39.61918873908071
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 5,
+          "margin_cm": 3.482384885366119,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.424965110045242,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097843,
+            "lateral_cm": -0.051348583926827174,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 48.245878379414414,
+            "CORRECTED_CENTER_HYPOTHESIS": 52.272489553998994
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 7,
+          "margin_cm": 3.219284919953723,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-7",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.32744698398295,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401005,
+            "lateral_cm": -0.03533126192659264,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 34.97030161402273,
+            "CORRECTED_CENTER_HYPOTHESIS": 38.2916691651954
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 9,
+          "margin_cm": 3.315645220318504,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.4249651100452407,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097832,
+            "lateral_cm": -0.05134858392682462,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 46.78896315904919,
+            "CORRECTED_CENTER_HYPOTHESIS": 50.815095152242115
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 11,
+          "margin_cm": 3.05023996068806,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-11",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829557,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401065,
+            "lateral_cm": -0.035331261926588364,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 33.64432928804844,
+            "CORRECTED_CENTER_HYPOTHESIS": 36.96403114939413
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 13,
+          "margin_cm": 2.8796418119595732,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-13",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829524,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401031,
+            "lateral_cm": -0.03533126192658216,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 32.31824507944515,
+            "CORRECTED_CENTER_HYPOTHESIS": 35.63627656551422
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "TURN_LEFT",
+          "profile": [
+            -100,
+            100,
+            500
+          ],
+          "frame": 15,
+          "margin_cm": 0.8122242289015693,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 2,
+            "motor_profile": [
+              -100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 0.6121484410888955,
+            "rotation_deg": 16.82461074097114,
+            "longitudinal_cm": -0.05212304682052938,
+            "lateral_cm": 0.6099253248699466,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 46.85722254416722,
+            "CORRECTED_CENTER_HYPOTHESIS": 50.80289296852073
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 17,
+          "margin_cm": 2.9775055289221823,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.4249651100452414,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097836,
+            "lateral_cm": -0.05134858392682727,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 45.47222496183395,
+            "CORRECTED_CENTER_HYPOTHESIS": 49.41761647502471
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 19,
+          "margin_cm": 2.9775055289221823,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command": 5,
+            "motor_profile": [
+              100,
+              100,
+              500
+            ],
+            "ack_persisted": true,
+            "done_persisted": true,
+            "confirmation_method": "PERSISTENT_FIRMWARE_STATE",
+            "phases": [
+              "PENDING",
+              "ACK",
+              "DONE",
+              "DONE"
+            ],
+            "notification_received": false
+          },
+          "metrics": {
+            "translation_cm": 1.4249651100452418,
+            "rotation_deg": -0.4350405309974974,
+            "longitudinal_cm": 1.4240396370097843,
+            "lateral_cm": -0.05134858392682404,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 44.087511854932444,
+            "CORRECTED_CENTER_HYPOTHESIS": 48.03243174575342
+          }
+        }
+      ],
+      "action_counts": {
+        "1:FORWARD": 5,
+        "0:FORWARD": 4,
+        "0:TURN_LEFT": 1
+      },
+      "final_poses": {
+        "0": {
+          "x_cm": 26.806379916914683,
+          "y_cm": 28.476138148225335,
+          "robot_heading_deg": 96.09920738351016,
+          "marker_size_max_error_percent": 3.178141280829916,
+          "marker_sides_cm": [
+            9.80286458075531,
+            10.083113660136851,
+            9.87573976446593,
+            9.682185871917008
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 73.37454392648534,
+          "y_cm": 40.72183202623875,
+          "robot_heading_deg": 84.62311909118209,
+          "marker_size_max_error_percent": 4.56785376221347,
+          "marker_sides_cm": [
+            10.782106668616361,
+            10.320633553027792,
+            10.979624645032414,
+            10.322103231435307
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "remote_verified": 5,
+      "pending": null,
+      "physical_commands_sent": 0,
+      "navigation_authorized": false,
+      "simulation_only": true,
+      "expected_counts": {
+        "0": 5,
+        "1": 5
+      },
+      "pass": true
+    },
+    "missing_persistent": {
+      "result": "VIRTUAL_FAULT_STOP",
+      "error": "PERSISTENT_COMPLETION_TIMEOUT",
+      "counts": {
+        "0": 0,
+        "1": 2
+      },
+      "attempts": {
+        "0": 1,
+        "1": 2
+      },
+      "actions": [
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 1,
+          "margin_cm": 3.442341703969416,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-1",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.327446983982952,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131401027,
+            "lateral_cm": -0.03533126192658022,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 37.19881862986314,
+            "CORRECTED_CENTER_HYPOTHESIS": 40.650814658929136
+          }
+        },
+        {
+          "robot_id": "1",
+          "action": "FORWARD",
+          "profile": [
+            30,
+            30,
+            100
+          ],
+          "frame": 3,
+          "margin_cm": 3.7934487177127894,
+          "result": "VERIFIED_VIRTUAL",
+          "proof": {
+            "command_id": "virtual-3",
+            "action": "FORWARD",
+            "motor_profile": [
+              30,
+              30,
+              100
+            ],
+            "software_stopped": true,
+            "disarmed": true,
+            "simulated": true
+          },
+          "metrics": {
+            "translation_cm": 1.3274469839829486,
+            "rotation_deg": -0.06806890357313478,
+            "longitudinal_cm": 1.3269767131400994,
+            "lateral_cm": -0.03533126192658091,
+            "peer_translation_cm": 0.0,
+            "peer_rotation_deg": 0.0
+          },
+          "gaps": {
+            "RAW_CONTACT_HYPOTHESIS": 35.87996056711914,
+            "CORRECTED_CENTER_HYPOTHESIS": 39.3307221229133
+          }
+        },
+        {
+          "robot_id": "0",
+          "action": "FORWARD",
+          "profile": [
+            100,
+            100,
+            500
+          ],
+          "frame": 5,
+          "margin_cm": 3.6640921910497317,
+          "result": "PENDING"
+        }
+      ],
+      "action_counts": {
+        "1:FORWARD": 2
+      },
+      "final_poses": {
+        "0": {
+          "x_cm": 27.09222144857092,
+          "y_cm": 22.787739853356904,
+          "robot_heading_deg": 87.014758766529,
+          "marker_size_max_error_percent": 3.178141280829916,
+          "marker_sides_cm": [
+            9.80286458075531,
+            10.083113660136851,
+            9.87573976446593,
+            9.682185871917008
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        },
+        "1": {
+          "x_cm": 72.62802665397959,
+          "y_cm": 36.784655162953335,
+          "robot_heading_deg": 90.82732580190154,
+          "marker_size_max_error_percent": 4.56785376221347,
+          "marker_sides_cm": [
+            10.782106668616361,
+            10.320633553027792,
+            10.979624645032414,
+            10.322103231435307
+          ],
+          "inside_arena": true,
+          "position_reference": "marker_center",
+          "model": "M4_DIRECT_RAW_HEIGHT"
+        }
+      },
+      "remote_verified": 2,
+      "pending": "0",
+      "physical_commands_sent": 0,
+      "navigation_authorized": false,
+      "simulation_only": true,
+      "pass": true
+    }
+  },
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "simulation_only": true,
+  "continuous_bounds_certified": false
+}

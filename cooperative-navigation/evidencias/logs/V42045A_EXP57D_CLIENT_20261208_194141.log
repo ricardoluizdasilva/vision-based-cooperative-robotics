@@ -1,0 +1,28 @@
+MODE: LIVE PERCEPTION + SIMULATION ONLY
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_live_distributed_v420.py", line 127, in <module>
+    main()
+    ~~~~^^
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_live_distributed_v420.py", line 89, in main
+    report = runner.run(
+        mission_id=args.mission_id
+    )
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_live_runner.py", line 85, in run
+    self.session.connect()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_session.py", line 96, in connect
+    response = self.client.connect()
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_client.py", line 127, in connect
+    self.request("PING")
+    ~~~~~~~~~~~~^^^^^^^^
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_client.py", line 222, in request
+    raw = self._read_frame(deadline)
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_client.py", line 181, in _read_frame
+    chunk = self.connection.recv(
+        self.MAX_MESSAGE_SIZE + 1
+        - len(self.buffer)
+    )
+TimeoutError: timed out
+CLIENT EXIT CODE: 1

@@ -1,0 +1,25 @@
+[7:14:16.035044852] [229879]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[7:14:16.047637782] [229882]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[7:14:16.060203231] [229882]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx500.json
+[7:14:16.069730661] [229882]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a' for pipeline handler rpi/pisp
+[7:14:16.069771198] [229882]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_D0
+WARNING: Capture will not make use of temporal denoise
+         Consider using the --zsl option for best results, for example:
+         rpicam-still --zsl -o /dados/projetos/robotica/cooperative-navigation/calibration/intrinsics/additional_training/training_29_attempt_01.jpg
+[7:14:16.107968934] [229882]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[7:14:16.108021249] [229882]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+Mode selection for 2028:1520:12:P
+    SRGGB10_CSI2P,2028x1520/0 - Score: 1000
+    SRGGB10_CSI2P,4056x3040/0 - Score: 1887
+Stream configuration adjusted
+[7:14:16.108215786] [229879]  INFO Camera camera.cpp:1216 configuring streams: (0) 2028x1520-YUV420/sYCC (1) 2028x1520-RGGB_PISP_COMP1/RAW
+[7:14:16.108322120] [229882]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 2028x1520-SRGGB10_1X10/RAW - Selected CFE format: 2028x1520-PC1R/RAW
+[7:14:18.149403637] [229882]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[7:14:18.149454229] [229882]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+Mode selection for 4056:3040:12:P
+    SRGGB10_CSI2P,2028x1520/0 - Score: 8096
+    SRGGB10_CSI2P,4056x3040/0 - Score: 1000
+Stream configuration adjusted
+[7:14:18.149661729] [229879]  INFO Camera camera.cpp:1216 configuring streams: (0) 4056x3040-YUV420/sYCC (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[7:14:18.151798063] [229882]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+Still capture image received

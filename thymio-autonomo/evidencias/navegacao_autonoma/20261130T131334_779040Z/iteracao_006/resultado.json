@@ -1,0 +1,83 @@
+{
+    "status": "simulation_only",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T131334_779040Z/iteracao_006/tentativa_01/arena.jpg",
+    "decisao": {
+        "status": "simulation_only",
+        "robot_position_cm": [
+            24.17428487165672,
+            37.38857843811503
+        ],
+        "robot_heading_deg": -64.33099349318738,
+        "target_class": "cup",
+        "target_confidence": 0.6143085360527039,
+        "target_position_cm": [
+            39.575917193432346,
+            10.552601004709906
+        ],
+        "delta_x_cm": 15.401632321775626,
+        "delta_y_cm": -26.835977433405127,
+        "distance_to_target_cm": 30.941557216491105,
+        "target_heading_deg": -60.14773929591592,
+        "heading_error_deg": 4.183254197271452,
+        "stop_distance_cm": 22.0,
+        "angle_tolerance_deg": 10.0,
+        "decision": "MOVE_FORWARD",
+        "impulse": {
+            "motor_esquerdo": 100,
+            "motor_direito": 100,
+            "duracao_s": 0.5
+        },
+        "motores_acionados": false,
+        "autorizacao_fisica": false
+    },
+    "verificacao": {
+        "centro_inicial_cm": [
+            24.17428487165672,
+            37.38857843811503
+        ],
+        "centro_previsto_cm": [
+            24.867359421911157,
+            35.946480082319006
+        ],
+        "seguranca": {
+            "status": "simulation_only",
+            "geometria_aceite": true,
+            "autorizacao_fisica": false,
+            "raio_total_cm": 15.0,
+            "motivos": [],
+            "aviso": "Margem hipotética; não garante segurança física nem deteção de obstáculos."
+        }
+    },
+    "tempo_percecao_s": 10.553396448998683,
+    "comando_final": "MOVE_FORWARD",
+    "motores_acionados": true,
+    "autorizacao_fisica": false,
+    "tentativa_percecao": 1,
+    "iteracao": 6,
+    "impulso_solicitado": true,
+    "impulso_concluido": true,
+    "comunicacao": {
+        "node_id": 58360,
+        "communication_ok": true,
+        "last_message_age_s": 0.25765204429626465
+    },
+    "watchdog": {
+        "sequence": 6,
+        "command": 1,
+        "ack_received": true,
+        "done_received": true,
+        "ack_latency_s": 0.0342717570001696,
+        "ack_to_done_s": 0.5040086990011332,
+        "final_state": {
+            "left_target": 0,
+            "right_target": 0,
+            "left_speed": 0,
+            "right_speed": 0,
+            "timer_period": [
+                0,
+                50
+            ],
+            "button_center": 0
+        }
+    }
+}

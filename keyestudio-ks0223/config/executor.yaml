@@ -1,0 +1,24 @@
+version: V404
+
+robot:
+  id: keyestudio
+
+executor:
+  initial_state: DISARMED
+  max_move_duration_ms: 200
+  max_duty_cycle: 30
+  supervision_interval_ms: 10
+
+watchdog:
+  enabled: true
+  heartbeat_interval_ms: 200
+  timeout_ms: 500
+  auto_rearm: false
+
+communication:
+  protocol_version: 1
+  host: "192.168.1.184"
+  port: 8765
+  allowed_client: "192.168.1.129"
+  max_message_size: 4096
+  client_timeout_s: 10

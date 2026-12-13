@@ -1,0 +1,219 @@
+{
+  "version": "V418.4.1",
+  "experiment": "EXP48",
+  "image": "/dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V421_MISSION_20261209_153208_135359.jpg",
+  "model": "/dados/projetos/robotica/cooperative-navigation/recursos/models/yolov8n.pt",
+  "device": "cpu",
+  "inference_image_size": 2048,
+  "inference_elapsed_ms": 5854.139944000053,
+  "geometry_source": "/dados/projetos/robotica/cooperative-navigation/evidencias/localizacao/V421_MISSION_20261209_153208_135359_geometric_localization.json",
+  "fixed_references": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "reference_rms_cm": 1.0776127191217493,
+  "objects_detected": 5,
+  "target_candidates": 2,
+  "objects": [
+    {
+      "object_id": 0,
+      "class_id": 41,
+      "class_name": "cup",
+      "confidence": 0.8565650582313538,
+      "bbox_px": [
+        1509.3248291015625,
+        640.9961547851562,
+        1683.7830810546875,
+        817.5405883789062
+      ],
+      "contact_point_px": [
+        1596.553955078125,
+        817.5405883789062
+      ],
+      "position_cm": [
+        25.612623043004753,
+        97.63050006592294
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    },
+    {
+      "object_id": 1,
+      "class_id": 62,
+      "class_name": "tv",
+      "confidence": 0.6222625374794006,
+      "bbox_px": [
+        2462.172607421875,
+        1339.1483154296875,
+        2843.83544921875,
+        1631.05810546875
+      ],
+      "contact_point_px": [
+        2653.0040283203125,
+        1631.05810546875
+      ],
+      "position_cm": [
+        77.65404534709359,
+        39.224998737218684
+      ],
+      "inside_arena": true,
+      "target_candidate": false,
+      "physical_validation_completed": false
+    },
+    {
+      "object_id": 2,
+      "class_id": 39,
+      "class_name": "bottle",
+      "confidence": 0.37840721011161804,
+      "bbox_px": [
+        2396.446044921875,
+        567.0995483398438,
+        2531.798583984375,
+        845.8560180664062
+      ],
+      "contact_point_px": [
+        2464.122314453125,
+        845.8560180664062
+      ],
+      "position_cm": [
+        74.32132286674937,
+        98.75498060036149
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    },
+    {
+      "object_id": 3,
+      "class_id": 33,
+      "class_name": "kite",
+      "confidence": 0.33051782846450806,
+      "bbox_px": [
+        1947.2274169921875,
+        1137.9139404296875,
+        2089.10498046875,
+        1263.18310546875
+      ],
+      "contact_point_px": [
+        2018.1661987304688,
+        1263.18310546875
+      ],
+      "position_cm": [
+        49.49342986666877,
+        62.36884891865233
+      ],
+      "inside_arena": true,
+      "target_candidate": false,
+      "physical_validation_completed": false
+    },
+    {
+      "object_id": 4,
+      "class_id": 63,
+      "class_name": "laptop",
+      "confidence": 0.28030410408973694,
+      "bbox_px": [
+        1249.6136474609375,
+        1533.8563232421875,
+        1584.96435546875,
+        1809.4656982421875
+      ],
+      "contact_point_px": [
+        1417.2890014648438,
+        1809.4656982421875
+      ],
+      "position_cm": [
+        25.39133449706975,
+        26.715765399222665
+      ],
+      "inside_arena": true,
+      "target_candidate": false,
+      "physical_validation_completed": false
+    }
+  ],
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "marker_height_cm": 5.0,
+      "height_correction_factor": 0.9523809523809523,
+      "ground_projection_cm": [
+        24.442922784961233,
+        35.45146875375947
+      ],
+      "marker_position_cm": [
+        26.010711375669807,
+        31.17269328004128
+      ],
+      "marker_edge_angle_deg": 181.63934233772252,
+      "marker_corners_cm": [
+        [
+          30.906817798580466,
+          26.163621769168195
+        ],
+        [
+          21.353802751561716,
+          25.89021704294624
+        ],
+        [
+          20.988578644121212,
+          36.31069883312882
+        ],
+        [
+          30.631331038828808,
+          36.41400582049645
+        ]
+      ],
+      "recovered_marker_sides_cm": [
+        9.556926631134465,
+        10.426880136847378,
+        9.643305765103483,
+        10.254085339732798
+      ],
+      "inside_arena": true
+    },
+    "1": {
+      "name": "Keyestudio",
+      "marker_height_cm": 20.0,
+      "height_correction_factor": 0.8095238095238095,
+      "ground_projection_cm": [
+        78.49331302667633,
+        48.55099976922533
+      ],
+      "marker_position_cm": [
+        74.46915496251728,
+        28.940749109501944
+      ],
+      "marker_edge_angle_deg": 265.2248979769797,
+      "marker_corners_cm": [
+        [
+          80.01375480349417,
+          34.15299135461709
+        ],
+        [
+          79.11098434144037,
+          23.345866146138654
+        ],
+        [
+          68.95994857326723,
+          23.761778741453135
+        ],
+        [
+          69.80044082266724,
+          34.56803677338427
+        ]
+      ],
+      "recovered_marker_sides_cm": [
+        10.844766008489394,
+        10.159552669959037,
+        10.838894771791896,
+        10.22174374412675
+      ],
+      "inside_arena": true
+    }
+  },
+  "contact_estimation": "bbox_bottom_center",
+  "physical_validation_completed": false,
+  "navigation_authorized": false
+}

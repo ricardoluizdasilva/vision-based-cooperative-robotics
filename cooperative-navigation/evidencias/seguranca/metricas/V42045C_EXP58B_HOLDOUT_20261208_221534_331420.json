@@ -1,0 +1,369 @@
+{
+  "version": "V420.4.5c",
+  "experiment": "EXP58B_LOCAL_HOMOGRAPHY_HOLDOUT",
+  "source_image": "evidencias/localizacao/EXP58B_geometry/V42045C_EXP58B_HOLDOUT_VALIDATION.jpg",
+  "homography_source": "evidencias/seguranca/metricas/V42045C_EXP58B_LOCAL_HOMOGRAPHY_20261208_220834_288349.json",
+  "homography_refitted": false,
+  "holdout_points": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "control_point": "P5",
+  "camera_drift_rms_px": 3.20949660340086,
+  "camera_drift_max_px": 4.5143585205078125,
+  "camera_stability_criteria_met": false,
+  "pixel_extraction": {
+    "Q1": {
+      "initial_pixel": [
+        1661.6,
+        1474.4
+      ],
+      "refined_pixel": [
+        1661.6598639455783,
+        1474.4421768707482
+      ],
+      "refinement_shift_px": 0.07322964158260083,
+      "component_area_px": 147
+    },
+    "Q2": {
+      "initial_pixel": [
+        2299.3,
+        1488.3
+      ],
+      "refined_pixel": [
+        2299.6513157894738,
+        1491.4868421052631
+      ],
+      "refinement_shift_px": 3.2061480608062407,
+      "component_area_px": 152
+    },
+    "Q3": {
+      "initial_pixel": [
+        2271.6,
+        984.9
+      ],
+      "refined_pixel": [
+        2271.8387096774195,
+        985.7741935483871
+      ],
+      "refinement_shift_px": 0.9061990234685703,
+      "component_area_px": 62
+    },
+    "Q4": {
+      "initial_pixel": [
+        1734.9,
+        975.0
+      ],
+      "refined_pixel": [
+        1735.591836734694,
+        972.4489795918367
+      ],
+      "refinement_shift_px": 2.6431691565878457,
+      "component_area_px": 49
+    },
+    "P5": {
+      "initial_pixel": [
+        1988.4,
+        1206.9
+      ],
+      "refined_pixel": [
+        1990.3521126760563,
+        1202.9859154929577
+      ],
+      "refinement_shift_px": 4.373877162002688,
+      "component_area_px": 71
+    }
+  },
+  "pixel_extraction_review_required": true,
+  "annotated_image": "evidencias/localizacao/EXP58B_geometry/V42045C_EXP58B_HOLDOUT_ANNOTATED_20261208_221534_331420.jpg",
+  "results": [
+    {
+      "model": "D_standard",
+      "measurements": [
+        {
+          "point": "Q1",
+          "physical_cm": [
+            35.0,
+            45.0
+          ],
+          "pixel": [
+            1661.6598639455783,
+            1474.4421768707482
+          ],
+          "estimated_cm": [
+            34.297259867238466,
+            45.84018997080244
+          ],
+          "error_cm": 1.0953368802476733,
+          "holdout": true
+        },
+        {
+          "point": "Q2",
+          "physical_cm": [
+            65.0,
+            45.0
+          ],
+          "pixel": [
+            2299.6513157894738,
+            1491.4868421052631
+          ],
+          "estimated_cm": [
+            65.71306974617346,
+            45.57759462673376
+          ],
+          "error_cm": 0.9176513584905749,
+          "holdout": true
+        },
+        {
+          "point": "Q3",
+          "physical_cm": [
+            65.0,
+            85.0
+          ],
+          "pixel": [
+            2271.8387096774195,
+            985.7741935483871
+          ],
+          "estimated_cm": [
+            65.67756552801853,
+            84.1919787450632
+          ],
+          "error_cm": 1.0545109734794995,
+          "holdout": true
+        },
+        {
+          "point": "Q4",
+          "physical_cm": [
+            35.0,
+            85.0
+          ],
+          "pixel": [
+            1735.591836734694,
+            972.4489795918367
+          ],
+          "estimated_cm": [
+            33.82210566710228,
+            84.3641517024419
+          ],
+          "error_cm": 1.3385582232312876,
+          "holdout": true
+        },
+        {
+          "point": "P5",
+          "physical_cm": [
+            50.0,
+            65.0
+          ],
+          "pixel": [
+            1990.3521126760563,
+            1202.9859154929577
+          ],
+          "estimated_cm": [
+            49.68169304145328,
+            65.55048581590941
+          ],
+          "error_cm": 0.6358883183206891,
+          "holdout": false
+        }
+      ],
+      "holdout_rmse_cm": 1.1119328225143692,
+      "holdout_max_error_cm": 1.3385582232312876,
+      "p5_control_error_cm": 0.6358883183206891,
+      "criteria_met": false
+    },
+    {
+      "model": "A_radial_k1",
+      "measurements": [
+        {
+          "point": "Q1",
+          "physical_cm": [
+            35.0,
+            45.0
+          ],
+          "pixel": [
+            1661.6598639455783,
+            1474.4421768707482
+          ],
+          "estimated_cm": [
+            34.418269944584196,
+            45.579621091936524
+          ],
+          "error_cm": 0.8212006256644975,
+          "holdout": true
+        },
+        {
+          "point": "Q2",
+          "physical_cm": [
+            65.0,
+            45.0
+          ],
+          "pixel": [
+            2299.6513157894738,
+            1491.4868421052631
+          ],
+          "estimated_cm": [
+            65.68370724194477,
+            45.31390877141564
+          ],
+          "error_cm": 0.7523259329967337,
+          "holdout": true
+        },
+        {
+          "point": "Q3",
+          "physical_cm": [
+            65.0,
+            85.0
+          ],
+          "pixel": [
+            2271.8387096774195,
+            985.7741935483871
+          ],
+          "estimated_cm": [
+            65.65744114075117,
+            83.84647648429387
+          ],
+          "error_cm": 1.3277218665214594,
+          "holdout": true
+        },
+        {
+          "point": "Q4",
+          "physical_cm": [
+            35.0,
+            85.0
+          ],
+          "pixel": [
+            1735.591836734694,
+            972.4489795918367
+          ],
+          "estimated_cm": [
+            33.91131337233363,
+            84.02957006914347
+          ],
+          "error_cm": 1.4584144897668059,
+          "holdout": true
+        },
+        {
+          "point": "P5",
+          "physical_cm": [
+            50.0,
+            65.0
+          ],
+          "pixel": [
+            1990.3521126760563,
+            1202.9859154929577
+          ],
+          "estimated_cm": [
+            49.74450311678383,
+            65.06705027549336
+          ],
+          "error_cm": 0.2641484370139472,
+          "holdout": false
+        }
+      ],
+      "holdout_rmse_cm": 1.1324953593560736,
+      "holdout_max_error_cm": 1.4584144897668059,
+      "p5_control_error_cm": 0.2641484370139472,
+      "criteria_met": false
+    },
+    {
+      "model": "RAW",
+      "measurements": [
+        {
+          "point": "Q1",
+          "physical_cm": [
+            35.0,
+            45.0
+          ],
+          "pixel": [
+            1661.6598639455783,
+            1474.4421768707482
+          ],
+          "estimated_cm": [
+            34.46589499180516,
+            45.5359811687042
+          ],
+          "error_cm": 0.7566663551290816,
+          "holdout": true
+        },
+        {
+          "point": "Q2",
+          "physical_cm": [
+            65.0,
+            45.0
+          ],
+          "pixel": [
+            2299.6513157894738,
+            1491.4868421052631
+          ],
+          "estimated_cm": [
+            65.64563109877174,
+            45.26757838216746
+          ],
+          "error_cm": 0.6988831850206183,
+          "holdout": true
+        },
+        {
+          "point": "Q3",
+          "physical_cm": [
+            65.0,
+            85.0
+          ],
+          "pixel": [
+            2271.8387096774195,
+            985.7741935483871
+          ],
+          "estimated_cm": [
+            65.62381851770529,
+            83.71977951452894
+          ],
+          "error_cm": 1.424118686925983,
+          "holdout": true
+        },
+        {
+          "point": "Q4",
+          "physical_cm": [
+            35.0,
+            85.0
+          ],
+          "pixel": [
+            1735.591836734694,
+            972.4489795918367
+          ],
+          "estimated_cm": [
+            33.94929170139004,
+            83.90837830901324
+          ],
+          "error_cm": 1.5151322863039467,
+          "holdout": true
+        },
+        {
+          "point": "P5",
+          "physical_cm": [
+            50.0,
+            65.0
+          ],
+          "pixel": [
+            1990.3521126760563,
+            1202.9859154929577
+          ],
+          "estimated_cm": [
+            49.75058454178378,
+            64.92992738375885
+          ],
+          "error_cm": 0.2590718864409761,
+          "holdout": false
+        }
+      ],
+      "holdout_rmse_cm": 1.160250140997762,
+      "holdout_max_error_cm": 1.5151322863039467,
+      "p5_control_error_cm": 0.2590718864409761,
+      "criteria_met": false
+    }
+  ],
+  "physical_commands_sent": 0,
+  "physical_position_validated": false,
+  "navigation_authorized": false,
+  "result": "HOLDOUT_EVALUATION_COMPLETE"
+}

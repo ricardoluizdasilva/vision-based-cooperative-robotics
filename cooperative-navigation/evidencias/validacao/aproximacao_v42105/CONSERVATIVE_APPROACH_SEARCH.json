@@ -1,0 +1,171 @@
+{
+  "version": "V421.0.5-experimental",
+  "experiment": "CONSERVATIVE_APPROACH_SEARCH",
+  "search_resolution_cm": 0.1,
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "initial_position_cm": [
+        25.616964135745782,
+        54.97121226671711
+      ],
+      "initial_clearance_cm": 20.44421531063719,
+      "desired_clearance_cm": 11.0,
+      "best_candidate": {
+        "advance_cm": 2.6,
+        "candidate_position_cm": [
+          25.83051503361779,
+          57.56242742837738
+        ],
+        "predicted_clearance_cm": 17.913565394272666,
+        "geometry": {
+          "0": {
+            "robot_id": "0",
+            "boundary_clearance_cm": 19.921996549746282,
+            "required_boundary_clearance_cm": 10.18475492048989,
+            "robot_separation_cm": 44.64871934331294,
+            "required_robot_separation_cm": 37.35886733513372,
+            "angular_allowance_cm": 0.68475492048989,
+            "objects": {
+              "cup": {
+                "nominal_clearance_cm": 15.258571248248067,
+                "required_clearance_cm": 15.18475492048989,
+                "remaining_margin_cm": 0.07381632775817693,
+                "pass": true
+              },
+              "coca_cola": {
+                "nominal_clearance_cm": 44.699623767513565,
+                "required_clearance_cm": 15.18475492048989,
+                "remaining_margin_cm": 29.514868847023674,
+                "pass": true
+              }
+            },
+            "checks": {
+              "boundary": true,
+              "robot_separation": true,
+              "objects": true
+            },
+            "experimental_geometry_pass": true,
+            "uncertainty_bound_certified": false,
+            "physical_motion_authorized": false
+          },
+          "1": {
+            "robot_id": "1",
+            "boundary_clearance_cm": 21.902881913312157,
+            "required_boundary_clearance_cm": 10.809424657558157,
+            "robot_separation_cm": 44.64871934331294,
+            "required_robot_separation_cm": 37.35886733513372,
+            "angular_allowance_cm": 1.3094246575581574,
+            "objects": {
+              "cup": {
+                "nominal_clearance_cm": 33.70597102999248,
+                "required_clearance_cm": 15.809424657558157,
+                "remaining_margin_cm": 17.896546372434326,
+                "pass": true
+              },
+              "coca_cola": {
+                "nominal_clearance_cm": 18.883692142287867,
+                "required_clearance_cm": 15.809424657558157,
+                "remaining_margin_cm": 3.0742674847297096,
+                "pass": true
+              }
+            },
+            "checks": {
+              "boundary": true,
+              "robot_separation": true,
+              "objects": true
+            },
+            "experimental_geometry_pass": true,
+            "uncertainty_bound_certified": false,
+            "physical_motion_authorized": false
+          }
+        }
+      },
+      "blocked_reason": "GEOMETRIC_MARGIN",
+      "physical_motion_authorized": false
+    },
+    "1": {
+      "name": "Keyestudio",
+      "initial_position_cm": [
+        70.09475007156493,
+        51.71557908903254
+      ],
+      "initial_clearance_cm": 17.468078064429598,
+      "desired_clearance_cm": 11.0,
+      "best_candidate": {
+        "advance_cm": 3.0,
+        "candidate_position_cm": [
+          70.09419066505971,
+          54.7155790368766
+        ],
+        "predicted_clearance_cm": 14.445477185249132,
+        "geometry": {
+          "0": {
+            "robot_id": "0",
+            "boundary_clearance_cm": 19.70844565187427,
+            "required_boundary_clearance_cm": 10.18475492048989,
+            "robot_separation_cm": 44.47796115030573,
+            "required_robot_separation_cm": 37.35886733513372,
+            "angular_allowance_cm": 0.68475492048989,
+            "objects": {
+              "cup": {
+                "nominal_clearance_cm": 17.85857124824807,
+                "required_clearance_cm": 15.18475492048989,
+                "remaining_margin_cm": 2.6738163277581783,
+                "pass": true
+              },
+              "coca_cola": {
+                "nominal_clearance_cm": 46.108095424145915,
+                "required_clearance_cm": 15.18475492048989,
+                "remaining_margin_cm": 30.923340503656025,
+                "pass": true
+              }
+            },
+            "checks": {
+              "boundary": true,
+              "robot_separation": true,
+              "objects": true
+            },
+            "experimental_geometry_pass": true,
+            "uncertainty_bound_certified": false,
+            "physical_motion_authorized": false
+          },
+          "1": {
+            "robot_id": "1",
+            "boundary_clearance_cm": 21.903441319817375,
+            "required_boundary_clearance_cm": 10.809424657558157,
+            "robot_separation_cm": 44.47796115030573,
+            "required_robot_separation_cm": 37.35886733513372,
+            "angular_allowance_cm": 1.3094246575581574,
+            "objects": {
+              "cup": {
+                "nominal_clearance_cm": 32.1554237607286,
+                "required_clearance_cm": 15.809424657558157,
+                "remaining_margin_cm": 16.345999103170445,
+                "pass": true
+              },
+              "coca_cola": {
+                "nominal_clearance_cm": 15.883692142287865,
+                "required_clearance_cm": 15.809424657558157,
+                "remaining_margin_cm": 0.07426748472970779,
+                "pass": true
+              }
+            },
+            "checks": {
+              "boundary": true,
+              "robot_separation": true,
+              "objects": true
+            },
+            "experimental_geometry_pass": true,
+            "uncertainty_bound_certified": false,
+            "physical_motion_authorized": false
+          }
+        }
+      },
+      "blocked_reason": "GEOMETRIC_MARGIN",
+      "physical_motion_authorized": false
+    }
+  },
+  "navigation_authorized": false,
+  "physical_move_attempts": 0
+}

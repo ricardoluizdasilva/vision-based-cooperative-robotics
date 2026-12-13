@@ -1,0 +1,4277 @@
+{
+  "version": "V411.5",
+  "experiment": "EXP37",
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "pulses": [
+    {
+      "index": 1,
+      "action": "FORWARD",
+      "command_id": "ba1d59c4f1d14029ae520c56a182e16a",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 124.9138330022106
+    },
+    {
+      "index": 2,
+      "action": "FORWARD",
+      "command_id": "90f722add2ef495db199cd14563ea6a1",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 117.65341499994975
+    },
+    {
+      "index": 3,
+      "action": "TURN_LEFT",
+      "command_id": "89122c01add542ff9ddf640603949461",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 127.29787399803172
+    },
+    {
+      "index": 4,
+      "action": "FORWARD",
+      "command_id": "9551ada8d51b4ea1a718870722072e71",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 126.04347299929941
+    },
+    {
+      "index": 5,
+      "action": "TURN_RIGHT",
+      "command_id": "bdd6a91e16784b058f6c1c785059f359",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 116.36156799795572
+    },
+    {
+      "index": 6,
+      "action": "FORWARD",
+      "command_id": "f722d17502da46599fab0ed0bdcc0ceb",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 120.99399900034769
+    },
+    {
+      "index": 7,
+      "action": "TURN_LEFT",
+      "command_id": "27933bc108fb47b78772deee9eb6efd1",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 122.32812300135265
+    },
+    {
+      "index": 8,
+      "action": "TURN_RIGHT",
+      "command_id": "08ad101c34d74a8c85ae075fd6388e62",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 160.33521200006362
+    },
+    {
+      "index": 9,
+      "action": "FORWARD",
+      "command_id": "d9815a1325844a9a811eb2408bcccc24",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 122.92333200093708
+    },
+    {
+      "index": 10,
+      "action": "FORWARD",
+      "command_id": "95df107cd4f14c3cb7414534dbfe354b",
+      "duration_ms": 100,
+      "stop_confirmed": true,
+      "elapsed_ms": 125.1188700007333
+    }
+  ],
+  "result": "PASS",
+  "final_status": {
+    "state": "DISARMED",
+    "heartbeat_valid": false,
+    "heartbeat_age_ms": null,
+    "stop_requested": false,
+    "stop_pending": false,
+    "fault_reason": null,
+    "executor_ready": true,
+    "hardware_fault": false,
+    "last_error": null,
+    "supervision_valid": true,
+    "supervision_age_ms": 7.443,
+    "watchdog_failed": false,
+    "watchdog_error": null,
+    "safety_enabled": true,
+    "permanent_fault": null,
+    "power_monitor": {
+      "running": true,
+      "healthy": true,
+      "fault": null,
+      "last_flags": "0x0",
+      "samples": 426,
+      "sample_age_ms": 77.11491500049306,
+      "interval_ms": 100.0
+    },
+    "safety_supervisor": {
+      "running": true,
+      "interval_ms": 10.0,
+      "cycles": 4168,
+      "overruns": 0,
+      "max_cycle_ms": 0.15349900058936328,
+      "last_error": null
+    },
+    "healthy": true,
+    "stopped": true,
+    "simulated": true,
+    "physical_motion_enabled": false,
+    "uptime_seconds": 42.549,
+    "incremental_policy": {
+      "mode": "SIMULATION_ONLY",
+      "armed": false,
+      "terminal": true,
+      "pulses": 10,
+      "max_pulses": 10,
+      "pending_command": null,
+      "completed_commands": 10,
+      "fault_reason": null,
+      "physical_motion_enabled": false,
+      "navigation_authorized": false
+    }
+  },
+  "requests": [
+    {
+      "command": "STATUS",
+      "command_id": "6a0d66e161e346e38529d7493fbd76f3",
+      "rtt_ms": 15.06149,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "6a0d66e161e346e38529d7493fbd76f3",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "DISARMED",
+          "heartbeat_valid": false,
+          "heartbeat_age_ms": null,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 4.105,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 412,
+            "sample_age_ms": 10.26200200067251,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4025,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.08,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": false,
+            "terminal": false,
+            "pulses": 0,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 0,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "PING",
+      "command_id": "af7acc9f30414110809529c4f3b779ac",
+      "rtt_ms": 6.505041,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "af7acc9f30414110809529c4f3b779ac",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "PONG"
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "fc8da00bcbde4d03aa2ce976350720d5",
+      "rtt_ms": 5.929166,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "fc8da00bcbde4d03aa2ce976350720d5",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "ARM",
+      "command_id": "d665afe32c1a4379ae73126bcc94c111",
+      "rtt_ms": 5.924943,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "d665afe32c1a4379ae73126bcc94c111",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "0fbdc2d498934348adc59f2534b9d87a",
+      "rtt_ms": 6.225853,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "0fbdc2d498934348adc59f2534b9d87a",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "f7308acdfecf49ebaeb3f9a55d210b91",
+      "rtt_ms": 5.937832,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "f7308acdfecf49ebaeb3f9a55d210b91",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 6.379,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 4.9,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 412,
+            "sample_age_ms": 42.0184419999714,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4028,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.112,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 0,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 0,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "ba1d59c4f1d14029ae520c56a182e16a",
+      "rtt_ms": 7.75246,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "ba1d59c4f1d14029ae520c56a182e16a",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "e9a326b884a048349c7b6f00c919db31",
+      "rtt_ms": 7.692608,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "e9a326b884a048349c7b6f00c919db31",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 20.03,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.244,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 412,
+            "sample_age_ms": 55.67014400003245,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4029,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.125,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 1,
+            "max_pulses": 10,
+            "pending_command": "ba1d59c4f1d14029ae520c56a182e16a",
+            "completed_commands": 0,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "e1b809c2d829445bb53675c0457334b6",
+      "rtt_ms": 6.195575,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "e1b809c2d829445bb53675c0457334b6",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "6b92a35a5b8a4419a5d8b2d8eb6f5066",
+      "rtt_ms": 7.555477,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "6b92a35a5b8a4419a5d8b2d8eb6f5066",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.736,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 3.16,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 412,
+            "sample_age_ms": 91.77790000103414,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4033,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.161,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 1,
+            "max_pulses": 10,
+            "pending_command": "ba1d59c4f1d14029ae520c56a182e16a",
+            "completed_commands": 0,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "352df29f650348b79186fe236ccdd8b1",
+      "rtt_ms": 8.925341,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "352df29f650348b79186fe236ccdd8b1",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "958992b1e5c445919fa7ee7b28e38e06",
+      "rtt_ms": 8.733858,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "958992b1e5c445919fa7ee7b28e38e06",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.869,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 7.843,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 413,
+            "sample_age_ms": 27.583269999013282,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4036,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.197,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 1,
+            "max_pulses": 10,
+            "pending_command": "ba1d59c4f1d14029ae520c56a182e16a",
+            "completed_commands": 0,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "749e8c83049f456785101830038fbbcc",
+      "rtt_ms": 9.056639,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "749e8c83049f456785101830038fbbcc",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "50778bc201ac40ceb8c4dc526af94033",
+      "rtt_ms": 7.310197,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "50778bc201ac40ceb8c4dc526af94033",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.124,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 4.746,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 413,
+            "sample_age_ms": 65.6152249994193,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4040,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.235,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 1,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 1,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "b73563c61447489eb3f2b0c07b43a72d",
+      "rtt_ms": 7.374753,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "b73563c61447489eb3f2b0c07b43a72d",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "4610fa92f6f843e4aef9c8ee8c9bf246",
+      "rtt_ms": 7.679886,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "4610fa92f6f843e4aef9c8ee8c9bf246",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 8.552,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 0.642,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 413,
+            "sample_age_ms": 82.05409499896632,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4041,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.252,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 1,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 1,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "90f722add2ef495db199cd14563ea6a1",
+      "rtt_ms": 7.599755,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "90f722add2ef495db199cd14563ea6a1",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "e3504394595f407eb701d56ea41d6a7d",
+      "rtt_ms": 5.967573,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "e3504394595f407eb701d56ea41d6a7d",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 22.12,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 3.926,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 413,
+            "sample_age_ms": 95.62244599874248,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4043,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.266,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 2,
+            "max_pulses": 10,
+            "pending_command": "90f722add2ef495db199cd14563ea6a1",
+            "completed_commands": 1,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "829c1d638af6401eb7fd4dc8fe24780f",
+      "rtt_ms": 6.309002,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "829c1d638af6401eb7fd4dc8fe24780f",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "8d49bb48e678453f8fb256d40173fb77",
+      "rtt_ms": 5.630477,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "8d49bb48e678453f8fb256d40173fb77",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 25.906,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 4.742,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 414,
+            "sample_age_ms": 27.942654000071343,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4046,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.298,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 2,
+            "max_pulses": 10,
+            "pending_command": "90f722add2ef495db199cd14563ea6a1",
+            "completed_commands": 1,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "0fb8193aad1d43228479c8013e8b5f3c",
+      "rtt_ms": 8.730358,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "0fb8193aad1d43228479c8013e8b5f3c",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "b215c9f1ad5a48d795b037dc87a527d5",
+      "rtt_ms": 6.500819,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "b215c9f1ad5a48d795b037dc87a527d5",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.144,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 9.798,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 414,
+            "sample_age_ms": 63.84457899912377,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4049,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.334,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 2,
+            "max_pulses": 10,
+            "pending_command": "90f722add2ef495db199cd14563ea6a1",
+            "completed_commands": 1,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "6d68ea8b30f9432ca929dd7f0e34404e",
+      "rtt_ms": 4.90999,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "6d68ea8b30f9432ca929dd7f0e34404e",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "a103a407f9394f3d8af4f9466db0dd69",
+      "rtt_ms": 10.999305,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "a103a407f9394f3d8af4f9466db0dd69",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.919,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 3.281,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 414,
+            "sample_age_ms": 97.84410300017043,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4053,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.368,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 2,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 2,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "5f74852ba20545d990db0e53dca0e4dd",
+      "rtt_ms": 7.151991,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "5f74852ba20545d990db0e53dca0e4dd",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "3efabb92433f4895aed6c07c4f2ae1f8",
+      "rtt_ms": 7.327549,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "3efabb92433f4895aed6c07c4f2ae1f8",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 7.547,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 9.077,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 415,
+            "sample_age_ms": 11.986425999566563,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4054,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.384,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 2,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 2,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "89122c01add542ff9ddf640603949461",
+      "rtt_ms": 8.348465,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "89122c01add542ff9ddf640603949461",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "a9a7be92fff146a4889557e24911437e",
+      "rtt_ms": 8.23478,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "a9a7be92fff146a4889557e24911437e",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 24.48,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 5.792,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 415,
+            "sample_age_ms": 28.919827000208898,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4056,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.401,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 3,
+            "max_pulses": 10,
+            "pending_command": "89122c01add542ff9ddf640603949461",
+            "completed_commands": 2,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "13f2d7c108e9415e9bb0b18168f596fc",
+      "rtt_ms": 9.28953,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "13f2d7c108e9415e9bb0b18168f596fc",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "1151d86a367743ba848fcd36232985f2",
+      "rtt_ms": 11.020712,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "1151d86a367743ba848fcd36232985f2",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 30.54,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 4.935,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 415,
+            "sample_age_ms": 68.52387400067528,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4060,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.44,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 3,
+            "max_pulses": 10,
+            "pending_command": "89122c01add542ff9ddf640603949461",
+            "completed_commands": 2,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "f461968880c34d12af411861d550c025",
+      "rtt_ms": 7.344623,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "f461968880c34d12af411861d550c025",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "58164bf956874b5789331785acab2c36",
+      "rtt_ms": 6.300984,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "58164bf956874b5789331785acab2c36",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 26.255,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 10.357,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 416,
+            "sample_age_ms": 5.420340001364821,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4063,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.476,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 3,
+            "max_pulses": 10,
+            "pending_command": "89122c01add542ff9ddf640603949461",
+            "completed_commands": 2,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "b2808a0132774e49ae5a4492aa96bd00",
+      "rtt_ms": 5.625625,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "b2808a0132774e49ae5a4492aa96bd00",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "4bbf6b581ec64cba8b23b2f2220aa553",
+      "rtt_ms": 9.594755,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "4bbf6b581ec64cba8b23b2f2220aa553",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.111,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 3.142,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 416,
+            "sample_age_ms": 39.2984019999858,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4066,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.51,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 3,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 3,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "30f717c8871446b79a32d972aa37d798",
+      "rtt_ms": 6.161927,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "30f717c8871446b79a32d972aa37d798",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "98bb736414e440e49237541e94c10128",
+      "rtt_ms": 7.912887,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "98bb736414e440e49237541e94c10128",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 5.74,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 7.075,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 416,
+            "sample_age_ms": 53.34943200068665,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4068,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.524,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 3,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 3,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "9551ada8d51b4ea1a718870722072e71",
+      "rtt_ms": 6.061555,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "9551ada8d51b4ea1a718870722072e71",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "d6de901c72e64422ba7c8cc196c3fe32",
+      "rtt_ms": 12.997212,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "d6de901c72e64422ba7c8cc196c3fe32",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 21.769,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 2.862,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 416,
+            "sample_age_ms": 69.37728900084039,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4069,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.54,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 4,
+            "max_pulses": 10,
+            "pending_command": "9551ada8d51b4ea1a718870722072e71",
+            "completed_commands": 3,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "52f142db99b3415d9f0f82a89e6c6649",
+      "rtt_ms": 7.455384,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "52f142db99b3415d9f0f82a89e6c6649",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "bd0dded76d954d36977a466b6ad77bdb",
+      "rtt_ms": 7.724108,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "bd0dded76d954d36977a466b6ad77bdb",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.347,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 2.52,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 417,
+            "sample_age_ms": 9.296811000240268,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4073,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.58,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 4,
+            "max_pulses": 10,
+            "pending_command": "9551ada8d51b4ea1a718870722072e71",
+            "completed_commands": 3,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "692d94ed7ab14a97b2b24ff3eafd23c1",
+      "rtt_ms": 8.057093,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "692d94ed7ab14a97b2b24ff3eafd23c1",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "736df75f5b5f424ca19a738b4288cc30",
+      "rtt_ms": 8.147815,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "736df75f5b5f424ca19a738b4288cc30",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.011,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 7.641,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 417,
+            "sample_age_ms": 45.00003499924787,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4077,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.616,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 4,
+            "max_pulses": 10,
+            "pending_command": "9551ada8d51b4ea1a718870722072e71",
+            "completed_commands": 3,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "2458fe5d138f4a738fa30b32b9b0362e",
+      "rtt_ms": 6.475319,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "2458fe5d138f4a738fa30b32b9b0362e",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "1383bafea44145e6b848fcb43ebbcf68",
+      "rtt_ms": 7.698941,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "1383bafea44145e6b848fcb43ebbcf68",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.989,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 3.409,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 417,
+            "sample_age_ms": 81.26534499933769,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4080,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.652,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 4,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 4,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "41442548997444f5809c1c505bc9e8c3",
+      "rtt_ms": 9.020194,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "41442548997444f5809c1c505bc9e8c3",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "411ea56fe8e4424499eef70435fa1d14",
+      "rtt_ms": 8.764414,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "411ea56fe8e4424499eef70435fa1d14",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 12.033,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 1.126,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 417,
+            "sample_age_ms": 99.55704499952844,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4082,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.67,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 4,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 4,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "bdd6a91e16784b058f6c1c785059f359",
+      "rtt_ms": 6.046908,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "bdd6a91e16784b058f6c1c785059f359",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "7cc21cc3bf01480698a89122e1fecc63",
+      "rtt_ms": 6.043649,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "7cc21cc3bf01480698a89122e1fecc63",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 23.7,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 2.701,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 418,
+            "sample_age_ms": 10.64649700128939,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4083,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.682,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 5,
+            "max_pulses": 10,
+            "pending_command": "bdd6a91e16784b058f6c1c785059f359",
+            "completed_commands": 4,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "9fe6e4235f2145e7b966f56ad011b1de",
+      "rtt_ms": 5.793905,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "9fe6e4235f2145e7b966f56ad011b1de",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "3b215648e20f441d961e17890a736bc7",
+      "rtt_ms": 7.746627,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "3b215648e20f441d961e17890a736bc7",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.411,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 6.337,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 418,
+            "sample_age_ms": 44.63289100021939,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4087,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.716,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 5,
+            "max_pulses": 10,
+            "pending_command": "bdd6a91e16784b058f6c1c785059f359",
+            "completed_commands": 4,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "4c8211eee1f44715aa1b2e734a7bac79",
+      "rtt_ms": 5.724182,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "4c8211eee1f44715aa1b2e734a7bac79",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "f8de794dbcba4673afe0a6d43d3eedb4",
+      "rtt_ms": 6.841359,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "f8de794dbcba4673afe0a6d43d3eedb4",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 26.206,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.279,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 418,
+            "sample_age_ms": 76.90052900034061,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4090,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.748,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 5,
+            "max_pulses": 10,
+            "pending_command": "bdd6a91e16784b058f6c1c785059f359",
+            "completed_commands": 4,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "fdebc920a3d349ad907c98ddece603f6",
+      "rtt_ms": 7.2479,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "fdebc920a3d349ad907c98ddece603f6",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "84353883bc254fddaeaf3bdad24207ca",
+      "rtt_ms": 9.746145,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "84353883bc254fddaeaf3bdad24207ca",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.74,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 3.793,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 419,
+            "sample_age_ms": 13.075190001472947,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4093,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.785,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 5,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 5,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "9b95ee0fb6a54c2c988c04ab65973513",
+      "rtt_ms": 6.693969,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "9b95ee0fb6a54c2c988c04ab65973513",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "93dd4655cbf44b65933e82bd5cf28328",
+      "rtt_ms": 8.151686,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "93dd4655cbf44b65933e82bd5cf28328",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 6.404,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 9.299,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 419,
+            "sample_age_ms": 28.698756001176662,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4095,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.8,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 5,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 5,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "f722d17502da46599fab0ed0bdcc0ceb",
+      "rtt_ms": 7.982147,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "f722d17502da46599fab0ed0bdcc0ceb",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "cb098cfa86d348e8941b3febf3c0789b",
+      "rtt_ms": 8.30141,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "cb098cfa86d348e8941b3febf3c0789b",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 24.504,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 6.913,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 419,
+            "sample_age_ms": 46.79930900056206,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4097,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.818,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 6,
+            "max_pulses": 10,
+            "pending_command": "f722d17502da46599fab0ed0bdcc0ceb",
+            "completed_commands": 5,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "45d7c3db92bf4d12bc656edd8a8485d4",
+      "rtt_ms": 5.928499,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "45d7c3db92bf4d12bc656edd8a8485d4",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "d6cd0b277bb44da6bda6197fc8db969e",
+      "rtt_ms": 7.369049,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "d6cd0b277bb44da6bda6197fc8db969e",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.596,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 9.546,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 419,
+            "sample_age_ms": 80.43807800095237,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4100,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.852,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 6,
+            "max_pulses": 10,
+            "pending_command": "f722d17502da46599fab0ed0bdcc0ceb",
+            "completed_commands": 5,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "b721ea753b82491494bfd5323306ffee",
+      "rtt_ms": 4.49443,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "b721ea753b82491494bfd5323306ffee",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "9107a0e006194cb9ae66ab2c65f93875",
+      "rtt_ms": 10.064074,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "9107a0e006194cb9ae66ab2c65f93875",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 26.386,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 0.638,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 420,
+            "sample_age_ms": 13.685682000868837,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4103,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.884,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 6,
+            "max_pulses": 10,
+            "pending_command": "f722d17502da46599fab0ed0bdcc0ceb",
+            "completed_commands": 5,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "46387241fdd24f72bffd2fac446cf591",
+      "rtt_ms": 7.083213,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "46387241fdd24f72bffd2fac446cf591",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "1fcc27c669234f278ae09461543728b2",
+      "rtt_ms": 8.609728,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "1fcc27c669234f278ae09461543728b2",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.168,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 7.284,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 420,
+            "sample_age_ms": 51.54545400000643,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4107,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.922,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 6,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 6,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "27a4831c105d4479a2afa81b65902070",
+      "rtt_ms": 7.412476,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "27a4831c105d4479a2afa81b65902070",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "64861aac99cd4c75949f6bc6086b41cd",
+      "rtt_ms": 11.482957,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "64861aac99cd4c75949f6bc6086b41cd",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 7.62,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 2.545,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 420,
+            "sample_age_ms": 67.38797999969393,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4109,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.938,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 6,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 6,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "27933bc108fb47b78772deee9eb6efd1",
+      "rtt_ms": 6.225575,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "27933bc108fb47b78772deee9eb6efd1",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "c2048600c00741138e145a612573b6f5",
+      "rtt_ms": 6.204649,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "c2048600c00741138e145a612573b6f5",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 24.214,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.85,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 420,
+            "sample_age_ms": 83.98505200057116,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4110,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.955,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 7,
+            "max_pulses": 10,
+            "pending_command": "27933bc108fb47b78772deee9eb6efd1",
+            "completed_commands": 6,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "5cb450599f014cf5800fcb7765706c56",
+      "rtt_ms": 5.405254,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "5cb450599f014cf5800fcb7765706c56",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "8d240035add34ad38d0cb5719a406f0b",
+      "rtt_ms": 9.300327,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "8d240035add34ad38d0cb5719a406f0b",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 26.287,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 1.354,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 421,
+            "sample_age_ms": 16.6586820014345,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4114,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 41.988,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 7,
+            "max_pulses": 10,
+            "pending_command": "27933bc108fb47b78772deee9eb6efd1",
+            "completed_commands": 6,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "10fbb30d077b4727adef5a5f2dd6c0f9",
+      "rtt_ms": 9.2709,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "10fbb30d077b4727adef5a5f2dd6c0f9",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "570bd5e2b66548c9b0e255bc475757c1",
+      "rtt_ms": 9.378772,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "570bd5e2b66548c9b0e255bc475757c1",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.019,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.286,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 421,
+            "sample_age_ms": 54.57337900043058,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4117,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.026,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 7,
+            "max_pulses": 10,
+            "pending_command": "27933bc108fb47b78772deee9eb6efd1",
+            "completed_commands": 6,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "15197e225d2b4272a8ace8ba56969ef1",
+      "rtt_ms": 7.044453,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "15197e225d2b4272a8ace8ba56969ef1",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "a493060e9930428abb0eda817cff52f0",
+      "rtt_ms": 7.697941,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "a493060e9930428abb0eda817cff52f0",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.695,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 5.303,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 421,
+            "sample_age_ms": 92.72335100104101,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4121,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.064,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 7,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 7,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "54632b6d197b4d8688e89100687f6a44",
+      "rtt_ms": 6.322002,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "54632b6d197b4d8688e89100687f6a44",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "2802b89e644c4db4a75b0d08ab63ea37",
+      "rtt_ms": 7.249345,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "2802b89e644c4db4a75b0d08ab63ea37",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 6.714,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.968,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 422,
+            "sample_age_ms": 6.072628999390872,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4122,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.079,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 7,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 7,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "08ad101c34d74a8c85ae075fd6388e62",
+      "rtt_ms": 4.889249,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "08ad101c34d74a8c85ae075fd6388e62",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "511ec3e8766b4f8a8b4b8a5b26816359",
+      "rtt_ms": 7.375901,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "511ec3e8766b4f8a8b4b8a5b26816359",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 18.677,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 10.635,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 422,
+            "sample_age_ms": 18.042498999420786,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4123,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.091,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 8,
+            "max_pulses": 10,
+            "pending_command": "08ad101c34d74a8c85ae075fd6388e62",
+            "completed_commands": 7,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "458bc1e3f0114a338776183b5678b30b",
+      "rtt_ms": 5.474106,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "458bc1e3f0114a338776183b5678b30b",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "b68d362a26a54a90906839b5285a5604",
+      "rtt_ms": 8.528819,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "b68d362a26a54a90906839b5285a5604",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.716,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 1.928,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 422,
+            "sample_age_ms": 51.5053999988595,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4127,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.124,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 8,
+            "max_pulses": 10,
+            "pending_command": "08ad101c34d74a8c85ae075fd6388e62",
+            "completed_commands": 7,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "281197284f0e4e799f08ab953e4756d9",
+      "rtt_ms": 7.747979,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "281197284f0e4e799f08ab953e4756d9",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "0a2d9d1eab294afb9950548e19e2a948",
+      "rtt_ms": 7.535495,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "0a2d9d1eab294afb9950548e19e2a948",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.468,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.074,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 422,
+            "sample_age_ms": 88.3778869992966,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4130,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.161,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 8,
+            "max_pulses": 10,
+            "pending_command": "08ad101c34d74a8c85ae075fd6388e62",
+            "completed_commands": 7,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "b244eb9920ba4dcbba4e70042c675224",
+      "rtt_ms": 3.737923,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "b244eb9920ba4dcbba4e70042c675224",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "53f530500cad496490eb525628df0d30",
+      "rtt_ms": 12.363929,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "53f530500cad496490eb525628df0d30",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 26.386,
+          "stop_requested": true,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 9.476,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 423,
+            "sample_age_ms": 21.2728110000171,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4133,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.193,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 8,
+            "max_pulses": 10,
+            "pending_command": "08ad101c34d74a8c85ae075fd6388e62",
+            "completed_commands": 7,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "62627459fec24fe289a72eadf0436a97",
+      "rtt_ms": 10.348373,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "62627459fec24fe289a72eadf0436a97",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "99db7863b50e4141a12c56d21db441b9",
+      "rtt_ms": 10.380484,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "99db7863b50e4141a12c56d21db441b9",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 31.168,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 4.022,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 423,
+            "sample_age_ms": 67.50736799949664,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4138,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.239,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 8,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 8,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "a2c213a304b8441bbff4a5686002cba5",
+      "rtt_ms": 6.517338,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "a2c213a304b8441bbff4a5686002cba5",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "4dd6c1d7c85c4e64b1517ab712456fa7",
+      "rtt_ms": 7.117269,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "4dd6c1d7c85c4e64b1517ab712456fa7",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 7.817,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 7.521,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 423,
+            "sample_age_ms": 81.12995899864472,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4139,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.252,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 8,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 8,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "d9815a1325844a9a811eb2408bcccc24",
+      "rtt_ms": 5.829905,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "d9815a1325844a9a811eb2408bcccc24",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "5336fa07df4f4b81bbfab16c0aaacb58",
+      "rtt_ms": 6.077685,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "5336fa07df4f4b81bbfab16c0aaacb58",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 20.178,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 9.756,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 423,
+            "sample_age_ms": 93.49197199844639,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4140,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.265,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 9,
+            "max_pulses": 10,
+            "pending_command": "d9815a1325844a9a811eb2408bcccc24",
+            "completed_commands": 8,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "4e5461cd0a394539906f420c36a9ffad",
+      "rtt_ms": 8.548023,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "4e5461cd0a394539906f420c36a9ffad",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "9c7f07735e1a42ca8475f56a3aec4d78",
+      "rtt_ms": 7.514198,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "9c7f07735e1a42ca8475f56a3aec4d78",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 29.873,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 4.992,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 424,
+            "sample_age_ms": 29.245601001093746,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4144,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.301,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 9,
+            "max_pulses": 10,
+            "pending_command": "d9815a1325844a9a811eb2408bcccc24",
+            "completed_commands": 8,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "923b1e7ed19e40469cf93b7c6d09f4a8",
+      "rtt_ms": 5.897536,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "923b1e7ed19e40469cf93b7c6d09f4a8",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "a7b5bdcbede6433a98a42679c56af586",
+      "rtt_ms": 8.843544,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "a7b5bdcbede6433a98a42679c56af586",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 28.169,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.792,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 424,
+            "sample_age_ms": 63.37991899999906,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4147,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.335,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 9,
+            "max_pulses": 10,
+            "pending_command": "d9815a1325844a9a811eb2408bcccc24",
+            "completed_commands": 8,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "a103f41d46f24e2fa227ca4e019e62cf",
+      "rtt_ms": 11.064379,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "a103f41d46f24e2fa227ca4e019e62cf",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "5a4fdae617d84749b37a5abf5471605a",
+      "rtt_ms": 7.913683,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "5a4fdae617d84749b37a5abf5471605a",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 32.726,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 8.736,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 425,
+            "sample_age_ms": 3.4628459998202743,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4151,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.375,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 9,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 9,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "27c9c51017064563bdefc175de357b79",
+      "rtt_ms": 7.174733,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "27c9c51017064563bdefc175de357b79",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "22e03bcb4cc646b5a67462708a5bb948",
+      "rtt_ms": 6.726025,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "22e03bcb4cc646b5a67462708a5bb948",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 4.519,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 2.004,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 425,
+            "sample_age_ms": 16.942085998380207,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4153,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.389,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 9,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 9,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "MOVE",
+      "command_id": "95df107cd4f14c3cb7414534dbfe354b",
+      "rtt_ms": 11.499384,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "95df107cd4f14c3cb7414534dbfe354b",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "5ac2d1562d824fa59f0c62ffb92dd818",
+      "rtt_ms": 8.333317,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "5ac2d1562d824fa59f0c62ffb92dd818",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 24.465,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 0.86,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 425,
+            "sample_age_ms": 36.88817199872574,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4155,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.409,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 10,
+            "max_pulses": 10,
+            "pending_command": "95df107cd4f14c3cb7414534dbfe354b",
+            "completed_commands": 9,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "6d3bcc11e64a4b1fa9c4f616c2538c50",
+      "rtt_ms": 7.559495,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "6d3bcc11e64a4b1fa9c4f616c2538c50",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "7906e0a89b4e449abdeceb13cfe9efde",
+      "rtt_ms": 7.987795,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "7906e0a89b4e449abdeceb13cfe9efde",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.858,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 6.255,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 425,
+            "sample_age_ms": 73.00707699869236,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4158,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.445,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 10,
+            "max_pulses": 10,
+            "pending_command": "95df107cd4f14c3cb7414534dbfe354b",
+            "completed_commands": 9,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "238327cfa066402fa59556a6525a7565",
+      "rtt_ms": 6.962138,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "238327cfa066402fa59556a6525a7565",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "1a0e6641fe264323822e95c4dc19bac6",
+      "rtt_ms": 5.684274,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "1a0e6641fe264323822e95c4dc19bac6",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "MOVING",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 27.074,
+          "stop_requested": false,
+          "stop_pending": true,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 10.715,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 426,
+            "sample_age_ms": 7.951937999678194,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4162,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": false,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.48,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 10,
+            "max_pulses": 10,
+            "pending_command": "95df107cd4f14c3cb7414534dbfe354b",
+            "completed_commands": 9,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "HEARTBEAT",
+      "command_id": "cdc3ab6ceba84541a6e084aac4cc312a",
+      "rtt_ms": 5.830665,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "cdc3ab6ceba84541a6e084aac4cc312a",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "ALIVE"
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "a8c00c212c524e1989aed095d0450ed1",
+      "rtt_ms": 9.904239,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "a8c00c212c524e1989aed095d0450ed1",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 29.524,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 3.141,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 426,
+            "sample_age_ms": 42.407733999425545,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4165,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.514,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": true,
+            "terminal": false,
+            "pulses": 10,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 10,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "STOP",
+      "command_id": "5e96cfd82f58424aabba7c41cdaf50b2",
+      "rtt_ms": 5.905943,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "5e96cfd82f58424aabba7c41cdaf50b2",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "19ad8404db094111812c52059b85daab",
+      "rtt_ms": 6.208946,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "19ad8404db094111812c52059b85daab",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "READY",
+          "heartbeat_valid": true,
+          "heartbeat_age_ms": 42.263,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 5.711,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 426,
+            "sample_age_ms": 55.144019999715965,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4166,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.527,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": false,
+            "terminal": true,
+            "pulses": 10,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 10,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    },
+    {
+      "command": "DISARM",
+      "command_id": "b6cfb6c69e0f4b08a2fa97fc5f212c41",
+      "rtt_ms": 15.714033,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "b6cfb6c69e0f4b08a2fa97fc5f212c41",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "accepted": true
+        }
+      }
+    },
+    {
+      "command": "STATUS",
+      "command_id": "078e8481b99545188c4f35dfcd37ebb6",
+      "rtt_ms": 6.005685,
+      "response": {
+        "protocol_version": 1,
+        "command_id": "078e8481b99545188c4f35dfcd37ebb6",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "DISARMED",
+          "heartbeat_valid": false,
+          "heartbeat_age_ms": null,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": null,
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 7.443,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 426,
+            "sample_age_ms": 77.11491500049306,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 4168,
+            "overruns": 0,
+            "max_cycle_ms": 0.15349900058936328,
+            "last_error": null
+          },
+          "healthy": true,
+          "stopped": true,
+          "simulated": true,
+          "physical_motion_enabled": false,
+          "uptime_seconds": 42.549,
+          "incremental_policy": {
+            "mode": "SIMULATION_ONLY",
+            "armed": false,
+            "terminal": true,
+            "pulses": 10,
+            "max_pulses": 10,
+            "pending_command": null,
+            "completed_commands": 10,
+            "fault_reason": null,
+            "physical_motion_enabled": false,
+            "navigation_authorized": false
+          }
+        }
+      }
+    }
+  ],
+  "rtt_mean_ms": 7.684457109090909,
+  "rtt_max_ms": 15.714033
+}

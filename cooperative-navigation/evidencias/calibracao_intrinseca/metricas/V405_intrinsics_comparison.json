@@ -1,0 +1,94 @@
+{
+  "version": "V405.4.2",
+  "timestamp_utc": "2026-12-05T22:45:48.841712+00:00",
+  "opencv_version": "5.0.0",
+  "image_size": [
+    4056,
+    3040
+  ],
+  "training_images": 18,
+  "validation_images": 4,
+  "models": {
+    "A_radial_k1": {
+      "training_rms_px": 1.7355005168558113,
+      "validation_rms_px": 4.03015953186674,
+      "validation_max_point_error_px": 13.652326011373322,
+      "fx": 2943.298863086601,
+      "fy": 3010.908447583407,
+      "cx": 2038.8829485663173,
+      "cy": 1629.150585011753,
+      "fx_fy_ratio": 0.9775451211241344,
+      "distortion_coefficients": [
+        0.06920992853241811,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basic_parameter_check": true
+    },
+    "B_radial_k1_k2": {
+      "training_rms_px": 1.7331343805000112,
+      "validation_rms_px": 4.037128321490566,
+      "validation_max_point_error_px": 13.616399829229795,
+      "fx": 2845.102160363362,
+      "fy": 2917.963565530889,
+      "cx": 2038.427734033264,
+      "cy": 1694.504711834488,
+      "fx_fy_ratio": 0.9750300497140476,
+      "distortion_coefficients": [
+        0.13432053804112223,
+        -0.17625417821396247,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basic_parameter_check": true
+    },
+    "C_radial_k1_k2_k3": {
+      "training_rms_px": 1.7344272944520456,
+      "validation_rms_px": 4.03759028682466,
+      "validation_max_point_error_px": 13.638833506201525,
+      "fx": 2918.7966724082276,
+      "fy": 2971.1397188321935,
+      "cx": 2040.6659631234008,
+      "cy": 1616.3409148981643,
+      "fx_fy_ratio": 0.9823828391198851,
+      "distortion_coefficients": [
+        0.10358256331999677,
+        -0.010270447071540373,
+        0.0,
+        0.0,
+        -0.32817127060852236
+      ],
+      "basic_parameter_check": true
+    },
+    "D_standard": {
+      "training_rms_px": 1.730693203511099,
+      "validation_rms_px": 4.000201952990677,
+      "validation_max_point_error_px": 13.420021202775782,
+      "fx": 2848.4117828648773,
+      "fy": 2907.061155803861,
+      "cx": 1956.077002232167,
+      "cy": 1509.409359299895,
+      "fx_fy_ratio": 0.9798252015366474,
+      "distortion_coefficients": [
+        0.1508137134061692,
+        -0.30537072668134346,
+        -0.029432158590813186,
+        -0.014201242023847684,
+        0.4426859167661196
+      ],
+      "basic_parameter_check": true
+    }
+  },
+  "ranking_by_validation_rms": [
+    "D_standard",
+    "A_radial_k1",
+    "B_radial_k1_k2",
+    "C_radial_k1_k2_k3"
+  ],
+  "lowest_validation_rms_model": "D_standard",
+  "selected_model": null,
+  "status": "MODEL_REVIEW_REQUIRED"
+}

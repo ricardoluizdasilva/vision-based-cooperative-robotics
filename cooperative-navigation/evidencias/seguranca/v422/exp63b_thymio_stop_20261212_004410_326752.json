@@ -1,0 +1,65 @@
+{
+  "experiment": "EXP63B_ISOLATED_THYMIO_STOP",
+  "sources": {
+    "src/execution/thymio_physical.py": "70e658051032d575da954fc2d1dffdd66467844df6ceef21d8254cdc086d8fd4",
+    "src/execution/thymio_cooperative_telemetry_v421.py": "4c55360dcdf64b3e2bc372fce1e72033ec5033485b971b591fdcbea235b02110",
+    "scripts/run_cooperative_physical_trial_v421.py": "9236a41eb92418009bbac1d364207d738b93534ffc7b1968b4d97ca67dd30735",
+    "config/robots/motion_model_thymio_v409.json": "11e460c5dfc95b3a0d35b9facad9c6891acefe1c1d247c3cd7b436e9c78cb72c"
+  },
+  "attempts": 1,
+  "movement": {
+    "sequence": 1,
+    "command": 5,
+    "ack_received": true,
+    "done_received": true,
+    "ack_latency_s": 0.03921311999874888,
+    "ack_to_done_s": 0.5040726279985392,
+    "final_state": {
+      "left_target": 0,
+      "right_target": 0,
+      "left_speed": 0,
+      "right_speed": 0,
+      "timer_period": [
+        0,
+        50
+      ],
+      "button_center": 0
+    }
+  },
+  "done_event": {
+    "event_id": 101,
+    "args": [
+      1
+    ],
+    "received_ns": 45897914724325
+  },
+  "stop_confirmation_boottime_ns": 45899883406945,
+  "cleanup_completed": true,
+  "telemetry_result": "PASS",
+  "error": null,
+  "independent_mechanical_stop_verified": false,
+  "physical_stopping_bound_certified": false,
+  "navigation_authorized": false,
+  "initial_state": {
+    "robot_id": "0",
+    "robot_name": "Thymio",
+    "baseline": "V308",
+    "connected": true,
+    "state": "DIAGNOSTIC_ONLY",
+    "executor_loaded": true,
+    "stopped": true,
+    "motor_state": {
+      "left_target": 0,
+      "right_target": 0,
+      "left_speed": 0,
+      "right_speed": 0,
+      "timer_period": [
+        0,
+        50
+      ],
+      "button_center": 0
+    },
+    "timestamp_boottime_ns": 45896806072020,
+    "navigation_authorized": false
+  }
+}

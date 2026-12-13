@@ -1,0 +1,58 @@
+{
+    "status": "simulation_only",
+    "image": "/dados/projetos/mestrado_ai_estudos/robotica_visao/thymio_autonomo/evidencias/navegacao_autonoma/20261130T141206_961283Z/arena.jpg",
+    "decisao": {
+        "status": "simulation_only",
+        "robot_position_cm": [
+            11.228513913247387,
+            38.59590547824949
+        ],
+        "robot_heading_deg": 14.233643201288942,
+        "target_class": "cup",
+        "target_confidence": 0.3450544774532318,
+        "target_position_cm": [
+            36.86580388970443,
+            11.259006714101153
+        ],
+        "delta_x_cm": 25.637289976457044,
+        "delta_y_cm": -27.336898764148337,
+        "distance_to_target_cm": 37.477682310653094,
+        "target_heading_deg": -46.8376311175721,
+        "heading_error_deg": -61.07127431886104,
+        "stop_distance_cm": 22.0,
+        "angle_tolerance_deg": 10.0,
+        "decision": "TURN_RIGHT",
+        "impulse": {
+            "motor_esquerdo": 100,
+            "motor_direito": -100,
+            "duracao_s": 0.5
+        },
+        "motores_acionados": false,
+        "autorizacao_fisica": false
+    },
+    "verificacao": {
+        "centro_inicial_cm": [
+            11.228513913247387,
+            38.59590547824949
+        ],
+        "centro_previsto_cm": [
+            11.228513913247387,
+            38.59590547824949
+        ],
+        "deslocamento_previsto_cm": 0.0,
+        "seguranca": {
+            "status": "simulation_only",
+            "geometria_aceite": false,
+            "autorizacao_fisica": false,
+            "raio_total_cm": 15.0,
+            "motivos": [
+                "inicio: envolvente fora da zona permitida",
+                "fim: envolvente fora da zona permitida"
+            ],
+            "aviso": "Margem hipotética; não garante segurança física nem deteção de obstáculos."
+        }
+    },
+    "motores_acionados": false,
+    "autorizacao_fisica": false,
+    "comando_final": "STOP_SECURITY"
+}

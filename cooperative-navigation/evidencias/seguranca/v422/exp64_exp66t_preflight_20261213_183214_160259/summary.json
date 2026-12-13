@@ -1,0 +1,319 @@
+{
+  "experiment": "EXP66T_LIVE_OBJECT_PREFLIGHT",
+  "result": "OBSERVED_DYNAMIC_SCENE",
+  "error": null,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0,
+  "mission_goal_verified": false,
+  "object_positions_from_current_frames": true,
+  "target_geometry_validated": false,
+  "current_poses": {
+    "0": {
+      "x_cm": 22.404179159455744,
+      "y_cm": 53.68452881909531,
+      "robot_heading_deg": 93.0004761486054,
+      "marker_size_max_error_percent": 4.742020491884635,
+      "marker_sides_cm": [
+        9.731498556393696,
+        9.750949355293477,
+        9.719642690413641,
+        9.525797950811537
+      ],
+      "inside_arena": true,
+      "position_reference": "marker_center",
+      "model": "M4_DIRECT_RAW_HEIGHT"
+    },
+    "1": {
+      "x_cm": 72.68874987469195,
+      "y_cm": 52.21416780394071,
+      "robot_heading_deg": 91.8166986554046,
+      "marker_size_max_error_percent": 6.3718026996896215,
+      "marker_sides_cm": [
+        10.937461584296845,
+        10.271212761864925,
+        11.169039283467411,
+        10.295198611759277
+      ],
+      "inside_arena": true,
+      "position_reference": "marker_center",
+      "model": "M4_DIRECT_RAW_HEIGHT"
+    }
+  },
+  "targets": {
+    "coca_cola": {
+      "class_name": "bottle",
+      "assigned_robot": "0",
+      "raw_contact_cm": [
+        28.16078635858806,
+        81.4494518922139
+      ],
+      "historical_calibration_offset_cm": [
+        0.5509181982125426,
+        3.990843956490721
+      ],
+      "estimated_center_cm": [
+        28.7117045568006,
+        85.44029584870462
+      ],
+      "nominal_radius_cm": 2.75,
+      "temporal_max_cm": 0.10927461351322346,
+      "minimum_detection_confidence": 0.38366857171058655,
+      "physical_center_validated": false,
+      "samples": 5
+    },
+    "cup": {
+      "class_name": "cup",
+      "assigned_robot": "1",
+      "raw_contact_cm": [
+        78.79400218608178,
+        89.99966731580233
+      ],
+      "historical_calibration_offset_cm": [
+        -1.0908629989179275,
+        3.4353686547289044
+      ],
+      "estimated_center_cm": [
+        77.70313918716386,
+        93.43503597053123
+      ],
+      "nominal_radius_cm": 5.75,
+      "temporal_max_cm": 0.07152597273265891,
+      "minimum_detection_confidence": 0.4670962691307068,
+      "physical_center_validated": false,
+      "samples": 5
+    }
+  },
+  "distances": {
+    "0": {
+      "target": "coca_cola",
+      "raw_contact_hypothesis_gap_cm": 19.141800821606758,
+      "corrected_center_gap_cm": 23.149270538871285,
+      "hypothesis_range_cm": [
+        19.141800821606758,
+        23.149270538871285
+      ],
+      "phase": "NORMAL_NAVIGATION",
+      "gap_certified": false
+    },
+    "1": {
+      "target": "cup",
+      "raw_contact_hypothesis_gap_cm": 21.022958057529056,
+      "corrected_center_gap_cm": 24.491182574830166,
+      "hypothesis_range_cm": [
+        21.022958057529056,
+        24.491182574830166
+      ],
+      "phase": "NORMAL_NAVIGATION",
+      "gap_certified": false
+    }
+  },
+  "dynamic_scene": {
+    "coca_cola": {
+      "measured_center_cm": [
+        28.7117045568006,
+        85.44029584870462
+      ],
+      "nominal_radius_cm": 2.75
+    },
+    "cup": {
+      "measured_center_cm": [
+        77.70313918716386,
+        93.43503597053123
+      ],
+      "nominal_radius_cm": 5.75
+    }
+  },
+  "raw_contact_scene": {
+    "coca_cola": {
+      "measured_center_cm": [
+        28.16078635858806,
+        81.4494518922139
+      ],
+      "nominal_radius_cm": 2.75
+    },
+    "cup": {
+      "measured_center_cm": [
+        78.79400218608178,
+        89.99966731580233
+      ],
+      "nominal_radius_cm": 5.75
+    }
+  },
+  "historical_calibration_sha256": "22151f9ea6ada73b417a7d544f9e66e2ff677b356efe49e94681b4217bc71998",
+  "measured_geometry_sha256": "1a94bf48227d1b83bb3df2d1956701f3b69ced5d3746123a2961e712d57708a2",
+  "acquisition_sha256": "b5f466bfa842827a3cab1ee948ce03465c7de44705c7e82259ebaa9f8b9e47eb",
+  "detections_sha256": "2367bcfb0808728b4dd511c1bab114402945bfd0b32d2f28d9e768c5fb6970a5",
+  "notes": [
+    "Historical offsets are local experimental calibration, not certified accuracy.",
+    "Bounding-box contact point is not physical center.",
+    "No automatic motor dispatch; object geometry and other obstacles require review.",
+    "Both gap hypotheses use freshly detected objects. No old target position is used as current."
+  ],
+  "other_detections": [
+    {
+      "frame_id": 1,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.26809602975845337,
+          "bbox_px": [
+            2533.4375,
+            831.27587890625,
+            2701.948974609375,
+            1004.1114501953125
+          ],
+          "contact_cm": [
+            78.81826212021952,
+            90.23382096679845
+          ]
+        },
+        {
+          "class_name": "tv",
+          "confidence": 0.21318431198596954,
+          "bbox_px": [
+            1395.8748779296875,
+            1257.8353271484375,
+            1670.271728515625,
+            1494.294921875
+          ],
+          "contact_cm": [
+            22.31288706909286,
+            48.02388798311306
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.2584497630596161,
+          "bbox_px": [
+            2533.61083984375,
+            831.4797973632812,
+            2702.0888671875,
+            1004.34716796875
+          ],
+          "contact_cm": [
+            78.82467899990442,
+            90.21158311178816
+          ]
+        },
+        {
+          "class_name": "tv",
+          "confidence": 0.2214726060628891,
+          "bbox_px": [
+            1395.71142578125,
+            1257.8284912109375,
+            1670.8994140625,
+            1494.9581298828125
+          ],
+          "contact_cm": [
+            22.329614296320997,
+            47.980361125493516
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 3,
+      "objects": [
+        {
+          "class_name": "tv",
+          "confidence": 0.2560688555240631,
+          "bbox_px": [
+            1395.9322509765625,
+            1258.159912109375,
+            1671.0877685546875,
+            1493.636474609375
+          ],
+          "contact_cm": [
+            22.32766800005022,
+            48.06857280715321
+          ]
+        },
+        {
+          "class_name": "bowl",
+          "confidence": 0.17323406040668488,
+          "bbox_px": [
+            2533.31005859375,
+            831.490478515625,
+            2702.2080078125,
+            1004.233642578125
+          ],
+          "contact_cm": [
+            78.82069746730629,
+            90.22224049560482
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.3465043306350708,
+          "bbox_px": [
+            2533.4716796875,
+            831.2586059570312,
+            2702.0380859375,
+            1003.31640625
+          ],
+          "contact_cm": [
+            78.83077843534862,
+            90.31085846577074
+          ]
+        },
+        {
+          "class_name": "tv",
+          "confidence": 0.21213732659816742,
+          "bbox_px": [
+            1394.66943359375,
+            1258.2454833984375,
+            1671.3499755859375,
+            1488.3731689453125
+          ],
+          "contact_cm": [
+            22.257912656980526,
+            48.417734922418504
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 5,
+      "objects": [
+        {
+          "class_name": "bowl",
+          "confidence": 0.26216328144073486,
+          "bbox_px": [
+            2533.427734375,
+            831.3907470703125,
+            2701.992431640625,
+            1003.936279296875
+          ],
+          "contact_cm": [
+            78.82120814125442,
+            90.25080152389857
+          ]
+        },
+        {
+          "class_name": "tv",
+          "confidence": 0.20579606294631958,
+          "bbox_px": [
+            1395.8865966796875,
+            1258.091552734375,
+            1670.4271240234375,
+            1494.396484375
+          ],
+          "contact_cm": [
+            22.31770785656279,
+            48.01732564245314
+          ]
+        }
+      ]
+    }
+  ]
+}

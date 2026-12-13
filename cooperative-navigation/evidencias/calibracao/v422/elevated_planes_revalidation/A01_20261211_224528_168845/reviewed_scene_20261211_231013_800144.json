@@ -1,0 +1,2540 @@
+{
+  "experiment": "V422_REVIEWED_STATIC_SCENE",
+  "source_sha256": "a0ccec78788eba723e65b7768ad1b63772cada28aa9f6a733d8f4d75a2e675e7",
+  "audit_sha256": "c41c780e8c15dd50d5cf4313d53f5056d8591667f8cee388d6d9b95b704313a4",
+  "catalog_sha256": "b2d67febf4f8a00055acb2f06e04620c049c1f43e6f50e4e139f80a3a9b7416b",
+  "assignments": {
+    "0": "bottle",
+    "1": "cup"
+  },
+  "frames": [
+    {
+      "frame": 6,
+      "raw_objects": [
+        {
+          "object_id": 0,
+          "class_id": 62,
+          "class_name": "tv",
+          "confidence": 0.49515974521636963,
+          "bbox_px": [
+            2338.1383056640625,
+            1195.148193359375,
+            2413.8057861328125,
+            1430.5213012695312
+          ],
+          "position_cm": [
+            66.27960566269311,
+            58.2712179871047
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 1,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.286041796207428,
+          "bbox_px": [
+            1594.026611328125,
+            854.7568359375,
+            1716.3538818359375,
+            1132.93310546875
+          ],
+          "position_cm": [
+            28.30199380362388,
+            81.3975913875052
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 4,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.887986421585083,
+          "bbox_px": [
+            2406.1702880859375,
+            984.9525146484375,
+            2618.8320922851562,
+            1161.263427734375
+          ],
+          "position_cm": [
+            75.61064896574754,
+            80.24850740185006
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        },
+        {
+          "object_id": 5,
+          "class_id": 56,
+          "class_name": "chair",
+          "confidence": 0.4482298791408539,
+          "bbox_px": [
+            2347.1197509765625,
+            1431.6280517578125,
+            2649.822265625,
+            1642.59375
+          ],
+          "position_cm": [
+            70.84810221052226,
+            43.893249484274826
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "retained_objects": [
+        {
+          "object_id": 1,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.286041796207428,
+          "bbox_px": [
+            1594.026611328125,
+            854.7568359375,
+            1716.3538818359375,
+            1132.93310546875
+          ],
+          "position_cm": [
+            28.30199380362388,
+            81.3975913875052
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 4,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.887986421585083,
+          "bbox_px": [
+            2406.1702880859375,
+            984.9525146484375,
+            2618.8320922851562,
+            1161.263427734375
+          ],
+          "position_cm": [
+            75.61064896574754,
+            80.24850740185006
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "reviewed_suppressions": [
+        {
+          "detection": {
+            "object_id": 0,
+            "class_id": 62,
+            "class_name": "tv",
+            "confidence": 0.49515974521636963,
+            "bbox_px": [
+              2338.1383056640625,
+              1195.148193359375,
+              2413.8057861328125,
+              1430.5213012695312
+            ],
+            "position_cm": [
+              66.27960566269311,
+              58.2712179871047
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "robot_1",
+          "reason": "PARTIAL_ELEVATED_ARUCO_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 5,
+            "class_id": 56,
+            "class_name": "chair",
+            "confidence": 0.4482298791408539,
+            "bbox_px": [
+              2347.1197509765625,
+              1431.6280517578125,
+              2649.822265625,
+              1642.59375
+            ],
+            "position_cm": [
+              70.84810221052226,
+              43.893249484274826
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "association": "robot_1",
+          "reason": "ROBOT_CHASSIS_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        }
+      ],
+      "robots": {
+        "0": {
+          "marker_position_cm": [
+            24.060530908925244,
+            54.57741947110446
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 4.825194403392564
+        },
+        "1": {
+          "marker_position_cm": [
+            69.31518898555518,
+            46.51307635711043
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 5.822267298994643
+        }
+      },
+      "scenes": {
+        "bottle": {
+          "raw_objects": [
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.286041796207428,
+              "bbox_px": [
+                1594.026611328125,
+                854.7568359375,
+                1716.3538818359375,
+                1132.93310546875
+              ],
+              "position_cm": [
+                28.30199380362388,
+                81.3975913875052
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.887986421585083,
+              "bbox_px": [
+                2406.1702880859375,
+                984.9525146484375,
+                2618.8320922851562,
+                1161.263427734375
+              ],
+              "position_cm": [
+                75.61064896574754,
+                80.24850740185006
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.887986421585083,
+              "bbox_px": [
+                2406.1702880859375,
+                984.9525146484375,
+                2618.8320922851562,
+                1161.263427734375
+              ],
+              "position_cm": [
+                75.61064896574754,
+                80.24850740185006
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.286041796207428,
+              "bbox_px": [
+                1594.026611328125,
+                854.7568359375,
+                1716.3538818359375,
+                1132.93310546875
+              ],
+              "position_cm": [
+                28.30199380362388,
+                81.3975913875052
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 1,
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.286041796207428,
+            "bbox_px": [
+              1594.026611328125,
+              854.7568359375,
+              1716.3538818359375,
+              1132.93310546875
+            ],
+            "position_cm": [
+              28.30199380362388,
+              81.3975913875052
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "target_radius_cm": 5.5,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 4,
+              "center_cm": [
+                75.61064896574754,
+                80.24850740185006
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 1,
+              "center_cm": [
+                28.30199380362388,
+                81.3975913875052
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        },
+        "cup": {
+          "raw_objects": [
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.286041796207428,
+              "bbox_px": [
+                1594.026611328125,
+                854.7568359375,
+                1716.3538818359375,
+                1132.93310546875
+              ],
+              "position_cm": [
+                28.30199380362388,
+                81.3975913875052
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.887986421585083,
+              "bbox_px": [
+                2406.1702880859375,
+                984.9525146484375,
+                2618.8320922851562,
+                1161.263427734375
+              ],
+              "position_cm": [
+                75.61064896574754,
+                80.24850740185006
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.887986421585083,
+              "bbox_px": [
+                2406.1702880859375,
+                984.9525146484375,
+                2618.8320922851562,
+                1161.263427734375
+              ],
+              "position_cm": [
+                75.61064896574754,
+                80.24850740185006
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.286041796207428,
+              "bbox_px": [
+                1594.026611328125,
+                854.7568359375,
+                1716.3538818359375,
+                1132.93310546875
+              ],
+              "position_cm": [
+                28.30199380362388,
+                81.3975913875052
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 4,
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.887986421585083,
+            "bbox_px": [
+              2406.1702880859375,
+              984.9525146484375,
+              2618.8320922851562,
+              1161.263427734375
+            ],
+            "position_cm": [
+              75.61064896574754,
+              80.24850740185006
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "target_radius_cm": 8.75,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 4,
+              "center_cm": [
+                75.61064896574754,
+                80.24850740185006
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 1,
+              "center_cm": [
+                28.30199380362388,
+                81.3975913875052
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        }
+      },
+      "reviewed_scene_pass": true
+    },
+    {
+      "frame": 7,
+      "raw_objects": [
+        {
+          "object_id": 0,
+          "class_id": 62,
+          "class_name": "tv",
+          "confidence": 0.5558998584747314,
+          "bbox_px": [
+            2337.992919921875,
+            1194.31298828125,
+            2413.8197021484375,
+            1430.8381958007812
+          ],
+          "position_cm": [
+            66.27442785000103,
+            58.24790683253127
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 1,
+          "class_id": 71,
+          "class_name": "sink",
+          "confidence": 0.32652243971824646,
+          "bbox_px": [
+            2340.6949462890625,
+            1067.5046997070312,
+            2413.70703125,
+            1175.343994140625
+          ],
+          "position_cm": [
+            68.00460526018321,
+            78.7838417780464
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 2,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.25284457206726074,
+          "bbox_px": [
+            1593.825927734375,
+            855.0814208984375,
+            1716.4857177734375,
+            1133.0924072265625
+          ],
+          "position_cm": [
+            28.301359252446446,
+            81.38325485703231
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 4,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.9044046401977539,
+          "bbox_px": [
+            2406.141357421875,
+            984.5247192382812,
+            2618.7277221679688,
+            1160.8269653320312
+          ],
+          "position_cm": [
+            75.61134704580837,
+            80.28738466671899
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        },
+        {
+          "object_id": 5,
+          "class_id": 56,
+          "class_name": "chair",
+          "confidence": 0.3020102381706238,
+          "bbox_px": [
+            2333.3544311523438,
+            1430.6145629882812,
+            2647.9381713867188,
+            1641.4735107421875
+          ],
+          "position_cm": [
+            70.48870401924292,
+            43.9574157750209
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "retained_objects": [
+        {
+          "object_id": 2,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.25284457206726074,
+          "bbox_px": [
+            1593.825927734375,
+            855.0814208984375,
+            1716.4857177734375,
+            1133.0924072265625
+          ],
+          "position_cm": [
+            28.301359252446446,
+            81.38325485703231
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 4,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.9044046401977539,
+          "bbox_px": [
+            2406.141357421875,
+            984.5247192382812,
+            2618.7277221679688,
+            1160.8269653320312
+          ],
+          "position_cm": [
+            75.61134704580837,
+            80.28738466671899
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "reviewed_suppressions": [
+        {
+          "detection": {
+            "object_id": 0,
+            "class_id": 62,
+            "class_name": "tv",
+            "confidence": 0.5558998584747314,
+            "bbox_px": [
+              2337.992919921875,
+              1194.31298828125,
+              2413.8197021484375,
+              1430.8381958007812
+            ],
+            "position_cm": [
+              66.27442785000103,
+              58.24790683253127
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "robot_1",
+          "reason": "PARTIAL_ELEVATED_ARUCO_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 1,
+            "class_id": 71,
+            "class_name": "sink",
+            "confidence": 0.32652243971824646,
+            "bbox_px": [
+              2340.6949462890625,
+              1067.5046997070312,
+              2413.70703125,
+              1175.343994140625
+            ],
+            "position_cm": [
+              68.00460526018321,
+              78.7838417780464
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "cup",
+          "reason": "APPARENT_CUP_SHADOW",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 5,
+            "class_id": 56,
+            "class_name": "chair",
+            "confidence": 0.3020102381706238,
+            "bbox_px": [
+              2333.3544311523438,
+              1430.6145629882812,
+              2647.9381713867188,
+              1641.4735107421875
+            ],
+            "position_cm": [
+              70.48870401924292,
+              43.9574157750209
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "association": "robot_1",
+          "reason": "ROBOT_CHASSIS_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        }
+      ],
+      "robots": {
+        "0": {
+          "marker_position_cm": [
+            24.0585089753664,
+            54.58709460622996
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 4.758696469211754
+        },
+        "1": {
+          "marker_position_cm": [
+            69.31577841647615,
+            46.52382934224103
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 5.869368716815826
+        }
+      },
+      "scenes": {
+        "bottle": {
+          "raw_objects": [
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.25284457206726074,
+              "bbox_px": [
+                1593.825927734375,
+                855.0814208984375,
+                1716.4857177734375,
+                1133.0924072265625
+              ],
+              "position_cm": [
+                28.301359252446446,
+                81.38325485703231
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9044046401977539,
+              "bbox_px": [
+                2406.141357421875,
+                984.5247192382812,
+                2618.7277221679688,
+                1160.8269653320312
+              ],
+              "position_cm": [
+                75.61134704580837,
+                80.28738466671899
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9044046401977539,
+              "bbox_px": [
+                2406.141357421875,
+                984.5247192382812,
+                2618.7277221679688,
+                1160.8269653320312
+              ],
+              "position_cm": [
+                75.61134704580837,
+                80.28738466671899
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.25284457206726074,
+              "bbox_px": [
+                1593.825927734375,
+                855.0814208984375,
+                1716.4857177734375,
+                1133.0924072265625
+              ],
+              "position_cm": [
+                28.301359252446446,
+                81.38325485703231
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 2,
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.25284457206726074,
+            "bbox_px": [
+              1593.825927734375,
+              855.0814208984375,
+              1716.4857177734375,
+              1133.0924072265625
+            ],
+            "position_cm": [
+              28.301359252446446,
+              81.38325485703231
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "target_radius_cm": 5.5,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 4,
+              "center_cm": [
+                75.61134704580837,
+                80.28738466671899
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 2,
+              "center_cm": [
+                28.301359252446446,
+                81.38325485703231
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        },
+        "cup": {
+          "raw_objects": [
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.25284457206726074,
+              "bbox_px": [
+                1593.825927734375,
+                855.0814208984375,
+                1716.4857177734375,
+                1133.0924072265625
+              ],
+              "position_cm": [
+                28.301359252446446,
+                81.38325485703231
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9044046401977539,
+              "bbox_px": [
+                2406.141357421875,
+                984.5247192382812,
+                2618.7277221679688,
+                1160.8269653320312
+              ],
+              "position_cm": [
+                75.61134704580837,
+                80.28738466671899
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 4,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9044046401977539,
+              "bbox_px": [
+                2406.141357421875,
+                984.5247192382812,
+                2618.7277221679688,
+                1160.8269653320312
+              ],
+              "position_cm": [
+                75.61134704580837,
+                80.28738466671899
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.25284457206726074,
+              "bbox_px": [
+                1593.825927734375,
+                855.0814208984375,
+                1716.4857177734375,
+                1133.0924072265625
+              ],
+              "position_cm": [
+                28.301359252446446,
+                81.38325485703231
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 4,
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.9044046401977539,
+            "bbox_px": [
+              2406.141357421875,
+              984.5247192382812,
+              2618.7277221679688,
+              1160.8269653320312
+            ],
+            "position_cm": [
+              75.61134704580837,
+              80.28738466671899
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "target_radius_cm": 8.75,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 4,
+              "center_cm": [
+                75.61134704580837,
+                80.28738466671899
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 2,
+              "center_cm": [
+                28.301359252446446,
+                81.38325485703231
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        }
+      },
+      "reviewed_scene_pass": true
+    },
+    {
+      "frame": 8,
+      "raw_objects": [
+        {
+          "object_id": 0,
+          "class_id": 62,
+          "class_name": "tv",
+          "confidence": 0.5900701880455017,
+          "bbox_px": [
+            2337.778076171875,
+            1194.5411376953125,
+            2413.8140869140625,
+            1430.6876831054688
+          ],
+          "position_cm": [
+            66.26978447400424,
+            58.258810581614185
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 1,
+          "class_id": 71,
+          "class_name": "sink",
+          "confidence": 0.40821462869644165,
+          "bbox_px": [
+            2340.960693359375,
+            1067.331298828125,
+            2413.7196044921875,
+            1174.6409301757812
+          ],
+          "position_cm": [
+            68.01729584750164,
+            78.84602750468257
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 2,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.32414573431015015,
+          "bbox_px": [
+            1593.8728637695312,
+            854.7130126953125,
+            1716.2654418945312,
+            1133.1248168945312
+          ],
+          "position_cm": [
+            28.29685943792282,
+            81.38020901265791
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 3,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.8985937237739563,
+          "bbox_px": [
+            2406.1264038085938,
+            984.8853149414062,
+            2618.5922241210938,
+            1160.6607666015625
+          ],
+          "position_cm": [
+            75.60884226302085,
+            80.30211167192789
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        },
+        {
+          "object_id": 4,
+          "class_id": 56,
+          "class_name": "chair",
+          "confidence": 0.3756959140300751,
+          "bbox_px": [
+            2338.3148803710938,
+            1430.8338623046875,
+            2649.93212890625,
+            1642.4853515625
+          ],
+          "position_cm": [
+            70.64487671659539,
+            43.89608644579243
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "retained_objects": [
+        {
+          "object_id": 2,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.32414573431015015,
+          "bbox_px": [
+            1593.8728637695312,
+            854.7130126953125,
+            1716.2654418945312,
+            1133.1248168945312
+          ],
+          "position_cm": [
+            28.29685943792282,
+            81.38020901265791
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 3,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.8985937237739563,
+          "bbox_px": [
+            2406.1264038085938,
+            984.8853149414062,
+            2618.5922241210938,
+            1160.6607666015625
+          ],
+          "position_cm": [
+            75.60884226302085,
+            80.30211167192789
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "reviewed_suppressions": [
+        {
+          "detection": {
+            "object_id": 0,
+            "class_id": 62,
+            "class_name": "tv",
+            "confidence": 0.5900701880455017,
+            "bbox_px": [
+              2337.778076171875,
+              1194.5411376953125,
+              2413.8140869140625,
+              1430.6876831054688
+            ],
+            "position_cm": [
+              66.26978447400424,
+              58.258810581614185
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "robot_1",
+          "reason": "PARTIAL_ELEVATED_ARUCO_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 1,
+            "class_id": 71,
+            "class_name": "sink",
+            "confidence": 0.40821462869644165,
+            "bbox_px": [
+              2340.960693359375,
+              1067.331298828125,
+              2413.7196044921875,
+              1174.6409301757812
+            ],
+            "position_cm": [
+              68.01729584750164,
+              78.84602750468257
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "cup",
+          "reason": "APPARENT_CUP_SHADOW",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 4,
+            "class_id": 56,
+            "class_name": "chair",
+            "confidence": 0.3756959140300751,
+            "bbox_px": [
+              2338.3148803710938,
+              1430.8338623046875,
+              2649.93212890625,
+              1642.4853515625
+            ],
+            "position_cm": [
+              70.64487671659539,
+              43.89608644579243
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "association": "robot_1",
+          "reason": "ROBOT_CHASSIS_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        }
+      ],
+      "robots": {
+        "0": {
+          "marker_position_cm": [
+            24.055657300631275,
+            54.59279568713658
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 4.790092573045223
+        },
+        "1": {
+          "marker_position_cm": [
+            69.31644730673884,
+            46.53009138885399
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 5.929478047848158
+        }
+      },
+      "scenes": {
+        "bottle": {
+          "raw_objects": [
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.32414573431015015,
+              "bbox_px": [
+                1593.8728637695312,
+                854.7130126953125,
+                1716.2654418945312,
+                1133.1248168945312
+              ],
+              "position_cm": [
+                28.29685943792282,
+                81.38020901265791
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8985937237739563,
+              "bbox_px": [
+                2406.1264038085938,
+                984.8853149414062,
+                2618.5922241210938,
+                1160.6607666015625
+              ],
+              "position_cm": [
+                75.60884226302085,
+                80.30211167192789
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8985937237739563,
+              "bbox_px": [
+                2406.1264038085938,
+                984.8853149414062,
+                2618.5922241210938,
+                1160.6607666015625
+              ],
+              "position_cm": [
+                75.60884226302085,
+                80.30211167192789
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.32414573431015015,
+              "bbox_px": [
+                1593.8728637695312,
+                854.7130126953125,
+                1716.2654418945312,
+                1133.1248168945312
+              ],
+              "position_cm": [
+                28.29685943792282,
+                81.38020901265791
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 2,
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.32414573431015015,
+            "bbox_px": [
+              1593.8728637695312,
+              854.7130126953125,
+              1716.2654418945312,
+              1133.1248168945312
+            ],
+            "position_cm": [
+              28.29685943792282,
+              81.38020901265791
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "target_radius_cm": 5.5,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 3,
+              "center_cm": [
+                75.60884226302085,
+                80.30211167192789
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 2,
+              "center_cm": [
+                28.29685943792282,
+                81.38020901265791
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        },
+        "cup": {
+          "raw_objects": [
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.32414573431015015,
+              "bbox_px": [
+                1593.8728637695312,
+                854.7130126953125,
+                1716.2654418945312,
+                1133.1248168945312
+              ],
+              "position_cm": [
+                28.29685943792282,
+                81.38020901265791
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8985937237739563,
+              "bbox_px": [
+                2406.1264038085938,
+                984.8853149414062,
+                2618.5922241210938,
+                1160.6607666015625
+              ],
+              "position_cm": [
+                75.60884226302085,
+                80.30211167192789
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8985937237739563,
+              "bbox_px": [
+                2406.1264038085938,
+                984.8853149414062,
+                2618.5922241210938,
+                1160.6607666015625
+              ],
+              "position_cm": [
+                75.60884226302085,
+                80.30211167192789
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.32414573431015015,
+              "bbox_px": [
+                1593.8728637695312,
+                854.7130126953125,
+                1716.2654418945312,
+                1133.1248168945312
+              ],
+              "position_cm": [
+                28.29685943792282,
+                81.38020901265791
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 3,
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.8985937237739563,
+            "bbox_px": [
+              2406.1264038085938,
+              984.8853149414062,
+              2618.5922241210938,
+              1160.6607666015625
+            ],
+            "position_cm": [
+              75.60884226302085,
+              80.30211167192789
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "target_radius_cm": 8.75,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 3,
+              "center_cm": [
+                75.60884226302085,
+                80.30211167192789
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 2,
+              "center_cm": [
+                28.29685943792282,
+                81.38020901265791
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        }
+      },
+      "reviewed_scene_pass": true
+    },
+    {
+      "frame": 9,
+      "raw_objects": [
+        {
+          "object_id": 0,
+          "class_id": 62,
+          "class_name": "tv",
+          "confidence": 0.5187914967536926,
+          "bbox_px": [
+            2338.2830810546875,
+            1194.3401489257812,
+            2413.80322265625,
+            1430.6343994140625
+          ],
+          "position_cm": [
+            66.28250603843658,
+            58.26300975694592
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 1,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.2581011652946472,
+          "bbox_px": [
+            1593.7269287109375,
+            854.7211608886719,
+            1716.6050415039062,
+            1133.1046142578125
+          ],
+          "position_cm": [
+            28.302012892028085,
+            81.38217712232449
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 3,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.9169222712516785,
+          "bbox_px": [
+            2405.865966796875,
+            984.3115234375,
+            2618.355224609375,
+            1161.9097900390625
+          ],
+          "position_cm": [
+            75.58243141162583,
+            80.19017023157573
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        },
+        {
+          "object_id": 4,
+          "class_id": 56,
+          "class_name": "chair",
+          "confidence": 0.3109491467475891,
+          "bbox_px": [
+            2339.9166870117188,
+            1430.7050170898438,
+            2649.884033203125,
+            1642.43310546875
+          ],
+          "position_cm": [
+            70.68168783599191,
+            43.90015016674605
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "retained_objects": [
+        {
+          "object_id": 1,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.2581011652946472,
+          "bbox_px": [
+            1593.7269287109375,
+            854.7211608886719,
+            1716.6050415039062,
+            1133.1046142578125
+          ],
+          "position_cm": [
+            28.302012892028085,
+            81.38217712232449
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 3,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.9169222712516785,
+          "bbox_px": [
+            2405.865966796875,
+            984.3115234375,
+            2618.355224609375,
+            1161.9097900390625
+          ],
+          "position_cm": [
+            75.58243141162583,
+            80.19017023157573
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "reviewed_suppressions": [
+        {
+          "detection": {
+            "object_id": 0,
+            "class_id": 62,
+            "class_name": "tv",
+            "confidence": 0.5187914967536926,
+            "bbox_px": [
+              2338.2830810546875,
+              1194.3401489257812,
+              2413.80322265625,
+              1430.6343994140625
+            ],
+            "position_cm": [
+              66.28250603843658,
+              58.26300975694592
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "robot_1",
+          "reason": "PARTIAL_ELEVATED_ARUCO_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 4,
+            "class_id": 56,
+            "class_name": "chair",
+            "confidence": 0.3109491467475891,
+            "bbox_px": [
+              2339.9166870117188,
+              1430.7050170898438,
+              2649.884033203125,
+              1642.43310546875
+            ],
+            "position_cm": [
+              70.68168783599191,
+              43.90015016674605
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "association": "robot_1",
+          "reason": "ROBOT_CHASSIS_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        }
+      ],
+      "robots": {
+        "0": {
+          "marker_position_cm": [
+            24.05540661732769,
+            54.59448023680734
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 4.767443685131189
+        },
+        "1": {
+          "marker_position_cm": [
+            69.31686321105425,
+            46.52982512383328
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 5.958601240779493
+        }
+      },
+      "scenes": {
+        "bottle": {
+          "raw_objects": [
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.2581011652946472,
+              "bbox_px": [
+                1593.7269287109375,
+                854.7211608886719,
+                1716.6050415039062,
+                1133.1046142578125
+              ],
+              "position_cm": [
+                28.302012892028085,
+                81.38217712232449
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9169222712516785,
+              "bbox_px": [
+                2405.865966796875,
+                984.3115234375,
+                2618.355224609375,
+                1161.9097900390625
+              ],
+              "position_cm": [
+                75.58243141162583,
+                80.19017023157573
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9169222712516785,
+              "bbox_px": [
+                2405.865966796875,
+                984.3115234375,
+                2618.355224609375,
+                1161.9097900390625
+              ],
+              "position_cm": [
+                75.58243141162583,
+                80.19017023157573
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.2581011652946472,
+              "bbox_px": [
+                1593.7269287109375,
+                854.7211608886719,
+                1716.6050415039062,
+                1133.1046142578125
+              ],
+              "position_cm": [
+                28.302012892028085,
+                81.38217712232449
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 1,
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.2581011652946472,
+            "bbox_px": [
+              1593.7269287109375,
+              854.7211608886719,
+              1716.6050415039062,
+              1133.1046142578125
+            ],
+            "position_cm": [
+              28.302012892028085,
+              81.38217712232449
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "target_radius_cm": 5.5,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 3,
+              "center_cm": [
+                75.58243141162583,
+                80.19017023157573
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 1,
+              "center_cm": [
+                28.302012892028085,
+                81.38217712232449
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        },
+        "cup": {
+          "raw_objects": [
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.2581011652946472,
+              "bbox_px": [
+                1593.7269287109375,
+                854.7211608886719,
+                1716.6050415039062,
+                1133.1046142578125
+              ],
+              "position_cm": [
+                28.302012892028085,
+                81.38217712232449
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9169222712516785,
+              "bbox_px": [
+                2405.865966796875,
+                984.3115234375,
+                2618.355224609375,
+                1161.9097900390625
+              ],
+              "position_cm": [
+                75.58243141162583,
+                80.19017023157573
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.9169222712516785,
+              "bbox_px": [
+                2405.865966796875,
+                984.3115234375,
+                2618.355224609375,
+                1161.9097900390625
+              ],
+              "position_cm": [
+                75.58243141162583,
+                80.19017023157573
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 1,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.2581011652946472,
+              "bbox_px": [
+                1593.7269287109375,
+                854.7211608886719,
+                1716.6050415039062,
+                1133.1046142578125
+              ],
+              "position_cm": [
+                28.302012892028085,
+                81.38217712232449
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 3,
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.9169222712516785,
+            "bbox_px": [
+              2405.865966796875,
+              984.3115234375,
+              2618.355224609375,
+              1161.9097900390625
+            ],
+            "position_cm": [
+              75.58243141162583,
+              80.19017023157573
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "target_radius_cm": 8.75,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 3,
+              "center_cm": [
+                75.58243141162583,
+                80.19017023157573
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 1,
+              "center_cm": [
+                28.302012892028085,
+                81.38217712232449
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        }
+      },
+      "reviewed_scene_pass": true
+    },
+    {
+      "frame": 10,
+      "raw_objects": [
+        {
+          "object_id": 0,
+          "class_id": 62,
+          "class_name": "tv",
+          "confidence": 0.4908769428730011,
+          "bbox_px": [
+            2337.682861328125,
+            1194.30810546875,
+            2413.7952880859375,
+            1430.623046875
+          ],
+          "position_cm": [
+            66.26730472873122,
+            58.26348197690851
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 1,
+          "class_id": 71,
+          "class_name": "sink",
+          "confidence": 0.3581407964229584,
+          "bbox_px": [
+            2341.364013671875,
+            1067.8148193359375,
+            2413.7015380859375,
+            1174.799072265625
+          ],
+          "position_cm": [
+            68.02677517798799,
+            78.83239057829674
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 2,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.26298192143440247,
+          "bbox_px": [
+            1593.6732788085938,
+            854.6940307617188,
+            1716.4714965820312,
+            1132.8659057617188
+          ],
+          "position_cm": [
+            28.294998039543255,
+            81.40342467520323
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 3,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.8982217907905579,
+          "bbox_px": [
+            2405.8933715820312,
+            984.4402770996094,
+            2618.310791015625,
+            1160.5855712890625
+          ],
+          "position_cm": [
+            75.59530236763074,
+            80.30841589371543
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        },
+        {
+          "object_id": 4,
+          "class_id": 56,
+          "class_name": "chair",
+          "confidence": 0.2808946371078491,
+          "bbox_px": [
+            2346.0250854492188,
+            1430.9998779296875,
+            2649.251220703125,
+            1642.4210205078125
+          ],
+          "position_cm": [
+            70.81023097247044,
+            43.90349181579017
+          ],
+          "inside_arena": true,
+          "target_candidate": false,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "retained_objects": [
+        {
+          "object_id": 2,
+          "class_id": 39,
+          "class_name": "bottle",
+          "confidence": 0.26298192143440247,
+          "bbox_px": [
+            1593.6732788085938,
+            854.6940307617188,
+            1716.4714965820312,
+            1132.8659057617188
+          ],
+          "position_cm": [
+            28.294998039543255,
+            81.40342467520323
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "LEFT"
+        },
+        {
+          "object_id": 3,
+          "class_id": 41,
+          "class_name": "cup",
+          "confidence": 0.8982217907905579,
+          "bbox_px": [
+            2405.8933715820312,
+            984.4402770996094,
+            2618.310791015625,
+            1160.5855712890625
+          ],
+          "position_cm": [
+            75.59530236763074,
+            80.30841589371543
+          ],
+          "inside_arena": true,
+          "target_candidate": true,
+          "physical_validation_completed": false,
+          "source_roi": "RIGHT"
+        }
+      ],
+      "reviewed_suppressions": [
+        {
+          "detection": {
+            "object_id": 0,
+            "class_id": 62,
+            "class_name": "tv",
+            "confidence": 0.4908769428730011,
+            "bbox_px": [
+              2337.682861328125,
+              1194.30810546875,
+              2413.7952880859375,
+              1430.623046875
+            ],
+            "position_cm": [
+              66.26730472873122,
+              58.26348197690851
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "robot_1",
+          "reason": "PARTIAL_ELEVATED_ARUCO_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 1,
+            "class_id": 71,
+            "class_name": "sink",
+            "confidence": 0.3581407964229584,
+            "bbox_px": [
+              2341.364013671875,
+              1067.8148193359375,
+              2413.7015380859375,
+              1174.799072265625
+            ],
+            "position_cm": [
+              68.02677517798799,
+              78.83239057829674
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "association": "cup",
+          "reason": "APPARENT_CUP_SHADOW",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        },
+        {
+          "detection": {
+            "object_id": 4,
+            "class_id": 56,
+            "class_name": "chair",
+            "confidence": 0.2808946371078491,
+            "bbox_px": [
+              2346.0250854492188,
+              1430.9998779296875,
+              2649.251220703125,
+              1642.4210205078125
+            ],
+            "position_cm": [
+              70.81023097247044,
+              43.90349181579017
+            ],
+            "inside_arena": true,
+            "target_candidate": false,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "association": "robot_1",
+          "reason": "ROBOT_CHASSIS_DETECTION",
+          "review_type": "IMAGE_SPECIFIC_VISUAL_REVIEW",
+          "operator_confirmation_pending": true,
+          "automatic_rule": false
+        }
+      ],
+      "robots": {
+        "0": {
+          "marker_position_cm": [
+            24.05075043048446,
+            54.60221014191056
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 4.791867067627531
+        },
+        "1": {
+          "marker_position_cm": [
+            69.31180106413524,
+            46.53652878762972
+          ],
+          "inside_arena": true,
+          "marker_size_error_percent": 5.880410795407776
+        }
+      },
+      "scenes": {
+        "bottle": {
+          "raw_objects": [
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.26298192143440247,
+              "bbox_px": [
+                1593.6732788085938,
+                854.6940307617188,
+                1716.4714965820312,
+                1132.8659057617188
+              ],
+              "position_cm": [
+                28.294998039543255,
+                81.40342467520323
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8982217907905579,
+              "bbox_px": [
+                2405.8933715820312,
+                984.4402770996094,
+                2618.310791015625,
+                1160.5855712890625
+              ],
+              "position_cm": [
+                75.59530236763074,
+                80.30841589371543
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8982217907905579,
+              "bbox_px": [
+                2405.8933715820312,
+                984.4402770996094,
+                2618.310791015625,
+                1160.5855712890625
+              ],
+              "position_cm": [
+                75.59530236763074,
+                80.30841589371543
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.26298192143440247,
+              "bbox_px": [
+                1593.6732788085938,
+                854.6940307617188,
+                1716.4714965820312,
+                1132.8659057617188
+              ],
+              "position_cm": [
+                28.294998039543255,
+                81.40342467520323
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 2,
+            "class_id": 39,
+            "class_name": "bottle",
+            "confidence": 0.26298192143440247,
+            "bbox_px": [
+              1593.6732788085938,
+              854.6940307617188,
+              1716.4714965820312,
+              1132.8659057617188
+            ],
+            "position_cm": [
+              28.294998039543255,
+              81.40342467520323
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "LEFT"
+          },
+          "target_radius_cm": 5.5,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 3,
+              "center_cm": [
+                75.59530236763074,
+                80.30841589371543
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 2,
+              "center_cm": [
+                28.294998039543255,
+                81.40342467520323
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        },
+        "cup": {
+          "raw_objects": [
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.26298192143440247,
+              "bbox_px": [
+                1593.6732788085938,
+                854.6940307617188,
+                1716.4714965820312,
+                1132.8659057617188
+              ],
+              "position_cm": [
+                28.294998039543255,
+                81.40342467520323
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            },
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8982217907905579,
+              "bbox_px": [
+                2405.8933715820312,
+                984.4402770996094,
+                2618.310791015625,
+                1160.5855712890625
+              ],
+              "position_cm": [
+                75.59530236763074,
+                80.30841589371543
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            }
+          ],
+          "retained_objects": [
+            {
+              "object_id": 3,
+              "class_id": 41,
+              "class_name": "cup",
+              "confidence": 0.8982217907905579,
+              "bbox_px": [
+                2405.8933715820312,
+                984.4402770996094,
+                2618.310791015625,
+                1160.5855712890625
+              ],
+              "position_cm": [
+                75.59530236763074,
+                80.30841589371543
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "RIGHT"
+            },
+            {
+              "object_id": 2,
+              "class_id": 39,
+              "class_name": "bottle",
+              "confidence": 0.26298192143440247,
+              "bbox_px": [
+                1593.6732788085938,
+                854.6940307617188,
+                1716.4714965820312,
+                1132.8659057617188
+              ],
+              "position_cm": [
+                28.294998039543255,
+                81.40342467520323
+              ],
+              "inside_arena": true,
+              "target_candidate": true,
+              "physical_validation_completed": false,
+              "source_roi": "LEFT"
+            }
+          ],
+          "suppressed_detections": [],
+          "target": {
+            "object_id": 3,
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.8982217907905579,
+            "bbox_px": [
+              2405.8933715820312,
+              984.4402770996094,
+              2618.310791015625,
+              1160.5855712890625
+            ],
+            "position_cm": [
+              75.59530236763074,
+              80.30841589371543
+            ],
+            "inside_arena": true,
+            "target_candidate": true,
+            "physical_validation_completed": false,
+            "source_roi": "RIGHT"
+          },
+          "target_radius_cm": 8.75,
+          "object_obstacles": [
+            {
+              "name": "cup",
+              "object_id": 3,
+              "center_cm": [
+                75.59530236763074,
+                80.30841589371543
+              ],
+              "radius_cm": 8.75,
+              "physical_radius_cm": 5.75,
+              "safety_margin_cm": 3.0
+            },
+            {
+              "name": "bottle",
+              "object_id": 2,
+              "center_cm": [
+                28.294998039543255,
+                81.40342467520323
+              ],
+              "radius_cm": 5.5,
+              "physical_radius_cm": 2.5,
+              "safety_margin_cm": 3.0
+            }
+          ],
+          "physical_navigation_authorized": false
+        }
+      },
+      "reviewed_scene_pass": true
+    }
+  ],
+  "target_summary": {
+    "bottle": {
+      "mean_contact_xy_cm": [
+        28.299444685112896,
+        81.38933141094462
+      ],
+      "temporal_rms_cm": 0.009812127534103633,
+      "temporal_max_cm": 0.014778117413421681,
+      "catalog_physical_radius_cm": 2.5,
+      "catalog_occupancy_radius_cm": 5.5,
+      "physical_center_validated": false
+    },
+    "cup": {
+      "mean_contact_xy_cm": [
+        75.60171441076668,
+        80.26731797315763
+      ],
+      "temporal_rms_cm": 0.045264319113919184,
+      "temporal_max_cm": 0.0795211172397167,
+      "catalog_physical_radius_cm": 5.75,
+      "catalog_occupancy_radius_cm": 8.75,
+      "physical_center_validated": false
+    }
+  },
+  "reviewed_scene_pass_frames": 5,
+  "image_specific_suppressions": 13,
+  "operator_confirmation_pending": true,
+  "automatic_suppression_rules_created": false,
+  "complete_scene_physically_validated": false,
+  "target_geometry_validated": false,
+  "simulation_only": true,
+  "catalog_modified": false,
+  "historical_evidence_modified": false,
+  "new_inference": false,
+  "safety_limits_modified": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

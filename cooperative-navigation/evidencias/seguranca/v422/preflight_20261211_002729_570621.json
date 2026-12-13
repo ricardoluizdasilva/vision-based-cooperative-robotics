@@ -1,0 +1,67 @@
+{
+  "experiment": "V422_PREFLIGHT",
+  "step": "355.75.4",
+  "checks": {
+    "module_integrity": true,
+    "replay_integrity": true,
+    "baseline_preserved": true,
+    "tests_localization": true,
+    "tests_supervisor": true,
+    "offline_replay": true,
+    "experimental_geometry": true
+  },
+  "physical_blockers": [
+    "HISTORICAL_BASELINE_DRIFT",
+    "MARKER_SIZE_LIMIT:0",
+    "MARKER_SIZE_LIMIT:1",
+    "OPERATIONAL_COVERAGE_NOT_VALIDATED",
+    "LOCALIZATION_UNCERTAINTY_NOT_CERTIFIED",
+    "CLEARANCE_MODEL_NOT_REVALIDATED",
+    "MARKER_OFFSETS_NOT_FULLY_VALIDATED",
+    "PHYSICAL_STOPPING_BOUND_NOT_CERTIFIED",
+    "LIVE_LOCALIZATION_NOT_VALIDATED",
+    "COOPERATIVE_SIMULATION_PENDING"
+  ],
+  "simulation_authorized": true,
+  "physical_motion_authorized": false,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0,
+  "git_head": "2eb9dc4c1efd015f5ee2c82a89434bd07113f5b8",
+  "git_baseline": "2eb9dc4c1efd015f5ee2c82a89434bd07113f5b8",
+  "tests": {
+    "localization": {
+      "pass": true,
+      "returncode": 0,
+      "output": "test_center (test_localization_v422.LocalizationTests) ... ok\ntest_crop (test_localization_v422.LocalizationTests) ... ok\ntest_degenerate_marker (test_localization_v422.LocalizationTests) ... ok\ntest_drift_last_axis (test_localization_v422.LocalizationTests) ... ok\ntest_drift_limits (test_localization_v422.LocalizationTests) ... ok\ntest_duplicate (test_localization_v422.LocalizationTests) ... ok\ntest_frame_never_authorizes (test_localization_v422.LocalizationTests) ... ok\ntest_ground (test_localization_v422.LocalizationTests) ... ok\ntest_invalid_matrix (test_localization_v422.LocalizationTests) ... ok\ntest_projective_pole (test_localization_v422.LocalizationTests) ... ok\ntest_robot_offsets (test_localization_v422.LocalizationTests) ... ok\ntest_size_failure (test_localization_v422.LocalizationTests) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.039s\n\nOK\n"
+    },
+    "supervisor": {
+      "pass": true,
+      "returncode": 0,
+      "output": "test_angular_increment (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_excessive_step_rejected (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_inputs_preserved (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_nominal_candidate (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_nonfinite_rejected (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_original_rejection_preserved (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_static_never_weaker (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_stricter_candidate_stop (test_conservative_supervisor_v422.SupervisorTests) ... ok\ntest_turn_rejected (test_conservative_supervisor_v422.SupervisorTests) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.016s\n\nOK\n"
+    }
+  },
+  "localization_metrics": {
+    "0": {
+      "model": "ELEVATED_A",
+      "max_replay_difference_cm": 0.0,
+      "nominal_rmse_cm": 1.250377353936481,
+      "nominal_max_cm": 1.8729803929535964,
+      "heading_max_deg": 4.17379247880524,
+      "marker_size_max_error_percent": 9.487288544079354,
+      "marker_size_failed_frames": 40,
+      "v04_measured_max_cm": null
+    },
+    "1": {
+      "model": "ELEVATED_RAW",
+      "max_replay_difference_cm": 0.0,
+      "nominal_rmse_cm": 1.569066635106718,
+      "nominal_max_cm": 2.204715390092359,
+      "heading_max_deg": 5.071853795769698,
+      "marker_size_max_error_percent": 13.21422748882437,
+      "marker_size_failed_frames": 20,
+      "v04_measured_max_cm": 2.762839733913045
+    }
+  },
+  "simulation_status": "GO",
+  "physical_status": "NO-GO"
+}

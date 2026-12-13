@@ -1,0 +1,85 @@
+{
+  "version": "V421.0-corrected-experimental",
+  "units": {
+    "position": "cm",
+    "angle": "degrees"
+  },
+  "heading_convention": {
+    "0": "right_positive_x",
+    "90": "back_positive_y",
+    "180": "left_negative_x",
+    "270": "front_negative_y"
+  },
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "marker_id": 0,
+      "marker_height_cm": 5.0,
+      "marker_size_cm": 10.0,
+      "width_cm": 11.0,
+      "length_cm": 10.8,
+      "nominal_heading_offset_deg": 90.0,
+      "heading_offset_deg": 271.8903591699627,
+      "marker_longitudinal_offset_cm": null,
+      "marker_lateral_offset_cm": null,
+      "marker_geometric_longitudinal_offset_cm": 0.0,
+      "marker_geometric_lateral_offset_cm": 0.0
+    },
+    "1": {
+      "name": "Keyestudio",
+      "marker_id": 1,
+      "marker_height_cm": 20.0,
+      "marker_size_cm": 10.5,
+      "width_cm": 16.0,
+      "length_cm": 23.5,
+      "nominal_heading_offset_deg": 0.0,
+      "heading_offset_deg": 183.17190996027855,
+      "marker_longitudinal_offset_cm": null,
+      "marker_lateral_offset_cm": null,
+      "marker_geometric_longitudinal_offset_cm": 0.0,
+      "marker_geometric_lateral_offset_cm": 0.0
+    }
+  },
+  "validation": {
+    "initial_heading_reference_deg": 270.0,
+    "reference_experiment": "EXP17",
+    "reference_frames": 101,
+    "initial_heading_calibrated": true,
+    "heading_validated_at_multiple_angles": false,
+    "kinematic_center_validated": false,
+    "navigation_authorized": false,
+    "marker_geometric_center_confirmed": true,
+    "heading_correction_applied": true
+  },
+  "position_reference": "marker_center",
+  "geometric_reference": "robot_body_center",
+  "heading_correction": {
+    "source": "evidencias/seguranca/metricas/V407_EXP27A5_heading_validation.json",
+    "method": "SYSTEMATIC_ANGULAR_BIAS_CORRECTION",
+    "corrections": {
+      "0": {
+        "previous_offset_deg": 94.6676,
+        "observed_bias_deg": 2.7772408300372566,
+        "corrected_offset_deg": 91.89035916996274
+      },
+      "1": {
+        "previous_offset_deg": -0.6115,
+        "observed_bias_deg": 176.21659003972144,
+        "corrected_offset_deg": 183.17190996027855
+      }
+    },
+    "independent_validation_pending": true
+  },
+  "experimental_heading_correction_v421": {
+    "robot_id": 0,
+    "previous_offset_deg": 91.89035916996274,
+    "candidate_offset_deg": 271.8903591699627,
+    "correction_deg": 180.0,
+    "source_session": "20261209_001232",
+    "observed_mean_heading_deg": 271.85087912087914,
+    "expected_physical_heading_deg": 90.0,
+    "operator_orientation_confirmed": true,
+    "independent_validation_pending": true
+  },
+  "marker_dimensions_source": "OPERATOR_CODED_DIMENSIONS_20261209_STEP_323_3_4"
+}

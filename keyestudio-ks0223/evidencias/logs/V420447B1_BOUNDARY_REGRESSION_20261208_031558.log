@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 8 items
+
+tests/test_autonomous_safety_boundaries.py::test_exp55b_exact_mission_deadline PASSED [ 12%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[nan] PASSED [ 25%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[inf] PASSED [ 37%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[-inf] PASSED [ 50%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_clock_regression_rejects_action PASSED [ 62%]
+tests/test_autonomous_safety_boundaries.py::test_exp55e_first_failure_returned PASSED [ 75%]
+tests/test_autonomous_safety_boundaries.py::test_exp55f_reauthorization_rejected PASSED [ 87%]
+tests/test_autonomous_safety_boundaries.py::test_exp55f_action_after_revocation_rejected PASSED [100%]
+
+============================== 8 passed in 0.38s ===============================

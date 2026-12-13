@@ -1,0 +1,36 @@
+MODE: SIMULATION ONLY
+EXPERIMENT: exp56c
+MISSION START: PASS
+SIMULATED ACTION ACCEPTED: d90b458c93ee4d72a08d70bbfe6fadd0
+WITHHOLDING MISSION_VERIFY
+ACTION STILL ACTIVE BEFORE DEADLINE
+HEARTBEAT REJECTED: COMMAND_REJECTED
+Traceback (most recent call last):
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_distributed_deadlines.py", line 118, in validate_exp56c
+    client.request("HEARTBEAT")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_client.py", line 224, in request
+    response = self.codec.validate_response(
+        raw,
+        request,
+    )
+  File "/dados/projetos/robotica/cooperative-navigation/src/execution/autonomous_mission_codec.py", line 200, in validate_response
+    raise RuntimeError("COMMAND_REJECTED")
+RuntimeError: COMMAND_REJECTED
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_distributed_deadlines.py", line 252, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_distributed_deadlines.py", line 238, in main
+    validate_exp56c(client)
+    ~~~~~~~~~~~~~~~^^^^^^^^
+  File "/dados/projetos/robotica/cooperative-navigation/scripts/validate_distributed_deadlines.py", line 124, in validate_exp56c
+    raise RuntimeError(
+    ...<2 lines>...
+    ) from exc
+RuntimeError: Revocation occurred before STATUS observation; inspect server evidence.

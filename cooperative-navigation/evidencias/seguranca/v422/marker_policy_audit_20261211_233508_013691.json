@@ -1,0 +1,3273 @@
+{
+  "experiment": "V422_OFFLINE_MARKER_POLICY_AUDIT",
+  "policy_sha256": "dfdb0ea7c93f5d44759f6e103938efae31759371190d3c3e0a5a1521c3b06a76",
+  "sources": {
+    "evidencias/localizacao/v422/shadow/20261211_222123_947848/recovery_diagnostic_20261211_222325_685216.json": "efc5a1829f9f167f4d66128bfa212ff6c1334ff106d48703d05d8b89b204f5e3",
+    "evidencias/calibracao/v422/elevated_planes_revalidation/A01_20261211_224528_168845/target_session_recovery_20261211_224804_681723.json": "e30c9a296241ad2c654fd525b714cc7222b2d26dd5fe23767fbb21b146b48459",
+    "evidencias/calibracao/v422/elevated_planes_revalidation/A03_20261211_153140_966949/m4_validation_20261211_153208_153639.json": "4021d1f543ac83aa3993ab5ed1a8c27eba0055a4633cdbfcf236efeb5e9bdc9e",
+    "evidencias/localizacao/v422/shadow/20261211_222123_947848/observations.jsonl": "7043c866610ae3815c75cc13e034689423d928daeab0840c02a109f8b3de6f27",
+    "evidencias/calibracao/v422/elevated_planes_revalidation/A01_20261211_224528_168845/acquisition.json": "720b8d42db97dc9f304f3bfffa7113a1486cada1466abf1e74cad96c2bb11375",
+    "evidencias/calibracao/v422/elevated_planes_revalidation/A03_20261211_153140_966949/acquisition.json": "1905254b193580cc8eea227c6ac9f58d0879ec8a32fd7c04135900026ec9d214",
+    "evidencias/localizacao/v422/shadow/20261211_150802_792930/observations.jsonl": "94d643bace42daa962b5a97c967918313ae20b05a4e38c9eb22a32a6b0de80d1"
+  },
+  "results": {
+    "SHADOW_RECOVERED": {
+      "summary": {
+        "frames": 50,
+        "geometry_pass_frames": 50,
+        "robots": {
+          "0": {
+            "max_error_percent": 4.915875032636774,
+            "historical_pass_frames": 50,
+            "candidate_pass_frames": 50,
+            "warning_frames": 0
+          },
+          "1": {
+            "max_error_percent": 5.78079850215556,
+            "historical_pass_frames": 0,
+            "candidate_pass_frames": 50,
+            "warning_frames": 50
+          }
+        }
+      },
+      "frames": [
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.021057672213065,
+                54.3816562004459
+              ],
+              "heading_deg": 86.29930323371487,
+              "sides_cm": [
+                9.969734155056702,
+                9.517128792654983,
+                9.807790059762286,
+                10.197452899016257
+              ],
+              "size_error_percent": 4.82871207345017,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01960292451939,
+                46.15363164895035
+              ],
+              "heading_deg": 90.83522406143084,
+              "sides_cm": [
+                10.884251790289154,
+                10.315299055996544,
+                11.084736466970487,
+                10.35207733691354
+              ],
+              "size_error_percent": 5.568918733052253,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.018432026430077,
+                54.381445340542875
+              ],
+              "heading_deg": 86.30996576085762,
+              "sides_cm": [
+                9.970120357273244,
+                9.513080977384437,
+                9.806218309835433,
+                10.201885140475701
+              ],
+              "size_error_percent": 4.869190226155629,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02256351787571,
+                46.148898089603776
+              ],
+              "heading_deg": 90.84248070153791,
+              "sides_cm": [
+                10.876213848050934,
+                10.312355146118115,
+                11.083179692811546,
+                10.354130505278073
+              ],
+              "size_error_percent": 5.55409231249091,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.020780537884747,
+                54.381245632586754
+              ],
+              "heading_deg": 86.29926679416356,
+              "sides_cm": [
+                9.963006599163688,
+                9.519251181105819,
+                9.804614374966588,
+                10.19537105675588
+              ],
+              "size_error_percent": 4.807488188941811,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02066254491588,
+                46.150861734553956
+              ],
+              "heading_deg": 90.84167270033316,
+              "sides_cm": [
+                10.881708393760915,
+                10.313340092652505,
+                11.083442374386747,
+                10.351753892377015
+              ],
+              "size_error_percent": 5.556594041778551,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.018096470221007,
+                54.382838530088904
+              ],
+              "heading_deg": 86.30132269628594,
+              "sides_cm": [
+                9.967420105705369,
+                9.509683085458022,
+                9.804931122598088,
+                10.204900097030722
+              ],
+              "size_error_percent": 4.903169145419783,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02154444235103,
+                46.15080467863839
+              ],
+              "heading_deg": 90.84781811568473,
+              "sides_cm": [
+                10.884698344844253,
+                10.311082826579652,
+                11.09086318615711,
+                10.349876212453895
+              ],
+              "size_error_percent": 5.627268439591515,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.02122637374099,
+                54.38039307277169
+              ],
+              "heading_deg": 86.31145617587573,
+              "sides_cm": [
+                9.965395886995609,
+                9.51656728073423,
+                9.80305161593353,
+                10.202939557923685
+              ],
+              "size_error_percent": 4.834327192657694,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02239855605214,
+                46.15093050712181
+              ],
+              "heading_deg": 90.85115249795996,
+              "sides_cm": [
+                10.884861432320886,
+                10.312930436219556,
+                11.092428925727397,
+                10.350508928978957
+              ],
+              "size_error_percent": 5.642180245022832,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.025456721769054,
+                54.37882679825516
+              ],
+              "heading_deg": 86.29865684917989,
+              "sides_cm": [
+                9.964061756782838,
+                9.517336481384753,
+                9.801869339825304,
+                10.19068911861881
+              ],
+              "size_error_percent": 4.826635186152473,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01909545088772,
+                46.15188287587525
+              ],
+              "heading_deg": 90.85372222235083,
+              "sides_cm": [
+                10.887499176854059,
+                10.310403704711469,
+                11.089556406292363,
+                10.348564264778998
+              ],
+              "size_error_percent": 5.614822917070117,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.02200377785204,
+                54.38102162888508
+              ],
+              "heading_deg": 86.27605915533108,
+              "sides_cm": [
+                9.968662792841291,
+                9.51647223724154,
+                9.800124973573993,
+                10.195963501184163
+              ],
+              "size_error_percent": 4.8352776275846,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01866028042382,
+                46.1538725285289
+              ],
+              "heading_deg": 90.84680037065533,
+              "sides_cm": [
+                10.887125480389978,
+                10.31005406187605,
+                11.08780624893991,
+                10.349559884363819
+              ],
+              "size_error_percent": 5.598154751808648,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.023268266798606,
+                54.37816437784567
+              ],
+              "heading_deg": 86.30401202272971,
+              "sides_cm": [
+                9.971082180135516,
+                9.531025498728432,
+                9.804391183732594,
+                10.207637652837136
+              ],
+              "size_error_percent": 4.689745012715674,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02147537846906,
+                46.15255358606065
+              ],
+              "heading_deg": 90.85062866641005,
+              "sides_cm": [
+                10.87951544595869,
+                10.309396934945141,
+                11.087410913420142,
+                10.349451766708905
+              ],
+              "size_error_percent": 5.594389651620402,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.015638848048294,
+                54.37924611542171
+              ],
+              "heading_deg": 86.32896415869381,
+              "sides_cm": [
+                9.97476812400244,
+                9.51751434466749,
+                9.808284673732604,
+                10.209478117767027
+              ],
+              "size_error_percent": 4.824856553325107,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0197236632748,
+                46.15121518506323
+              ],
+              "heading_deg": 90.84801317823604,
+              "sides_cm": [
+                10.883414734241292,
+                10.309384516822684,
+                11.085464300333218,
+                10.352029840975506
+              ],
+              "size_error_percent": 5.575850479363975,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.020027148086736,
+                54.37584366972902
+              ],
+              "heading_deg": 86.3131656690657,
+              "sides_cm": [
+                9.96612642342129,
+                9.511045221325626,
+                9.811236695932784,
+                10.191009417561277
+              ],
+              "size_error_percent": 4.8895477867437425,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02095967620185,
+                46.147098465039846
+              ],
+              "heading_deg": 90.84093858603245,
+              "sides_cm": [
+                10.884839457731173,
+                10.308123456390774,
+                11.091581381758372,
+                10.356571006710087
+              ],
+              "size_error_percent": 5.634108397698778,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01931204143756,
+                54.37732314005453
+              ],
+              "heading_deg": 86.29089873133275,
+              "sides_cm": [
+                9.961585570720121,
+                9.520383020912684,
+                9.810898813103691,
+                10.198238892063126
+              ],
+              "size_error_percent": 4.7961697908731615,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02098281112654,
+                46.150576090491604
+              ],
+              "heading_deg": 90.83462455699896,
+              "sides_cm": [
+                10.882846991850938,
+                10.30959167531577,
+                11.086006053200594,
+                10.356027731383154
+              ],
+              "size_error_percent": 5.581010030481837,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017738824602542,
+                54.37640477414287
+              ],
+              "heading_deg": 86.31171517469149,
+              "sides_cm": [
+                9.965772088270384,
+                9.514061951233707,
+                9.813435311939335,
+                10.194830276009723
+              ],
+              "size_error_percent": 4.859380487662934,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01580734888105,
+                46.14871811480142
+              ],
+              "heading_deg": 90.8313205982804,
+              "sides_cm": [
+                10.891784511929954,
+                10.30966245300405,
+                11.081702595814301,
+                10.357252477294862
+              ],
+              "size_error_percent": 5.540024722040959,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01734232330508,
+                54.37456642418521
+              ],
+              "heading_deg": 86.31846007227729,
+              "sides_cm": [
+                9.96637970206538,
+                9.509498241608577,
+                9.811072505022846,
+                10.189895054117628
+              ],
+              "size_error_percent": 4.905017583914228,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01483969250575,
+                46.150894739603295
+              ],
+              "heading_deg": 90.82395964546265,
+              "sides_cm": [
+                10.890395961457907,
+                10.311934217182628,
+                11.077359481780656,
+                10.355929012323871
+              ],
+              "size_error_percent": 5.498661731244336,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017920775876334,
+                54.37325100984093
+              ],
+              "heading_deg": 86.30898828076674,
+              "sides_cm": [
+                9.963696114579676,
+                9.512812141535894,
+                9.810855891961841,
+                10.195849089264872
+              ],
+              "size_error_percent": 4.871878584641054,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01433156964998,
+                46.14946124003711
+              ],
+              "heading_deg": 90.83104209672649,
+              "sides_cm": [
+                10.886380859907643,
+                10.311346639178902,
+                11.075829170967475,
+                10.355444919009196
+              ],
+              "size_error_percent": 5.484087342547395,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01663900575281,
+                54.37772857588835
+              ],
+              "heading_deg": 86.25831647177121,
+              "sides_cm": [
+                9.97300420221833,
+                9.51296876189891,
+                9.80920808927675,
+                10.201406844481806
+              ],
+              "size_error_percent": 4.87031238101091,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.016369646301,
+                46.151342712989404
+              ],
+              "heading_deg": 90.83919270409888,
+              "sides_cm": [
+                10.894704428850302,
+                10.309494369450867,
+                11.091274553294296,
+                10.34974093130306
+              ],
+              "size_error_percent": 5.631186221850437,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017970561147543,
+                54.37398993387138
+              ],
+              "heading_deg": 86.278555083977,
+              "sides_cm": [
+                9.97167627859833,
+                9.515662276521022,
+                9.812123279297897,
+                10.197395776095819
+              ],
+              "size_error_percent": 4.843377234789781,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01765486499939,
+                46.14695570637385
+              ],
+              "heading_deg": 90.85538063381728,
+              "sides_cm": [
+                10.887823652791365,
+                10.309064323386092,
+                11.0865046920713,
+                10.353308730027964
+              ],
+              "size_error_percent": 5.585758972107624,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.015482684565153,
+                54.3799673489003
+              ],
+              "heading_deg": 86.280891724141,
+              "sides_cm": [
+                9.972966996056904,
+                9.521919759757703,
+                9.817876072520571,
+                10.19687669661009
+              ],
+              "size_error_percent": 4.780802402422979,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02007053998982,
+                46.145398123654694
+              ],
+              "heading_deg": 90.83778534520803,
+              "sides_cm": [
+                10.87864766987972,
+                10.310355559996022,
+                11.086082503160922,
+                10.354545137067944
+              ],
+              "size_error_percent": 5.581738125342106,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017161205851462,
+                54.384879030529746
+              ],
+              "heading_deg": 86.29536448461953,
+              "sides_cm": [
+                9.983737454358863,
+                9.526578375421463,
+                9.80729223361939,
+                10.195991270569264
+              ],
+              "size_error_percent": 4.734216245785361,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01772849940313,
+                46.15132032372621
+              ],
+              "heading_deg": 90.84525777710934,
+              "sides_cm": [
+                10.886337354031806,
+                10.311162253466795,
+                11.084539198058215,
+                10.35114766612616
+              ],
+              "size_error_percent": 5.567039981506805,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01687643018913,
+                54.382425140101915
+              ],
+              "heading_deg": 86.28053353723298,
+              "sides_cm": [
+                9.982552198271922,
+                9.526408186095916,
+                9.809728035553642,
+                10.202437947005974
+              ],
+              "size_error_percent": 4.73591813904084,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01685886692088,
+                46.15019642377816
+              ],
+              "heading_deg": 90.86954003723491,
+              "sides_cm": [
+                10.883535233155305,
+                10.313724102309928,
+                11.078736423050527,
+                10.351795355660354
+              ],
+              "size_error_percent": 5.5117754576240685,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01667006627183,
+                54.38193092791777
+              ],
+              "heading_deg": 86.32337102436911,
+              "sides_cm": [
+                9.980740826095971,
+                9.531983312151604,
+                9.811130001687197,
+                10.211011360847033
+              ],
+              "size_error_percent": 4.68016687848396,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0161680391512,
+                46.148982614671866
+              ],
+              "heading_deg": 90.8663073727198,
+              "sides_cm": [
+                10.882977601853478,
+                10.314071053026593,
+                11.075038449720653,
+                10.354100913977819
+              ],
+              "size_error_percent": 5.476556664006216,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.014943972379726,
+                54.384887563777596
+              ],
+              "heading_deg": 86.31555311089447,
+              "sides_cm": [
+                9.981905029449532,
+                9.524951989259177,
+                9.81045425518769,
+                10.214519696421993
+              ],
+              "size_error_percent": 4.750480107408228,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01514553126331,
+                46.14834085521126
+              ],
+              "heading_deg": 90.85874637374138,
+              "sides_cm": [
+                10.887078440645709,
+                10.309746872057666,
+                11.081092473234778,
+                10.353465372782447
+              ],
+              "size_error_percent": 5.534214030807405,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.014923277863762,
+                54.3786085027388
+              ],
+              "heading_deg": 86.27448859132691,
+              "sides_cm": [
+                9.97895047090187,
+                9.51483364988439,
+                9.805085567372144,
+                10.19805167775468
+              ],
+              "size_error_percent": 4.851663501156112,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01647365015332,
+                46.1469549795456
+              ],
+              "heading_deg": 90.85391994834436,
+              "sides_cm": [
+                10.885021063565537,
+                10.30856935060672,
+                11.083463707657248,
+                10.352380677208476
+              ],
+              "size_error_percent": 5.556797215783327,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.015060239587104,
+                54.37957586968354
+              ],
+              "heading_deg": 86.26639181144877,
+              "sides_cm": [
+                9.970721792655752,
+                9.508412496736323,
+                9.810511555174886,
+                10.19145624320737
+              ],
+              "size_error_percent": 4.915875032636774,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02468821540717,
+                46.14700914651597
+              ],
+              "heading_deg": 90.8553440130018,
+              "sides_cm": [
+                10.881690981558899,
+                10.309762209676911,
+                11.106983842726333,
+                10.350507369175045
+              ],
+              "size_error_percent": 5.78079850215556,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01413680111503,
+                54.380243903066635
+              ],
+              "heading_deg": 86.28603259413693,
+              "sides_cm": [
+                9.973833846433708,
+                9.520598958505483,
+                9.80964821350214,
+                10.208629229273928
+              ],
+              "size_error_percent": 4.794010414945172,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02435957009664,
+                46.14565126156973
+              ],
+              "heading_deg": 90.84190927364546,
+              "sides_cm": [
+                10.88500346206018,
+                10.311528315081379,
+                11.10302085647006,
+                10.356156017199003
+              ],
+              "size_error_percent": 5.743055775905326,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01564113461755,
+                54.37810412097281
+              ],
+              "heading_deg": 86.27589453223747,
+              "sides_cm": [
+                9.971300601587345,
+                9.512240948041955,
+                9.805677822417998,
+                10.201826384711127
+              ],
+              "size_error_percent": 4.877590519580455,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01961866657388,
+                46.14869478646223
+              ],
+              "heading_deg": 90.83249050095236,
+              "sides_cm": [
+                10.881412139220174,
+                10.313547703192205,
+                11.082511624546983,
+                10.353848062679791
+              ],
+              "size_error_percent": 5.547729757590325,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.013764412565717,
+                54.38143905079687
+              ],
+              "heading_deg": 86.25769904400362,
+              "sides_cm": [
+                9.976842816927812,
+                9.510916039443565,
+                9.809588117414068,
+                10.204148657488428
+              ],
+              "size_error_percent": 4.890839605564357,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01879058079366,
+                46.149045926378186
+              ],
+              "heading_deg": 90.84809047990905,
+              "sides_cm": [
+                10.884898664446801,
+                10.304131796962382,
+                11.084456936998345,
+                10.353552518254254
+              ],
+              "size_error_percent": 5.566256542841375,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.019571322110995,
+                54.379090009593085
+              ],
+              "heading_deg": 86.27336130961793,
+              "sides_cm": [
+                9.970995202185295,
+                9.520997303984167,
+                9.809527854722866,
+                10.196839566371933
+              ],
+              "size_error_percent": 4.790026960158333,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0236511179173,
+                46.14812262083378
+              ],
+              "heading_deg": 90.83473493293991,
+              "sides_cm": [
+                10.869062454050363,
+                10.310871007125654,
+                11.085941474814936,
+                10.355866458789446
+              ],
+              "size_error_percent": 5.580394998237481,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017607977425428,
+                54.38086152734437
+              ],
+              "heading_deg": 86.29389770647965,
+              "sides_cm": [
+                9.974332195073417,
+                9.52382149236779,
+                9.812632206016954,
+                10.200916794413256
+              ],
+              "size_error_percent": 4.76178507632209,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0201865474735,
+                46.14966537333396
+              ],
+              "heading_deg": 90.84164904424642,
+              "sides_cm": [
+                10.88366471588709,
+                10.309744739245556,
+                11.08653214624241,
+                10.352499696448993
+              ],
+              "size_error_percent": 5.586020440403905,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.016170399218264,
+                54.37710109254262
+              ],
+              "heading_deg": 86.29906748768163,
+              "sides_cm": [
+                9.970918712097808,
+                9.520320664086412,
+                9.812563210776913,
+                10.202339012336372
+              ],
+              "size_error_percent": 4.796793359135876,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01947447049507,
+                46.14702342897046
+              ],
+              "heading_deg": 90.84820359296509,
+              "sides_cm": [
+                10.883329870237956,
+                10.310050628914018,
+                11.08913100243302,
+                10.350725161857577
+              ],
+              "size_error_percent": 5.610771451743046,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01695607223932,
+                54.376849314246655
+              ],
+              "heading_deg": 86.30571075212616,
+              "sides_cm": [
+                9.971566804992703,
+                9.517793964581418,
+                9.812202275525292,
+                10.201161125380148
+              ],
+              "size_error_percent": 4.82206035418582,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02120284120275,
+                46.14651067884581
+              ],
+              "heading_deg": 90.83136718736301,
+              "sides_cm": [
+                10.88123920367615,
+                10.311694682516217,
+                11.08995869588185,
+                10.352311473948632
+              ],
+              "size_error_percent": 5.618654246493793,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.014249045132214,
+                54.37586162930751
+              ],
+              "heading_deg": 86.30349132629125,
+              "sides_cm": [
+                9.971455266132738,
+                9.517099677647925,
+                9.810055943936176,
+                10.207166554874139
+              ],
+              "size_error_percent": 4.829003223520745,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02139605824158,
+                46.14574366642626
+              ],
+              "heading_deg": 90.82917206242621,
+              "sides_cm": [
+                10.879001454758955,
+                10.308796258426248,
+                11.089740682855101,
+                10.354499634679176
+              ],
+              "size_error_percent": 5.616577931953337,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.016524934569453,
+                54.37684940757431
+              ],
+              "heading_deg": 86.28591131305701,
+              "sides_cm": [
+                9.972692605057063,
+                9.52229284117461,
+                9.813006927045183,
+                10.203499959192266
+              ],
+              "size_error_percent": 4.777071588253912,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01932881711701,
+                46.14808473583337
+              ],
+              "heading_deg": 90.851310481653,
+              "sides_cm": [
+                10.888301604929831,
+                10.306448962241076,
+                11.0923611615561,
+                10.347955498234466
+              ],
+              "size_error_percent": 5.641534871962861,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.020046141584498,
+                54.37726112911668
+              ],
+              "heading_deg": 86.29688424044299,
+              "sides_cm": [
+                9.967666569141059,
+                9.52594172352078,
+                9.80619153233605,
+                10.201545005388803
+              ],
+              "size_error_percent": 4.740582764792189,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0181852617197,
+                46.1474675609295
+              ],
+              "heading_deg": 90.85011120873139,
+              "sides_cm": [
+                10.883040834607643,
+                10.312969202894658,
+                11.083586189655955,
+                10.351699798080089
+              ],
+              "size_error_percent": 5.557963711009095,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.02086596497587,
+                54.37746764369703
+              ],
+              "heading_deg": 86.30739448435345,
+              "sides_cm": [
+                9.968590213118805,
+                9.517282349833447,
+                9.807040833246921,
+                10.193914996333836
+              ],
+              "size_error_percent": 4.827176501665531,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0197754218256,
+                46.14976886236666
+              ],
+              "heading_deg": 90.85015129533946,
+              "sides_cm": [
+                10.882723736427817,
+                10.311411683353967,
+                11.089845479052725,
+                10.34912042256156
+              ],
+              "size_error_percent": 5.617575990978341,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.02165120142412,
+                54.37614725008182
+              ],
+              "heading_deg": 86.27728196046401,
+              "sides_cm": [
+                9.968325754538084,
+                9.521136927573393,
+                9.8060915062874,
+                10.19109449731911
+              ],
+              "size_error_percent": 4.788630724266074,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0204387804623,
+                46.148063491682365
+              ],
+              "heading_deg": 90.83133898018366,
+              "sides_cm": [
+                10.886231203294182,
+                10.309663946181841,
+                11.092101456958172,
+                10.352371020165554
+              ],
+              "size_error_percent": 5.6390614948397255,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.021266346488673,
+                54.37808327795914
+              ],
+              "heading_deg": 86.29391864760355,
+              "sides_cm": [
+                9.967229474120359,
+                9.523702172568429,
+                9.80678571548703,
+                10.19397189427557
+              ],
+              "size_error_percent": 4.76297827431571,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01988545950202,
+                46.14612789471559
+              ],
+              "heading_deg": 90.83323983435486,
+              "sides_cm": [
+                10.878900210257868,
+                10.311639245469525,
+                11.085799838311717,
+                10.354655471877368
+              ],
+              "size_error_percent": 5.5790460791592,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.021671708471576,
+                54.37515253172836
+              ],
+              "heading_deg": 86.30950189658832,
+              "sides_cm": [
+                9.967194841966593,
+                9.526492334286118,
+                9.809542445624203,
+                10.195054086359278
+              ],
+              "size_error_percent": 4.735076657138815,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01770041497139,
+                46.14756479654453
+              ],
+              "heading_deg": 90.845834889907,
+              "sides_cm": [
+                10.881761973644128,
+                10.312736932987335,
+                11.08547069764939,
+                10.353453145174841
+              ],
+              "size_error_percent": 5.575911406184675,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.019322852631483,
+                54.37733050194377
+              ],
+              "heading_deg": 86.30476133658452,
+              "sides_cm": [
+                9.967550513902797,
+                9.524696111893894,
+                9.809796735527335,
+                10.1971257991581
+              ],
+              "size_error_percent": 4.753038881061067,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01901232206293,
+                46.146692661935205
+              ],
+              "heading_deg": 90.84327059408855,
+              "sides_cm": [
+                10.880903325569525,
+                10.312283250343402,
+                11.087255235153913,
+                10.354920464109206
+              ],
+              "size_error_percent": 5.592907001465841,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01870482132396,
+                54.3773908754238
+              ],
+              "heading_deg": 86.29215745818748,
+              "sides_cm": [
+                9.97139873703948,
+                9.521738835725111,
+                9.813173573536858,
+                10.192992437515551
+              ],
+              "size_error_percent": 4.782611642748891,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0186843464176,
+                46.145630750255286
+              ],
+              "heading_deg": 90.83933567967347,
+              "sides_cm": [
+                10.87720767043644,
+                10.312103267636585,
+                11.08133735223549,
+                10.35596570248744
+              ],
+              "size_error_percent": 5.53654621176658,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01544655248264,
+                54.37916651103901
+              ],
+              "heading_deg": 86.3189329334596,
+              "sides_cm": [
+                9.975298303906232,
+                9.511638862573452,
+                9.810327636107544,
+                10.195642435413074
+              ],
+              "size_error_percent": 4.883611374265473,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02032318114424,
+                46.146236672008115
+              ],
+              "heading_deg": 90.83942831570636,
+              "sides_cm": [
+                10.87294750412252,
+                10.313846571778683,
+                11.083201055671804,
+                10.35509896947105
+              ],
+              "size_error_percent": 5.554295768302886,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017816147931153,
+                54.377695906217845
+              ],
+              "heading_deg": 86.30266389694161,
+              "sides_cm": [
+                9.97240103706427,
+                9.518254221235345,
+                9.80852290288461,
+                10.194043340596718
+              ],
+              "size_error_percent": 4.817457787646551,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02201848456161,
+                46.14722887554969
+              ],
+              "heading_deg": 90.83860866569268,
+              "sides_cm": [
+                10.871820197332696,
+                10.313022625205484,
+                11.087824509992048,
+                10.353933549041823
+              ],
+              "size_error_percent": 5.598328666590935,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017651163359602,
+                54.37696772509226
+              ],
+              "heading_deg": 86.29159323506074,
+              "sides_cm": [
+                9.972261988303762,
+                9.521695008215133,
+                9.807613602588395,
+                10.193183013004338
+              ],
+              "size_error_percent": 4.78304991784867,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01982069925177,
+                46.146673358678775
+              ],
+              "heading_deg": 90.84321347529061,
+              "sides_cm": [
+                10.87674014022198,
+                10.316775596265636,
+                11.08380496385795,
+                10.355398569639103
+              ],
+              "size_error_percent": 5.560047274837632,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.016676359407906,
+                54.377207730196716
+              ],
+              "heading_deg": 86.29742601238563,
+              "sides_cm": [
+                9.975789325884367,
+                9.51323566818075,
+                9.805473035088943,
+                10.195690904409895
+              ],
+              "size_error_percent": 4.8676433181925045,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.0183321939258,
+                46.14879755637139
+              ],
+              "heading_deg": 90.8562619038808,
+              "sides_cm": [
+                10.880125706977564,
+                10.311370645032698,
+                11.083464233586446,
+                10.355037990148476
+              ],
+              "size_error_percent": 5.5568022246328175,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017126649341286,
+                54.37881679592643
+              ],
+              "heading_deg": 86.29051636076302,
+              "sides_cm": [
+                9.975518231565616,
+                9.517187131691983,
+                9.804254253702009,
+                10.20092522561771
+              ],
+              "size_error_percent": 4.828128683080168,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02011972788061,
+                46.14476930691151
+              ],
+              "heading_deg": 90.85100838607605,
+              "sides_cm": [
+                10.878435395095678,
+                10.307748774251207,
+                11.087582339676443,
+                10.35744539487549
+              ],
+              "size_error_percent": 5.596022282632784,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.017713415281,
+                54.37623498272008
+              ],
+              "heading_deg": 86.2964641634788,
+              "sides_cm": [
+                9.974369511019617,
+                9.516510248332906,
+                9.808867457124125,
+                10.197881983448807
+              ],
+              "size_error_percent": 4.834897516670933,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02059976550218,
+                46.14759947075355
+              ],
+              "heading_deg": 90.85391052152158,
+              "sides_cm": [
+                10.883198944308441,
+                10.310780452839337,
+                11.089288971708351,
+                10.35422277384478
+              ],
+              "size_error_percent": 5.612275921031906,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.018039999726778,
+                54.37847969043147
+              ],
+              "heading_deg": 86.28331373362339,
+              "sides_cm": [
+                9.972051766691381,
+                9.52479897448856,
+                9.80537622704417,
+                10.20409820640108
+              ],
+              "size_error_percent": 4.752010255114403,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02381596052446,
+                46.1479724408334
+              ],
+              "heading_deg": 90.84826210778994,
+              "sides_cm": [
+                10.872245272635977,
+                10.312159039425756,
+                11.091161281908548,
+                10.354380532364985
+              ],
+              "size_error_percent": 5.630107446748078,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.015425636369798,
+                54.380083516049226
+              ],
+              "heading_deg": 86.30318889511791,
+              "sides_cm": [
+                9.973879063442164,
+                9.522473530206145,
+                9.804625372792545,
+                10.209467236367066
+              ],
+              "size_error_percent": 4.775264697938542,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02260249043498,
+                46.145725469326905
+              ],
+              "heading_deg": 90.8340130543753,
+              "sides_cm": [
+                10.874002590704155,
+                10.311923463071036,
+                11.091786928978605,
+                10.356933881894676
+              ],
+              "size_error_percent": 5.636065990272421,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01525978925298,
+                54.37759666798022
+              ],
+              "heading_deg": 86.29648446774725,
+              "sides_cm": [
+                9.972478395640916,
+                9.520083067426475,
+                9.808010824447166,
+                10.209514506163414
+              ],
+              "size_error_percent": 4.799169325735253,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.02092842529483,
+                46.146078676400705
+              ],
+              "heading_deg": 90.83433169029195,
+              "sides_cm": [
+                10.877144013969323,
+                10.313357276937763,
+                11.088619123736898,
+                10.354487699449935
+              ],
+              "size_error_percent": 5.605896416541878,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.01456975111956,
+                54.37880578930098
+              ],
+              "heading_deg": 86.28748356320175,
+              "sides_cm": [
+                9.97430890292372,
+                9.517824797721158,
+                9.810027231296255,
+                10.20540654351478
+              ],
+              "size_error_percent": 4.821752022788428,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01944640424755,
+                46.146197335214445
+              ],
+              "heading_deg": 90.83144542068021,
+              "sides_cm": [
+                10.878938569430138,
+                10.312657372206722,
+                11.085745423640338,
+                10.356817861966842
+              ],
+              "size_error_percent": 5.578527844193704,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.016884817577953,
+                54.37749627480918
+              ],
+              "heading_deg": 86.26785002099454,
+              "sides_cm": [
+                9.97363281929797,
+                9.52024629281064,
+                9.806609445878141,
+                10.197710824298394
+              ],
+              "size_error_percent": 4.797537071893599,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.01831872185038,
+                46.14825057959153
+              ],
+              "heading_deg": 90.8368133871968,
+              "sides_cm": [
+                10.877125256087924,
+                10.314757060154047,
+                11.08038799094371,
+                10.356075794127594
+              ],
+              "size_error_percent": 5.527504675654371,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        }
+      ]
+    },
+    "TARGET_RECOVERED": {
+      "summary": {
+        "frames": 5,
+        "geometry_pass_frames": 5,
+        "robots": {
+          "0": {
+            "max_error_percent": 4.825194403392564,
+            "historical_pass_frames": 5,
+            "candidate_pass_frames": 5,
+            "warning_frames": 0
+          },
+          "1": {
+            "max_error_percent": 5.958601240779493,
+            "historical_pass_frames": 0,
+            "candidate_pass_frames": 5,
+            "warning_frames": 5
+          }
+        }
+      },
+      "frames": [
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.060530908925244,
+                54.57741947110446
+              ],
+              "heading_deg": 86.37958642429801,
+              "sides_cm": [
+                9.962049662034447,
+                9.517480559660743,
+                9.817557300696217,
+                10.215979427305918
+              ],
+              "size_error_percent": 4.825194403392564,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.31518898555518,
+                46.51307635711043
+              ],
+              "heading_deg": 90.79157925244624,
+              "sides_cm": [
+                10.898777384916455,
+                10.30429110938143,
+                11.111338066394438,
+                10.34355459276082
+              ],
+              "size_error_percent": 5.822267298994643,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.0585089753664,
+                54.58709460622996
+              ],
+              "heading_deg": 86.37299791843317,
+              "sides_cm": [
+                9.965214124477239,
+                9.524130353078824,
+                9.822350627580755,
+                10.22113015205224
+              ],
+              "size_error_percent": 4.758696469211754,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.31577841647615,
+                46.52382934224103
+              ],
+              "heading_deg": 90.77291263487757,
+              "sides_cm": [
+                10.901900075592106,
+                10.303985355712486,
+                11.116283715265661,
+                10.338878764483484
+              ],
+              "size_error_percent": 5.869368716815826,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.055657300631275,
+                54.59279568713658
+              ],
+              "heading_deg": 86.3816266169414,
+              "sides_cm": [
+                9.969771032197155,
+                9.520990742695478,
+                9.821354684567225,
+                10.222578753949048
+              ],
+              "size_error_percent": 4.790092573045223,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.31644730673884,
+                46.53009138885399
+              ],
+              "heading_deg": 90.77561018933642,
+              "sides_cm": [
+                10.90855824660473,
+                10.301262416758275,
+                11.122595195024056,
+                10.343308029672771
+              ],
+              "size_error_percent": 5.929478047848158,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.05540661732769,
+                54.59448023680734
+              ],
+              "heading_deg": 86.37747106376797,
+              "sides_cm": [
+                9.965607440091215,
+                9.523255631486881,
+                9.82569290714578,
+                10.222314581662458
+              ],
+              "size_error_percent": 4.767443685131189,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.31686321105425,
+                46.52982512383328
+              ],
+              "heading_deg": 90.77478193261379,
+              "sides_cm": [
+                10.90217397066052,
+                10.301376193478632,
+                11.125653130281847,
+                10.342689688948123
+              ],
+              "size_error_percent": 5.958601240779493,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                24.05075043048446,
+                54.60221014191056
+              ],
+              "heading_deg": 86.35569587449102,
+              "sides_cm": [
+                9.966545699524602,
+                9.520813293237246,
+                9.824275316182444,
+                10.231184042623196
+              ],
+              "size_error_percent": 4.791867067627531,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                69.31180106413524,
+                46.53652878762972
+              ],
+              "heading_deg": 90.76289979371467,
+              "sides_cm": [
+                10.911980379069602,
+                10.30451684432254,
+                11.117443133517817,
+                10.345805691702042
+              ],
+              "size_error_percent": 5.880410795407776,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": true,
+              "warning": true,
+              "status": "WARN"
+            }
+          }
+        }
+      ]
+    },
+    "FAR_ZONE_P3_P4": {
+      "summary": {
+        "frames": 10,
+        "geometry_pass_frames": 10,
+        "robots": {
+          "0": {
+            "max_error_percent": 1.69887529155327,
+            "historical_pass_frames": 10,
+            "candidate_pass_frames": 10,
+            "warning_frames": 0
+          },
+          "1": {
+            "max_error_percent": 11.323260919485566,
+            "historical_pass_frames": 0,
+            "candidate_pass_frames": 0,
+            "warning_frames": 0
+          }
+        }
+      },
+      "frames": [
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.90983767917042,
+                100.12711323693362
+              ],
+              "heading_deg": 86.20638165256015,
+              "sides_cm": [
+                9.867700356197503,
+                9.836853656570462,
+                9.862719276819856,
+                10.03031135381116
+              ],
+              "size_error_percent": 1.6314634342953882,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.355735913118274,
+                99.77060560281443
+              ],
+              "heading_deg": 92.86330688635678,
+              "sides_cm": [
+                11.390066053067692,
+                10.734784213703126,
+                11.686026993003557,
+                10.879964582768167
+              ],
+              "size_error_percent": 11.295495171462445,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91214844103722,
+                100.12965613329644
+              ],
+              "heading_deg": 86.20846535420863,
+              "sides_cm": [
+                9.866969710042277,
+                9.839493554742354,
+                9.860314101780101,
+                10.030241812704695
+              ],
+              "size_error_percent": 1.6050644525764546,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.34860084610231,
+                99.76951049089487
+              ],
+              "heading_deg": 92.87502799911863,
+              "sides_cm": [
+                11.409801555235584,
+                10.729869178878555,
+                11.678809814461749,
+                10.87714138117677
+              ],
+              "size_error_percent": 11.22676013773094,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91376929873854,
+                100.12424062385914
+              ],
+              "heading_deg": 86.23756910795261,
+              "sides_cm": [
+                9.865910322216624,
+                9.841842770807421,
+                9.869581346200542,
+                10.022392515348573
+              ],
+              "size_error_percent": 1.5815722919257924,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.35278287157092,
+                99.77100101809164
+              ],
+              "heading_deg": 92.86138351002239,
+              "sides_cm": [
+                11.407593448719151,
+                10.730558234259759,
+                11.688942396545984,
+                10.872327107560206
+              ],
+              "size_error_percent": 11.323260919485566,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91138574728326,
+                100.1285374381027
+              ],
+              "heading_deg": 86.19050831689516,
+              "sides_cm": [
+                9.870245304533205,
+                9.83999535180923,
+                9.865565159901262,
+                10.025349755604394
+              ],
+              "size_error_percent": 1.600046481907691,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.350500689383377,
+                99.77552717211313
+              ],
+              "heading_deg": 92.85651047849512,
+              "sides_cm": [
+                11.401699162264384,
+                10.736404011940401,
+                11.678669654141876,
+                10.872250410822184
+              ],
+              "size_error_percent": 11.225425277541667,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91601475530814,
+                100.12588431716061
+              ],
+              "heading_deg": 86.17280446041256,
+              "sides_cm": [
+                9.866137406803505,
+                9.850458686526315,
+                9.865059435118175,
+                10.021658132225793
+              ],
+              "size_error_percent": 1.495413134736856,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.349157171249928,
+                99.77215995639432
+              ],
+              "heading_deg": 92.8547667201567,
+              "sides_cm": [
+                11.408950254282363,
+                10.733290302268202,
+                11.678180784997238,
+                10.871589726138003
+              ],
+              "size_error_percent": 11.220769380926088,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91879052578398,
+                100.12375220496577
+              ],
+              "heading_deg": 86.15817208351127,
+              "sides_cm": [
+                9.862814938127256,
+                9.860371181064048,
+                9.86423879872686,
+                10.017862782349924
+              ],
+              "size_error_percent": 1.396288189359518,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.34721924834871,
+                99.77090658513694
+              ],
+              "heading_deg": 92.83018697809092,
+              "sides_cm": [
+                11.410123212576373,
+                10.731162054866076,
+                11.672549510532171,
+                10.87206680625754
+              ],
+              "size_error_percent": 11.16713819554449,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91697331898605,
+                100.12272090345644
+              ],
+              "heading_deg": 86.17713587851053,
+              "sides_cm": [
+                9.87093606604448,
+                9.852709368614962,
+                9.870168955042091,
+                10.02748362246726
+              ],
+              "size_error_percent": 1.4729063138503862,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.343154239662066,
+                99.76854195668439
+              ],
+              "heading_deg": 92.83764992950597,
+              "sides_cm": [
+                11.414081733026816,
+                10.730907946674646,
+                11.66922456689346,
+                10.872213674161223
+              ],
+              "size_error_percent": 11.135472065651996,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91038883698047,
+                100.12127770516541
+              ],
+              "heading_deg": 86.25609828101368,
+              "sides_cm": [
+                9.87178158278969,
+                9.830112470844673,
+                9.86782108834785,
+                10.021705352183899
+              ],
+              "size_error_percent": 1.69887529155327,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.348878749105918,
+                99.77078206292323
+              ],
+              "heading_deg": 92.87206843159169,
+              "sides_cm": [
+                11.41632785989426,
+                10.736129820795536,
+                11.686587959360532,
+                10.876084791502652
+              ],
+              "size_error_percent": 11.300837708195544,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.9110976370447,
+                100.12304190298244
+              ],
+              "heading_deg": 86.27030796129311,
+              "sides_cm": [
+                9.871275246866512,
+                9.846496605604257,
+                9.859683836407072,
+                10.026444248127806
+              ],
+              "size_error_percent": 1.5350339439574312,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.34981172057314,
+                99.76683358865067
+              ],
+              "heading_deg": 92.86720861614384,
+              "sides_cm": [
+                11.407367202847247,
+                10.727647187167484,
+                11.67783727089017,
+                10.877458109103406
+              ],
+              "size_error_percent": 11.21749781800161,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        },
+        {
+          "geometry_pass": true,
+          "poses": {
+            "0": {
+              "xy_cm": [
+                69.91804215601721,
+                100.11905942571948
+              ],
+              "heading_deg": 86.15835155476516,
+              "sides_cm": [
+                9.868420031932489,
+                9.845397595158115,
+                9.8771555231342,
+                10.013192566541484
+              ],
+              "size_error_percent": 1.546024048418848,
+              "inside_arena": true
+            },
+            "1": {
+              "xy_cm": [
+                25.345574886969295,
+                99.77237272837513
+              ],
+              "heading_deg": 92.85282590911686,
+              "sides_cm": [
+                11.414903796675754,
+                10.732466022287927,
+                11.67423162559359,
+                10.866154057464616
+              ],
+              "size_error_percent": 11.183158338986576,
+              "inside_arena": true
+            }
+          },
+          "dimensional_policy": {
+            "0": {
+              "historical_pass": true,
+              "candidate_pass": true,
+              "warning": false,
+              "status": "PASS"
+            },
+            "1": {
+              "historical_pass": false,
+              "candidate_pass": false,
+              "warning": false,
+              "status": "FAIL"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "policy_active": false,
+  "physical_validation_completed": false,
+  "continuous_corridor_validated": false,
+  "active_models_modified": false,
+  "historical_evidence_modified": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

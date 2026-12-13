@@ -1,0 +1,102 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 5 items
+
+tests/test_autonomous_terminal_states.py::test_completed_mission_survives_late_heartbeat PASSED [ 20%]
+tests/test_autonomous_terminal_states.py::test_timeout_revokes_active_action PASSED [ 40%]
+tests/test_autonomous_terminal_states.py::test_no_active_command_after_revocation FAILED [ 60%]
+tests/test_autonomous_terminal_states.py::test_no_simulated_action_after_revocation FAILED [ 80%]
+tests/test_autonomous_terminal_states.py::test_completed_and_fault_are_mutually_exclusive FAILED [100%]
+
+=================================== FAILURES ===================================
+___________________ test_no_active_command_after_revocation ____________________
+
+request = <FixtureRequest for <Function test_no_active_command_after_revocation>>
+
+    def test_no_active_command_after_revocation(request):
+
+        simulated = request.getfixturevalue("system")
+        mission = create_supervised_mission(simulated, request)
+
+        begin_supervised_mission(mission)
+
+        assert mission.request_action(
+            "mission-1",
+            "cmd-1",
+            "FORWARD",
+            simulated_perception_valid=True,
+        )[0]
+
+        mission.supervisor.fail("TEST_REVOCATION")
+
+        state = simulated["authorization"].status()
+
+        assert state["terminal"] is True
+>       assert state["active_command"] is None
+E       AssertionError: assert 'cmd-1' is None
+
+tests/test_autonomous_terminal_states.py:101: AssertionError
+__________________ test_no_simulated_action_after_revocation ___________________
+
+request = <FixtureRequest for <Function test_no_simulated_action_after_revocation>>
+
+    def test_no_simulated_action_after_revocation(request):
+
+        simulated = request.getfixturevalue("system")
+        mission = create_supervised_mission(simulated, request)
+
+        begin_supervised_mission(mission)
+
+        assert mission.request_action(
+            "mission-1",
+            "cmd-1",
+            "FORWARD",
+            simulated_perception_valid=True,
+        )[0]
+
+        mission.supervisor.fail("TEST_REVOCATION")
+
+        state = mission.coordinator.status()
+
+        assert state["authorization"]["terminal"] is True
+>       assert state["simulated_action"] is None
+E       AssertionError: assert 'FORWARD' is None
+
+tests/test_autonomous_terminal_states.py:125: AssertionError
+_______________ test_completed_and_fault_are_mutually_exclusive ________________
+
+request = <FixtureRequest for <Function test_completed_and_fault_are_mutually_exclusive>>
+
+    def test_completed_and_fault_are_mutually_exclusive(request):
+
+        simulated = request.getfixturevalue("system")
+        mission = create_supervised_mission(simulated, request)
+
+        begin_supervised_mission(mission)
+
+        assert mission.complete_mission(
+            "mission-1",
+            simulated_goal_verified=True,
+        )[0]
+
+        mission.supervisor.fail("LATE_TEST_FAILURE")
+
+        state = simulated["authorization"].status()
+
+        assert state["terminal"] is True
+
+>       assert not (
+            state["completed"]
+            and state["fault_reason"] is not None
+        )
+E       AssertionError: assert not (True and 'LATE_TEST_FAILURE' is not None)
+
+tests/test_autonomous_terminal_states.py:148: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_autonomous_terminal_states.py::test_no_active_command_after_revocation - AssertionError: assert 'cmd-1' is None
+FAILED tests/test_autonomous_terminal_states.py::test_no_simulated_action_after_revocation - AssertionError: assert 'FORWARD' is None
+FAILED tests/test_autonomous_terminal_states.py::test_completed_and_fault_are_mutually_exclusive - AssertionError: assert not (True and 'LATE_TEST_FAILURE' is not None)
+========================= 3 failed, 2 passed in 0.84s ==========================

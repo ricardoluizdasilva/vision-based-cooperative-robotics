@@ -1,0 +1,137 @@
+
+=== test_restricted_bench_adapter.py ===
+test_adapter_01_initial_state (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_01_initial_state) ... ok
+test_adapter_02_characterized_forward (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_02_characterized_forward) ... ok
+test_adapter_03_excessive_duration (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_03_excessive_duration) ... ok
+test_adapter_04_excessive_pwm (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_04_excessive_pwm) ... ok
+test_adapter_05_uncharacterized_action (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_05_uncharacterized_action) ... ok
+test_adapter_06_move_without_arm (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_06_move_without_arm) ... ok
+test_adapter_07_invalid_types (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_07_invalid_types) ... ok
+test_adapter_08_reset_forbidden (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_08_reset_forbidden) ... ok
+test_adapter_09_disconnect (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_09_disconnect) ... ok
+test_adapter_10_no_rearm_after_fault (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_10_no_rearm_after_fault) ... ok
+test_adapter_11_stop_after_fault (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_11_stop_after_fault) ... ok
+test_adapter_12_invalid_backend (test_restricted_bench_adapter.RestrictedBenchAdapterTests.test_adapter_12_invalid_backend) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.063s
+
+OK
+
+=== test_bench_lifecycle_guarded.py ===
+test_lifecycle_01_three_pulses (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_01_three_pulses) ... ok
+test_lifecycle_02_missing_authorization (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_02_missing_authorization) ... ok
+test_lifecycle_03_disconnect_before_move (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_03_disconnect_before_move) ... ok
+test_lifecycle_04_disconnect_during_move (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_04_disconnect_during_move) ... ok
+test_lifecycle_05_power_fault (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_05_power_fault) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_lifecycle_06_operator_rejects_stop (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_06_operator_rejects_stop) ... ok
+test_lifecycle_07_no_second_pulse_before_verification (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_07_no_second_pulse_before_verification) ... ok
+test_lifecycle_08_simulation_restrictions (test_bench_lifecycle_guarded.GuardedLifecycleTests.test_lifecycle_08_simulation_restrictions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.577s
+
+OK
+
+=== test_bench_lifecycle_protocol.py ===
+test_protocol_01_complete_sequence (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_01_complete_sequence) ... ok
+test_protocol_02_remote_arm_forbidden (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_02_remote_arm_forbidden) ... ok
+test_protocol_03_remote_disarm_forbidden (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_03_remote_disarm_forbidden) ... ok
+test_protocol_04_remote_reset_forbidden (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_04_remote_reset_forbidden) ... ok
+test_protocol_05_unauthorized_move (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_05_unauthorized_move) ... ok
+test_protocol_06_duplicate_move (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_06_duplicate_move) ... ok
+test_protocol_07_remote_stop (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_07_remote_stop) ... ok
+test_protocol_08_disconnect (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_08_disconnect) ... ok
+test_protocol_09_remote_authorization_forbidden (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_09_remote_authorization_forbidden) ... ok
+test_protocol_10_status_simulation_only (test_bench_lifecycle_protocol.LifecycleProtocolTests.test_protocol_10_status_simulation_only) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.371s
+
+OK
+
+=== test_bench_lifecycle_supervisor.py ===
+test_supervisor_01_independent_stop_confirmation (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_01_independent_stop_confirmation) ... ok
+test_supervisor_02_communication_timeout (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_02_communication_timeout) ... ok
+test_supervisor_03_pending_authorization_revoked (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_03_pending_authorization_revoked) ... ok
+test_supervisor_04_power_fault_during_move (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_04_power_fault_during_move) ... POWER FAULT: POWER_FAULT: 0x50000
+ok
+test_supervisor_05_shutdown_during_move (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_05_shutdown_during_move) ... ok
+test_supervisor_06_late_heartbeat_rejected (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_06_late_heartbeat_rejected) ... ok
+test_supervisor_07_restart_forbidden (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_07_restart_forbidden) ... ok
+test_supervisor_08_no_physical_authorization (test_bench_lifecycle_supervisor.LifecycleSupervisorTests.test_supervisor_08_no_physical_authorization) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.689s
+
+OK
+
+=== test_bench_supervised_protocol.py ===
+test_supervised_01_complete_sequence (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_01_complete_sequence) ... ok
+test_supervised_02_heartbeat_keeps_session_alive (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_02_heartbeat_keeps_session_alive) ... ok
+test_supervised_03_no_heartbeat_timeout (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_03_no_heartbeat_timeout) ... ok
+test_supervised_04_movement_without_supervisor (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_04_movement_without_supervisor) ... ok
+test_supervised_05_remote_stop (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_05_remote_stop) ... ok
+test_supervised_06_disconnect (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_06_disconnect) ... ok
+test_supervised_07_status (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_07_status) ... ok
+test_supervised_08_stop_without_supervisor (test_bench_supervised_protocol.SupervisedProtocolTests.test_supervised_08_stop_without_supervisor) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.746s
+
+OK
+
+=== test_bench_supervised_tcp.py ===
+test_tcp_01_complete_sequence (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_01_complete_sequence) ... ok
+test_tcp_02_independent_stop_confirmation (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_02_independent_stop_confirmation) ... ok
+test_tcp_03_unauthorized_move (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_03_unauthorized_move) ... ok
+test_tcp_04_remote_arm_forbidden (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_04_remote_arm_forbidden) ... ok
+test_tcp_05_duplicate_move (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_05_duplicate_move) ... ok
+test_tcp_06_remote_stop (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_06_remote_stop) ... ok
+test_tcp_07_disconnect_before_move (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_07_disconnect_before_move) ... ok
+test_tcp_08_disconnect_during_move (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_08_disconnect_during_move) ... ok
+test_tcp_09_silent_client_timeout (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_09_silent_client_timeout) ... ok
+test_tcp_10_remote_authorization_forbidden (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_10_remote_authorization_forbidden) ... ok
+test_tcp_11_supervisor_status (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_11_supervisor_status) ... ok
+test_tcp_12_heartbeat_while_disarmed (test_bench_supervised_tcp.SupervisedTCPTests.test_tcp_12_heartbeat_while_disarmed) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.860s
+
+OK
+
+=== test_bench_communication_freshness.py ===
+test_freshness_01_not_started (test_bench_communication_freshness.CommunicationFreshnessTests.test_freshness_01_not_started) ... ok
+test_freshness_02_active_supervision (test_bench_communication_freshness.CommunicationFreshnessTests.test_freshness_02_active_supervision) ... ok
+test_freshness_03_stale_heartbeat (test_bench_communication_freshness.CommunicationFreshnessTests.test_freshness_03_stale_heartbeat) ... ok
+test_freshness_04_move_rejected (test_bench_communication_freshness.CommunicationFreshnessTests.test_freshness_04_move_rejected) ... ok
+test_freshness_05_future_heartbeat (test_bench_communication_freshness.CommunicationFreshnessTests.test_freshness_05_future_heartbeat) ... ok
+test_freshness_06_stopped_supervisor (test_bench_communication_freshness.CommunicationFreshnessTests.test_freshness_06_stopped_supervisor) ... ok
+test_freshness_07_faulted_supervisor (test_bench_communication_freshness.CommunicationFreshnessTests.test_freshness_07_faulted_supervisor) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.041s
+
+OK
+
+=== test_bench_final_communication_guard.py ===
+test_guard_01_valid_communication (test_bench_final_communication_guard.FinalCommunicationGuardTests.test_guard_01_valid_communication) ... ok
+test_guard_02_invalid_before_move (test_bench_final_communication_guard.FinalCommunicationGuardTests.test_guard_02_invalid_before_move) ... ok
+test_guard_03_guard_exception (test_bench_final_communication_guard.FinalCommunicationGuardTests.test_guard_03_guard_exception) ... ok
+test_guard_04_no_retry_after_rejection (test_bench_final_communication_guard.FinalCommunicationGuardTests.test_guard_04_no_retry_after_rejection) ... ok
+test_guard_05_guard_connected (test_bench_final_communication_guard.FinalCommunicationGuardTests.test_guard_05_guard_connected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.135s
+
+OK
+
+=== test_bench_lock_order.py ===
+test_lock_01_failure_outside_supervisor_lock (test_bench_lock_order.BenchLockOrderTests.test_lock_01_failure_outside_supervisor_lock) ... ok
+test_lock_02_timeout_revokes_session (test_bench_lock_order.BenchLockOrderTests.test_lock_02_timeout_revokes_session) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.013s
+
+OK

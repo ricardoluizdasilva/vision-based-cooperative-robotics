@@ -1,0 +1,393 @@
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_communication_freshness.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import time
+ 7 | | import unittest
+ 8 | |
+ 9 | | from unittest.mock import patch
+10 | |
+11 | | import test_bench_supervised_protocol as fixture
+12 | |
+13 | | from src.communication.physical_bench_policy import (
+14 | |     BenchState,
+15 | | )
+   | |_^
+help: Organize imports
+  |
+7 | import unittest
+  -
+8 | from unittest.mock import patch
+  |
+
+E501 Line too long (89 > 88)
+  --> tests/test_bench_communication_freshness.py:22:89
+   |
+22 | class CommunicationFreshnessTests(CommunicationFreshnessTestsFixture, unittest.TestCase):
+   |                                                                                         ^
+23 |     def test_freshness_01_not_started(self):
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_final_communication_guard.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import unittest
+ 7 | |
+ 8 | | from unittest.mock import patch, Mock
+ 9 | |
+10 | | import test_bench_supervised_protocol as fixture
+11 | |
+12 | | from src.communication.physical_bench_policy import (
+13 | |     BenchState,
+14 | | )
+   | |_^
+help: Organize imports
+  |
+6 | import unittest
+  -
+  - from unittest.mock import patch, Mock
+7 + from unittest.mock import Mock, patch
+8 |
+  |
+
+F401 [*] `unittest.mock.patch` imported but unused
+  --> tests/test_bench_final_communication_guard.py:8:27
+   |
+ 6 | import unittest
+ 7 |
+ 8 | from unittest.mock import patch, Mock
+   |                           ^^^^^
+ 9 |
+10 | import test_bench_supervised_protocol as fixture
+   |
+help: Remove unused import: `unittest.mock.patch`
+  |
+7 |
+  - from unittest.mock import patch, Mock
+8 + from unittest.mock import Mock
+9 |
+  |
+
+E501 Line too long (91 > 88)
+  --> tests/test_bench_final_communication_guard.py:21:89
+   |
+21 | class FinalCommunicationGuardTests(FinalCommunicationGuardTestsFixture, unittest.TestCase):
+   |                                                                                         ^^^
+22 |     def test_guard_01_valid_communication(self):
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_guarded_protocol.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import json
+ 7 | | import time
+ 8 | | import uuid
+ 9 | | import unittest
+10 | |
+11 | | import test_incremental_safety_protocol as fixture
+12 | |
+13 | | from src.communication.bench_guarded_protocol import (
+14 | |     GuardedBenchProtocol,
+15 | | )
+   | |_^
+help: Organize imports
+   |
+7  | import time
+8  + import unittest
+9  | import uuid
+   - import unittest
+10 |
+   |
+
+F401 [*] `time` imported but unused
+ --> tests/test_bench_guarded_protocol.py:7:8
+  |
+6 | import json
+7 | import time
+  |        ^^^^
+8 | import uuid
+9 | import unittest
+  |
+help: Remove unused import: `time`
+  |
+6 | import json
+  - import time
+7 | import uuid
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_guarded_tcp.py:8:1
+   |
+ 6 |   """
+ 7 |
+ 8 | / import json
+ 9 | | import socket
+10 | | import threading
+11 | | import time
+12 | | import uuid
+13 | | import unittest
+14 | |
+15 | | import test_bench_guarded_protocol as fixture
+16 | |
+17 | | from src.communication.server import KRCPServer
+   | |_______________________________________________^
+help: Organize imports
+   |
+11 | import time
+12 + import unittest
+13 | import uuid
+   - import unittest
+14 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_lifecycle_guarded.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import time
+ 7 | | import unittest
+ 8 | |
+ 9 | | import test_incremental_safety_protocol as fixture
+10 | |
+11 | | from src.communication.bench_lifecycle_guarded_simulation import (
+12 | |     GuardedBenchLifecycleSimulation,
+13 | | )
+14 | |
+15 | | from src.communication.physical_bench_policy import (
+16 | |     BenchState,
+17 | | )
+   | |_^
+help: Organize imports
+   |
+13 | )
+   -
+14 | from src.communication.physical_bench_policy import (
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_lifecycle_protocol.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import json
+ 7 | | import uuid
+ 8 | | import time
+ 9 | | import unittest
+10 | |
+11 | | import test_bench_lifecycle_guarded as fixture
+12 | |
+13 | | from src.communication.bench_lifecycle_protocol import (
+14 | |     BenchLifecycleProtocol,
+15 | | )
+16 | |
+17 | | from src.communication.physical_bench_policy import (
+18 | |     BenchState,
+19 | | )
+   | |_^
+help: Organize imports
+   |
+6  | import json
+   - import uuid
+7  | import time
+8  | import unittest
+9  + import uuid
+10 |
+--------------------------------------------------------------------------------
+15 | )
+   -
+16 | from src.communication.physical_bench_policy import (
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_lifecycle_supervisor.py:3:1
+   |
+ 1 |   """V413.8 - Independent lifecycle supervision tests."""
+ 2 |
+ 3 | / import time
+ 4 | | import unittest
+ 5 | |
+ 6 | | import test_bench_lifecycle_guarded as fixture
+ 7 | |
+ 8 | | from src.communication.bench_lifecycle_supervisor import (
+ 9 | |     BenchLifecycleSupervisor,
+10 | | )
+11 | |
+12 | | from src.communication.physical_bench_policy import (
+13 | |     BenchState,
+14 | | )
+   | |_^
+help: Organize imports
+   |
+10 | )
+   -
+11 | from src.communication.physical_bench_policy import (
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_lock_order.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import threading
+ 7 | | import time
+ 8 | | import unittest
+ 9 | |
+10 | | from unittest.mock import patch
+11 | |
+12 | | import test_bench_supervised_protocol as fixture
+13 | |
+14 | | from src.communication.physical_bench_policy import (
+15 | |     BenchState,
+16 | | )
+   | |_^
+help: Organize imports
+  |
+8 | import unittest
+  -
+9 | from unittest.mock import patch
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_supervised_protocol.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import time
+ 7 | | import unittest
+ 8 | |
+ 9 | | import test_bench_lifecycle_protocol as fixture
+10 | |
+11 | | from src.communication.bench_supervised_protocol import (
+12 | |     SupervisedBenchProtocol,
+13 | | )
+14 | |
+15 | | from src.communication.bench_lifecycle_supervisor import (
+16 | |     BenchLifecycleSupervisor,
+17 | | )
+18 | |
+19 | | from src.communication.physical_bench_policy import (
+20 | |     BenchState,
+21 | | )
+   | |_^
+help: Organize imports
+   |
+10 |
+11 + from src.communication.bench_lifecycle_supervisor import (
+12 +     BenchLifecycleSupervisor,
+13 + )
+14 | from src.communication.bench_supervised_protocol import (
+15 |     SupervisedBenchProtocol,
+16 | )
+   -
+   - from src.communication.bench_lifecycle_supervisor import (
+   -     BenchLifecycleSupervisor,
+   - )
+   -
+17 | from src.communication.physical_bench_policy import (
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_supervised_tcp.py:8:1
+   |
+ 6 |   """
+ 7 |
+ 8 | / import json
+ 9 | | import socket
+10 | | import threading
+11 | | import time
+12 | | import uuid
+13 | | import unittest
+14 | |
+15 | | import test_bench_supervised_protocol as fixture
+16 | |
+17 | | from src.communication.server import KRCPServer
+18 | |
+19 | | from src.communication.physical_bench_policy import (
+20 | |     BenchState,
+21 | | )
+   | |_^
+help: Organize imports
+   |
+11 | import time
+12 + import unittest
+13 | import uuid
+   - import unittest
+14 |
+15 | import test_bench_supervised_protocol as fixture
+16 |
+   - from src.communication.server import KRCPServer
+   -
+17 | from src.communication.physical_bench_policy import (
+18 |     BenchState,
+19 | )
+20 + from src.communication.server import KRCPServer
+21 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_bench_tcp_without_supervisor.py:6:1
+   |
+ 4 |   """
+ 5 |
+ 6 | / import test_bench_supervised_tcp as fixture
+ 7 | |
+ 8 | |
+ 9 | | import unittest
+   | |_______________^
+10 |
+11 |   class TCPSupervisorAbsenceTestsFixture(fixture.SupervisedTCPTestsFixture):
+   |
+help: Organize imports
+   |
+5  |
+6  + import unittest
+7  +
+8  | import test_bench_supervised_tcp as fixture
+9  |
+   -
+   - import unittest
+10 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_incremental_safety_protocol.py:3:1
+   |
+ 1 |   """V411.4 - Incremental guarded simulation tests."""
+ 2 |
+ 3 | / import json
+ 4 | | import time
+ 5 | | import uuid
+ 6 | | import unittest
+ 7 | |
+ 8 | | import test_safety_executor as safety_fixture
+ 9 | |
+10 | | from src.communication.incremental_safety_protocol import (
+11 | |     GuardedSimulationAdapter,
+12 | |     GuardedSimulationProtocol,
+13 | | )
+   | |_^
+help: Organize imports
+  |
+4 | import time
+5 + import unittest
+6 | import uuid
+  - import unittest
+7 |
+  |
+
+E501 Line too long (89 > 88)
+  --> tests/test_restricted_bench_adapter.py:35:89
+   |
+35 | class RestrictedBenchAdapterTests(RestrictedBenchAdapterTestsFixture, unittest.TestCase):
+   |                                                                                         ^
+36 |     def test_adapter_01_initial_state(self):
+   |
+
+Found 17 errors.
+[*] 14 fixable with `--fix`.

@@ -1,0 +1,151 @@
+{
+  "version": "V421.0-experimental",
+  "experiment": "EXP60C_EXECUTION_CONTRACT",
+  "simulation_only": true,
+  "synthetic_perception": true,
+  "fixed_references": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "accepted_commands": 2,
+  "confirmed_stops": 2,
+  "maximum_concurrent_moving_robots": 1,
+  "supervisor_state": "COMPLETED",
+  "final_executor_statuses": {
+    "0": {
+      "robot_id": "0",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": "V421-SIM-000001",
+      "simulated": true,
+      "physical_motion_authorized": false
+    },
+    "1": {
+      "robot_id": "1",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": "V421-SIM-000002",
+      "simulated": true,
+      "physical_motion_authorized": false
+    }
+  },
+  "history": [
+    {
+      "robot_id": "0",
+      "duration_ms": 500,
+      "initial_pose": {
+        "x_cm": 28.0,
+        "y_cm": 30.0,
+        "heading_deg": 90.0
+      },
+      "final_pose": {
+        "x_cm": 28.0,
+        "y_cm": 31.4,
+        "heading_deg": 90.0
+      },
+      "stop_confirmed": true
+    },
+    {
+      "robot_id": "1",
+      "duration_ms": 100,
+      "initial_pose": {
+        "x_cm": 72.0,
+        "y_cm": 30.0,
+        "heading_deg": 90.0
+      },
+      "final_pose": {
+        "x_cm": 72.0,
+        "y_cm": 31.3,
+        "heading_deg": 90.0
+      },
+      "stop_confirmed": true
+    }
+  ],
+  "events": [
+    {
+      "event": "EXECUTORS_INITIALIZED",
+      "timestamp_ns": 1000000000
+    },
+    {
+      "event": "SUPERVISOR_ARM",
+      "timestamp_ns": 1000000000,
+      "decision": {
+        "state": "READY",
+        "reason": "SIMULATED_ARM_ACCEPTED",
+        "simulated_motion_authorized": false,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": null,
+        "frame_id": 0,
+        "session": "EXP60C-EXECUTION-CONTRACT"
+      }
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1000000000,
+      "decision": {
+        "state": "EXECUTING_THYMIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "0",
+        "frame_id": 2,
+        "session": "EXP60C-EXECUTION-CONTRACT"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1000000000,
+      "robot_id": "0",
+      "command_id": "V421-SIM-000001",
+      "duration_ms": 500
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1500000000,
+      "robot_id": "0"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 13,
+        "session": "EXP60C-EXECUTION-CONTRACT"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1500000000,
+      "robot_id": "1",
+      "command_id": "V421-SIM-000002",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SIMULATION_COMPLETED",
+      "timestamp_ns": 1600000000
+    }
+  ],
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "PASS"
+}

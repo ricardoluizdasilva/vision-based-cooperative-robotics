@@ -1,0 +1,381 @@
+{
+  "version": "V409.10",
+  "robot_id": "0",
+  "robot_name": "Thymio",
+  "source_baseline": "V308",
+  "experiment": "EXP32",
+  "created_at": "2026-12-06T21:22:56.657020",
+  "status": "EXPERIMENTAL_CHARACTERIZATION_COMPLETE",
+  "arena_width_cm": 100,
+  "arena_length_cm": 130,
+  "position_reference": "marker_center",
+  "actions": {
+    "FORWARD": {
+      "left_motor_target": 100,
+      "right_motor_target": 100,
+      "duration_ms": 500,
+      "sample_count": 3,
+      "metrics": {
+        "displacement_cm": {
+          "mean": 1.4250467882783948,
+          "min": 1.4153156774272915,
+          "max": 1.4425419972114368,
+          "population_std": 0.012397016751799848,
+          "sample_std": 0.01518318268732248,
+          "coefficient_of_variation_percent": 0.8699375244216885
+        },
+        "longitudinal_displacement_cm": {
+          "mean": 1.4240396370097836,
+          "min": 1.4134799813662768,
+          "max": 1.4418336555410902,
+          "population_std": 0.012655294401873888,
+          "sample_std": 0.01549950691464573,
+          "coefficient_of_variation_percent": 0.8886897578530633
+        },
+        "lateral_displacement_cm": {
+          "mean": -0.051348583926825515,
+          "min": -0.0720611479804667,
+          "max": -0.036783680493315055,
+          "population_std": 0.01504371909695183,
+          "sample_std": 0.018424717810647463,
+          "coefficient_of_variation_percent": 29.297242390150306
+        },
+        "rotation_deg": {
+          "mean": -0.4350405309974974,
+          "min": -0.6885960254632266,
+          "max": -0.2806023100057473,
+          "population_std": 0.18070767072611377,
+          "sample_std": 0.2213207929429278,
+          "coefficient_of_variation_percent": 41.53812296793866
+        },
+        "equivalent_linear_speed_cm_s": {
+          "mean": 2.8480792740195673,
+          "min": 2.8269599627325537,
+          "max": 2.8836673110821804,
+          "population_std": 0.025310588803747775,
+          "sample_std": 0.03099901382929146,
+          "coefficient_of_variation_percent": 0.8886897578530633
+        },
+        "equivalent_angular_speed_deg_s": {
+          "mean": -0.8700810619949948,
+          "min": -1.3771920509264532,
+          "max": -0.5612046200114946,
+          "population_std": 0.36141534145222753,
+          "sample_std": 0.4426415858858556,
+          "coefficient_of_variation_percent": 41.53812296793866
+        }
+      },
+      "samples": [
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_THYMIO_FORWARD_20261206_205308_651512.json",
+          "sha256": "657691556354f1c37b74548e0b8078d61d0a7fbef10e7776c7293a3c14d0530e",
+          "version": "V409.1",
+          "metrics": {
+            "dx_cm": 0.011651231035816778,
+            "dy_cm": 1.4152677186973577,
+            "displacement_cm": 1.4153156774272915,
+            "longitudinal_displacement_cm": 1.4134799813662768,
+            "lateral_displacement_cm": -0.0720611479804667,
+            "rotation_deg": -0.6885960254632266,
+            "equivalent_linear_speed_cm_s": 2.8269599627325537,
+            "equivalent_angular_speed_deg_s": -1.3771920509264532
+          }
+        },
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_THYMIO_FORWARD_20261206_205412_527095.json",
+          "sha256": "215f34d8c46e5b33fc660895ecd2a9596fa3552ea3d7ebf847ed4ddaf8e5c09f",
+          "version": "V409.1",
+          "metrics": {
+            "dx_cm": 7.147435568199967e-05,
+            "dy_cm": 1.4425419954407488,
+            "displacement_cm": 1.4425419972114368,
+            "longitudinal_displacement_cm": 1.4418336555410902,
+            "lateral_displacement_cm": -0.0452009233066948,
+            "rotation_deg": -0.33592325752351826,
+            "equivalent_linear_speed_cm_s": 2.8836673110821804,
+            "equivalent_angular_speed_deg_s": -0.6718465150470365
+          }
+        },
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_THYMIO_FORWARD_20261206_205505_528396.json",
+          "sha256": "d82f7d5021dfedf577bcb5ebba6d847396b18262c5180dd549007babe53f08c1",
+          "version": "V409.1",
+          "metrics": {
+            "dx_cm": -1.0893258085786783e-05,
+            "dy_cm": 1.4172826901545932,
+            "displacement_cm": 1.4172826901964561,
+            "longitudinal_displacement_cm": 1.4168052741219839,
+            "lateral_displacement_cm": -0.036783680493315055,
+            "rotation_deg": -0.2806023100057473,
+            "equivalent_linear_speed_cm_s": 2.8336105482439677,
+            "equivalent_angular_speed_deg_s": -0.5612046200114946
+          }
+        }
+      ]
+    },
+    "TURN_LEFT": {
+      "left_motor_target": -100,
+      "right_motor_target": 100,
+      "duration_ms": 500,
+      "sample_count": 3,
+      "metrics": {
+        "displacement_cm": {
+          "mean": 0.6126635097738427,
+          "min": 0.5894855990487416,
+          "max": 0.6456626228996555,
+          "population_std": 0.02396256127981519,
+          "sample_std": 0.029348024032860326,
+          "coefficient_of_variation_percent": 3.9112107865964925
+        },
+        "longitudinal_displacement_cm": {
+          "mean": -0.05212304682052792,
+          "min": -0.07452408672710985,
+          "max": -0.015906913044924968,
+          "population_std": 0.025847448314798294,
+          "sample_std": 0.03165652976210838,
+          "coefficient_of_variation_percent": 49.58928898342651
+        },
+        "lateral_displacement_cm": {
+          "mean": 0.6099253248699468,
+          "min": 0.5892709407422319,
+          "max": 0.6422868395133657,
+          "population_std": 0.023172743461684703,
+          "sample_std": 0.02838069871077132,
+          "coefficient_of_variation_percent": 3.7992755041981217
+        },
+        "rotation_deg": {
+          "mean": 16.82461074097115,
+          "min": 16.289024721985413,
+          "max": 17.749156229055302,
+          "population_std": 0.6564871696819568,
+          "sample_std": 0.8040292942023564,
+          "coefficient_of_variation_percent": 3.901945666316575
+        },
+        "equivalent_linear_speed_cm_s": {
+          "mean": -0.10424609364105585,
+          "min": -0.1490481734542197,
+          "max": -0.031813826089849936,
+          "population_std": 0.05169489662959659,
+          "sample_std": 0.06331305952421676,
+          "coefficient_of_variation_percent": 49.58928898342651
+        },
+        "equivalent_angular_speed_deg_s": {
+          "mean": 33.6492214819423,
+          "min": 32.578049443970826,
+          "max": 35.498312458110604,
+          "population_std": 1.3129743393639135,
+          "sample_std": 1.6080585884047127,
+          "coefficient_of_variation_percent": 3.901945666316575
+        }
+      },
+      "samples": [
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_THYMIO_TURN_LEFT_20261206_205557_980908.json",
+          "sha256": "5e382ab3eb0c8c51c7c3866a08b6081a865a3b3a9e57e771434c9d7c7ab29798",
+          "version": "V409.1",
+          "metrics": {
+            "dx_cm": -0.5887981322986988,
+            "dy_cm": -0.028461041572960255,
+            "displacement_cm": 0.5894855990487416,
+            "longitudinal_displacement_cm": -0.015906913044924968,
+            "lateral_displacement_cm": 0.5892709407422319,
+            "rotation_deg": 16.289024721985413,
+            "equivalent_linear_speed_cm_s": -0.031813826089849936,
+            "equivalent_angular_speed_deg_s": 32.578049443970826
+          }
+        },
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_THYMIO_TURN_LEFT_20261206_205832_464250.json",
+          "sha256": "eb7f70ffa0ef6757e98f8c01dc5dfcab29eb57c1fdabba362bf1b3840e8d7621",
+          "version": "V409.1",
+          "metrics": {
+            "dx_cm": -0.49343540628081684,
+            "dy_cm": -0.41641532445162,
+            "displacement_cm": 0.6456626228996555,
+            "longitudinal_displacement_cm": -0.06593814068954895,
+            "lateral_displacement_cm": 0.6422868395133657,
+            "rotation_deg": 17.749156229055302,
+            "equivalent_linear_speed_cm_s": -0.1318762813790979,
+            "equivalent_angular_speed_deg_s": 35.498312458110604
+          }
+        },
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_V4099_THYMIO_TURN_LEFT_20261206_211908_589526.json",
+          "sha256": "db9dd3e3442f7361a70e9d05f42be0559a005d697d0495461ae241b17b978703",
+          "version": "V409.9",
+          "metrics": {
+            "dx_cm": -0.598342901974128,
+            "dy_cm": -0.07351611534989644,
+            "displacement_cm": 0.6028423073731307,
+            "longitudinal_displacement_cm": -0.07452408672710985,
+            "lateral_displacement_cm": 0.5982181943542426,
+            "rotation_deg": 16.43565127187273,
+            "equivalent_linear_speed_cm_s": -0.1490481734542197,
+            "equivalent_angular_speed_deg_s": 32.87130254374546
+          }
+        }
+      ]
+    },
+    "TURN_RIGHT": {
+      "left_motor_target": 100,
+      "right_motor_target": -100,
+      "duration_ms": 500,
+      "sample_count": 3,
+      "metrics": {
+        "displacement_cm": {
+          "mean": 0.5978261590453025,
+          "min": 0.5678897546367887,
+          "max": 0.6167284011201177,
+          "population_std": 0.021410556607830995,
+          "sample_std": 0.02622246939908031,
+          "coefficient_of_variation_percent": 3.5814017643561384
+        },
+        "longitudinal_displacement_cm": {
+          "mean": -0.08727076603142661,
+          "min": -0.10824255251051343,
+          "max": -0.06576273216882841,
+          "population_std": 0.01734645890871681,
+          "sample_std": 0.02124498658525585,
+          "coefficient_of_variation_percent": 19.87659751086666
+        },
+        "lateral_displacement_cm": {
+          "mean": -0.5911713218646962,
+          "min": -0.6071552277417906,
+          "max": -0.5610603370552769,
+          "population_std": 0.021305171613491946,
+          "sample_std": 0.02609339966774193,
+          "coefficient_of_variation_percent": 3.6038912622300963
+        },
+        "rotation_deg": {
+          "mean": -16.344170751983892,
+          "min": -16.612259804152387,
+          "max": -15.81684867943585,
+          "population_std": 0.3728905411082746,
+          "sample_std": 0.4566957778127938,
+          "coefficient_of_variation_percent": 2.281489509420429
+        },
+        "equivalent_linear_speed_cm_s": {
+          "mean": -0.17454153206285322,
+          "min": -0.21648510502102686,
+          "max": -0.13152546433765683,
+          "population_std": 0.03469291781743362,
+          "sample_std": 0.0424899731705117,
+          "coefficient_of_variation_percent": 19.87659751086666
+        },
+        "equivalent_angular_speed_deg_s": {
+          "mean": -32.688341503967784,
+          "min": -33.224519608304774,
+          "max": -31.6336973588717,
+          "population_std": 0.7457810822165492,
+          "sample_std": 0.9133915556255876,
+          "coefficient_of_variation_percent": 2.281489509420429
+        }
+      },
+      "samples": [
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_V4099_THYMIO_TURN_RIGHT_20261206_212011_081132.json",
+          "sha256": "de963c48a3046a9c79d2a4eeac713fe4dade4745bc68d044441da26f106799e2",
+          "version": "V409.9",
+          "metrics": {
+            "dx_cm": 0.5631203507399221,
+            "dy_cm": 0.07344551724904136,
+            "displacement_cm": 0.5678897546367887,
+            "longitudinal_displacement_cm": -0.08780701341493799,
+            "lateral_displacement_cm": -0.5610603370552769,
+            "rotation_deg": -15.81684867943585,
+            "equivalent_linear_speed_cm_s": -0.17561402682987598,
+            "equivalent_angular_speed_deg_s": -31.6336973588717
+          }
+        },
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_V4099_THYMIO_TURN_RIGHT_20261206_212105_735114.json",
+          "sha256": "20ef276f01d8368f53c0bb1d8c9da5b6fe32f667dbc357b3c1d061c9284bc491",
+          "version": "V409.9",
+          "metrics": {
+            "dx_cm": 0.6059196143697037,
+            "dy_cm": -0.059768820231035136,
+            "displacement_cm": 0.6088603213790008,
+            "longitudinal_displacement_cm": -0.06576273216882841,
+            "lateral_displacement_cm": -0.605298400797021,
+            "rotation_deg": -16.603403772363436,
+            "equivalent_linear_speed_cm_s": -0.13152546433765683,
+            "equivalent_angular_speed_deg_s": -33.20680754472687
+          }
+        },
+        {
+          "source": "evidencias/seguranca/metricas/EXP32_V4099_THYMIO_TURN_RIGHT_20261206_212201_557151.json",
+          "sha256": "3b5a557a64ec2c1d7493b38920231a51069611c40e18548943260b161a021c3c",
+          "version": "V409.9",
+          "metrics": {
+            "dx_cm": 0.5536986692456125,
+            "dy_cm": -0.27160947042364825,
+            "displacement_cm": 0.6167284011201177,
+            "longitudinal_displacement_cm": -0.10824255251051343,
+            "lateral_displacement_cm": -0.6071552277417906,
+            "rotation_deg": -16.612259804152387,
+            "equivalent_linear_speed_cm_s": -0.21648510502102686,
+            "equivalent_angular_speed_deg_s": -33.224519608304774
+          }
+        }
+      ]
+    }
+  },
+  "absolute_accuracy_validated": false,
+  "rotation_center_validated": false,
+  "maximum_displacement_validated": false,
+  "swept_region_validated": false,
+  "mechanical_stop_independently_verified": null,
+  "navigation_authorized": false,
+  "attempt_summary": [
+    {
+      "action": "FORWARD",
+      "result": "MEASUREMENT_COMPLETED",
+      "count": 3
+    },
+    {
+      "action": "TURN_LEFT",
+      "result": "FAIL",
+      "count": 3
+    },
+    {
+      "action": "TURN_LEFT",
+      "result": "MEASUREMENT_COMPLETED",
+      "count": 3
+    },
+    {
+      "action": "TURN_RIGHT",
+      "result": "MEASUREMENT_COMPLETED",
+      "count": 3
+    }
+  ],
+  "failed_trials": [
+    {
+      "source": "evidencias/seguranca/metricas/EXP32_THYMIO_TURN_LEFT_20261206_205642_506395.json",
+      "action": "TURN_LEFT",
+      "error": "Estado inesperado: {'left_target': 0, 'right_target': 0, 'left_speed': 65535, 'right_speed': 0, 'timer_period': [0, 50], 'button_center': 0}",
+      "physical_move_attempts": 1,
+      "sha256": "e26bfc8a31a84bb489c9a92f6756a692f71de7acd457ce23910ba7945e1ccd01"
+    },
+    {
+      "source": "evidencias/seguranca/metricas/EXP32_THYMIO_TURN_LEFT_20261206_205932_623508.json",
+      "action": "TURN_LEFT",
+      "error": "Estado inesperado: {'left_target': 0, 'right_target': 0, 'left_speed': 65534, 'right_speed': 0, 'timer_period': [0, 50], 'button_center': 0}",
+      "physical_move_attempts": 1,
+      "sha256": "b897dec46699294e255348a2539dcefe5e3f0f5fb13420f7653cd51ee5a903ac"
+    },
+    {
+      "source": "evidencias/seguranca/metricas/EXP32_V4099_THYMIO_TURN_LEFT_20261206_211408_951156.json",
+      "action": "TURN_LEFT",
+      "error": "Estado inesperado: {'left_target': 0, 'right_target': 0, 'left_speed': 65534, 'right_speed': 0, 'timer_period': [0, 50], 'button_center': 0}",
+      "physical_move_attempts": 1,
+      "sha256": "3e669662310645371c53e3e9989f7087646c60164fc4e8229657b29a6182eb46"
+    }
+  ],
+  "successful_samples": 9,
+  "angular_asymmetry": {
+    "left_mean_deg": 16.82461074097115,
+    "right_mean_deg": -16.344170751983892,
+    "magnitude_ratio": 1.0293951890418753,
+    "magnitude_difference_deg": 0.48043998898725704
+  }
+}

@@ -1,0 +1,38 @@
+{
+    "version": "V421.0.4",
+    "date": "2026-12-09",
+    "repositories": {
+        "coordinator": {
+            "repository": "cooperative-navigation",
+            "tag": "V421.0.4",
+            "branch": "feature/v420-autonomous-navigation"
+        },
+        "keyestudio": {
+            "repository": "keyestudio-ks0223",
+            "tag": "V421.0.4",
+            "commit_abbreviated": "c443612",
+            "tag_object": "54f47fcbb87d9e578df75e7f8cb8815f046e0849",
+            "branch": "feature/v420-autonomous-navigation"
+        },
+        "thymio_legacy": {
+            "repository": "thymio_autonomo",
+            "commit": "c9fcb0f5bb1673e12cac140af109ca5bc828259d",
+            "working_tree_clean": true,
+            "sha256": {
+                "controlar_thymio.py": "6a42213acd181810a01ddcccbb5e693e8acc33dcc9e60c49a83bfd6cea1ac9d7",
+                "controlar_thymio_watchdog.py": "e589032ae91c38134e491a9d8aa58b9dba49e13ab53e7fd0cd46df75396a4519"
+            }
+        }
+    },
+    "validation": {
+        "coordinator_tests_passed": 302,
+        "keyestudio_tests_passed": 650,
+        "keyestudio_subtests_passed": 59,
+        "physical_integration_actions_passed": 6,
+        "goal_directed_move_attempts": 33,
+        "fully_validated_goal_directed_actions": 31,
+        "estimated_goals_reached": 2,
+        "physical_approach_quality_validated": false,
+        "uninterrupted_full_mission_validated": false
+    }
+}

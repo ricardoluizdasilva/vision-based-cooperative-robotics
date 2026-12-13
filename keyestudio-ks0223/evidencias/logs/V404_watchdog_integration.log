@@ -1,0 +1,32 @@
+test_01_regular_heartbeats (test_watchdog_integration.WatchdogIntegrationTests.test_01_regular_heartbeats) ... ok
+test_02_automatic_timeout (test_watchdog_integration.WatchdogIntegrationTests.test_02_automatic_timeout) ... ok
+test_03_timeout_during_movement (test_watchdog_integration.WatchdogIntegrationTests.test_03_timeout_during_movement) ... ok
+test_04_movement_deadline (test_watchdog_integration.WatchdogIntegrationTests.test_04_movement_deadline) ... ok
+test_05_watchdog_failure (test_watchdog_integration.WatchdogIntegrationTests.test_05_watchdog_failure) ... ok
+test_06_timeout_detection_latency (test_watchdog_integration.WatchdogIntegrationTests.test_06_timeout_detection_latency) ... ok
+test_07_integrated_stop_latency (test_watchdog_integration.WatchdogIntegrationTests.test_07_integrated_stop_latency) ... ok
+test_08_concurrent_commands (test_watchdog_integration.WatchdogIntegrationTests.test_08_concurrent_commands) ... ok
+test_09_integrated_shutdown (test_watchdog_integration.WatchdogIntegrationTests.test_09_integrated_shutdown) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.966s
+
+OK
+
+EXP-WD-01: No false timeout during regular heartbeats
+
+EXP-WD-02: Automatic watchdog timeout
+
+EXP-WD-03: PWM active for 101.717 ms before timeout stop
+
+EXP-WD-04: Requested 100 ms; simulated PWM active 79.482 ms
+
+EXP-WD-05: Watchdog failure latched
+
+EXP-WD-06: Timeout detection latency 3.700340 ms
+
+EXP-WD-07: Integrated STOP latency 0.301514 ms
+
+EXP-WD-08: Concurrent heartbeat accepted; second MOVE rejected; STOP completed
+
+EXP-WD-09: All worker threads terminated

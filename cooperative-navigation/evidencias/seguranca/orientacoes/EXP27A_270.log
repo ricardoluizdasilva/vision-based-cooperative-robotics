@@ -1,0 +1,135 @@
+[1:19:09.014223018] [44502]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20261009
+[1:19:09.022851818] [44517]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[1:19:09.031528394] [44517]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx500.json
+[1:19:09.038607800] [44517]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a' for pipeline handler rpi/pisp
+[1:19:09.038630967] [44517]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_D0
+[1:19:09.041154710] [44517]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[1:19:09.041168283] [44517]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[1:19:09.041583960] [44502]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/sRGB (1) 2028x1520-RGGB_PISP_COMP1/RAW
+[1:19:09.041664736] [44517]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 2028x1520-SRGGB10_1X10/RAW - Selected CFE format: 2028x1520-PC1R/RAW
+[1:19:09.046395173] [44517]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[1:19:09.046417969] [44517]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[1:19:09.046850571] [44502]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/sRGB (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[1:19:09.046944828] [44517]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+[1:19:09.058159740] [44517]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[1:19:09.058182388] [44517]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[1:19:09.058593268] [44502]  INFO Camera camera.cpp:1216 configuring streams: (0) 4056x3040-RGB888/Rec709/Rec709/None/Full (1) 4056x3040-RGGB_PISP_COMP1/RAW
+[1:19:09.058676914] [44517]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/imx500@1a - Selected sensor format: 4056x3040-SRGGB10_1X10/RAW - Selected CFE format: 4056x3040-PC1R/RAW
+Camera configuration:
+{'use_case': 'video', 'transform': <libcamera.Transform 'identity'>, 'colour_space': <libcamera.ColorSpace 'Rec709'>, 'buffer_count': 3, 'queue': False, 'main': {'format': 'RGB888', 'size': (4056, 3040), 'preserve_ar': True, 'stride': 12224, 'framesize': 37160960}, 'lores': None, 'raw': {'format': 'RGGB_PISP_COMP1', 'size': (4056, 3040), 'stride': 4096, 'framesize': 12451840}, 'controls': {'NoiseReductionMode': <NoiseReductionModeEnum.Fast: 1>, 'FrameDurationLimits': (33333, 33333), 'FrameRate': 10.0}, 'sensor': {'bit_depth': 10, 'output_size': (4056, 3040)}, 'display': None, 'encode': 'main'}
+
+======================================================================
+V405.8 - CONTINUOUS LOCALIZATION
+======================================================================
+OpenCV: 4.10.0
+Resolution: 4056 x 3040
+Frames: 50
+Model: D_standard
+Motor control: DISABLED
+Frame 001 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 002 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 003 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 004 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 005 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 006 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 007 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 008 | INVALID | HOMOGRAPHY_INITIALIZING
+Frame 009 | INVALID | HOMOGRAPHY_INITIALIZING
+Stable homography initialized
+Frame 010 | T=(75.74,50.09) | K=(44.00,75.75) | T_heading=276.80 | K_heading=263.94 | RMS=0.952 | 291.7 ms
+Frame 011 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.83 | K_heading=263.85 | RMS=0.944 | 287.9 ms
+Frame 012 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.82 | K_heading=263.80 | RMS=0.942 | 207.1 ms
+Frame 013 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.80 | K_heading=263.82 | RMS=0.949 | 203.5 ms
+Frame 014 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.79 | K_heading=263.84 | RMS=0.950 | 203.2 ms
+Frame 015 | T=(75.74,50.09) | K=(43.98,75.75) | T_heading=276.84 | K_heading=263.81 | RMS=0.947 | 280.2 ms
+Frame 016 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.79 | K_heading=263.86 | RMS=0.952 | 207.5 ms
+Frame 017 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.83 | K_heading=263.97 | RMS=0.953 | 219.1 ms
+Frame 018 | T=(75.74,50.08) | K=(43.98,75.74) | T_heading=276.82 | K_heading=263.79 | RMS=0.953 | 276.7 ms
+Frame 019 | T=(75.74,50.08) | K=(43.98,75.74) | T_heading=276.81 | K_heading=263.82 | RMS=0.947 | 205.8 ms
+Frame 020 | T=(75.74,50.08) | K=(43.98,75.75) | T_heading=276.79 | K_heading=263.80 | RMS=0.948 | 203.2 ms
+Frame 021 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.84 | K_heading=263.83 | RMS=0.946 | 205.3 ms
+Frame 022 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.87 | K_heading=263.79 | RMS=0.941 | 280.8 ms
+Frame 023 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.86 | K_heading=263.79 | RMS=0.945 | 204.2 ms
+Frame 024 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.84 | K_heading=263.78 | RMS=0.950 | 202.9 ms
+Frame 025 | T=(75.74,50.08) | K=(43.99,75.75) | T_heading=276.82 | K_heading=263.94 | RMS=0.947 | 204.1 ms
+Frame 026 | T=(75.74,50.09) | K=(43.99,75.74) | T_heading=276.85 | K_heading=263.81 | RMS=0.945 | 203.1 ms
+Frame 027 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.82 | K_heading=263.85 | RMS=0.952 | 283.7 ms
+Frame 028 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.81 | K_heading=263.86 | RMS=0.948 | 205.3 ms
+Frame 029 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.80 | K_heading=263.84 | RMS=0.946 | 202.0 ms
+Frame 030 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.83 | K_heading=263.85 | RMS=0.947 | 207.1 ms
+Frame 031 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.85 | K_heading=263.82 | RMS=0.955 | 204.1 ms
+Frame 032 | T=(75.74,50.08) | K=(43.98,75.75) | T_heading=276.85 | K_heading=263.86 | RMS=0.947 | 274.9 ms
+Frame 033 | T=(75.74,50.08) | K=(43.98,75.75) | T_heading=276.85 | K_heading=263.81 | RMS=0.943 | 206.1 ms
+Frame 034 | T=(75.74,50.09) | K=(43.98,75.75) | T_heading=276.80 | K_heading=263.82 | RMS=0.944 | 210.8 ms
+Frame 035 | T=(75.74,50.09) | K=(43.98,75.75) | T_heading=276.82 | K_heading=263.97 | RMS=0.941 | 204.9 ms
+Frame 036 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.82 | K_heading=263.80 | RMS=0.952 | 278.1 ms
+Frame 037 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.81 | K_heading=263.79 | RMS=0.942 | 205.1 ms
+Frame 038 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.82 | K_heading=263.81 | RMS=0.942 | 203.0 ms
+Frame 039 | T=(75.74,50.09) | K=(43.99,75.75) | T_heading=276.81 | K_heading=263.86 | RMS=0.945 | 205.4 ms
+Frame 040 | T=(75.73,50.09) | K=(43.99,75.75) | T_heading=276.79 | K_heading=263.94 | RMS=0.945 | 203.4 ms
+Frame 041 | T=(75.73,50.09) | K=(43.98,75.74) | T_heading=276.81 | K_heading=263.79 | RMS=0.947 | 278.4 ms
+Frame 042 | T=(75.73,50.09) | K=(43.99,75.74) | T_heading=276.84 | K_heading=263.82 | RMS=0.944 | 205.1 ms
+Frame 043 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.83 | K_heading=263.78 | RMS=0.951 | 202.0 ms
+Frame 044 | T=(75.74,50.09) | K=(43.99,75.74) | T_heading=276.82 | K_heading=263.79 | RMS=0.946 | 206.6 ms
+Frame 045 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.85 | K_heading=263.82 | RMS=0.953 | 203.5 ms
+Frame 046 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.80 | K_heading=263.83 | RMS=0.950 | 283.1 ms
+Frame 047 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.83 | K_heading=263.80 | RMS=0.945 | 203.6 ms
+Frame 048 | T=(75.73,50.09) | K=(43.98,75.75) | T_heading=276.77 | K_heading=263.90 | RMS=0.945 | 206.7 ms
+Frame 049 | T=(75.73,50.09) | K=(43.98,75.74) | T_heading=276.77 | K_heading=263.86 | RMS=0.943 | 201.5 ms
+Frame 050 | T=(75.74,50.09) | K=(43.98,75.74) | T_heading=276.77 | K_heading=263.80 | RMS=0.949 | 204.3 ms
+
+======================================================================
+SESSION SUMMARY
+======================================================================
+{
+  "version": "V405.8",
+  "session": "20261206_170856",
+  "total_frames": 50,
+  "valid_frames": 41,
+  "invalid_frames": 9,
+  "valid_rate_percent": 82.0,
+  "effective_fps": 4.387156600631164,
+  "mean_cycle_ms": 227.36580738004704,
+  "robots": {
+    "0": {
+      "mean_position_cm": [
+        75.7379490067805,
+        50.086603074900935
+      ],
+      "std_position_cm": [
+        0.002213286066377275,
+        0.001960631949709159
+      ],
+      "min_position_cm": [
+        75.73373202063419,
+        50.08324170761082
+      ],
+      "max_position_cm": [
+        75.7439223920939,
+        50.091893490769344
+      ]
+    },
+    "1": {
+      "mean_position_cm": [
+        43.98433233599949,
+        75.74423909597668
+      ],
+      "std_position_cm": [
+        0.003623086816912923,
+        0.0035924921929242153
+      ],
+      "min_position_cm": [
+        43.97895370519842,
+        75.73525786626283
+      ],
+      "max_position_cm": [
+        43.99769236042706,
+        75.75172305378516
+      ]
+    }
+  },
+  "navigation_authorized": false
+}
+
+Report: /dados/projetos/robotica/cooperative-navigation/evidencias/localizacao/continuous/summary_20261206_170856.json
+NAVIGATION AUTHORIZED: FALSE

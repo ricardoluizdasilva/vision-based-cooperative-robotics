@@ -1,0 +1,71 @@
+V404.11.13 - RESUME PRECHECK
+2026-12-05T17:02:55+00:00
+--- SYSTEM ---
+madrlspi4robot
+madrlds
+ 17:02:55 up  1:50,  3 users,  load average: 0.14, 0.10, 0.04
+--- POWER STATUS ---
+throttled=0x0
+--- CPU TEMPERATURE ---
+temp=29.7'C
+--- PMIC TEMPERATURE ---
+temp=26.0'C
+--- WIFI ---
+Connected to c8:70:23:0c:7b:51 (on wlan0)
+	SSID: MEO-0C7B50
+	freq: 5260.0
+	RX: 4100564 bytes (27143 packets)
+	TX: 3267551 bytes (25189 packets)
+	signal: -52 dBm
+	rx bitrate: 390.0 MBit/s
+	tx bitrate: 433.3 MBit/s
+	bss flags: 
+	dtim period: 1
+	beacon int: 100
+--- GPIO STATUS ---
+ 0: op -- pn | lo // ID_SDA/GPIO0 = output
+ 1: op -- pn | lo // ID_SCL/GPIO1 = output
+ 2: ip    pu | hi // GPIO2 = input
+ 3: ip    pu | hi // GPIO3 = input
+ 4: ip    pu | lo // GPIO4 = input
+ 5: ip    pu | hi // GPIO5 = input
+ 6: ip    pu | hi // GPIO6 = input
+ 7: ip    pu | hi // GPIO7 = input
+ 8: ip    pu | hi // GPIO8 = input
+ 9: ip    pd | hi // GPIO9 = input
+10: ip    pd | lo // GPIO10 = input
+11: ip    pd | lo // GPIO11 = input
+12: op -- pn | lo // GPIO12 = output
+13: op -- pn | lo // GPIO13 = output
+14: ip    pn | hi // GPIO14 = input
+15: ip    pu | hi // GPIO15 = input
+16: ip    pd | lo // GPIO16 = input
+17: ip    pd | hi // GPIO17 = input
+18: ip    pd | hi // GPIO18 = input
+19: ip    pd | hi // GPIO19 = input
+20: op -- pn | lo // GPIO20 = output
+21: op -- pn | lo // GPIO21 = output
+22: op -- pn | lo // GPIO22 = output
+23: op -- pn | lo // GPIO23 = output
+24: op -- pn | lo // GPIO24 = output
+25: op -- pn | lo // GPIO25 = output
+26: op -- pn | lo // GPIO26 = output
+27: op -- pn | lo // GPIO27 = output
+--- TCP PORT 8765 ---
+LISTEN 0      1          127.0.0.1:8765      0.0.0.0:*    users:(("python",pid=13081,fd=19))
+--- SERVER PROCESSES ---
+13081 python -m scripts.run_robot_server_physical
+--- REQUIRED FILES ---
+-rw-rw-r-- 1 madrlds madrlds 2.1K Dec  5 16:18 scripts/analyze_movement_trace.py
+-rw-rw-r-- 1 madrlds madrlds 1.5K Dec  5 15:52 scripts/run_robot_server_physical.py
+-rw-rw-r-- 1 madrlds madrlds 2.8K Dec  5 16:14 src/movement_trace.py
+--- GIT STATUS ---
+## feature/v404-local-executor
+?? evidencias/logs/V404_final_tests_resume_precheck.log
+?? evidencias/logs/V404_physical_trace_server.log
+--- GIT HISTORY ---
+3d1c33f (HEAD -> feature/v404-local-executor) V404.11.12: Validate integrated movement telemetry and preserve physical remote movement evidence
+d22626b V404.11.11: Implement movement timing instrumentation and validate 200 regression tests
+43b6d73 V404.11.7: Prepare authenticated physical robot server and validate regression tests
+0b892dc V404.11.6: Validate integrated robot server with reciprocal supervision and real power monitoring
+35f627f V404.11.5: Validate power sample freshness and reciprocal watchdog supervision

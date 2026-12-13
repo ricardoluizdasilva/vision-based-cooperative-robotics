@@ -1,0 +1,85 @@
+{
+  "version": "V420.4.4.4",
+  "mode": "DISTRIBUTED_MODEL_SIMULATION_ONLY",
+  "source_mission": "evidencias/missoes/V420_MISSION_20261208_001044_751984.json",
+  "mission_id": "distributed-model-1",
+  "initial_pose": {
+    "x_cm": 30.089140530035657,
+    "y_cm": 43.57320789076041,
+    "heading_deg": 86.76310089373715
+  },
+  "final_pose": null,
+  "target_cm": [
+    81.1096890623551,
+    98.05982320884232
+  ],
+  "goal_cm": null,
+  "final_goal_error_cm": null,
+  "metrics": {
+    "total_requests": 0,
+    "minimum_rtt_ms": null,
+    "mean_rtt_ms": null,
+    "median_rtt_ms": null,
+    "maximum_rtt_ms": null,
+    "duration_s": 0.009049819003848825
+  },
+  "runner": {
+    "version": "V420.4.3.5",
+    "mode": "MODEL_ONLY_KRCP_SIMULATION",
+    "started": true,
+    "completed": false,
+    "maximum_actions": 100,
+    "total_actions": 0,
+    "steps": [],
+    "fault_reason": "[Errno 104] Connection reset by peer",
+    "session": {
+      "version": "V420.4.3.4",
+      "mode": "MISSION_SESSION_SIMULATION",
+      "state": "FAULT",
+      "mission_id": null,
+      "pending_action_id": null,
+      "completed_actions": 0,
+      "completed": false,
+      "fault_reason": "SESSION_CONNECT_FAILED: [Errno 104] Connection reset by peer",
+      "client": {
+        "version": "V420.4.3.2",
+        "mode": "AUTONOMOUS_CLIENT_SIMULATION",
+        "host": "127.0.0.1",
+        "port": 18768,
+        "connected": false,
+        "session_created": true,
+        "fault_latched": true,
+        "fault_reason": "REQUEST_FAILED: [Errno 104] Connection reset by peer",
+        "total_requests": 0,
+        "requests": [],
+        "physical_commands_sent": 0,
+        "physical_motion_enabled": false,
+        "navigation_authorized": false
+      },
+      "heartbeat": {
+        "version": "V420.4.3.3",
+        "running": false,
+        "started": false,
+        "cycles": 0,
+        "interval_ms": 200.0,
+        "last_ack_age_ms": null,
+        "maximum_ack_gap_ms": 0.0,
+        "fault_reason": null,
+        "physical_commands_sent": 0,
+        "physical_motion_enabled": false,
+        "navigation_authorized": false
+      },
+      "physical_commands_sent": 0,
+      "physical_motion_enabled": false,
+      "navigation_authorized": false
+    },
+    "physical_commands_sent": 0,
+    "physical_motion_enabled": false,
+    "navigation_authorized": false
+  },
+  "failure": "[Errno 104] Connection reset by peer",
+  "result": "FAIL",
+  "physical_commands_sent": 0,
+  "physical_motion_enabled": false,
+  "navigation_authorized": false
+}

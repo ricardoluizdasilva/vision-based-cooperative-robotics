@@ -1,0 +1,30 @@
+{
+    "version": "V407.1.3",
+    "mode": "SIMULATION_ONLY",
+    "physical_motion_enabled": false,
+    "robots": {
+        "0": {
+            "name": "Thymio",
+            "baseline": "V308",
+            "protocol": "ASEBA",
+            "fixed_duration_ms": 500,
+            "allowed_motor_pairs": [
+                [200, 200],
+                [-100, 100],
+                [100, -100],
+                [100, 100]
+            ],
+            "emergency_stop_latches_session": true
+        },
+        "1": {
+            "name": "Keyestudio",
+            "baseline": "V404",
+            "protocol": "KRCP_V1",
+            "max_duration_ms": 100,
+            "max_absolute_duty": 30,
+            "heartbeat_interval_ms": 200,
+            "watchdog_timeout_ms": 500,
+            "emergency_stop_latches_session": true
+        }
+    }
+}

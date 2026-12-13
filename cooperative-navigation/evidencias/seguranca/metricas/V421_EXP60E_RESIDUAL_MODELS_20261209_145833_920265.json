@@ -1,0 +1,4102 @@
+{
+  "version": "V421.0-corrected-experimental",
+  "experiment": "EXP60E_RESIDUAL_MODELS",
+  "marker_heights_cm": {
+    "0": 5.0,
+    "1": 19.8
+  },
+  "marker_sizes_cm": {
+    "0": 10.0,
+    "1": 10.5
+  },
+  "ground_homography_recomputed_per_frame": true,
+  "validation_method": "LEAVE_ONE_POSITION_OUT",
+  "independent_physical_validation_completed": false,
+  "results": {
+    "GROUND_RAW": {
+      "0": {
+        "baseline_rmse_cm": 1.9125028940594462,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.48067825940442,
+              30.640037257077665
+            ],
+            "residual_cm": [
+              -0.48067825940442077,
+              -0.6400372570776653
+            ],
+            "position_error_cm": 0.8004369303771317,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.005217051543085141
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.5536351857206,
+              30.617754436641047
+            ],
+            "residual_cm": [
+              -0.5536351857205943,
+              -0.6177544366410466
+            ],
+            "position_error_cm": 0.8295374993679151,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.002231825438897772
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.92690881661377,
+              98.95020066607884
+            ],
+            "residual_cm": [
+              0.07309118338622511,
+              1.0497993339211575
+            ],
+            "position_error_cm": 1.0523407065157675,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 0.027837946741037022
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.074063805961345,
+              97.19060933599741
+            ],
+            "residual_cm": [
+              -2.0740638059613445,
+              2.809390664002592
+            ],
+            "position_error_cm": 3.4920504827656464,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.006654969982292869
+          }
+        ],
+        "observations": [
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.5536351857206,
+              30.615700876024917
+            ],
+            "residual_cm": [
+              -0.5536351857205943,
+              -0.615700876024917
+            ],
+            "position_error_cm": 0.8280093523660993,
+            "heading_deg": 92.37325683690923,
+            "heading_error_deg": 2.373256836909235
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.5514033602817,
+              30.617754436641047
+            ],
+            "residual_cm": [
+              -0.5514033602816966,
+              -0.6177544366410466
+            ],
+            "position_error_cm": 0.8280496420623846,
+            "heading_deg": 92.31702292727448,
+            "heading_error_deg": 2.317022927274479
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.55454866787552,
+              30.619090328877377
+            ],
+            "residual_cm": [
+              -0.5545486678755225,
+              -0.6190903288773768
+            ],
+            "position_error_cm": 0.8311420217700554,
+            "heading_deg": 92.35684499341056,
+            "heading_error_deg": 2.3568449934105615
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.9192668965401,
+              98.96642014742035
+            ],
+            "residual_cm": [
+              0.08073310345990592,
+              1.0335798525796491
+            ],
+            "position_error_cm": 1.0367280962975958,
+            "heading_deg": 92.66289131887027,
+            "heading_error_deg": 2.6628913188702654
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.91427067836418,
+              98.95185961955549
+            ],
+            "residual_cm": [
+              0.08572932163582436,
+              1.048140380444508
+            ],
+            "position_error_cm": 1.0516405154360005,
+            "heading_deg": 92.66667202257617,
+            "heading_error_deg": 2.666672022576165
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.92419013367356,
+              98.95839587619342
+            ],
+            "residual_cm": [
+              0.07580986632643771,
+              1.0416041238065787
+            ],
+            "position_error_cm": 1.0443592708274787,
+            "heading_deg": 92.60937285464738,
+            "heading_error_deg": 2.6093728546473756
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.9409650516487,
+              98.93238110499149
+            ],
+            "residual_cm": [
+              0.059034948351296634,
+              1.0676188950085077
+            ],
+            "position_error_cm": 1.0692498445667538,
+            "heading_deg": 92.5699271466043,
+            "heading_error_deg": 2.5699271466043
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.92962749955397,
+              98.94854171260218
+            ],
+            "residual_cm": [
+              0.07037250044602672,
+              1.0514582873978213
+            ],
+            "position_error_cm": 1.0538106181646612,
+            "heading_deg": 92.34507027429916,
+            "heading_error_deg": 2.345070274299161
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.93862702396372,
+              98.92494923255002
+            ],
+            "residual_cm": [
+              0.06137297603628156,
+              1.07505076744998
+            ],
+            "position_error_cm": 1.076801186283866,
+            "heading_deg": 92.65044954727685,
+            "heading_error_deg": 2.6504495472768497
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.07680059575846,
+              97.19060933599741
+            ],
+            "residual_cm": [
+              -2.07680059575846,
+              2.809390664002592
+            ],
+            "position_error_cm": 3.4936766618460298,
+            "heading_deg": 90.32541553208523,
+            "heading_error_deg": 0.32541553208523055
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.074063805961345,
+              97.18395436601512
+            ],
+            "residual_cm": [
+              -2.0740638059613445,
+              2.816045633984885
+            ],
+            "position_error_cm": 3.497406708388973,
+            "heading_deg": 90.39462706775282,
+            "heading_error_deg": 0.39462706775282186
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.06871003797439,
+              97.19267906529248
+            ],
+            "residual_cm": [
+              -2.068710037974391,
+              2.807320934707519
+            ],
+            "position_error_cm": 3.487206912654181,
+            "heading_deg": 90.3766646688444,
+            "heading_error_deg": 0.3766646688443984
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.477152986991765,
+              30.643883044541862
+            ],
+            "residual_cm": [
+              -0.477152986991765,
+              -0.6438830445418624
+            ],
+            "position_error_cm": 0.8014114723683842,
+            "heading_deg": 90.28902410863168,
+            "heading_error_deg": 0.28902410863167916
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.480720370715503,
+              30.636802069571385
+            ],
+            "residual_cm": [
+              -0.48072037071550255,
+              -0.6368020695713845
+            ],
+            "position_error_cm": 0.7978777792564777,
+            "heading_deg": 90.30559490843171,
+            "heading_error_deg": 0.3055949084317149
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.48067825940442,
+              30.640037257077665
+            ],
+            "residual_cm": [
+              -0.48067825940442077,
+              -0.6400372570776653
+            ],
+            "position_error_cm": 0.8004369303771317,
+            "heading_deg": 90.30918753700496,
+            "heading_error_deg": 0.30918753700495927
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -0.7588215169250336,
+                0.6503495760512593
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.630614195377712,
+              "holdout_rmse_cm": 2.174152260503612,
+              "holdout_max_cm": 3.3708081980654074
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  24.62914232330585,
+                  31.720515777505234
+                ],
+                "position_error_cm": 1.760031237508989
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  74.72641822506074,
+                  31.690805350256408
+                ],
+                "position_error_cm": 1.712795878099492
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  73.89078306625166,
+                  99.46740032284013
+                ],
+                "position_error_cm": 1.2304570785788782
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  26.75365638538175,
+                  97.12127854939823
+                ],
+                "position_error_cm": 3.3708081980654074
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -1.3573343055795843,
+                -0.8746724521322222
+              ],
+              [
+                2.077636533347441,
+                -1.7973065625123699
+              ],
+              [
+                -0.9213606235541607,
+                4.923892725126974
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 0.740300490705665,
+              "holdout_rmse_cm": 2.9653677028058327,
+              "holdout_max_cm": 3.073849936974511
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  22.69812423838971,
+                  31.908342268103407
+                ],
+                "position_error_cm": 2.990050540395431
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  77.36638831657113,
+                  28.038174378229847
+                ],
+                "position_error_cm": 3.073849936974511
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  72.74054656751811,
+                  101.87317254906937
+                ],
+                "position_error_cm": 2.934945521153881
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  27.200567119334437,
+                  98.17564643684908
+                ],
+                "position_error_cm": 2.8584544023085843
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                0.8620843079487758,
+                -2.7146546186105396
+              ],
+              [
+                -2.2624778266328227,
+                1.8008127711561401
+              ],
+              [
+                -5.540036844485678,
+                8.752950401516003
+              ],
+              [
+                8.98290164511819,
+                -7.447165996310151
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 2.5121479338940403e-15,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      },
+      "1": {
+        "baseline_rmse_cm": 4.6572369595786185,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.0564071234476,
+              28.96268353813658
+            ],
+            "residual_cm": [
+              -1.056407123447599,
+              1.0373164618634192
+            ],
+            "position_error_cm": 1.4805476866766814,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 1.2106647347615667
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.72489310544181,
+              27.52011043883562
+            ],
+            "residual_cm": [
+              -0.724893105441808,
+              2.4798895611643808
+            ],
+            "position_error_cm": 2.58366450025717,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.004532406534991651
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.78039925178946,
+              95.93198821239743
+            ],
+            "residual_cm": [
+              -0.7803992517894613,
+              4.068011787602572
+            ],
+            "position_error_cm": 4.1421905914946775,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012417811394101554
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.92163018880965,
+              93.95749273260031
+            ],
+            "residual_cm": [
+              -4.921630188809651,
+              6.042507267399685
+            ],
+            "position_error_cm": 7.793223838180226,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012101333185867702
+          }
+        ],
+        "observations": [
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.896011887788564,
+              29.28868934009664
+            ],
+            "residual_cm": [
+              0.10398811221143589,
+              0.7113106599033614
+            ],
+            "position_error_cm": 0.7188716035381101,
+            "heading_deg": 94.38005540725317,
+            "heading_error_deg": 4.380055407253167
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.893500373456256,
+              29.290930417798076
+            ],
+            "residual_cm": [
+              0.10649962654374434,
+              0.7090695822019235
+            ],
+            "position_error_cm": 0.7170229026035133,
+            "heading_deg": 94.37906834277196,
+            "heading_error_deg": 4.379068342771973
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.8918221460612,
+              29.2879295988046
+            ],
+            "residual_cm": [
+              0.10817785393879831,
+              0.7120704011954011
+            ],
+            "position_error_cm": 0.7202407266611515,
+            "heading_deg": 94.4017090519857,
+            "heading_error_deg": 4.401709051985705
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.72036069890682,
+              27.52011043883562
+            ],
+            "residual_cm": [
+              -0.7203606989068163,
+              2.4798895611643808
+            ],
+            "position_error_cm": 2.5823965172106282,
+            "heading_deg": 90.87270913442639,
+            "heading_error_deg": 0.8727091344263727
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.72656552771579,
+              27.523792415983284
+            ],
+            "residual_cm": [
+              -0.7265655277157919,
+              2.4762075840167164
+            ],
+            "position_error_cm": 2.580600989150944,
+            "heading_deg": 90.92819360460472,
+            "heading_error_deg": 0.9281936046047008
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.72489310544181,
+              27.516110033505235
+            ],
+            "residual_cm": [
+              -0.724893105441808,
+              2.4838899664947647
+            ],
+            "position_error_cm": 2.5875044695556433,
+            "heading_deg": 90.9111599386735,
+            "heading_error_deg": 0.9111599386735065
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.932890443130134,
+              93.95749273260031
+            ],
+            "residual_cm": [
+              -4.932890443130134,
+              6.042507267399685
+            ],
+            "position_error_cm": 7.800339877242697,
+            "heading_deg": 93.15981316809808,
+            "heading_error_deg": 3.1598131680980828
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.91934181892626,
+              93.9648200378258
+            ],
+            "residual_cm": [
+              -4.919341818926259,
+              6.0351799621741975
+            ],
+            "position_error_cm": 7.7860979384583695,
+            "heading_deg": 93.17085657552343,
+            "heading_error_deg": 3.1708565755234304
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.92163018880965,
+              93.94539139941445
+            ],
+            "residual_cm": [
+              -4.921630188809651,
+              6.054608600585553
+            ],
+            "position_error_cm": 7.802610397917293,
+            "heading_deg": 93.12897175244464,
+            "heading_error_deg": 3.1289717524446417
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              27.22063903536656,
+              28.637437477468563
+            ],
+            "residual_cm": [
+              -2.2206390353665597,
+              1.3625625225314373
+            ],
+            "position_error_cm": 2.605343423274743,
+            "heading_deg": 92.18046311495968,
+            "heading_error_deg": 2.1804631149596787
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              27.21680235910663,
+              28.63036362043054
+            ],
+            "residual_cm": [
+              -2.21680235910663,
+              1.3696363795694602
+            ],
+            "position_error_cm": 2.6057852005836666,
+            "heading_deg": 92.13825161298459,
+            "heading_error_deg": 2.1382516129845897
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              27.221466776976634,
+              28.633525363828088
+            ],
+            "residual_cm": [
+              -2.2214667769766336,
+              1.3664746361719118
+            ],
+            "position_error_cm": 2.608096542022958,
+            "heading_deg": 92.18304955284334,
+            "heading_error_deg": 2.183049552843329
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.78039925178946,
+              95.93198821239743
+            ],
+            "residual_cm": [
+              -0.7803992517894613,
+              4.068011787602572
+            ],
+            "position_error_cm": 4.1421905914946775,
+            "heading_deg": 90.71685052304873,
+            "heading_error_deg": 0.7168505230487199
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.78114682141143,
+              95.93617672274522
+            ],
+            "residual_cm": [
+              -0.7811468214114257,
+              4.063823277254784
+            ],
+            "position_error_cm": 4.138218213840226,
+            "heading_deg": 90.78175120106602,
+            "heading_error_deg": 0.7817512010660153
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.76814970635817,
+              95.9299508914737
+            ],
+            "residual_cm": [
+              -0.768149706358173,
+              4.070049108526305
+            ],
+            "position_error_cm": 4.141902185855422,
+            "heading_deg": 90.80537002261329,
+            "heading_error_deg": 0.8053700226132889
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -1.8708324173721298,
+                3.4069312695075142
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 2.565669793372984,
+              "holdout_rmse_cm": 3.4208930578306425,
+              "holdout_max_cm": 5.375438443368288
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  23.914099608100624,
+                  33.15948641019213
+                ],
+                "position_error_cm": 3.340888210837946
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  73.47208091742624,
+                  31.23605561112418
+                ],
+                "position_error_cm": 1.9652913770442817
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  73.54608911255644,
+                  99.11855930920659
+                ],
+                "position_error_cm": 1.7002336780611287
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  29.067730361916695,
+                  96.48589866947711
+                ],
+                "position_error_cm": 5.375438443368288
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -2.37390484886284,
+                0.6208143972265149
+              ],
+              [
+                4.5237948686805325,
+                -0.4297339833810835
+              ],
+              [
+                -3.8908516173449006,
+                6.350926471531487
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.3627603808154125,
+              "holdout_rmse_cm": 5.4766783948471645,
+              "holdout_max_cm": 5.847541765633049
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  20.84308232363367,
+                  33.66435990243156
+                ],
+                "position_error_cm": 5.541434657436205
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  79.38654450183422,
+                  26.133222008667833
+                ],
+                "position_error_cm": 5.847541765633049
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  70.96725206389397,
+                  103.55490317205367
+                ],
+                "position_error_cm": 5.375908525900038
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  28.837845518837913,
+                  96.61690504218757
+                ],
+                "position_error_cm": 5.1160912540767045
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                1.6200922696830942,
+                -2.8999295845066424
+              ],
+              [
+                -3.064491560522115,
+                6.259407992517255
+              ],
+              [
+                -12.791168138657227,
+                14.196634642532558
+              ],
+              [
+                16.73940369862667,
+                -14.755933236926747
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 4.699798436761765e-15,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      }
+    },
+    "PINHOLE": {
+      "0": {
+        "baseline_rmse_cm": 1.9845254059489472,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.412326623914772,
+              30.394457273665587
+            ],
+            "residual_cm": [
+              -0.4123266239147725,
+              -0.39445727366558714
+            ],
+            "position_error_cm": 0.5706222792151058,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.005217051543098672
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.48528355023097,
+              30.372174453228993
+            ],
+            "residual_cm": [
+              -0.48528355023097447,
+              -0.37217445322899323
+            ],
+            "position_error_cm": 0.6115667974645769,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.0022318254389404046
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.85855718112417,
+              98.7046206826667
+            ],
+            "residual_cm": [
+              0.14144281887583077,
+              1.2953793173332997
+            ],
+            "position_error_cm": 1.3030785267152654,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 0.02783794674097948
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.005712170471675,
+              96.94502935258537
+            ],
+            "residual_cm": [
+              -2.005712170471675,
+              3.0549706474146348
+            ],
+            "position_error_cm": 3.654548804892772,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.006654969982292869
+          }
+        ],
+        "observations": [
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.48528355023097,
+              30.37012089261285
+            ],
+            "residual_cm": [
+              -0.48528355023097447,
+              -0.3701208926128494
+            ],
+            "position_error_cm": 0.6103192601199073,
+            "heading_deg": 92.37325683690923,
+            "heading_error_deg": 2.373256836909235
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.48305172479203,
+              30.372174453228993
+            ],
+            "residual_cm": [
+              -0.48305172479203407,
+              -0.37217445322899323
+            ],
+            "position_error_cm": 0.6097973372038116,
+            "heading_deg": 92.31702292727448,
+            "heading_error_deg": 2.317022927274479
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.48619703238586,
+              30.3735103454653
+            ],
+            "residual_cm": [
+              -0.48619703238586,
+              -0.3735103454652986
+            ],
+            "position_error_cm": 0.6131048299193407,
+            "heading_deg": 92.35684499341056,
+            "heading_error_deg": 2.3568449934105615
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.85091526105042,
+              98.72084016400822
+            ],
+            "residual_cm": [
+              0.14908473894958263,
+              1.279159835991777
+            ],
+            "position_error_cm": 1.2878183666193674,
+            "heading_deg": 92.66289131887027,
+            "heading_error_deg": 2.6628913188702654
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.8459190428745,
+              98.7062796361433
+            ],
+            "residual_cm": [
+              0.15408095712550107,
+              1.293720363856707
+            ],
+            "position_error_cm": 1.3028635082794517,
+            "heading_deg": 92.666672022576,
+            "heading_error_deg": 2.6666720225759946
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.85583849818403,
+              98.71281589278138
+            ],
+            "residual_cm": [
+              0.14416150181597231,
+              1.2871841072186214
+            ],
+            "position_error_cm": 1.2952318188193324,
+            "heading_deg": 92.60937285464738,
+            "heading_error_deg": 2.6093728546473756
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.87261341615907,
+              98.68680112157936
+            ],
+            "residual_cm": [
+              0.1273865838409307,
+              1.3131988784206357
+            ],
+            "position_error_cm": 1.3193629659907382,
+            "heading_deg": 92.5699271466043,
+            "heading_error_deg": 2.5699271466043
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.86127586406431,
+              98.70296172919011
+            ],
+            "residual_cm": [
+              0.13872413593568922,
+              1.2970382708098924
+            ],
+            "position_error_cm": 1.3044357637831843,
+            "heading_deg": 92.3450702742993,
+            "heading_error_deg": 2.345070274299303
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              74.8702753884741,
+              98.67936924913793
+            ],
+            "residual_cm": [
+              0.12972461152590142,
+              1.3206307508620654
+            ],
+            "position_error_cm": 1.3269868330010093,
+            "heading_deg": 92.65044954727668,
+            "heading_error_deg": 2.650449547276679
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.0084489602688,
+              96.94502935258537
+            ],
+            "residual_cm": [
+              -2.008448960268801,
+              3.0549706474146348
+            ],
+            "position_error_cm": 3.65605154265771,
+            "heading_deg": 90.32541553208506,
+            "heading_error_deg": 0.32541553208506
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.005712170471675,
+              96.93837438260307
+            ],
+            "residual_cm": [
+              -2.005712170471675,
+              3.0616256173969276
+            ],
+            "position_error_cm": 3.660113759417775,
+            "heading_deg": 90.39462706775271,
+            "heading_error_deg": 0.39462706775270817
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              27.000358402484768,
+              96.9470990818804
+            ],
+            "residual_cm": [
+              -2.0003584024847676,
+              3.0529009181196045
+            ],
+            "position_error_cm": 3.649881882232209,
+            "heading_deg": 90.37666466884423,
+            "heading_error_deg": 0.3766646688442279
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.408801351502124,
+              30.39830306112981
+            ],
+            "residual_cm": [
+              -0.4088013515021238,
+              -0.39830306112980907
+            ],
+            "position_error_cm": 0.5707572807203947,
+            "heading_deg": 90.28902410863162,
+            "heading_error_deg": 0.2890241086316223
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.412368735225847,
+              30.391222086159324
+            ],
+            "residual_cm": [
+              -0.41236873522584716,
+              -0.3912220861593241
+            ],
+            "position_error_cm": 0.5684212298028799,
+            "heading_deg": 90.30559490843166,
+            "heading_error_deg": 0.30559490843165804
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.412326623914772,
+              30.394457273665587
+            ],
+            "residual_cm": [
+              -0.4123266239147725,
+              -0.39445727366558714
+            ],
+            "position_error_cm": 0.5706222792151058,
+            "heading_deg": 90.30918753700485,
+            "heading_error_deg": 0.3091875370048456
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -0.6904698814353977,
+                0.8959295594633385
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.6306141953776945,
+              "holdout_rmse_cm": 2.174152260503595,
+              "holdout_max_cm": 3.370808198065347
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  24.62914232330583,
+                  31.720515777505234
+                ],
+                "position_error_cm": 1.7600312375089928
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  74.72641822506077,
+                  31.690805350256444
+                ],
+                "position_error_cm": 1.7127958780995227
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  73.8907830662517,
+                  99.46740032284005
+                ],
+                "position_error_cm": 1.2304570785788769
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  26.753656385381703,
+                  97.12127854939827
+                ],
+                "position_error_cm": 3.370808198065347
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -1.2893030925140523,
+                -0.6210193456599914
+              ],
+              [
+                2.077636533347346,
+                -1.7973065625122935
+              ],
+              [
+                -0.921360623554156,
+                4.923892725127031
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 0.7403004907056367,
+              "holdout_rmse_cm": 2.9653677028057186,
+              "holdout_max_cm": 3.073849936974392
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  22.69812423838975,
+                  31.908342268103276
+                ],
+                "position_error_cm": 2.9900505403953175
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  77.36638831657109,
+                  28.038174378229982
+                ],
+                "position_error_cm": 3.073849936974392
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  72.74054656751815,
+                  101.87317254906924
+                ],
+                "position_error_cm": 2.9349455211537667
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  27.2005671193344,
+                  98.1756464368492
+                ],
+                "position_error_cm": 2.8584544023084755
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                0.918435546648637,
+                -2.4513183706133317
+              ],
+              [
+                -2.245508435578997,
+                1.7867445026802729
+              ],
+              [
+                -5.533896884296726,
+                8.747860141759693
+              ],
+              [
+                8.982901645118034,
+                -7.447165996309641
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 0.0,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      },
+      "1": {
+        "baseline_rmse_cm": 5.321894678167727,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.7857346469086,
+              27.990186803824827
+            ],
+            "residual_cm": [
+              -0.7857346469086011,
+              2.0098131961751733
+            ],
+            "position_error_cm": 2.15794532342051,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 1.2106647347615773
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.45422062890282,
+              26.547613704523894
+            ],
+            "residual_cm": [
+              -0.4542206289028172,
+              3.4523862954761064
+            ],
+            "position_error_cm": 3.4821383534994848,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.004532406535005862
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.50972677525054,
+              94.95949147808571
+            ],
+            "residual_cm": [
+              -0.5097267752505417,
+              5.04050852191429
+            ],
+            "position_error_cm": 5.066216294721131,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012417811394183303
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.650957712270646,
+              92.98499599828855
+            ],
+            "residual_cm": [
+              -4.650957712270646,
+              7.015004001711446
+            ],
+            "position_error_cm": 8.416750488481728,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012101333185896124
+          }
+        ],
+        "observations": [
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.62533941124957,
+              28.31619260578486
+            ],
+            "residual_cm": [
+              0.3746605887504302,
+              1.6838073942151404
+            ],
+            "position_error_cm": 1.7249863470695646,
+            "heading_deg": 94.38005540725317,
+            "heading_error_deg": 4.380055407253167
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.622827896917258,
+              28.31843368348631
+            ],
+            "residual_cm": [
+              0.3771721030827422,
+              1.6815663165136883
+            ],
+            "position_error_cm": 1.7233467649249445,
+            "heading_deg": 94.37906834277199,
+            "heading_error_deg": 4.379068342771973
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.62114966952221,
+              28.315432864492855
+            ],
+            "residual_cm": [
+              0.37885033047778904,
+              1.6845671355071445
+            ],
+            "position_error_cm": 1.7266424085298833,
+            "heading_deg": 94.40170905198572,
+            "heading_error_deg": 4.401709051985733
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.44968822236781,
+              26.547613704523894
+            ],
+            "residual_cm": [
+              -0.44968822236781136,
+              3.4523862954761064
+            ],
+            "position_error_cm": 3.4815500327479936,
+            "heading_deg": 90.87270913442646,
+            "heading_error_deg": 0.8727091344264579
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.45589305117679,
+              26.551295681671522
+            ],
+            "residual_cm": [
+              -0.4558930511767869,
+              3.4487043183284776
+            ],
+            "position_error_cm": 3.478706648938477,
+            "heading_deg": 90.92819360460479,
+            "heading_error_deg": 0.9281936046047861
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.45422062890282,
+              26.54361329919344
+            ],
+            "residual_cm": [
+              -0.4542206289028172,
+              3.4563867008065614
+            ],
+            "position_error_cm": 3.486104617654688,
+            "heading_deg": 90.91115993867358,
+            "heading_error_deg": 0.9111599386735634
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.662217966591168,
+              92.98499599828855
+            ],
+            "residual_cm": [
+              -4.662217966591168,
+              7.015004001711446
+            ],
+            "position_error_cm": 8.422977947972623,
+            "heading_deg": 93.15981316809804,
+            "heading_error_deg": 3.159813168098026
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.64866934238727,
+              92.99232330351404
+            ],
+            "residual_cm": [
+              -4.648669342387269,
+              7.007676696485959
+            ],
+            "position_error_cm": 8.409379248037494,
+            "heading_deg": 93.17085657552347,
+            "heading_error_deg": 3.170856575523487
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.650957712270646,
+              92.97289466510266
+            ],
+            "residual_cm": [
+              -4.650957712270646,
+              7.0271053348973425
+            ],
+            "position_error_cm": 8.42683908883233,
+            "heading_deg": 93.12897175244456,
+            "heading_error_deg": 3.1289717524445564
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.949966558827562,
+              27.6649407431568
+            ],
+            "residual_cm": [
+              -1.9499665588275619,
+              2.3350592568431985
+            ],
+            "position_error_cm": 3.042181998749403,
+            "heading_deg": 92.18046311495972,
+            "heading_error_deg": 2.180463114959707
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.946129882567636,
+              27.657866886118793
+            ],
+            "residual_cm": [
+              -1.9461298825676359,
+              2.342133113881207
+            ],
+            "position_error_cm": 3.0451615791221327,
+            "heading_deg": 92.1382516129846,
+            "heading_error_deg": 2.138251612984618
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.950794300437643,
+              27.66102862951632
+            ],
+            "residual_cm": [
+              -1.950794300437643,
+              2.33897137048368
+            ],
+            "position_error_cm": 3.0457159215137413,
+            "heading_deg": 92.18304955284339,
+            "heading_error_deg": 2.1830495528433858
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.50972677525054,
+              94.95949147808571
+            ],
+            "residual_cm": [
+              -0.5097267752505417,
+              5.04050852191429
+            ],
+            "position_error_cm": 5.066216294721131,
+            "heading_deg": 90.71685052304872,
+            "heading_error_deg": 0.7168505230487199
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.51047434487239,
+              94.96367998843338
+            ],
+            "residual_cm": [
+              -0.5104743448723923,
+              5.036320011566616
+            ],
+            "position_error_cm": 5.062124387614281,
+            "heading_deg": 90.78175120106594,
+            "heading_error_deg": 0.7817512010659584
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.49747722981918,
+              94.9574541571619
+            ],
+            "residual_cm": [
+              -0.4974772298191823,
+              5.042545842838095
+            ],
+            "position_error_cm": 5.067025969078146,
+            "heading_deg": 90.80537002261329,
+            "heading_error_deg": 0.8053700226132889
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -1.6001599408331515,
+                4.379428003819253
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 2.5656697933729724,
+              "holdout_rmse_cm": 3.42089305783063,
+              "holdout_max_cm": 5.375438443368279
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  23.9140996081006,
+                  33.15948641019211
+                ],
+                "position_error_cm": 3.340888210837934
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  73.47208091742623,
+                  31.236055611124197
+                ],
+                "position_error_cm": 1.965291377044304
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  73.54608911255652,
+                  99.11855930920662
+                ],
+                "position_error_cm": 1.7002336780610532
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  29.06773036191666,
+                  96.48589866947708
+                ],
+                "position_error_cm": 5.375438443368279
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -2.1200941700388762,
+                1.639657615718472
+              ],
+              [
+                4.523794868680444,
+                -0.4297339833811661
+              ],
+              [
+                -3.890851617344962,
+                6.350926471531494
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.3627603808153979,
+              "holdout_rmse_cm": 5.4766783948471165,
+              "holdout_max_cm": 5.847541765632999
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  20.843082323633762,
+                  33.66435990243158
+                ],
+                "position_error_cm": 5.541434657436144
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  79.38654450183414,
+                  26.13322200866781
+                ],
+                "position_error_cm": 5.847541765632999
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  70.96725206389404,
+                  103.55490317205368
+                ],
+                "position_error_cm": 5.375908525899995
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  28.837845518837838,
+                  96.61690504218754
+                ],
+                "position_error_cm": 5.116091254076667
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                1.7871215000322425,
+                -1.8045877473690375
+              ],
+              [
+                -2.9392683648971376,
+                6.149022631866187
+              ],
+              [
+                -12.745859180108177,
+                14.156694392603768
+              ],
+              [
+                16.739403698626333,
+                -14.755933236926822
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 3.972054645195637e-15,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      }
+    },
+    "RADIAL_K1": {
+      "0": {
+        "baseline_rmse_cm": 1.5465469859241894,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.95858928057866,
+              30.225269932132523
+            ],
+            "residual_cm": [
+              0.04141071942133934,
+              -0.2252699321325231
+            ],
+            "position_error_cm": 0.22904451533705072,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.005329277961587799
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.98001400433463,
+              30.160749225718067
+            ],
+            "residual_cm": [
+              -0.9800140043346346,
+              -0.16074922571806738
+            ],
+            "position_error_cm": 0.9931101460870105,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.0021260956390563024
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.17348898312645,
+              99.43007948111162
+            ],
+            "residual_cm": [
+              -0.17348898312644678,
+              0.5699205188883809
+            ],
+            "position_error_cm": 0.5957414079248226,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 0.02687025160720067
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.701875128232288,
+              97.70278116209928
+            ],
+            "residual_cm": [
+              -1.7018751282322881,
+              2.297218837900715
+            ],
+            "position_error_cm": 2.8589496919850794,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.006671732887511439
+          }
+        ],
+        "observations": [
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.98001400433463,
+              30.158752360229656
+            ],
+            "residual_cm": [
+              -0.9800140043346346,
+              -0.15875236022965566
+            ],
+            "position_error_cm": 0.9927888801605765,
+            "heading_deg": 92.5748754445944,
+            "heading_error_deg": 2.5748754445943973
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.97788790869558,
+              30.160749225718067
+            ],
+            "residual_cm": [
+              -0.9778879086955783,
+              -0.16074922571806738
+            ],
+            "position_error_cm": 0.9910121470203934,
+            "heading_deg": 92.51824930718323,
+            "heading_error_deg": 2.5182493071832255
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.9810457418896,
+              30.162163403868224
+            ],
+            "residual_cm": [
+              -0.9810457418896021,
+              -0.1621634038682238
+            ],
+            "position_error_cm": 0.994357942208865,
+            "heading_deg": 92.55831068738871,
+            "heading_error_deg": 2.558310687388712
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.16572054361843,
+              99.44499198499729
+            ],
+            "residual_cm": [
+              -0.16572054361843414,
+              0.5550080150027128
+            ],
+            "position_error_cm": 0.5792211972074579,
+            "heading_deg": 92.16727169335022,
+            "heading_error_deg": 2.167271693350216
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.16076533616707,
+              99.43049950222677
+            ],
+            "residual_cm": [
+              -0.16076533616707422,
+              0.5695004977732339
+            ],
+            "position_error_cm": 0.5917569689297064,
+            "heading_deg": 92.1712833870553,
+            "heading_error_deg": 2.171283387055297
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.17068509984354,
+              99.43701743651589
+            ],
+            "residual_cm": [
+              -0.17068509984353852,
+              0.5629825634841126
+            ],
+            "position_error_cm": 0.588287999279045,
+            "heading_deg": 92.11409351056207,
+            "heading_error_deg": 2.1140935105620713
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.18781564923428,
+              99.41346147554118
+            ],
+            "residual_cm": [
+              -0.18781564923428107,
+              0.5865385244588168
+            ],
+            "position_error_cm": 0.6158751162140101,
+            "heading_deg": 92.07300089906411,
+            "heading_error_deg": 2.0730008990641124
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.17629286640937,
+              99.42965945999646
+            ],
+            "residual_cm": [
+              -0.17629286640936925,
+              0.5703405400035422
+            ],
+            "position_error_cm": 0.5969652471613099,
+            "heading_deg": 91.84917952259468,
+            "heading_error_deg": 1.8491795225946817
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.18553109264957,
+              99.40605869803389
+            ],
+            "residual_cm": [
+              -0.18553109264956902,
+              0.5939413019661117
+            ],
+            "position_error_cm": 0.6222443704212541,
+            "heading_deg": 92.15315956179612,
+            "heading_error_deg": 2.153159561796116
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.70460974284123,
+              97.70278116209928
+            ],
+            "residual_cm": [
+              -1.7046097428412317,
+              2.297218837900715
+            ],
+            "position_error_cm": 2.860578396862278,
+            "heading_deg": 90.73963764424707,
+            "heading_error_deg": 0.7396376442470682
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.701875128232288,
+              97.69610942921177
+            ],
+            "residual_cm": [
+              -1.7018751282322881,
+              2.3038905707882265
+            ],
+            "position_error_cm": 2.8643133058837273,
+            "heading_deg": 90.80850087735956,
+            "heading_error_deg": 0.8085008773595632
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.696536233163034,
+              97.70485622665191
+            ],
+            "residual_cm": [
+              -1.6965362331630338,
+              2.2951437733480873
+            ],
+            "position_error_cm": 2.854105837346175,
+            "heading_deg": 90.79096804844727,
+            "heading_error_deg": 0.7909680484472688
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.955108987690956,
+              30.229305866349982
+            ],
+            "residual_cm": [
+              0.04489101230904424,
+              -0.22930586634998207
+            ],
+            "position_error_cm": 0.2336586898205299,
+            "heading_deg": 90.07280808049507,
+            "heading_error_deg": 0.07280808049506504
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.958675741222827,
+              30.222109011874924
+            ],
+            "residual_cm": [
+              0.041324258777173384,
+              -0.22210901187492382
+            ],
+            "position_error_cm": 0.22592057790192074,
+            "heading_deg": 90.0895751663578,
+            "heading_error_deg": 0.08957516635780394
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.95858928057866,
+              30.225269932132523
+            ],
+            "residual_cm": [
+              0.04141071942133934,
+              -0.2252699321325231
+            ],
+            "position_error_cm": 0.22904451533705072,
+            "heading_deg": 90.0932310314829,
+            "heading_error_deg": 0.09323103148290102
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -0.7034918490680075,
+                0.6202800497346264
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.2296989297658496,
+              "holdout_rmse_cm": 1.639598573021134,
+              "holdout_max_cm": 2.6021846791992185
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  24.006796575347536,
+                  31.127399975822865
+                ],
+                "position_error_cm": 1.5024925118704513
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  75.36869620702217,
+                  31.04137236727026
+                ],
+                "position_error_cm": 1.1047141260917224
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  74.29332951207792,
+                  100.06714604112832
+                ],
+                "position_error_cm": 0.7098533435430451
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  26.331177705552374,
+                  97.76408161577855
+                ],
+                "position_error_cm": 2.6021846791992185
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -0.5069212845859358,
+                -0.06391769249001612
+              ],
+              [
+                0.4540128059016861,
+                -1.6623116248644538
+              ],
+              [
+                -0.8617654505170282,
+                3.0835208935525795
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 0.796565764713523,
+              "holdout_rmse_cm": 3.1916452642866733,
+              "holdout_max_cm": 3.317557271130895
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  22.392392075587686,
+                  31.901752114427165
+                ],
+                "position_error_cm": 3.2274262489150836
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  77.68042953198409,
+                  28.045138426562886
+                ],
+                "position_error_cm": 3.317557271130895
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  72.4559532298833,
+                  101.85539638799855
+                ],
+                "position_error_cm": 3.1487568539249358
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  27.478356294168496,
+                  98.19251227202761
+                ],
+                "position_error_cm": 3.067452005755816
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                1.917478452816469,
+                -1.832054414141064
+              ],
+              [
+                -4.290672474594689,
+                1.798030392047088
+              ],
+              [
+                -5.921616022983781,
+                6.773715816948824
+              ],
+              [
+                9.850406872086285,
+                -7.18399109067744
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.7763568394002505e-15,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      },
+      "1": {
+        "baseline_rmse_cm": 4.9491237743165275,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.371301596993202,
+              28.0708405631475
+            ],
+            "residual_cm": [
+              -0.3713015969932023,
+              1.9291594368525011
+            ],
+            "position_error_cm": 1.9645663665874873,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 1.2246643877114212
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.93244593221917,
+              26.579991200716464
+            ],
+            "residual_cm": [
+              -0.9324459322191672,
+              3.4200087992835364
+            ],
+            "position_error_cm": 3.5448435231599276,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.0045544429384563045
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.70041041314258,
+              95.50646773171277
+            ],
+            "residual_cm": [
+              -0.7004104131425777,
+              4.493532268287225
+            ],
+            "position_error_cm": 4.547791441235745,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012277972686091692
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.484753137153877,
+              93.61607877340141
+            ],
+            "residual_cm": [
+              -4.484753137153877,
+              6.383921226598588
+            ],
+            "position_error_cm": 7.801760117347082,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012178434273366179
+          }
+        ],
+        "observations": [
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.197521327856993,
+              28.400578864457717
+            ],
+            "residual_cm": [
+              0.8024786721430068,
+              1.5994211355422827
+            ],
+            "position_error_cm": 1.7894468385687707,
+            "heading_deg": 94.35785863943043,
+            "heading_error_deg": 4.357858639430447
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.195012310858296,
+              28.402923244491785
+            ],
+            "residual_cm": [
+              0.8049876891417043,
+              1.5970767555082155
+            ],
+            "position_error_cm": 1.7884796176234017,
+            "heading_deg": 94.35695103622066,
+            "heading_error_deg": 4.356951036220664
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.193313529147105,
+              28.399822854964054
+            ],
+            "residual_cm": [
+              0.8066864708528954,
+              1.6001771450359463
+            ],
+            "position_error_cm": 1.7920128229877406,
+            "heading_deg": 94.37943785213834,
+            "heading_error_deg": 4.379437852138324
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.92789148928071,
+              26.579991200716464
+            ],
+            "residual_cm": [
+              -0.9278914892807109,
+              3.4200087992835364
+            ],
+            "position_error_cm": 3.543648233537916,
+            "heading_deg": 90.89605882140448,
+            "heading_error_deg": 0.8960588214044947
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.93415037373227,
+              26.583798952535986
+            ],
+            "residual_cm": [
+              -0.9341503737322654,
+              3.416201047464014
+            ],
+            "position_error_cm": 3.5416191943005897,
+            "heading_deg": 90.95095249335411,
+            "heading_error_deg": 0.9509524933541229
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              75.93244593221917,
+              26.57605553657046
+            ],
+            "residual_cm": [
+              -0.9324459322191672,
+              3.423944463429539
+            ],
+            "position_error_cm": 3.5486407405035894,
+            "heading_deg": 90.9340941577091,
+            "heading_error_deg": 0.9340941577090973
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.496026247357022,
+              93.61607877340141
+            ],
+            "residual_cm": [
+              -4.4960262473570225,
+              6.383921226598588
+            ],
+            "position_error_cm": 7.8082457853438045,
+            "heading_deg": 92.94813940128128,
+            "heading_error_deg": 2.9481394012812814
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.482500867424818,
+              93.62311297260919
+            ],
+            "residual_cm": [
+              -4.482500867424818,
+              6.376887027390808
+            ],
+            "position_error_cm": 7.79470988469548,
+            "heading_deg": 92.95926856475782,
+            "heading_error_deg": 2.9592685647578207
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.484753137153877,
+              93.60390033912805
+            ],
+            "residual_cm": [
+              -4.484753137153877,
+              6.396099660871954
+            ],
+            "position_error_cm": 7.811728462575863,
+            "heading_deg": 92.91675462394261,
+            "heading_error_deg": 2.9167546239426088
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.5489194817345,
+              27.74185827133094
+            ],
+            "residual_cm": [
+              -1.548919481734501,
+              2.2581417286690595
+            ],
+            "position_error_cm": 2.738312551125814,
+            "heading_deg": 92.17327285559499,
+            "heading_error_deg": 2.1732728555949734
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.54508186612941,
+              27.734681053268105
+            ],
+            "residual_cm": [
+              -1.5450818661294115,
+              2.2653189467318953
+            ],
+            "position_error_cm": 2.7420700033851158,
+            "heading_deg": 92.13125326328334,
+            "heading_error_deg": 2.1312532632833268
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.54983821700563,
+              27.737892672602634
+            ],
+            "residual_cm": [
+              -1.5498382170056288,
+              2.2621073273973664
+            ],
+            "position_error_cm": 2.7421028535698735,
+            "heading_deg": 92.17588284410407,
+            "heading_error_deg": 2.1758828441040805
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.70041041314258,
+              95.50646773171277
+            ],
+            "residual_cm": [
+              -0.7004104131425777,
+              4.493532268287225
+            ],
+            "position_error_cm": 4.547791441235745,
+            "heading_deg": 91.16110179674034,
+            "heading_error_deg": 1.161101796740354
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.70114755460752,
+              95.51059506622317
+            ],
+            "residual_cm": [
+              -0.7011475546075161,
+              4.489404933776825
+            ],
+            "position_error_cm": 4.5438270821799325,
+            "heading_deg": 91.2267904063109,
+            "heading_error_deg": 1.2267904063108972
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.68825902092348,
+              95.50470924360701
+            ],
+            "residual_cm": [
+              -0.688259020923482,
+              4.49529075639299
+            ],
+            "position_error_cm": 4.547674071917952,
+            "heading_deg": 91.25043753805264,
+            "heading_error_deg": 1.250437538052637
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -1.6222277698772058,
+                4.056655432755463
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 2.325026859208273,
+              "holdout_rmse_cm": 3.1000358122777,
+              "holdout_max_cm": 4.918937112560388
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  23.33209843615466,
+                  32.836661327870615
+                ],
+                "position_error_cm": 3.2906751762692132
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  74.08029088312261,
+                  30.84886217796257
+                ],
+                "position_error_cm": 1.2515717545721208
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  73.77091019102049,
+                  99.41749755262431
+                ],
+                "position_error_cm": 1.3601363386572514
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  28.816700489702228,
+                  96.8969789415425
+                ],
+                "position_error_cm": 4.918937112560388
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -1.4739495029171972,
+                1.7223428968503005
+              ],
+              [
+                3.125228372811292,
+                -0.2621109586708631
+              ],
+              [
+                -3.757699917740941,
+                5.268017517577499
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.4473629746093137,
+              "holdout_rmse_cm": 5.821430338861401,
+              "holdout_max_cm": 6.241797543870063
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  20.311645528032077,
+                  33.61391781396211
+                ],
+                "position_error_cm": 5.919549781942399
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  79.94357856693608,
+                  26.18934814878182
+                ],
+                "position_error_cm": 6.241797543870063
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  70.50122262157217,
+                  103.46778636431169
+                ],
+                "position_error_cm": 5.6801883920482865
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  29.28642854336664,
+                  96.69589819546086
+                ],
+                "position_error_cm": 5.412075238958442
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                2.8208882766329366,
+                -1.5882409876226524
+              ],
+              [
+                -5.070780661815561,
+                6.055607385949016
+              ],
+              [
+                -13.492094482486088,
+                12.771567459461913
+              ],
+              [
+                18.39355434593742,
+                -14.178278137950118
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 0.0,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      }
+    },
+    "RADIAL_K1_K2": {
+      "0": {
+        "baseline_rmse_cm": 1.3549636662131006,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.73598291041759,
+              30.135466974586326
+            ],
+            "residual_cm": [
+              0.2640170895824099,
+              -0.1354669745863255
+            ],
+            "position_error_cm": 0.29674285972056413,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.005407800475788683
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.22823558995594,
+              30.053556616379957
+            ],
+            "residual_cm": [
+              -1.2282355899559434,
+              -0.053556616379957234
+            ],
+            "position_error_cm": 1.2294026905747744,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.002189669489510493
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.37958769235556,
+              99.89462992368117
+            ],
+            "residual_cm": [
+              -0.3795876923555568,
+              0.10537007631883455
+            ],
+            "position_error_cm": 0.3939412001444554,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 0.02653362161204576
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.512028380296215,
+              98.18263945386434
+            ],
+            "residual_cm": [
+              -1.512028380296215,
+              1.8173605461356601
+            ],
+            "position_error_cm": 2.364112767503213,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.006688546691805186
+          }
+        ],
+        "observations": [
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.22823558995594,
+              30.051561228598583
+            ],
+            "residual_cm": [
+              -1.2282355899559434,
+              -0.05156122859858314
+            ],
+            "position_error_cm": 1.229317381610225,
+            "heading_deg": 92.81251504050113,
+            "heading_error_deg": 2.8125150405011254
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.22604592046643,
+              30.053556616379957
+            ],
+            "residual_cm": [
+              -1.226045920466433,
+              -0.053556616379957234
+            ],
+            "position_error_cm": 1.227215103496715,
+            "heading_deg": 92.7557094867268,
+            "heading_error_deg": 2.7557094867268006
+          },
+          {
+            "point": "P2",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.22921631803926,
+              30.05500879047806
+            ],
+            "residual_cm": [
+              -1.2292163180392635,
+              -0.055008790478058955
+            ],
+            "position_error_cm": 1.2304465545337038,
+            "heading_deg": 92.79592032591606,
+            "heading_error_deg": 2.7959203259160574
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.37187888184702,
+              99.90900186345289
+            ],
+            "residual_cm": [
+              -0.37187888184702445,
+              0.09099813654711397
+            ],
+            "position_error_cm": 0.38285057609835244,
+            "heading_deg": 91.6654170477924,
+            "heading_error_deg": 1.6654170477924026
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.3669469501156,
+              99.894557689243
+            ],
+            "residual_cm": [
+              -0.3669469501156044,
+              0.10544231075699884
+            ],
+            "position_error_cm": 0.38179594693621277,
+            "heading_deg": 91.66961873803211,
+            "heading_error_deg": 1.6696187380321135
+          },
+          {
+            "point": "P3",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.37687260118061,
+              99.90104319403099
+            ],
+            "residual_cm": [
+              -0.37687260118060806,
+              0.09895680596901002
+            ],
+            "position_error_cm": 0.389647798618478,
+            "heading_deg": 91.612375849812,
+            "heading_error_deg": 1.6123758498119969
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.3939063319025,
+              99.8784018709363
+            ],
+            "residual_cm": [
+              -0.3939063319024996,
+              0.12159812906369893
+            ],
+            "position_error_cm": 0.41224786634338584,
+            "heading_deg": 91.57042834529881,
+            "heading_error_deg": 1.570428345298808
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.38230278353052,
+              99.89470215811933
+            ],
+            "residual_cm": [
+              -0.3823027835305197,
+              0.10529784188067026
+            ],
+            "position_error_cm": 0.3965388427378963,
+            "heading_deg": 91.34688149537124,
+            "heading_error_deg": 1.3468814953712354
+          },
+          {
+            "point": "P3",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.39165333662655,
+              99.870998307059
+            ],
+            "residual_cm": [
+              -0.3916533366265469,
+              0.12900169294100294
+            ],
+            "position_error_cm": 0.4123515161513924,
+            "heading_deg": 91.65050408466635,
+            "heading_error_deg": 1.650504084666352
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.51476689434304,
+              98.18263945386434
+            ],
+            "residual_cm": [
+              -1.5147668943430403,
+              1.8173605461356601
+            ],
+            "position_error_cm": 2.365865190336965,
+            "heading_deg": 91.19827121410128,
+            "heading_error_deg": 1.1982712141012826
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.512028380296215,
+              98.17595090717253
+            ],
+            "residual_cm": [
+              -1.512028380296215,
+              1.8240490928274653
+            ],
+            "position_error_cm": 2.369258305011485,
+            "heading_deg": 91.2670369480594,
+            "heading_error_deg": 1.267036948059399
+          },
+          {
+            "point": "P4",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              26.50671707016138,
+              98.18469176357007
+            ],
+            "residual_cm": [
+              -1.506717070161379,
+              1.815308236429928
+            ],
+            "position_error_cm": 2.359139742102198,
+            "heading_deg": 91.24979344720896,
+            "heading_error_deg": 1.2497934472089582
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.73245650751663,
+              30.139566826847815
+            ],
+            "residual_cm": [
+              0.2675434924833695,
+              -0.1395668268478154
+            ],
+            "position_error_cm": 0.30175887646690175,
+            "heading_deg": 89.83156828009953,
+            "heading_error_deg": 0.16843171990046812
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.736084358923588,
+              30.13237449905481
+            ],
+            "residual_cm": [
+              0.2639156410764123,
+              -0.13237449905480858
+            ],
+            "position_error_cm": 0.29525323640018786,
+            "heading_deg": 89.84836812242304,
+            "heading_error_deg": 0.1516318775769605
+          },
+          {
+            "point": "P1",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              24.73598291041759,
+              30.135466974586326
+            ],
+            "residual_cm": [
+              0.2640170895824099,
+              -0.1354669745863255
+            ],
+            "position_error_cm": 0.29674285972056413,
+            "heading_deg": 89.85208282310543,
+            "heading_error_deg": 0.14791717689456618
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -0.7139586432563263,
+                0.4334267578720529
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.066925882166963,
+              "holdout_rmse_cm": 1.4225678428892845,
+              "holdout_max_cm": 2.1300758611327835
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  23.696032356215017,
+                  30.75852497661117
+                ],
+                "position_error_cm": 1.5085396104117172
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  75.6857025955995,
+                  30.649311165669346
+                ],
+                "position_error_cm": 0.9443479440729291
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  74.55417206546564,
+                  100.43740890873762
+                ],
+                "position_error_cm": 0.6245711333821119
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  26.064092982719853,
+                  98.15475494898186
+                ],
+                "position_error_cm": 2.1300758611327835
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -0.08651596044588708,
+                0.2607944641502692
+              ],
+              [
+                -0.41679052118422044,
+                -1.6002105333720764
+              ],
+              [
+                -0.8377294878575973,
+                1.9815379044038965
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 0.8051766172329531,
+              "holdout_rmse_cm": 3.226305515349315,
+              "holdout_max_cm": 3.3549474566822575
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  22.33791914453197,
+                  31.88933949020582
+                ],
+                "position_error_cm": 3.264395532146892
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  77.7359250150858,
+                  28.058251625743818
+                ],
+                "position_error_cm": 3.3549474566822575
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  72.40601400818971,
+                  101.84101101260737
+                ],
+                "position_error_cm": 3.1808937225643983
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  27.527512027842345,
+                  98.20616707551763
+                ],
+                "position_error_cm": 3.099379552724175
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                2.3514036234605475,
+                -1.4694526597714301
+              ],
+              [
+                -5.186543730149856,
+                1.7849920902538448
+              ],
+              [
+                -5.914396817197036,
+                5.584564478242657
+              ],
+              [
+                9.88092183219106,
+                -7.01271555251588
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 0.0,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      },
+      "1": {
+        "baseline_rmse_cm": 4.733449890376869,
+        "position_groups": [
+          {
+            "point": "P1",
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              25.167263653214313,
+              28.107748795373823
+            ],
+            "residual_cm": [
+              -0.16726365321431302,
+              1.8922512046261772
+            ],
+            "position_error_cm": 1.899629372034402,
+            "observations": 6,
+            "maximum_within_point_spread_cm": 1.2276650243836242
+          },
+          {
+            "point": "P2",
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.18879506364948,
+              26.59103891470692
+            ],
+            "residual_cm": [
+              -1.1887950636494793,
+              3.408961085293079
+            ],
+            "position_error_cm": 3.6102976863965024,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.004557541665548115
+          },
+          {
+            "point": "P3",
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.83043974295262,
+              95.84704243014394
+            ],
+            "residual_cm": [
+              -0.8304397429526205,
+              4.152957569856056
+            ],
+            "position_error_cm": 4.235172575433017,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012251797108152433
+          },
+          {
+            "point": "P4",
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.388355143098046,
+              94.01794327027197
+            ],
+            "residual_cm": [
+              -4.388355143098046,
+              5.982056729728029
+            ],
+            "position_error_cm": 7.419074307461779,
+            "observations": 3,
+            "maximum_within_point_spread_cm": 0.012260656069443598
+          }
+        ],
+        "observations": [
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              23.99090992459518,
+              28.43944378672825
+            ],
+            "residual_cm": [
+              1.0090900754048207,
+              1.5605562132717488
+            ],
+            "position_error_cm": 1.8583859865651071,
+            "heading_deg": 94.43948598909918,
+            "heading_error_deg": 4.4394859890991825
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              23.988386173987376,
+              28.441782927898867
+            ],
+            "residual_cm": [
+              1.0116138260126242,
+              1.558217072101133
+            ],
+            "position_error_cm": 1.8577951923630676,
+            "heading_deg": 94.43854962415493,
+            "heading_error_deg": 4.438549624154916
+          },
+          {
+            "point": "P1",
+            "acquisition": "A01",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              23.986682202199795,
+              28.438633850048635
+            ],
+            "residual_cm": [
+              1.0133177978002053,
+              1.5613661499513647
+            ],
+            "position_error_cm": 1.861364341968709,
+            "heading_deg": 94.46088808740456,
+            "heading_error_deg": 4.460888087404555
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.18423752198393,
+              26.59103891470692
+            ],
+            "residual_cm": [
+              -1.1842375219839312,
+              3.408961085293079
+            ],
+            "position_error_cm": 3.6087995496448966,
+            "heading_deg": 90.75121036825487,
+            "heading_error_deg": 0.7512103682548741
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.19053654354533,
+              26.59492940466492
+            ],
+            "residual_cm": [
+              -1.1905365435453348,
+              3.4050705953350793
+            ],
+            "position_error_cm": 3.6071987775464307,
+            "heading_deg": 90.80554023332205,
+            "heading_error_deg": 0.8055402333220627
+          },
+          {
+            "point": "P2",
+            "acquisition": "A02",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              30
+            ],
+            "estimated_cm": [
+              76.18879506364948,
+              26.587171756938965
+            ],
+            "residual_cm": [
+              -1.1887950636494793,
+              3.4128282430610355
+            ],
+            "position_error_cm": 3.6139494075031604,
+            "heading_deg": 90.7888242122739,
+            "heading_error_deg": 0.7888242122738802
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.399638365527945,
+              94.01794327027197
+            ],
+            "residual_cm": [
+              -4.399638365527945,
+              5.982056729728029
+            ],
+            "position_error_cm": 7.425753865104189,
+            "heading_deg": 92.81941106570139,
+            "heading_error_deg": 2.819411065701388
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.386122950239024,
+              94.02481444882358
+            ],
+            "residual_cm": [
+              -4.386122950239024,
+              5.975185551176423
+            ],
+            "position_error_cm": 7.412214035333908,
+            "heading_deg": 92.83059553152778,
+            "heading_error_deg": 2.830595531527763
+          },
+          {
+            "point": "P4",
+            "acquisition": "A03",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              100
+            ],
+            "estimated_cm": [
+              29.388355143098046,
+              94.00568261420253
+            ],
+            "residual_cm": [
+              -4.388355143098046,
+              5.994317385797473
+            ],
+            "position_error_cm": 7.428963708595495,
+            "heading_deg": 92.78773370467815,
+            "heading_error_deg": 2.7877337046781463
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 1,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.347434561861096,
+              27.77686374069901
+            ],
+            "residual_cm": [
+              -1.3474345618610961,
+              2.22313625930099
+            ],
+            "position_error_cm": 2.599598954822955,
+            "heading_deg": 92.25938316183637,
+            "heading_error_deg": 2.259383161836354
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 2,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.343617381833443,
+              27.76966311638535
+            ],
+            "residual_cm": [
+              -1.3436173818334431,
+              2.230336883614651
+            ],
+            "position_error_cm": 2.6037876801261794,
+            "heading_deg": 92.21764230798502,
+            "heading_error_deg": 2.2176423079850167
+          },
+          {
+            "point": "P1",
+            "acquisition": "A04",
+            "frame": 3,
+            "expected_cm": [
+              25,
+              30
+            ],
+            "estimated_cm": [
+              26.348374384695433,
+              27.772877399051325
+            ],
+            "residual_cm": [
+              -1.3483743846954326,
+              2.2271226009486753
+            ],
+            "position_error_cm": 2.6034954505355254,
+            "heading_deg": 92.26197384323153,
+            "heading_error_deg": 2.2619738432315444
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 1,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.83043974295262,
+              95.84704243014394
+            ],
+            "residual_cm": [
+              -0.8304397429526205,
+              4.152957569856056
+            ],
+            "position_error_cm": 4.235172575433017,
+            "heading_deg": 91.40007088390969,
+            "heading_error_deg": 1.4000708839096774
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 2,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.83113624646356,
+              95.85111842401129
+            ],
+            "residual_cm": [
+              -0.8311362464635579,
+              4.14888157598871
+            ],
+            "position_error_cm": 4.231312537707903,
+            "heading_deg": 91.46605640362593,
+            "heading_error_deg": 1.4660564036259416
+          },
+          {
+            "point": "P3",
+            "acquisition": "R01",
+            "frame": 3,
+            "expected_cm": [
+              75,
+              100
+            ],
+            "estimated_cm": [
+              75.81829797508,
+              95.84540413673105
+            ],
+            "residual_cm": [
+              -0.8182979750800001,
+              4.154595863268952
+            ],
+            "position_error_cm": 4.2344159412026965,
+            "heading_deg": 91.48969327303539,
+            "heading_error_deg": 1.4896932730353853
+          }
+        ],
+        "correction_models": {
+          "CONSTANT": {
+            "coefficients": [
+              [
+                -1.6437134007286147,
+                3.8590566473758354
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 2.1934985555769897,
+              "holdout_rmse_cm": 2.9246647407693183,
+              "holdout_max_cm": 4.626529804627818
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  23.031400336647597,
+                  32.622407256999544
+                ],
+                "position_error_cm": 3.279085917769626
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  74.39344221722781,
+                  30.600127416110343
+                ],
+                "position_error_cm": 0.8532674020544712
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  73.91563512296534,
+                  99.60813210335971
+                ],
+                "position_error_cm": 1.1529994080500119
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  28.65952232315924,
+                  97.16933322353042
+                ],
+                "position_error_cm": 4.626529804627818
+              }
+            ]
+          },
+          "AFFINE": {
+            "coefficients": [
+              [
+                -1.1358117560187952,
+                1.7918874930550206
+              ],
+              [
+                2.3760564988649273,
+                -0.16095588360225735
+              ],
+              [
+                -3.688986406672947,
+                4.572027222892026
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 1.4796066554896135,
+              "holdout_rmse_cm": 5.953170567351469,
+              "holdout_max_cm": 6.392675511241333
+            },
+            "holdout": [
+              {
+                "point": "P1",
+                "corrected_cm": [
+                  20.089362469649753,
+                  33.56332275159934
+                ],
+                "position_error_cm": 6.0672588527727935
+              },
+              {
+                "point": "P2",
+                "corrected_cm": [
+                  80.17401895099731,
+                  26.24555888490106
+                ],
+                "position_error_cm": 6.392675511241333
+              },
+              {
+                "point": "P3",
+                "corrected_cm": [
+                  70.31118173973097,
+                  103.40236327394733
+                ],
+                "position_error_cm": 5.793193637859682
+              },
+              {
+                "point": "P4",
+                "corrected_cm": [
+                  29.471481074715285,
+                  96.75534385333825
+                ],
+                "position_error_cm": 5.524666190061338
+              }
+            ]
+          },
+          "BILINEAR": {
+            "coefficients": [
+              [
+                3.303296416146507,
+                -1.429277793310347
+              ],
+              [
+                -6.090874681517238,
+                5.982932425158692
+              ],
+              [
+                -13.740352818317398,
+                11.86563470214727
+              ],
+              [
+                18.987326229467158,
+                -13.777838646680479
+              ]
+            ],
+            "metrics": {
+              "fit_rmse_cm": 2.5121479338940403e-15,
+              "holdout_rmse_cm": null,
+              "holdout_max_cm": null
+            },
+            "holdout": []
+          }
+        }
+      }
+    }
+  },
+  "diagnostic_only": true,
+  "geometry_validated": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "DIAGNOSTIC_COMPLETE"
+}

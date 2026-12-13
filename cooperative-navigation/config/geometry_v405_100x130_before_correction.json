@@ -1,0 +1,94 @@
+{
+    "version": "V405.4",
+    "status": "GEOMETRY_PRELIMINARY",
+    "units": "cm",
+
+    "reference_frame": {
+        "origin": "marker_10_center",
+        "x_direction": "marker_10_to_marker_11",
+        "y_direction": "marker_10_to_marker_13",
+        "z_direction": "up"
+    },
+
+    "calibration_area": {
+        "width_cm": 100.0,
+        "length_cm": 130.0,
+        "area_cm2": 13000.0,
+        "center_cm": [50.0, 65.0, 0.0]
+    },
+
+    "physical_arena": {
+        "bounds_cm": null,
+        "navigable_bounds_cm": null
+    },
+
+    "camera": {
+        "model": "IMX500",
+        "height_cm": 105.0,
+        "mount": "inclined",
+        "inclination_deg": null,
+
+        "calibration_resolution": {
+            "width_px": 4056,
+            "height_px": 3040
+        },
+
+        "operational_resolution": {
+            "width_px": 2028,
+            "height_px": 1520
+        }
+    },
+
+    "aruco": {
+        "dictionary": "DICT_4X4_50",
+
+        "fixed_markers": {
+            "10": [0.0, 0.0, 0.0],
+            "11": [100.0, 0.0, 0.0],
+            "12": [100.0, 130.0, 0.0],
+            "13": [0.0, 130.0, 0.0]
+        },
+
+        "fixed_marker_coded_size_cm": 8.0,
+        "fixed_marker_total_size_cm": 10.0,
+        "fixed_marker_placement": "outside_arena"
+    },
+
+    "robots": {
+        "thymio": {
+            "baseline": "V308",
+            "aruco_id": 0,
+            "marker_size_cm": 6.0,
+            "marker_height_cm": 5.0,
+            "marker_longitudinal_offset_cm": null,
+            "marker_lateral_offset_cm": null,
+            "marker_heading_offset_deg": null,
+            "width_cm": 11.0,
+            "length_cm": 10.8
+        },
+
+        "keyestudio": {
+            "baseline": "V404",
+            "aruco_id": 1,
+            "marker_size_cm": 8.0,
+            "marker_height_cm": 20.0,
+            "marker_longitudinal_offset_cm": null,
+            "marker_lateral_offset_cm": null,
+            "marker_heading_offset_deg": null,
+            "width_cm": 16.0,
+            "length_cm": 23.5
+        }
+    },
+
+    "validation": {
+        "reference_side_lengths_confirmed": true,
+        "diagonals_validated": false,
+        "reference_coplanarity_confirmed": false,
+        "physical_arena_bounds_confirmed": false,
+        "intrinsics_validated": false,
+        "extrinsics_validated": false,
+        "homography_validated": false,
+        "height_compensation_validated": false,
+        "navigation_authorized": false
+    }
+}

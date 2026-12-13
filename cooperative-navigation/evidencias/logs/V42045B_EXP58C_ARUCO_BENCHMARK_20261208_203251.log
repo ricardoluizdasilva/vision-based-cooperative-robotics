@@ -1,0 +1,56 @@
+=================================================================
+V420.4.5b - ARUCO MULTIRESOLUTION BENCHMARK
+MODE: OFFLINE IMAGE PROCESSING
+OPENCV: 4.10.0
+IMAGE: evidencias/capturas/V420_MISSION_20261208_040932_811244.jpg
+TRIALS PER MODE: 30
+=================================================================
+REFERENCE MARKERS: [0, 1, 10, 11, 12, 13]
+
+TESTING MODE: FULL
+{
+  "mode": "FULL",
+  "trials": 30,
+  "valid_trials": 30,
+  "minimum_ms": 223.997297,
+  "mean_ms": 226.46406233333335,
+  "median_ms": 225.9784485,
+  "maximum_ms": 231.136105,
+  "mean_corner_difference_px": 0.0,
+  "max_corner_difference_px": 0.0
+}
+
+TESTING MODE: HALF
+{
+  "mode": "HALF",
+  "trials": 30,
+  "valid_trials": 30,
+  "minimum_ms": 83.223622,
+  "mean_ms": 84.83067366666667,
+  "median_ms": 84.318772,
+  "maximum_ms": 94.563828,
+  "mean_corner_difference_px": 0.3081005395700534,
+  "max_corner_difference_px": 0.6776831746101379
+}
+
+TESTING MODE: HALF_REFINED
+{
+  "mode": "HALF_REFINED",
+  "trials": 30,
+  "valid_trials": 30,
+  "minimum_ms": 83.309011,
+  "mean_ms": 84.52771733333333,
+  "median_ms": 84.49281,
+  "maximum_ms": 86.170369,
+  "mean_corner_difference_px": 0.008563566663118157,
+  "max_corner_difference_px": 0.03953740373253822
+}
+=================================================================
+FULL SPEEDUP: 1.0 x
+FULL LATENCY REDUCTION: 0.0 %
+HALF SPEEDUP: 2.67 x
+HALF LATENCY REDUCTION: 62.54 %
+HALF_REFINED SPEEDUP: 2.679 x
+HALF_REFINED LATENCY REDUCTION: 62.67 %
+PHYSICAL COMMANDS SENT: 0
+ARUCO BENCHMARK: COMPLETE

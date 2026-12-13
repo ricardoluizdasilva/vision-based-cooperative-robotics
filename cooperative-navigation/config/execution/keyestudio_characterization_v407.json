@@ -1,0 +1,35 @@
+{
+    "version": "V407.2",
+    "experiment": "EXP27D",
+    "mode": "SUPERVISED_SINGLE_PULSE_CHARACTERIZATION",
+    "robot_id": "1",
+    "inactive_robot_id": "0",
+    "navigation_authorized": false,
+    "physical_motion_enabled": false,
+    "automatic_repetition": false,
+    "automatic_rearm": false,
+    "maximum_pulses_per_trial": 1,
+    "max_sensor_age_ms": 500,
+    "pre_motion_samples": 10,
+    "post_motion_samples": 10,
+    "operator_confirmation_required": true,
+    "physical_containment_required": true,
+    "physical_power_cutoff_required": true,
+    "actions": {
+        "FORWARD": {
+            "left": 30,
+            "right": 30,
+            "duration_ms": 100
+        },
+        "TURN_LEFT": {
+            "left": -30,
+            "right": 30,
+            "duration_ms": 100
+        },
+        "TURN_RIGHT": {
+            "left": 30,
+            "right": -30,
+            "duration_ms": 100
+        }
+    }
+}

@@ -1,0 +1,222 @@
+{
+  "version": "V420.1",
+  "raw_objects": [
+    {
+      "object_id": 0,
+      "class_id": 41,
+      "class_name": "cup",
+      "confidence": 0.5264379978179932,
+      "bbox_px": [
+        2472.9072265625,
+        468.2681579589844,
+        2643.146240234375,
+        640.2060546875
+      ],
+      "contact_point_px": [
+        2558.0267333984375,
+        640.2060546875
+      ],
+      "position_cm": [
+        81.1096890623551,
+        98.05982320884232
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    },
+    {
+      "object_id": 1,
+      "class_id": 45,
+      "class_name": "bowl",
+      "confidence": 0.22766993939876556,
+      "bbox_px": [
+        2471.908935546875,
+        467.86444091796875,
+        2641.7685546875,
+        638.7352294921875
+      ],
+      "contact_point_px": [
+        2556.8387451171875,
+        638.7352294921875
+      ],
+      "position_cm": [
+        81.06132853084442,
+        98.20459187247756
+      ],
+      "inside_arena": true,
+      "target_candidate": false,
+      "physical_validation_completed": false
+    }
+  ],
+  "retained_objects": [
+    {
+      "object_id": 0,
+      "class_id": 41,
+      "class_name": "cup",
+      "confidence": 0.5264379978179932,
+      "bbox_px": [
+        2472.9072265625,
+        468.2681579589844,
+        2643.146240234375,
+        640.2060546875
+      ],
+      "contact_point_px": [
+        2558.0267333984375,
+        640.2060546875
+      ],
+      "position_cm": [
+        81.1096890623551,
+        98.05982320884232
+      ],
+      "inside_arena": true,
+      "target_candidate": true,
+      "physical_validation_completed": false
+    }
+  ],
+  "suppressed_detections": [
+    {
+      "retained": {
+        "object_id": 0,
+        "class_id": 41,
+        "class_name": "cup",
+        "confidence": 0.5264379978179932,
+        "bbox_px": [
+          2472.9072265625,
+          468.2681579589844,
+          2643.146240234375,
+          640.2060546875
+        ],
+        "contact_point_px": [
+          2558.0267333984375,
+          640.2060546875
+        ],
+        "position_cm": [
+          81.1096890623551,
+          98.05982320884232
+        ],
+        "inside_arena": true,
+        "target_candidate": true,
+        "physical_validation_completed": false
+      },
+      "suppressed": {
+        "object_id": 1,
+        "class_id": 45,
+        "class_name": "bowl",
+        "confidence": 0.22766993939876556,
+        "bbox_px": [
+          2471.908935546875,
+          467.86444091796875,
+          2641.7685546875,
+          638.7352294921875
+        ],
+        "contact_point_px": [
+          2556.8387451171875,
+          638.7352294921875
+        ],
+        "position_cm": [
+          81.06132853084442,
+          98.20459187247756
+        ],
+        "inside_arena": true,
+        "target_candidate": false,
+        "physical_validation_completed": false
+      },
+      "iou": 0.9754655958688719,
+      "distance_cm": 0.15263258819377648,
+      "reason": "OVERLAPPING_CUP_BOWL"
+    }
+  ],
+  "duplicate_resolution_experimental": true,
+  "mission_id": "V420_MISSION_20261208_001044_751984",
+  "result": "PASS",
+  "source_image": "/dados/projetos/robotica/cooperative-navigation/evidencias/capturas/V420_MISSION_20261208_001044_751984.jpg",
+  "source_perception": "/dados/projetos/robotica/cooperative-navigation/evidencias/objetos/V420_MISSION_20261208_001044_751984.json",
+  "historical_perception": false,
+  "robot_id": "1",
+  "poses": {
+    "0": {
+      "x_cm": 80.85736397551732,
+      "y_cm": 30.710481901401998,
+      "heading_deg": 265.53627525472916
+    },
+    "1": {
+      "x_cm": 30.089140530035657,
+      "y_cm": 43.57320789076041,
+      "heading_deg": 86.76310089373715
+    }
+  },
+  "target": {
+    "object_id": 0,
+    "class_id": 41,
+    "class_name": "cup",
+    "confidence": 0.5264379978179932,
+    "bbox_px": [
+      2472.9072265625,
+      468.2681579589844,
+      2643.146240234375,
+      640.2060546875
+    ],
+    "contact_point_px": [
+      2558.0267333984375,
+      640.2060546875
+    ],
+    "position_cm": [
+      81.1096890623551,
+      98.05982320884232
+    ],
+    "inside_arena": true,
+    "target_candidate": true,
+    "physical_validation_completed": false
+  },
+  "target_radius_cm": 8.75,
+  "robot_radius_cm": 17.2148689758295,
+  "arena": {
+    "width_cm": 100.0,
+    "length_cm": 130.0,
+    "cell_size_cm": 5.0
+  },
+  "obstacles": [
+    {
+      "name": "Thymio",
+      "center_cm": [
+        80.85736397551732,
+        30.710481901401998
+      ],
+      "radius_cm": 10.707788269017254
+    },
+    {
+      "name": "cup",
+      "center_cm": [
+        81.1096890623551,
+        98.05982320884232
+      ],
+      "radius_cm": 8.75
+    }
+  ],
+  "plan": {
+    "goal_cm": [
+      61.20585494912477,
+      74.33935739800089
+    ],
+    "target_heading_deg": 49.99999999999999,
+    "approach_angle_deg": 230,
+    "path_cm": [
+      [
+        30.089140530035657,
+        43.57320789076041
+      ],
+      [
+        61.20585494912477,
+        74.33935739800089
+      ]
+    ],
+    "path_length_cm": 43.75849485232578,
+    "approach_distance_cm": 30.9648689758295,
+    "feasible_candidates": 12,
+    "collision_free_in_model": true,
+    "navigation_authorized": false
+  },
+  "physical_position_validated": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false
+}

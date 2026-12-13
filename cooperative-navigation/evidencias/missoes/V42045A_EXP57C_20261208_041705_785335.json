@@ -1,0 +1,148 @@
+{
+  "version": "V420.4.5a",
+  "mode": "LIVE_PERCEPTION_KRCP_SIMULATION",
+  "mission_id": "exp57c-live-perception",
+  "observation_and_decision": {
+    "version": "V420.3",
+    "pose": {
+      "x_cm": 30.088022198026202,
+      "y_cm": 43.557499532668565,
+      "heading_deg": 86.68954946907138
+    },
+    "thymio_position_cm": [
+      80.86762950121822,
+      30.706325734980247
+    ],
+    "session": "20261208_041548",
+    "frame_id": 259,
+    "sensor_timestamp_ns": 59841274370000,
+    "after_stop_ns": null,
+    "decision": {
+      "status": "NAVIGATING",
+      "action": "TURN_RIGHT",
+      "distance_cm": 43.822804112799325,
+      "goal_cm": [
+        61.19628873331595,
+        74.4235636400042
+      ],
+      "path_cm": [
+        [
+          30.088022198026202,
+          43.557499532668565
+        ],
+        [
+          61.19628873331595,
+          74.4235636400042
+        ]
+      ],
+      "command": {
+        "command_id": "61784bbe4917470ba1f27193dbb8f7f7",
+        "robot_id": "1",
+        "left": 30,
+        "right": -30,
+        "duration_ms": 100
+      },
+      "predicted_pose": {
+        "x_cm": 30.11524893545181,
+        "y_cm": 43.63363119860668,
+        "heading_deg": 85.17326162258497
+      },
+      "navigation_authorized": false
+    },
+    "physical_commands_sent": 0,
+    "physical_motion_authorized": false,
+    "navigation_authorized": false
+  },
+  "action": "TURN_RIGHT",
+  "command_id": "3c96401b0d5b43c092e304a9a9991c65",
+  "decision_duration_ms": 149.29675,
+  "sensor_age_before_dispatch_ms": 380.450166,
+  "dispatch_duration_ms": 10.582801,
+  "sensor_age_after_ack_ms": 391.058597,
+  "remaining_freshness_after_ack_ms": 108.94140299999998,
+  "simulated_action_verified": true,
+  "mechanical_stop_verified": false,
+  "physical_commands_sent": 0,
+  "physical_motion_enabled": false,
+  "navigation_authorized": false,
+  "goal_completion_claimed": false,
+  "result": "PASS",
+  "source_mission": "/dados/projetos/robotica/cooperative-navigation/evidencias/missoes/V420_MISSION_20261208_040932_811244.json",
+  "session_after_cleanup": {
+    "version": "V420.4.3.4",
+    "mode": "MISSION_SESSION_SIMULATION",
+    "state": "FAULT",
+    "mission_id": "exp57c-live-perception",
+    "pending_action_id": null,
+    "completed_actions": 1,
+    "completed": false,
+    "fault_reason": "MISSION_ABORTED",
+    "client": {
+      "version": "V420.4.3.2",
+      "mode": "AUTONOMOUS_CLIENT_SIMULATION",
+      "host": "127.0.0.1",
+      "port": 18768,
+      "connected": false,
+      "session_created": true,
+      "fault_latched": true,
+      "fault_reason": "MISSION_ABORTED",
+      "total_requests": 7,
+      "requests": [
+        {
+          "command": "PING",
+          "command_id": "0077d28b964d4a49a636d19246e03ffa",
+          "rtt_ms": 20.226139
+        },
+        {
+          "command": "STATUS",
+          "command_id": "afdc99351f2f489894eb66911750d7fe",
+          "rtt_ms": 7.284429
+        },
+        {
+          "command": "HEARTBEAT",
+          "command_id": "ae92de0d0ee44ed1b261b731254e012b",
+          "rtt_ms": 6.50917
+        },
+        {
+          "command": "MISSION_START",
+          "command_id": "69acb43d6d3a4704866e0601f15f528f",
+          "rtt_ms": 6.394373
+        },
+        {
+          "command": "MISSION_ACTION",
+          "command_id": "3c96401b0d5b43c092e304a9a9991c65",
+          "rtt_ms": 10.47706
+        },
+        {
+          "command": "MISSION_VERIFY",
+          "command_id": "737efd0bdf0e44d09fab3fa81f102adc",
+          "rtt_ms": 7.853189
+        },
+        {
+          "command": "STOP",
+          "command_id": "0668dab4d8824b5980e74e9adf604a96",
+          "rtt_ms": 10.066023
+        }
+      ],
+      "physical_commands_sent": 0,
+      "physical_motion_enabled": false,
+      "navigation_authorized": false
+    },
+    "heartbeat": {
+      "version": "V420.4.3.3",
+      "running": false,
+      "started": true,
+      "cycles": 1,
+      "interval_ms": 200.0,
+      "last_ack_age_ms": 186.284358,
+      "maximum_ack_gap_ms": 0.0,
+      "fault_reason": null,
+      "physical_commands_sent": 0,
+      "physical_motion_enabled": false,
+      "navigation_authorized": false
+    },
+    "physical_commands_sent": 0,
+    "physical_motion_enabled": false,
+    "navigation_authorized": false
+  }
+}

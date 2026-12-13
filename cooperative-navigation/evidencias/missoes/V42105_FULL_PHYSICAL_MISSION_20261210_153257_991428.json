@@ -1,0 +1,1936 @@
+{
+  "version": "V421.0.5-experimental",
+  "experiment": "CONSERVATIVE_COOPERATIVE_MISSION",
+  "scenario": "C",
+  "maximum_pulses": {
+    "0": 25,
+    "1": 25
+  },
+  "physical_move_attempts": {
+    "0": 4,
+    "1": 3
+  },
+  "actions": [
+    {
+      "index": 1,
+      "robot_id": "0",
+      "before": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11579,
+        "timestamp_monotonic_ns": 25483410174308,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25483247430000,
+        "sensor_age_ms": 162.736067,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.949089202315474,
+            "y_cm": 31.17083640229699,
+            "robot_heading_deg": 91.63449168839713,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.85753682016868,
+              10.419662015928843,
+              9.878419576003958,
+              10.438397852226094
+            ],
+            "observed_marker_size_cm": 10.148504066081895,
+            "marker_size_max_error_percent": 4.383978522260934,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.6007310408409,
+            "y_cm": 28.982486886586976,
+            "robot_heading_deg": 90.4548976937596,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.7472422168103,
+              10.320153710077296,
+              10.908466849644666,
+              10.334283448503085
+            ],
+            "observed_marker_size_cm": 10.577536556258837,
+            "marker_size_max_error_percent": 3.8901604728063477,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.649219570583076,
+            "size_max_error_percent": 7.937718917638437
+          },
+          "11": {
+            "mean_size_cm": 10.706103698327311,
+            "size_max_error_percent": 8.22763329230689
+          },
+          "12": {
+            "mean_size_cm": 10.720375087312306,
+            "size_max_error_percent": 10.818804066088017
+          },
+          "13": {
+            "mean_size_cm": 10.70001478234299,
+            "size_max_error_percent": 8.71243243255475
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07456560860250541,
+            0.025690036820570993,
+            -115.21661980656548
+          ],
+          [
+            0.004932250600881577,
+            -0.08389087754167364,
+            191.85470318786943
+          ],
+          [
+            -6.846170447031046e-05,
+            0.0005169449046430886,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "decision": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+        "candidate_accepted": true,
+        "physical_motion_authorized": false,
+        "uncertainty_bound_certified": false,
+        "current_clearance_cm": null,
+        "predicted_pose": {
+          "x_cm": 21.959798452374816,
+          "y_cm": 32.59576126937224,
+          "robot_heading_deg": 91.19945115739964
+        },
+        "predicted_displacement_cm": 1.4249651100452412,
+        "predicted_rotation_deg": -0.4350405309974974,
+        "predicted_clearance_cm": null,
+        "minimum_sampled_margin_cm": 5.409947466746502,
+        "interpolation_allowance_cm": 0.07422816240808769,
+        "candidate_continuous_margin_cm": 5.335719304338414,
+        "interpolated_states": 21,
+        "phase": "GEOMETRIC_TRANSIT",
+        "additional_margin_per_robot_cm": 3.0,
+        "conservative_margin_cm": 2.335719304338414,
+        "dominant_constraint": "1:BOUNDARY",
+        "conservative_pass": true
+      },
+      "result": "PASS",
+      "execution": {
+        "movement": {
+          "sequence": 1,
+          "command": 5,
+          "ack_received": true,
+          "done_received": true,
+          "ack_latency_s": 0.05451980400175671,
+          "ack_to_done_s": 0.5046114569995552,
+          "final_state": {
+            "left_target": 0,
+            "right_target": 0,
+            "left_speed": 0,
+            "right_speed": 0,
+            "timer_period": [
+              0,
+              50
+            ],
+            "button_center": 0
+          }
+        },
+        "done_event": {
+          "event_id": 101,
+          "args": [
+            1
+          ],
+          "received_ns": 25483974532583
+        },
+        "stop_ns": 25485881445864
+      },
+      "visual_cutoff_ns": 25485881445864,
+      "after": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11607,
+        "timestamp_monotonic_ns": 25486210450107,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25486047813000,
+        "sensor_age_ms": 162.62907,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.948181924149015,
+            "y_cm": 32.54719456503975,
+            "robot_heading_deg": 91.53288433122384,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.854246738657675,
+              10.415634117650361,
+              9.868396126135615,
+              10.455769010983182
+            ],
+            "observed_marker_size_cm": 10.148511498356708,
+            "marker_size_max_error_percent": 4.5576901098318245,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.60625420575718,
+            "y_cm": 28.974983210678193,
+            "robot_heading_deg": 90.40355946610367,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.740576926209094,
+              10.317134410176546,
+              10.9219113674369,
+              10.34550673646849
+            ],
+            "observed_marker_size_cm": 10.581282360072759,
+            "marker_size_max_error_percent": 4.018203499399053,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.644668704080704,
+            "size_max_error_percent": 7.8842027336399
+          },
+          "11": {
+            "mean_size_cm": 10.703868986369365,
+            "size_max_error_percent": 8.052867990455459
+          },
+          "12": {
+            "mean_size_cm": 10.730728335861496,
+            "size_max_error_percent": 10.94112174035069
+          },
+          "13": {
+            "mean_size_cm": 10.702864921010903,
+            "size_max_error_percent": 8.968378177324787
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07454628325683618,
+            0.025685273480592595,
+            -115.18191453576783
+          ],
+          [
+            0.0049288240783869,
+            -0.08388904627806414,
+            191.83994270722158
+          ],
+          [
+            -6.849937277464944e-05,
+            0.0005168465927731664,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "motion_metrics": {
+        "robot_id": "0",
+        "longitudinal_cm": 1.3758240360355527,
+        "lateral_cm": -0.03835149500530885,
+        "rotation_deg": -0.10160735717329317
+      },
+      "estimated_clearance_cm": null
+    },
+    {
+      "index": 2,
+      "robot_id": "1",
+      "before": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11629,
+        "timestamp_monotonic_ns": 25488410458125,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25488248128000,
+        "sensor_age_ms": 162.321644,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.93483789670832,
+            "y_cm": 32.5524178661058,
+            "robot_heading_deg": 91.45054419491294,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.864862552862146,
+              10.40012461099859,
+              9.877741193570317,
+              10.467123869719561
+            ],
+            "observed_marker_size_cm": 10.152463056787653,
+            "marker_size_max_error_percent": 4.671238697195612,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.5952741409988,
+            "y_cm": 28.970422482659608,
+            "robot_heading_deg": 90.42715495555994,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.752285394351766,
+              10.322251410947805,
+              10.900698597787164,
+              10.347824209858883
+            ],
+            "observed_marker_size_cm": 10.580764903236405,
+            "marker_size_max_error_percent": 3.8161771217825047,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.65080357280975,
+            "size_max_error_percent": 8.008623813651683
+          },
+          "11": {
+            "mean_size_cm": 10.70339459310957,
+            "size_max_error_percent": 8.18061348495549
+          },
+          "12": {
+            "mean_size_cm": 10.72071186387733,
+            "size_max_error_percent": 10.964019454015084
+          },
+          "13": {
+            "mean_size_cm": 10.704814435297077,
+            "size_max_error_percent": 8.776736686636944
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07457228461980714,
+            0.025683396004890516,
+            -115.22014024968847
+          ],
+          [
+            0.004926982350504146,
+            -0.08389083423687041,
+            191.86021728955066
+          ],
+          [
+            -6.847620307214107e-05,
+            0.0005169986561605176,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "decision": {
+        "robot_id": "1",
+        "action": "FORWARD",
+        "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+        "candidate_accepted": true,
+        "physical_motion_authorized": false,
+        "uncertainty_bound_certified": false,
+        "current_clearance_cm": null,
+        "predicted_pose": {
+          "x_cm": 71.62071155577223,
+          "y_cm": 30.29762572000311,
+          "robot_heading_deg": 90.3590860519868
+        },
+        "predicted_displacement_cm": 1.327446983982951,
+        "predicted_rotation_deg": -0.06806890357313478,
+        "predicted_clearance_cm": null,
+        "minimum_sampled_margin_cm": 5.401709231595451,
+        "interpolation_allowance_cm": 0.06726394309122423,
+        "candidate_continuous_margin_cm": 5.334445288504226,
+        "interpolated_states": 21,
+        "phase": "GEOMETRIC_TRANSIT",
+        "additional_margin_per_robot_cm": 3.0,
+        "conservative_margin_cm": 2.3344452885042264,
+        "dominant_constraint": "1:BOUNDARY",
+        "conservative_pass": true
+      },
+      "result": "PASS",
+      "execution": {
+        "command_id": "6c62b5d7cda24d6588ffd81240a7a680",
+        "response": {
+          "command_id": "6c62b5d7cda24d6588ffd81240a7a680",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": false,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 1879571529031,
+            "pwm_first_on_ns": 1879295203773,
+            "pwm_all_on_ns": 1879295223995,
+            "stop_completed_ns": 1879374854042
+          },
+          "physical_move_attempts": 1
+        },
+        "stop_ns": 25488542582822
+      },
+      "visual_cutoff_ns": 25489042582822,
+      "after": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11638,
+        "timestamp_monotonic_ns": 25489308695157,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25489148279000,
+        "sensor_age_ms": 160.40799,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.942167844828635,
+            "y_cm": 32.55275715922762,
+            "robot_heading_deg": 91.54629661330785,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.865736566854713,
+              10.402692334775141,
+              9.875405841244811,
+              10.454376890101406
+            ],
+            "observed_marker_size_cm": 10.149552908244019,
+            "marker_size_max_error_percent": 4.543768901014067,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.55931200479921,
+            "y_cm": 30.63690156257133,
+            "robot_heading_deg": 90.60093321674131,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.718307358978985,
+              10.319539830038858,
+              10.907544281429644,
+              10.343933903182466
+            ],
+            "observed_marker_size_cm": 10.572331343407487,
+            "marker_size_max_error_percent": 3.8813741088537412,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.649352466226915,
+            "size_max_error_percent": 7.928844842358163
+          },
+          "11": {
+            "mean_size_cm": 10.696710791442642,
+            "size_max_error_percent": 8.192529827924954
+          },
+          "12": {
+            "mean_size_cm": 10.724857189364018,
+            "size_max_error_percent": 10.898048754696577
+          },
+          "13": {
+            "mean_size_cm": 10.702458743727734,
+            "size_max_error_percent": 8.898203237738556
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07457415360953609,
+            0.025688087803143758,
+            -115.22289292673346
+          ],
+          [
+            0.004934994852578113,
+            -0.08388752689106788,
+            191.844925360145
+          ],
+          [
+            -6.843105732520346e-05,
+            0.0005169910726768338,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "motion_metrics": {
+        "robot_id": "1",
+        "longitudinal_cm": 1.6667008725224155,
+        "lateral_cm": 0.02353721641322592,
+        "rotation_deg": 0.17377826118138273
+      },
+      "estimated_clearance_cm": null
+    },
+    {
+      "index": 3,
+      "robot_id": "0",
+      "before": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11669,
+        "timestamp_monotonic_ns": 25492411019310,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25492248724000,
+        "sensor_age_ms": 162.286921,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.951458047422868,
+            "y_cm": 32.54748208493877,
+            "robot_heading_deg": 91.60494878088787,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.85686119758551,
+              10.421028733919446,
+              9.870604376445637,
+              10.448283595730198
+            ],
+            "observed_marker_size_cm": 10.149194475920197,
+            "marker_size_max_error_percent": 4.482835957301967,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.54505265413688,
+            "y_cm": 30.641476300421683,
+            "robot_heading_deg": 90.52211851057535,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.74067032060881,
+              10.32378584989565,
+              10.897440702989492,
+              10.343322838011666
+            ],
+            "observed_marker_size_cm": 10.576304927876404,
+            "marker_size_max_error_percent": 3.7851495522808865,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.649239395789078,
+            "size_max_error_percent": 7.9687584772416775
+          },
+          "11": {
+            "mean_size_cm": 10.701539954907338,
+            "size_max_error_percent": 8.099036700920559
+          },
+          "12": {
+            "mean_size_cm": 10.7142990214399,
+            "size_max_error_percent": 10.866999006066935
+          },
+          "13": {
+            "mean_size_cm": 10.713072095115752,
+            "size_max_error_percent": 9.157579714114995
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07456861346794477,
+            0.02568413587249159,
+            -115.20461640520573
+          ],
+          [
+            0.004936687812464459,
+            -0.0838954907376183,
+            191.84610255687056
+          ],
+          [
+            -6.841967148789256e-05,
+            0.0005169207807298216,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "decision": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+        "candidate_accepted": true,
+        "physical_motion_authorized": false,
+        "uncertainty_bound_certified": false,
+        "current_clearance_cm": null,
+        "predicted_pose": {
+          "x_cm": 21.962902017220408,
+          "y_cm": 33.97240124068113,
+          "robot_heading_deg": 91.16990824989037
+        },
+        "predicted_displacement_cm": 1.42496511004524,
+        "predicted_rotation_deg": -0.4350405309974974,
+        "predicted_clearance_cm": null,
+        "minimum_sampled_margin_cm": 6.112016105060572,
+        "interpolation_allowance_cm": 0.07422816240808765,
+        "candidate_continuous_margin_cm": 6.037787942652485,
+        "interpolated_states": 21,
+        "phase": "GEOMETRIC_TRANSIT",
+        "additional_margin_per_robot_cm": 3.0,
+        "conservative_margin_cm": 3.0377879426524848,
+        "dominant_constraint": "0:BOUNDARY",
+        "conservative_pass": true
+      },
+      "result": "PASS",
+      "execution": {
+        "movement": {
+          "sequence": 2,
+          "command": 5,
+          "ack_received": true,
+          "done_received": true,
+          "ack_latency_s": 0.07218034299876308,
+          "ack_to_done_s": 0.5060655110028165,
+          "final_state": {
+            "left_target": 0,
+            "right_target": 0,
+            "left_speed": 0,
+            "right_speed": 0,
+            "timer_period": [
+              0,
+              50
+            ],
+            "button_center": 0
+          }
+        },
+        "done_event": {
+          "event_id": 101,
+          "args": [
+            2
+          ],
+          "received_ns": 25492996552083
+        },
+        "stop_ns": 25494903859432
+      },
+      "visual_cutoff_ns": 25494903859432,
+      "after": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11697,
+        "timestamp_monotonic_ns": 25495209941084,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25495049127000,
+        "sensor_age_ms": 160.80551,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.93059947040213,
+            "y_cm": 34.01230239782864,
+            "robot_heading_deg": 91.86009645870706,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.88802274497174,
+              10.409952585025557,
+              9.861838908614068,
+              10.470773409378422
+            ],
+            "observed_marker_size_cm": 10.157646911997448,
+            "marker_size_max_error_percent": 4.707734093784222,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.54621070157005,
+            "y_cm": 30.645103901086486,
+            "robot_heading_deg": 90.55977715835552,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.738492556148046,
+              10.327884197601088,
+              10.902708795530014,
+              10.343321328166834
+            ],
+            "observed_marker_size_cm": 10.578101719361495,
+            "marker_size_max_error_percent": 3.8353218621905993,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.651106277480453,
+            "size_max_error_percent": 8.066218525333424
+          },
+          "11": {
+            "mean_size_cm": 10.706178566203988,
+            "size_max_error_percent": 8.063097751914716
+          },
+          "12": {
+            "mean_size_cm": 10.720913768834494,
+            "size_max_error_percent": 11.01158357075449
+          },
+          "13": {
+            "mean_size_cm": 10.708617002674497,
+            "size_max_error_percent": 9.023022069860854
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07454958384160941,
+            0.0256776157216828,
+            -115.18032366223126
+          ],
+          [
+            0.004925668515919408,
+            -0.0838773103495544,
+            191.82643424989422
+          ],
+          [
+            -6.85152352086757e-05,
+            0.0005168320294308676,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "motion_metrics": {
+        "robot_id": "0",
+        "longitudinal_cm": 1.464829869922685,
+        "lateral_cm": -0.020176260119179095,
+        "rotation_deg": 0.25514767781919545
+      },
+      "estimated_clearance_cm": null
+    },
+    {
+      "index": 4,
+      "robot_id": "1",
+      "before": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11719,
+        "timestamp_monotonic_ns": 25497414775888,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25497249443000,
+        "sensor_age_ms": 165.323962,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.935820566081087,
+            "y_cm": 33.98591464110275,
+            "robot_heading_deg": 91.89208982557369,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.85973100049825,
+              10.427511155734631,
+              9.861702096085876,
+              10.482718045272582
+            ],
+            "observed_marker_size_cm": 10.157915574397835,
+            "marker_size_max_error_percent": 4.827180452725832,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.54932050048023,
+            "y_cm": 30.63689345435672,
+            "robot_heading_deg": 90.51137000714171,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.73466503697136,
+              10.319391604463556,
+              10.9160087967508,
+              10.342445080317665
+            ],
+            "observed_marker_size_cm": 10.578127629625847,
+            "marker_size_max_error_percent": 3.9619885404838184,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.645863156812432,
+            "size_max_error_percent": 7.918920030224141
+          },
+          "11": {
+            "mean_size_cm": 10.701540411255923,
+            "size_max_error_percent": 8.118440667258886
+          },
+          "12": {
+            "mean_size_cm": 10.720571487093075,
+            "size_max_error_percent": 11.039834265333814
+          },
+          "13": {
+            "mean_size_cm": 10.702223986417799,
+            "size_max_error_percent": 9.028500573321828
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07454750900348094,
+            0.0256788494112638,
+            -115.17088576092516
+          ],
+          [
+            0.004930670655547942,
+            -0.08387941528483174,
+            191.81282427599814
+          ],
+          [
+            -6.85150738879024e-05,
+            0.0005169255298334176,
+            0.9999999999999999
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "decision": {
+        "robot_id": "1",
+        "action": "FORWARD",
+        "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+        "candidate_accepted": true,
+        "physical_motion_authorized": false,
+        "uncertainty_bound_certified": false,
+        "current_clearance_cm": null,
+        "predicted_pose": {
+          "x_cm": 71.57280712543736,
+          "y_cm": 31.96413264671564,
+          "robot_heading_deg": 90.44330110356856
+        },
+        "predicted_displacement_cm": 1.3274469839829521,
+        "predicted_rotation_deg": -0.06806890357313478,
+        "predicted_clearance_cm": null,
+        "minimum_sampled_margin_cm": 6.069168040665481,
+        "interpolation_allowance_cm": 0.06726394309122428,
+        "candidate_continuous_margin_cm": 6.001904097574257,
+        "interpolated_states": 21,
+        "phase": "GEOMETRIC_TRANSIT",
+        "additional_margin_per_robot_cm": 3.0,
+        "conservative_margin_cm": 3.001904097574257,
+        "dominant_constraint": "0:BOUNDARY",
+        "conservative_pass": true
+      },
+      "result": "PASS",
+      "execution": {
+        "command_id": "097c010b0a6647ccbe89587a47b41fb6",
+        "response": {
+          "command_id": "097c010b0a6647ccbe89587a47b41fb6",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": false,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 1888578484050,
+            "pwm_first_on_ns": 1888290462287,
+            "pwm_all_on_ns": 1888290480509,
+            "stop_completed_ns": 1888372769182
+          },
+          "physical_move_attempts": 2
+        },
+        "stop_ns": 25497553432060
+      },
+      "visual_cutoff_ns": 25498053432060,
+      "after": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11729,
+        "timestamp_monotonic_ns": 25498413722123,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25498249582000,
+        "sensor_age_ms": 164.130345,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.943451389528636,
+            "y_cm": 33.98799658167346,
+            "robot_heading_deg": 92.02314316516615,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.864823914572392,
+              10.444611520324163,
+              9.86917127357077,
+              10.467591851008168
+            ],
+            "observed_marker_size_cm": 10.161549639868873,
+            "marker_size_max_error_percent": 4.675918510081667,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.51712214692712,
+            "y_cm": 32.33275616934831,
+            "robot_heading_deg": 90.57795056254183,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.737474625164023,
+              10.313048085970062,
+              10.874647709614147,
+              10.352236894700903
+            ],
+            "observed_marker_size_cm": 10.569351828862283,
+            "marker_size_max_error_percent": 3.568073424896623,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.645836314185116,
+            "size_max_error_percent": 7.867224768547554
+          },
+          "11": {
+            "mean_size_cm": 10.705141678989783,
+            "size_max_error_percent": 8.090043232591192
+          },
+          "12": {
+            "mean_size_cm": 10.715769281519893,
+            "size_max_error_percent": 10.769534336674557
+          },
+          "13": {
+            "mean_size_cm": 10.690769720290904,
+            "size_max_error_percent": 8.863305776984998
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.0745281585071281,
+            0.025669035184502403,
+            -115.13895190591357
+          ],
+          [
+            0.004931511441304361,
+            -0.08386658967884505,
+            191.77824543991503
+          ],
+          [
+            -6.852304235523077e-05,
+            0.0005166515940013078,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "motion_metrics": {
+        "robot_id": "1",
+        "longitudinal_cm": 1.6960825409690747,
+        "lateral_cm": 0.017061544187340152,
+        "rotation_deg": 0.06658055540012242
+      },
+      "estimated_clearance_cm": null
+    },
+    {
+      "index": 5,
+      "robot_id": "0",
+      "before": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11764,
+        "timestamp_monotonic_ns": 25501910365932,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25501750068000,
+        "sensor_age_ms": 160.288766,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.94435403080614,
+            "y_cm": 33.98587431839883,
+            "robot_heading_deg": 91.78251600549993,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.862165445733694,
+              10.421653467543166,
+              9.880769836038702,
+              10.4706202297698
+            ],
+            "observed_marker_size_cm": 10.15880224477134,
+            "marker_size_max_error_percent": 4.706202297698003,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.54360743308139,
+            "y_cm": 32.32917168781434,
+            "robot_heading_deg": 90.57620163813158,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.716646714980048,
+              10.321712837112017,
+              10.901636530469487,
+              10.349853363052363
+            ],
+            "observed_marker_size_cm": 10.572462361403478,
+            "marker_size_max_error_percent": 3.825109813995109,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.64915258483066,
+            "size_max_error_percent": 7.90551894870235
+          },
+          "11": {
+            "mean_size_cm": 10.707275694568034,
+            "size_max_error_percent": 8.076369254822602
+          },
+          "12": {
+            "mean_size_cm": 10.713591303944774,
+            "size_max_error_percent": 10.92461579437276
+          },
+          "13": {
+            "mean_size_cm": 10.713511386065338,
+            "size_max_error_percent": 9.13247941327091
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07454803221887633,
+            0.025677600621652155,
+            -115.16953971711749
+          ],
+          [
+            0.004924139418374103,
+            -0.0838802475816187,
+            191.82891882155369
+          ],
+          [
+            -6.85455720730541e-05,
+            0.0005168690959163634,
+            0.9999999999999999
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "decision": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+        "candidate_accepted": true,
+        "physical_motion_authorized": false,
+        "uncertainty_bound_certified": false,
+        "current_clearance_cm": null,
+        "predicted_pose": {
+          "x_cm": 21.951381939146138,
+          "y_cm": 35.410822097565,
+          "robot_heading_deg": 91.34747547450243
+        },
+        "predicted_displacement_cm": 1.424965110045242,
+        "predicted_rotation_deg": -0.4350405309974974,
+        "predicted_clearance_cm": null,
+        "minimum_sampled_margin_cm": 6.0880683386496095,
+        "interpolation_allowance_cm": 0.07422816240808774,
+        "candidate_continuous_margin_cm": 6.013840176241522,
+        "interpolated_states": 21,
+        "phase": "GEOMETRIC_TRANSIT",
+        "additional_margin_per_robot_cm": 3.0,
+        "conservative_margin_cm": 3.013840176241522,
+        "dominant_constraint": "0:BOUNDARY",
+        "conservative_pass": true
+      },
+      "result": "PASS",
+      "execution": {
+        "movement": {
+          "sequence": 3,
+          "command": 5,
+          "ack_received": true,
+          "done_received": true,
+          "ack_latency_s": 0.04988112099817954,
+          "ack_to_done_s": 0.5029331969999475,
+          "final_state": {
+            "left_target": 0,
+            "right_target": 0,
+            "left_speed": 0,
+            "right_speed": 0,
+            "timer_period": [
+              0,
+              50
+            ],
+            "button_center": 0
+          }
+        },
+        "done_event": {
+          "event_id": 101,
+          "args": [
+            3
+          ],
+          "received_ns": 25502472960742
+        },
+        "stop_ns": 25504425543434
+      },
+      "visual_cutoff_ns": 25504425543434,
+      "after": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11792,
+        "timestamp_monotonic_ns": 25504715536526,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25504550469000,
+        "sensor_age_ms": 165.058803,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.950648718908404,
+            "y_cm": 35.437964357200585,
+            "robot_heading_deg": 91.87292736982863,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.856411061741397,
+              10.432889957686603,
+              9.852410940554288,
+              10.473544217108492
+            ],
+            "observed_marker_size_cm": 10.153814044272695,
+            "marker_size_max_error_percent": 4.735442171084925,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.52544928136481,
+            "y_cm": 32.338045716968146,
+            "robot_heading_deg": 90.56928022705932,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.74283365636578,
+              10.312051866554958,
+              10.901767687588295,
+              10.341132221068612
+            ],
+            "observed_marker_size_cm": 10.574446357894411,
+            "marker_size_max_error_percent": 3.8263589294123435,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.641005833894546,
+            "size_max_error_percent": 7.813843024496703
+          },
+          "11": {
+            "mean_size_cm": 10.70191832433718,
+            "size_max_error_percent": 8.153907932700811
+          },
+          "12": {
+            "mean_size_cm": 10.727641318977923,
+            "size_max_error_percent": 10.88980046440029
+          },
+          "13": {
+            "mean_size_cm": 10.69949708497887,
+            "size_max_error_percent": 8.665730516885084
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07454459337844599,
+            0.025689192128965564,
+            -115.18243105019678
+          ],
+          [
+            0.004929707635024,
+            -0.08387391608974708,
+            191.81834183875728
+          ],
+          [
+            -6.851559103610537e-05,
+            0.0005168588359038772,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "motion_metrics": {
+        "robot_id": "0",
+        "longitudinal_cm": 1.4511915698457758,
+        "lateral_cm": -0.051459998971480195,
+        "rotation_deg": 0.0904113643287019
+      },
+      "estimated_clearance_cm": null
+    },
+    {
+      "index": 6,
+      "robot_id": "1",
+      "before": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11814,
+        "timestamp_monotonic_ns": 25506911581386,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25506750805000,
+        "sensor_age_ms": 160.767534,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.9444173470101,
+            "y_cm": 35.43795845936521,
+            "robot_heading_deg": 91.78856546519773,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.866434390059098,
+              10.42620308675521,
+              9.869962814785133,
+              10.482537598145152
+            ],
+            "observed_marker_size_cm": 10.161284472436147,
+            "marker_size_max_error_percent": 4.8253759814515185,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.531784229544,
+            "y_cm": 32.34723580179502,
+            "robot_heading_deg": 90.5939635938116,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.729084747246045,
+              10.32100521829297,
+              10.917231872490651,
+              10.333676980722686
+            ],
+            "observed_marker_size_cm": 10.575249704688089,
+            "marker_size_max_error_percent": 3.9736368808633404,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.652175700306977,
+            "size_max_error_percent": 7.875032204190102
+          },
+          "11": {
+            "mean_size_cm": 10.704804024344638,
+            "size_max_error_percent": 8.09003952936449
+          },
+          "12": {
+            "mean_size_cm": 10.717841838800643,
+            "size_max_error_percent": 10.546684072419787
+          },
+          "13": {
+            "mean_size_cm": 10.702682386748934,
+            "size_max_error_percent": 8.898690294069599
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07453413644922059,
+            0.02567871917599515,
+            -115.16176360540292
+          ],
+          [
+            0.004931138006870703,
+            -0.08388219237981134,
+            191.82895892330558
+          ],
+          [
+            -6.847382554626922e-05,
+            0.0005166588053629229,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "decision": {
+        "robot_id": "1",
+        "action": "FORWARD",
+        "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+        "candidate_accepted": true,
+        "physical_motion_authorized": false,
+        "uncertainty_bound_certified": false,
+        "current_clearance_cm": null,
+        "predicted_pose": {
+          "x_cm": 71.55335757561036,
+          "y_cm": 33.67450747181022,
+          "robot_heading_deg": 90.52589469023845
+        },
+        "predicted_displacement_cm": 1.3274469839829528,
+        "predicted_rotation_deg": -0.06806890357313478,
+        "predicted_clearance_cm": null,
+        "minimum_sampled_margin_cm": 6.087558771150761,
+        "interpolation_allowance_cm": 0.06726394309122433,
+        "candidate_continuous_margin_cm": 6.020294828059536,
+        "interpolated_states": 21,
+        "phase": "GEOMETRIC_TRANSIT",
+        "additional_margin_per_robot_cm": 3.0,
+        "conservative_margin_cm": 3.0202948280595363,
+        "dominant_constraint": "0:BOUNDARY",
+        "conservative_pass": true
+      },
+      "result": "PASS",
+      "execution": {
+        "command_id": "a94b60199af14c4e896a3b4ed2bc6d6b",
+        "response": {
+          "command_id": "a94b60199af14c4e896a3b4ed2bc6d6b",
+          "software_stopped": true,
+          "disarmed": true,
+          "simulated": false,
+          "activation": {
+            "available": true,
+            "activation_valid": true,
+            "authorization_expired": false,
+            "authorization_deadline_ns": 1898066199589,
+            "pwm_first_on_ns": 1897793132342,
+            "pwm_all_on_ns": 1897793157935,
+            "stop_completed_ns": 1897875082648
+          },
+          "physical_move_attempts": 3
+        },
+        "stop_ns": 25507046838542
+      },
+      "visual_cutoff_ns": 25507546838542,
+      "after": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11823,
+        "timestamp_monotonic_ns": 25507814773037,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25507650935000,
+        "sensor_age_ms": 163.829778,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.941174068907447,
+            "y_cm": 35.43008219781858,
+            "robot_heading_deg": 91.86528459394253,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.853741689192315,
+              10.431603225366436,
+              9.867640409742148,
+              10.490273486845075
+            ],
+            "observed_marker_size_cm": 10.160814702786492,
+            "marker_size_max_error_percent": 4.902734868450742,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.5179006616783,
+            "y_cm": 34.03507044861741,
+            "robot_heading_deg": 90.40834936180553,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.728127607709437,
+              10.310666992527809,
+              10.878060896641541,
+              10.32680556116077
+            ],
+            "observed_marker_size_cm": 10.56091526450989,
+            "marker_size_max_error_percent": 3.6005799680146833,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.64610518780567,
+            "size_max_error_percent": 7.913357874913318
+          },
+          "11": {
+            "mean_size_cm": 10.703247534424346,
+            "size_max_error_percent": 8.049948424988829
+          },
+          "12": {
+            "mean_size_cm": 10.711846111824864,
+            "size_max_error_percent": 10.817339735679333
+          },
+          "13": {
+            "mean_size_cm": 10.703138769902333,
+            "size_max_error_percent": 8.940109566728772
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07454783195863082,
+            0.025675069946566004,
+            -115.17669824409484
+          ],
+          [
+            0.004926771811192979,
+            -0.08387769094159118,
+            191.83010622569952
+          ],
+          [
+            -6.85314060672774e-05,
+            0.0005168783458151187,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "motion_metrics": {
+        "robot_id": "1",
+        "longitudinal_cm": 1.6878878776249417,
+        "lateral_cm": -0.0036140057425290573,
+        "rotation_deg": -0.18561423200605986
+      },
+      "estimated_clearance_cm": null
+    },
+    {
+      "index": 7,
+      "robot_id": "0",
+      "before": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11855,
+        "timestamp_monotonic_ns": 25511012730494,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25510851392000,
+        "sensor_age_ms": 161.329346,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.94696563262811,
+            "y_cm": 35.41759803143015,
+            "robot_heading_deg": 91.82097651758079,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.852684682309159,
+              10.435636974258207,
+              9.866927777543541,
+              10.489024619888264
+            ],
+            "observed_marker_size_cm": 10.161068513499792,
+            "marker_size_max_error_percent": 4.890246198882631,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.52417489026098,
+            "y_cm": 34.0326980548292,
+            "robot_heading_deg": 90.45364669919536,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.72700420177437,
+              10.324203898664916,
+              10.901591327139368,
+              10.330550160560461
+            ],
+            "observed_marker_size_cm": 10.57083739703478,
+            "marker_size_max_error_percent": 3.824679306089207,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.650271556376826,
+            "size_max_error_percent": 7.941768835083862
+          },
+          "11": {
+            "mean_size_cm": 10.701779281515844,
+            "size_max_error_percent": 7.902132379658711
+          },
+          "12": {
+            "mean_size_cm": 10.722390518361728,
+            "size_max_error_percent": 10.974233658981692
+          },
+          "13": {
+            "mean_size_cm": 10.70169776107775,
+            "size_max_error_percent": 8.922128676520803
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07455024518336645,
+            0.025687573401951318,
+            -115.1851567687565
+          ],
+          [
+            0.004923240893341273,
+            -0.08388902743757343,
+            191.84932947890252
+          ],
+          [
+            -6.851221163110967e-05,
+            0.0005169379864212692,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "decision": {
+        "robot_id": "0",
+        "action": "FORWARD",
+        "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+        "candidate_accepted": true,
+        "physical_motion_authorized": false,
+        "uncertainty_bound_certified": false,
+        "current_clearance_cm": null,
+        "predicted_pose": {
+          "x_cm": 21.953037025351332,
+          "y_cm": 36.84255020713172,
+          "robot_heading_deg": 91.38593598658329
+        },
+        "predicted_displacement_cm": 1.424965110045238,
+        "predicted_rotation_deg": -0.4350405309974974,
+        "predicted_clearance_cm": null,
+        "minimum_sampled_margin_cm": 6.087038807869867,
+        "interpolation_allowance_cm": 0.07422816240808754,
+        "candidate_continuous_margin_cm": 6.012810645461779,
+        "interpolated_states": 21,
+        "phase": "GEOMETRIC_TRANSIT",
+        "additional_margin_per_robot_cm": 3.0,
+        "conservative_margin_cm": 3.012810645461779,
+        "dominant_constraint": "0:BOUNDARY",
+        "conservative_pass": true
+      },
+      "result": "PASS",
+      "execution": {
+        "movement": {
+          "sequence": 4,
+          "command": 5,
+          "ack_received": true,
+          "done_received": true,
+          "ack_latency_s": 0.071678010001051,
+          "ack_to_done_s": 0.5039572679997946,
+          "final_state": {
+            "left_target": 0,
+            "right_target": 0,
+            "left_speed": 0,
+            "right_speed": 0,
+            "timer_period": [
+              0,
+              50
+            ],
+            "button_center": 0
+          }
+        },
+        "done_event": {
+          "event_id": 101,
+          "args": [
+            4
+          ],
+          "received_ns": 25511593950656
+        },
+        "stop_ns": 25513479449292
+      },
+      "visual_cutoff_ns": 25513479449292,
+      "after": {
+        "version": "V421.0.2-experimental",
+        "model": "GROUND_RAW_DYNAMIC",
+        "session": "20261210_151253_476410",
+        "frame_id": 11883,
+        "timestamp_monotonic_ns": 25513816636544,
+        "geometry_experimental": true,
+        "physical_position_validated": false,
+        "orientation_validated": false,
+        "navigation_authorized": false,
+        "physical_commands_sent": 0,
+        "sensor_timestamp_ns": 25513651775000,
+        "sensor_age_ms": 164.853173,
+        "localization_valid": true,
+        "fixed_references": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "robots": {
+          "0": {
+            "x_cm": 21.972757454242213,
+            "y_cm": 36.87694237423682,
+            "robot_heading_deg": 91.8647145856263,
+            "marker_height_cm": 5.0,
+            "marker_size_cm": 10.0,
+            "marker_sides_cm": [
+              9.868637958753938,
+              10.442897702980787,
+              9.874434095998001,
+              10.482146848792631
+            ],
+            "observed_marker_size_cm": 10.16702915163134,
+            "marker_size_max_error_percent": 4.821468487926306,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          },
+          "1": {
+            "x_cm": 71.52136344325176,
+            "y_cm": 34.0312251287031,
+            "robot_heading_deg": 90.40434996899391,
+            "marker_height_cm": 19.45,
+            "marker_size_cm": 10.5,
+            "marker_sides_cm": [
+              10.733623041704398,
+              10.318944423533104,
+              10.913029227181724,
+              10.336502862480629
+            ],
+            "observed_marker_size_cm": 10.575524888724964,
+            "marker_size_max_error_percent": 3.9336116874449933,
+            "inside_arena": true,
+            "position_reference": "marker_center"
+          }
+        },
+        "reference_metrics": {
+          "10": {
+            "mean_size_cm": 10.649404886436724,
+            "size_max_error_percent": 8.011673987111623
+          },
+          "11": {
+            "mean_size_cm": 10.704543698878918,
+            "size_max_error_percent": 8.039389525860162
+          },
+          "12": {
+            "mean_size_cm": 10.710532388981754,
+            "size_max_error_percent": 10.857421848244142
+          },
+          "13": {
+            "mean_size_cm": 10.70420772911771,
+            "size_max_error_percent": 8.948606839634587
+          }
+        },
+        "homography_image_to_ground": [
+          [
+            0.07454258613814797,
+            0.025674730101831883,
+            -115.17123184574977
+          ],
+          [
+            0.004923504398695599,
+            -0.0838679576684668,
+            191.812480828244
+          ],
+          [
+            -6.85698945279011e-05,
+            0.0005168117754921746,
+            1.0
+          ]
+        ],
+        "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+      },
+      "motion_metrics": {
+        "robot_id": "0",
+        "longitudinal_cm": 1.4577877859817783,
+        "lateral_cm": -0.07215192295662903,
+        "rotation_deg": 0.0437380680455135
+      },
+      "estimated_clearance_cm": null
+    }
+  ],
+  "mission_state": "FAULT",
+  "estimated_goals_reached": false,
+  "independent_physical_goal_validation": false,
+  "physical_motion_bound_certified": false,
+  "navigation_authorized": false,
+  "result": "FAIL",
+  "initial_observation": {
+    "version": "V421.0.2-experimental",
+    "model": "GROUND_RAW_DYNAMIC",
+    "session": "20261210_151253_476410",
+    "frame_id": 11397,
+    "timestamp_monotonic_ns": 25465205037292,
+    "geometry_experimental": true,
+    "physical_position_validated": false,
+    "orientation_validated": false,
+    "navigation_authorized": false,
+    "physical_commands_sent": 0,
+    "sensor_timestamp_ns": 25465044798000,
+    "sensor_age_ms": 160.230829,
+    "localization_valid": true,
+    "fixed_references": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "robots": {
+      "0": {
+        "x_cm": 21.94812253760123,
+        "y_cm": 31.17130978292707,
+        "robot_heading_deg": 91.63504048941525,
+        "marker_height_cm": 5.0,
+        "marker_size_cm": 10.0,
+        "marker_sides_cm": [
+          9.865116973772144,
+          10.41393213197174,
+          9.874661973647875,
+          10.435100131741583
+        ],
+        "observed_marker_size_cm": 10.147202802783335,
+        "marker_size_max_error_percent": 4.351001317415837,
+        "inside_arena": true,
+        "position_reference": "marker_center"
+      },
+      "1": {
+        "x_cm": 71.59936045198107,
+        "y_cm": 28.979074283625497,
+        "robot_heading_deg": 90.44695647856155,
+        "marker_height_cm": 19.45,
+        "marker_size_cm": 10.5,
+        "marker_sides_cm": [
+          10.74120911997667,
+          10.330167729164401,
+          10.906089947733141,
+          10.35011876676226
+        ],
+        "observed_marker_size_cm": 10.581896390909117,
+        "marker_size_max_error_percent": 3.867523311744203,
+        "inside_arena": true,
+        "position_reference": "marker_center"
+      }
+    },
+    "reference_metrics": {
+      "10": {
+        "mean_size_cm": 10.645485630732914,
+        "size_max_error_percent": 7.881376972932763
+      },
+      "11": {
+        "mean_size_cm": 10.703272209575836,
+        "size_max_error_percent": 8.135412348880688
+      },
+      "12": {
+        "mean_size_cm": 10.717868633064493,
+        "size_max_error_percent": 10.599717254100893
+      },
+      "13": {
+        "mean_size_cm": 10.702386180350944,
+        "size_max_error_percent": 8.953282866722256
+      }
+    },
+    "homography_image_to_ground": [
+      [
+        0.07454904144117439,
+        0.02567773756409593,
+        -115.20134674994083
+      ],
+      [
+        0.00493796311358552,
+        -0.08388910416421896,
+        191.84551960954678
+      ],
+      [
+        -6.856763436409299e-05,
+        0.0005168562996424515,
+        1.0
+      ]
+    ],
+    "reason": "EXPERIMENTAL_ESTIMATE_AVAILABLE"
+  },
+  "initial_safety": {
+    "constraints_cm": {
+      "0:BOUNDARY": 3.105822316208396,
+      "0:ROBOT_SEPARATION": 6.340743557857664,
+      "0:OBJECT:cup": 23.1704740773782,
+      "0:OBJECT:coca_cola": 45.53382259851777,
+      "1:BOUNDARY": 2.4076297791502164,
+      "1:ROBOT_SEPARATION": 6.340743557857664,
+      "1:OBJECT:cup": 31.586388667781762,
+      "1:OBJECT:coca_cola": 22.791100092430288
+    },
+    "dominant_constraint": "1:BOUNDARY",
+    "minimum_margin_cm": 2.4076297791502164,
+    "conservative_pass": true,
+    "physical_motion_authorized": false
+  },
+  "initial_decisions": {
+    "0": {
+      "robot_id": "0",
+      "action": "FORWARD",
+      "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+      "candidate_accepted": true,
+      "physical_motion_authorized": false,
+      "uncertainty_bound_certified": false,
+      "current_clearance_cm": null,
+      "predicted_pose": {
+        "x_cm": 21.95881813918153,
+        "y_cm": 32.59623475251427,
+        "robot_heading_deg": 91.19999995841775
+      },
+      "predicted_displacement_cm": 1.4249651100452403,
+      "predicted_rotation_deg": -0.4350405309974974,
+      "predicted_clearance_cm": null,
+      "minimum_sampled_margin_cm": 5.407629779150216,
+      "interpolation_allowance_cm": 0.07422816240808765,
+      "candidate_continuous_margin_cm": 5.333401616742129,
+      "interpolated_states": 21,
+      "phase": "GEOMETRIC_TRANSIT",
+      "additional_margin_per_robot_cm": 3.0,
+      "conservative_margin_cm": 2.3334016167421288,
+      "dominant_constraint": "1:BOUNDARY",
+      "conservative_pass": true
+    },
+    "1": {
+      "robot_id": "1",
+      "action": "FORWARD",
+      "reason": "EXPERIMENTAL_CANDIDATE_ACCEPTED",
+      "candidate_accepted": true,
+      "physical_motion_authorized": false,
+      "uncertainty_bound_certified": false,
+      "current_clearance_cm": null,
+      "predicted_pose": {
+        "x_cm": 71.62433918145217,
+        "y_cm": 30.306286232923515,
+        "robot_heading_deg": 90.3788875749884
+      },
+      "predicted_displacement_cm": 1.327446983982952,
+      "predicted_rotation_deg": -0.06806890357313478,
+      "predicted_clearance_cm": null,
+      "minimum_sampled_margin_cm": 5.407629779150216,
+      "interpolation_allowance_cm": 0.06726394309122427,
+      "candidate_continuous_margin_cm": 5.340365836058992,
+      "interpolated_states": 21,
+      "phase": "GEOMETRIC_TRANSIT",
+      "additional_margin_per_robot_cm": 3.0,
+      "conservative_margin_cm": 2.340365836058992,
+      "dominant_constraint": "1:BOUNDARY",
+      "conservative_pass": true
+    }
+  },
+  "error": "ROBOT_MARKER_GEOMETRY_INVALID"
+}

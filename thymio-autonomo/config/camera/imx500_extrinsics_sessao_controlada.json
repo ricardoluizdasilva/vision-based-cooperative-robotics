@@ -1,0 +1,141 @@
+{
+    "camera": "IMX500",
+    "model": "rigid_3d_no_scale",
+    "status": "experimental",
+    "reference_frame": "arena",
+    "units": "meters",
+    "marker_size_m": 0.04,
+    "marker_center_height_m": 0.073,
+    "rotation_camera_to_arena": [
+        [
+            0.9999602137778112,
+            0.004285312489740503,
+            0.007823487604581016
+        ],
+        [
+            -0.007815609367706264,
+            -0.0018520992508108476,
+            0.9999677424690143
+        ],
+        [
+            0.004299664131671243,
+            -0.9999891028532415,
+            -0.0018185332343399027
+        ]
+    ],
+    "translation_camera_to_arena_m": [
+        0.26097352398030144,
+        -0.6947928165970032,
+        0.3059301172413431
+    ],
+    "rms_xy_cm": 0.8569413513980462,
+    "rms_3d_cm": 0.86115633879305,
+    "point_results": {
+        "centro": {
+            "camera_xyz_m": [
+                -0.020675028391691035,
+                0.22941522211317383,
+                0.9908885472827779
+            ],
+            "expected_arena_xyz_m": [
+                0.25,
+                0.3,
+                0.073
+            ],
+            "estimated_arena_xyz_m": [
+                0.24903463835373002,
+                0.29580045525233256,
+                0.07462653566675573
+            ],
+            "error_xy_cm": 0.4309071732490672,
+            "error_3d_cm": 0.46058351545597764,
+            "leave_one_out_error_xy_cm": 0.5386339665613297,
+            "leave_one_out_error_3d_cm": 0.5757293943199681
+        },
+        "esquerda": {
+            "camera_xyz_m": [
+                -0.127957767863244,
+                0.2307095242691879,
+                0.9895066547695494
+            ],
+            "expected_arena_xyz_m": [
+                0.15,
+                0.3,
+                0.073
+            ],
+            "estimated_arena_xyz_m": [
+                0.14175090252733324,
+                0.29525469012309824,
+                0.07287348088555054
+            ],
+            "error_xy_cm": 0.9516594713519024,
+            "error_3d_cm": 0.9517435685503702,
+            "leave_one_out_error_xy_cm": 1.3337270708508338,
+            "leave_one_out_error_3d_cm": 1.3344253522905358
+        },
+        "direita": {
+            "camera_xyz_m": [
+                0.0854517144797789,
+                0.23161295871621557,
+                0.9972956212571744
+            ],
+            "expected_arena_xyz_m": [
+                0.35,
+                0.3,
+                0.073
+            ],
+            "estimated_arena_xyz_m": [
+                0.3552167024949624,
+                0.30137380695827554,
+                0.07287348088555054
+            ],
+            "error_xy_cm": 0.5394564901783411,
+            "error_3d_cm": 0.5396048328719318,
+            "leave_one_out_error_xy_cm": 0.6960822824833091,
+            "leave_one_out_error_3d_cm": 0.6973020638630533
+        },
+        "superior": {
+            "camera_xyz_m": [
+                -0.01557819332555496,
+                0.23153704240908693,
+                1.1082369060849857
+            ],
+            "expected_arena_xyz_m": [
+                0.25,
+                0.4,
+                0.073
+            ],
+            "estimated_arena_xyz_m": [
+                0.2550584367295758,
+                0.4131012639925513,
+                0.07231325128107163
+            ],
+            "error_xy_cm": 1.4043891923168679,
+            "error_3d_cm": 1.4060672962294236,
+            "leave_one_out_error_xy_cm": 1.87166735965471,
+            "leave_one_out_error_3d_cm": 1.8873384615961262
+        },
+        "inferior": {
+            "camera_xyz_m": [
+                -0.019988328458535053,
+                0.23191574728218908,
+                0.8895646054432162
+            ],
+            "expected_arena_xyz_m": [
+                0.25,
+                0.2,
+                0.073
+            ],
+            "estimated_arena_xyz_m": [
+                0.2489393198943985,
+                0.1944697836737419,
+                0.07231325128107158
+            ],
+            "error_xy_cm": 0.5631015441430661,
+            "error_3d_cm": 0.5672738201660673,
+            "leave_one_out_error_xy_cm": 0.715014778528655,
+            "leave_one_out_error_3d_cm": 0.7470975756429741
+        }
+    },
+    "note": "Os resíduos de ajuste não constituem validação independente. Validar em posições adicionais antes da navegação."
+}

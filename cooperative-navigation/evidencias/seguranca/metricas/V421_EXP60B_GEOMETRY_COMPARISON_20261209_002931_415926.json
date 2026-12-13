@@ -1,0 +1,615 @@
+{
+  "version": "V421.0-experimental",
+  "experiment": "EXP60B_GEOMETRY_COMPARISON",
+  "historical_perception": true,
+  "nominal_ground_truth": true,
+  "physical_validation_completed": false,
+  "navigation_authorized": false,
+  "physical_commands_sent": 0,
+  "acquisitions": {
+    "V421_MISSION_20261209_000025_611188": {
+      "old_extrinsics_refit": {
+        "rotation_vector": [
+          2.3408766667287138,
+          0.03062581022403167,
+          -0.017825258925536807
+        ],
+        "translation_vector_cm": [
+          -49.48656406908372,
+          29.436466664380912,
+          103.28879789092528
+        ],
+        "camera_position_cm": [
+          51.27865465646699,
+          -52.24208535700715,
+          92.87230726633813
+        ],
+        "camera_height_error_cm": -12.127692733661874,
+        "reprojection_rms_px": 28.05867498036961,
+        "reprojection_max_px": 57.6330154218959
+      },
+      "new_extrinsics_candidate": {
+        "rotation_vector": [
+          2.354465307092701,
+          0.030649860901062833,
+          -0.01785538328839142
+        ],
+        "translation_vector_cm": [
+          -49.420810803009836,
+          30.184435713142754,
+          108.73767230320082
+        ],
+        "camera_position_cm": [
+          51.30236150948956,
+          -54.30803816216007,
+          97.95969973511069
+        ],
+        "camera_height_error_cm": -7.040300264889311,
+        "reprojection_rms_px": 24.128617754825015,
+        "reprojection_max_px": 39.908318795477385
+      },
+      "variants": {
+        "A_BASELINE": {
+          "reference_rms_cm": 1.0732316822827999,
+          "reference_max_error_cm": 1.5387210959023767,
+          "camera_xy_cm": [
+            57.36648318984127,
+            -54.40281619432243
+          ],
+          "camera_height_cm": 105.0,
+          "homography": [
+            [
+              0.08729113547867716,
+              0.033801094142164256,
+              -128.50628450783904
+            ],
+            [
+              0.0019070812511071422,
+              -0.09471525749646303,
+              224.91035193324205
+            ],
+            [
+              -7.686685536031693e-06,
+              0.0006331758225925298,
+              1.0
+            ]
+          ],
+          "robots": {
+            "0": {
+              "name": "Thymio",
+              "position_cm": [
+                27.945903213319692,
+                29.65765866622585
+              ],
+              "nominal_position_cm": [
+                28,
+                30
+              ],
+              "nominal_position_error_cm": 0.346589167660213,
+              "heading_deg": 92.06826975278636,
+              "nominal_heading_error_deg": 2.068269752786364,
+              "recovered_marker_size_cm": 9.88146371099674,
+              "measured_marker_size_cm": 10.0,
+              "marker_size_error_cm": -0.1185362890032593
+            },
+            "1": {
+              "name": "Keyestudio",
+              "position_cm": [
+                73.33365127690067,
+                28.985351020530437
+              ],
+              "nominal_position_cm": [
+                72,
+                30
+              ],
+              "nominal_position_error_cm": 1.6757500648716699,
+              "heading_deg": 93.0671539695445,
+              "nominal_heading_error_deg": 3.0671539695445063,
+              "recovered_marker_size_cm": 10.001781992062133,
+              "measured_marker_size_cm": 12.0,
+              "marker_size_error_cm": -1.9982180079378669
+            }
+          },
+          "objects": {
+            "bottle": {
+              "position_cm": [
+                73.75718502358062,
+                103.62814945970803
+              ],
+              "nominal_position_cm": [
+                75,
+                110
+              ],
+              "nominal_position_error_cm": 6.49192331851135
+            },
+            "cup": {
+              "position_cm": [
+                26.785127161389468,
+                108.74724389470413
+              ],
+              "nominal_position_cm": [
+                25,
+                110
+              ],
+              "nominal_position_error_cm": 2.180843149262804
+            }
+          }
+        },
+        "B_CORRECTED_GEOMETRY": {
+          "reference_rms_cm": 1.1422915902561601,
+          "reference_max_error_cm": 1.515009971335942,
+          "camera_xy_cm": [
+            57.36648318984127,
+            -54.40281619432243
+          ],
+          "camera_height_cm": 105.0,
+          "homography": [
+            [
+              0.09126266738339905,
+              0.03386801045348795,
+              -136.60211151717104
+            ],
+            [
+              0.0019338182835662962,
+              -0.09683868368269603,
+              227.39338136472432
+            ],
+            [
+              -7.780568251568166e-06,
+              0.0006326712262273917,
+              1.0
+            ]
+          ],
+          "robots": {
+            "0": {
+              "name": "Thymio",
+              "position_cm": [
+                26.91457085533617,
+                29.194592472820368
+              ],
+              "nominal_position_cm": [
+                28,
+                30
+              ],
+              "nominal_position_error_cm": 1.3516056055385628,
+              "heading_deg": 92.05821137654345,
+              "nominal_heading_error_deg": 2.058211376543454,
+              "recovered_marker_size_cm": 10.182583675743262,
+              "measured_marker_size_cm": 10.0,
+              "marker_size_error_cm": 0.1825836757432615
+            },
+            "1": {
+              "name": "Keyestudio",
+              "position_cm": [
+                74.3367967695042,
+                28.779203981751287
+              ],
+              "nominal_position_cm": [
+                72,
+                30
+              ],
+              "nominal_position_error_cm": 2.6364677240841004,
+              "heading_deg": 93.06601269870123,
+              "nominal_heading_error_deg": 3.066012698701229,
+              "recovered_marker_size_cm": 10.313349583165099,
+              "measured_marker_size_cm": 12.0,
+              "marker_size_error_cm": -1.686650416834901
+            }
+          },
+          "objects": {
+            "bottle": {
+              "position_cm": [
+                74.84226010683751,
+                104.24746531469377
+              ],
+              "nominal_position_cm": [
+                75,
+                110
+              ],
+              "nominal_position_error_cm": 5.7546969667868835
+            },
+            "cup": {
+              "position_cm": [
+                25.720793140137324,
+                109.44721101591489
+              ],
+              "nominal_position_cm": [
+                25,
+                110
+              ],
+              "nominal_position_error_cm": 0.9083602874382358
+            }
+          }
+        },
+        "C_CORRECTED_GEOMETRY_AND_POSE": {
+          "reference_rms_cm": 1.1422915902561601,
+          "reference_max_error_cm": 1.515009971335942,
+          "camera_xy_cm": [
+            51.30236150948956,
+            -54.30803816216007
+          ],
+          "camera_height_cm": 97.95969973511069,
+          "homography": [
+            [
+              0.09126266738339905,
+              0.03386801045348795,
+              -136.60211151717104
+            ],
+            [
+              0.0019338182835662962,
+              -0.09683868368269603,
+              227.39338136472432
+            ],
+            [
+              -7.780568251568166e-06,
+              0.0006326712262273917,
+              1.0
+            ]
+          ],
+          "robots": {
+            "0": {
+              "name": "Thymio",
+              "position_cm": [
+                26.71447757074045,
+                28.899025491330555
+              ],
+              "nominal_position_cm": [
+                28,
+                30
+              ],
+              "nominal_position_error_cm": 1.6925462430519596,
+              "heading_deg": 92.05821137654345,
+              "nominal_heading_error_deg": 2.058211376543454,
+              "recovered_marker_size_cm": 10.145992890581896,
+              "measured_marker_size_cm": 10.0,
+              "marker_size_error_cm": 0.1459928905818959
+            },
+            "1": {
+              "name": "Keyestudio",
+              "position_cm": [
+                72.81173637945561,
+                27.3919101612069
+              ],
+              "nominal_position_cm": [
+                72,
+                30
+              ],
+              "nominal_position_error_cm": 2.7314920019922284,
+              "heading_deg": 93.06601269870123,
+              "nominal_heading_error_deg": 3.066012698701229,
+              "recovered_marker_size_cm": 10.138946344477715,
+              "measured_marker_size_cm": 12.0,
+              "marker_size_error_cm": -1.8610536555222854
+            }
+          },
+          "objects": {
+            "bottle": {
+              "position_cm": [
+                74.84226010683751,
+                104.24746531469377
+              ],
+              "nominal_position_cm": [
+                75,
+                110
+              ],
+              "nominal_position_error_cm": 5.7546969667868835
+            },
+            "cup": {
+              "position_cm": [
+                25.720793140137324,
+                109.44721101591489
+              ],
+              "nominal_position_cm": [
+                25,
+                110
+              ],
+              "nominal_position_error_cm": 0.9083602874382358
+            }
+          }
+        }
+      }
+    },
+    "V421_MISSION_20261209_000935_898379": {
+      "old_extrinsics_refit": {
+        "rotation_vector": [
+          2.341815157422356,
+          0.03106917360135407,
+          -0.017975371753098292
+        ],
+        "translation_vector_cm": [
+          -49.467319377388044,
+          29.29529025620946,
+          103.33747774115281
+        ],
+        "camera_position_cm": [
+          51.27807436159695,
+          -52.26972720065132,
+          92.8563338260743
+        ],
+        "camera_height_error_cm": -12.143666173925695,
+        "reprojection_rms_px": 28.07296034795936,
+        "reprojection_max_px": 57.584004551658424
+      },
+      "new_extrinsics_candidate": {
+        "rotation_vector": [
+          2.3554021972955383,
+          0.03109289167396816,
+          -0.0180045109738647
+        ],
+        "translation_vector_cm": [
+          -49.400189040563895,
+          30.036585597601874,
+          108.7880385807981
+        ],
+        "camera_position_cm": [
+          51.301225300512,
+          -54.33795018215887,
+          97.94377949890468
+        ],
+        "camera_height_error_cm": -7.056220501095325,
+        "reprojection_rms_px": 24.110987722786888,
+        "reprojection_max_px": 39.783672370288556
+      },
+      "variants": {
+        "A_BASELINE": {
+          "reference_rms_cm": 1.0717906900794534,
+          "reference_max_error_cm": 1.537690111374252,
+          "camera_xy_cm": [
+            57.36648318984127,
+            -54.40281619432243
+          ],
+          "camera_height_cm": 105.0,
+          "homography": [
+            [
+              0.0870183013230134,
+              0.033687995151247326,
+              -128.03966950405655
+            ],
+            [
+              0.001934692310880777,
+              -0.09448308077242341,
+              223.90579678945946
+            ],
+            [
+              -7.669970316768732e-06,
+              0.0006306105646337422,
+              1.0
+            ]
+          ],
+          "robots": {
+            "0": {
+              "name": "Thymio",
+              "position_cm": [
+                27.93886469467702,
+                29.67235307859982
+              ],
+              "nominal_position_cm": [
+                28,
+                30
+              ],
+              "nominal_position_error_cm": 0.3333017111566491,
+              "heading_deg": 91.86562800340226,
+              "nominal_heading_error_deg": 1.8656280034022643,
+              "recovered_marker_size_cm": 9.87839679015544,
+              "measured_marker_size_cm": 10.0,
+              "marker_size_error_cm": -0.12160320984455986
+            },
+            "1": {
+              "name": "Keyestudio",
+              "position_cm": [
+                73.31639320318884,
+                28.990450628981357
+              ],
+              "nominal_position_cm": [
+                72,
+                30
+              ],
+              "nominal_position_error_cm": 1.6589397210043249,
+              "heading_deg": 92.993414439979,
+              "nominal_heading_error_deg": 2.9934144399790057,
+              "recovered_marker_size_cm": 10.016426072984391,
+              "measured_marker_size_cm": 12.0,
+              "marker_size_error_cm": -1.983573927015609
+            }
+          },
+          "objects": {
+            "cup": {
+              "position_cm": [
+                26.797306857780516,
+                108.73656817212122
+              ],
+              "nominal_position_cm": [
+                25,
+                110
+              ],
+              "nominal_position_error_cm": 2.196946045018397
+            },
+            "bottle": {
+              "position_cm": [
+                73.79340077396162,
+                103.83610880688144
+              ],
+              "nominal_position_cm": [
+                75,
+                110
+              ],
+              "nominal_position_error_cm": 6.280878627459772
+            }
+          }
+        },
+        "B_CORRECTED_GEOMETRY": {
+          "reference_rms_cm": 1.1370492088783068,
+          "reference_max_error_cm": 1.5096186776456697,
+          "camera_xy_cm": [
+            57.36648318984127,
+            -54.40281619432243
+          ],
+          "camera_height_cm": 105.0,
+          "homography": [
+            [
+              0.09097854515551403,
+              0.03375657761118508,
+              -136.11660761498433
+            ],
+            [
+              0.001961918059065843,
+              -0.0966013025715099,
+              226.37521600780715
+            ],
+            [
+              -7.763551052108265e-06,
+              0.0006301244912155615,
+              1.0
+            ]
+          ],
+          "robots": {
+            "0": {
+              "name": "Thymio",
+              "position_cm": [
+                26.90727869724318,
+                29.209226394473212
+              ],
+              "nominal_position_cm": [
+                28,
+                30
+              ],
+              "nominal_position_error_cm": 1.3488375516334057,
+              "heading_deg": 91.86136634672903,
+              "nominal_heading_error_deg": 1.861366346729028,
+              "recovered_marker_size_cm": 10.179554810703658,
+              "measured_marker_size_cm": 10.0,
+              "marker_size_error_cm": 0.17955481070365842
+            },
+            "1": {
+              "name": "Keyestudio",
+              "position_cm": [
+                74.31871246021572,
+                28.784119678100062
+              ],
+              "nominal_position_cm": [
+                72,
+                30
+              ],
+              "nominal_position_error_cm": 2.6181658523369253,
+              "heading_deg": 92.98997441756035,
+              "nominal_heading_error_deg": 2.9899744175603473,
+              "recovered_marker_size_cm": 10.328298433097862,
+              "measured_marker_size_cm": 12.0,
+              "marker_size_error_cm": -1.6717015669021382
+            }
+          },
+          "objects": {
+            "cup": {
+              "position_cm": [
+                25.73348089902518,
+                109.43621675791475
+              ],
+              "nominal_position_cm": [
+                25,
+                110
+              ],
+              "nominal_position_error_cm": 0.9251193292170177
+            },
+            "bottle": {
+              "position_cm": [
+                74.88018312724377,
+                104.45852584566501
+              ],
+              "nominal_position_cm": [
+                75,
+                110
+              ],
+              "nominal_position_error_cm": 5.542769333659827
+            }
+          }
+        },
+        "C_CORRECTED_GEOMETRY_AND_POSE": {
+          "reference_rms_cm": 1.1370492088783068,
+          "reference_max_error_cm": 1.5096186776456697,
+          "camera_xy_cm": [
+            51.301225300512,
+            -54.33795018215887
+          ],
+          "camera_height_cm": 97.94377949890468,
+          "homography": [
+            [
+              0.09097854515551403,
+              0.03375657761118508,
+              -136.11660761498433
+            ],
+            [
+              0.001961918059065843,
+              -0.0966013025715099,
+              226.37521600780715
+            ],
+            [
+              -7.763551052108265e-06,
+              0.0006301244912155615,
+              1.0
+            ]
+          ],
+          "robots": {
+            "0": {
+              "name": "Thymio",
+              "position_cm": [
+                26.70736864284836,
+                28.911352241146467
+              ],
+              "nominal_position_cm": [
+                28,
+                30
+              ],
+              "nominal_position_error_cm": 1.689985138499305,
+              "heading_deg": 91.86136634672914,
+              "nominal_heading_error_deg": 1.8613663467291417,
+              "recovered_marker_size_cm": 10.142886232201374,
+              "measured_marker_size_cm": 10.0,
+              "marker_size_error_cm": 0.14288623220137353
+            },
+            "1": {
+              "name": "Keyestudio",
+              "position_cm": [
+                72.79282967903492,
+                27.38722767171631
+              ],
+              "nominal_position_cm": [
+                72,
+                30
+              ],
+              "nominal_position_error_cm": 2.730413547322748,
+              "heading_deg": 92.98997441756035,
+              "nominal_heading_error_deg": 2.9899744175603473,
+              "recovered_marker_size_cm": 10.153218999430646,
+              "measured_marker_size_cm": 12.0,
+              "marker_size_error_cm": -1.8467810005693543
+            }
+          },
+          "objects": {
+            "cup": {
+              "position_cm": [
+                25.73348089902518,
+                109.43621675791475
+              ],
+              "nominal_position_cm": [
+                25,
+                110
+              ],
+              "nominal_position_error_cm": 0.9251193292170177
+            },
+            "bottle": {
+              "position_cm": [
+                74.88018312724377,
+                104.45852584566501
+              ],
+              "nominal_position_cm": [
+                75,
+                110
+              ],
+              "nominal_position_error_cm": 5.542769333659827
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+BLE001 Do not catch blind exception: `Exception`
+   --> scripts/run_distributed_mission_smoke_test.py:104:12
+    |
+102 |         result = "PASS"
+103 |
+104 |     except Exception as exc:
+    |            ^^^^^^^^^
+105 |
+106 |         failure = str(exc)
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scripts/run_distributed_model_mission.py:143:12
+    |
+141 |         result = "PASS"
+142 |
+143 |     except Exception as exc:
+    |            ^^^^^^^^^
+144 |
+145 |         failure = str(exc)
+    |
+
+RUF012 Mutable default value for class attribute
+  --> src/execution/autonomous_mission_codec.py:15:22
+   |
+13 |   class AutonomousMissionCodec(KRCPMessageCodec):
+14 |
+15 |       PAYLOAD_FIELDS = {
+   |  ______________________^
+16 | |         "PING": frozenset(),
+17 | |         "STATUS": frozenset(),
+18 | |         "HEARTBEAT": frozenset(),
+19 | |         "STOP": frozenset(),
+20 | |         "MISSION_START": frozenset({
+21 | |             "mission_id",
+22 | |         }),
+23 | |         "MISSION_ACTION": frozenset({
+24 | |             "mission_id",
+25 | |             "action",
+26 | |             "simulated_perception_valid",
+27 | |         }),
+28 | |         "MISSION_VERIFY": frozenset({
+29 | |             "mission_id",
+30 | |             "action_command_id",
+31 | |             "simulated_stop_verified",
+32 | |         }),
+33 | |         "MISSION_COMPLETE": frozenset({
+34 | |             "mission_id",
+35 | |             "simulated_goal_verified",
+36 | |         }),
+37 | |     }
+   | |_____^
+38 |
+39 |       ALLOWED_COMMANDS = frozenset(PAYLOAD_FIELDS)
+   |
+help: Consider initializing in `__init__` or annotating with `typing.ClassVar`
+
+TRY004 Prefer `TypeError` exception for invalid type
+  --> src/execution/autonomous_mission_codec.py:65:13
+   |
+64 |         if not isinstance(payload, dict):
+65 |             raise RuntimeError("INVALID_PAYLOAD")
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+66 |
+67 |         if set(payload) != self.PAYLOAD_FIELDS[command]:
+   |
+
+TRY004 Prefer `TypeError` exception for invalid type
+   --> src/execution/autonomous_mission_codec.py:173:13
+    |
+172 |         if not isinstance(response, dict):
+173 |             raise RuntimeError("INVALID_RESPONSE_SCHEMA")
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+174 |
+175 |         if set(response) != {
+    |
+
+TRY004 Prefer `TypeError` exception for invalid type
+   --> src/execution/autonomous_mission_codec.py:204:13
+    |
+203 |         if not isinstance(payload, dict):
+204 |             raise RuntimeError("INVALID_RESPONSE_PAYLOAD")
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+205 |
+206 |         if payload.get("simulated") is not True:
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/execution/autonomous_mission_heartbeat.py:91:16
+   |
+89 |                 self.stop_event.wait(self.interval_s)
+90 |
+91 |         except Exception as exc:
+   |                ^^^^^^^^^
+92 |
+93 |             self.fail(
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> tests/test_autonomous_mission_client.py:108:16
+    |
+106 |             pass
+107 |
+108 |         except Exception as exc:
+    |                ^^^^^^^^^
+109 |
+110 |             self.errors.append(exc)
+    |
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> tests/test_autonomous_mission_codec.py:113:13
+    |
+111 |           for command in ("ARM", "MOVE", "DISARM", "RESET"):
+112 |
+113 | /             with self.subTest(command=command):
+114 | |
+115 | |                 with self.assertRaises(RuntimeError):
+    | |_____________________________________________________^
+116 |
+117 |                       self.codec.prepare_request(command)
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> tests/test_autonomous_mission_codec.py:262:13
+    |
+260 |           ):
+261 |
+262 | /             with self.subTest(raw=raw[:20]):
+263 | |
+264 | |                 with self.assertRaises(RuntimeError):
+    | |_____________________________________________________^
+265 |
+266 |                       self.codec.validate_response(
+    |
+help: Combine `with` statements
+
+Found 10 errors.

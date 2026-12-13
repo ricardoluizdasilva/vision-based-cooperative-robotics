@@ -1,0 +1,60 @@
+=================================================================
+EXP32 - THYMIO PHYSICAL CHARACTERIZATION
+ACTION: FORWARD
+SINGLE LOCAL PULSE: 500 ms
+AUTONOMOUS NAVIGATION DISABLED
+=================================================================
+MANDATORY CONDITIONS:
+- Physical containment in every direction
+- Clear movement and rotation area
+- Keyestudio motors powered off
+- Thymio emergency power cutoff accessible
+- Operator physically present
+- No concurrent robot controllers
+- Both robots initially stationary
+Type ONE THYMIO FORWARD: CONNECTING THYMIO
+Porta aberta: /dev/ttyACM0
+Handshake concluído; nó: 58360
+Comandos de paragem enviados.
+Carregando executor Aseba...
+Executor Aseba preparado.
+COLLECTING INITIAL POSES
+EXECUTING SINGLE LOCAL PULSE
+Impulso local: seq=1, L=100, R=100
+Impulso concluido: 0.505s
+COLLECTING POST-STOP POSES
+MOTION METRICS:
+{
+  "0": {
+    "dx_cm": 7.147435568199967e-05,
+    "dy_cm": 1.4425419954407488,
+    "displacement_cm": 1.4425419972114368,
+    "longitudinal_displacement_cm": 1.4418336555410902,
+    "lateral_displacement_cm": -0.0452009233066948,
+    "rotation_deg": -0.33592325752351826,
+    "equivalent_linear_speed_cm_s": 2.8836673110821804,
+    "equivalent_angular_speed_deg_s": -0.6718465150470365
+  },
+  "1": {
+    "dx_cm": 0.0026762959865180846,
+    "dy_cm": 8.778953812793588e-05,
+    "displacement_cm": 0.0026777354631213153,
+    "longitudinal_displacement_cm": 0.00011493110787264704,
+    "lateral_displacement_cm": -0.002675267846571758,
+    "rotation_deg": -0.00041302962472400395,
+    "equivalent_linear_speed_cm_s": 0.00022986221574529408,
+    "equivalent_angular_speed_deg_s": -0.0008260592494480079
+  }
+}
+Comandos de paragem enviados.
+Paragem solicitada; sessao bloqueada.
+Comandos de paragem enviados.
+Paragem solicitada; sessao bloqueada.
+Tarefas assíncronas encerradas.
+Diagnóstico terminado.
+
+=================================================================
+RESULT: MEASUREMENT_COMPLETED
+PHYSICAL MOVE ATTEMPTS: 1
+NAVIGATION AUTHORIZED: FALSE
+REPORT: /dados/projetos/robotica/cooperative-navigation/evidencias/seguranca/metricas/EXP32_THYMIO_FORWARD_20261206_205412_527095.json

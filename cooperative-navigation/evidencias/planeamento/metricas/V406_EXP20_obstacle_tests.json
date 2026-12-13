@@ -1,0 +1,139 @@
+{
+  "version": "V406.2",
+  "mode": "SIMULATION_ONLY",
+  "tests": 3,
+  "passed": 3,
+  "results": [
+    {
+      "scenario": {
+        "id": "EXP20A",
+        "robot": "Thymio",
+        "radius": 10.707788269017254,
+        "start": [
+          25,
+          30
+        ],
+        "goal": [
+          75,
+          100
+        ],
+        "obstacles": [
+          {
+            "name": "Simulated obstacle",
+            "center_cm": [
+              50,
+              65
+            ],
+            "radius_cm": 12
+          }
+        ],
+        "expected": "DETOUR"
+      },
+      "direct_path_available": false,
+      "planning_time_ms": 14.96008599860943,
+      "rejection": null,
+      "waypoints_cm": [
+        [
+          25,
+          30
+        ],
+        [
+          27.5,
+          82.5
+        ],
+        [
+          75,
+          100
+        ]
+      ],
+      "collision_free": true,
+      "direct_distance_cm": 86.02325267042627,
+      "path_length_cm": 103.18063193236307,
+      "expanded_nodes": 87,
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "EXP20B",
+        "robot": "Keyestudio",
+        "radius": 17.2148689758295,
+        "start": [
+          25,
+          25
+        ],
+        "goal": [
+          75,
+          105
+        ],
+        "obstacles": [
+          {
+            "name": "Thymio",
+            "center_cm": [
+              50,
+              65
+            ],
+            "radius_cm": 10.707788269017254
+          }
+        ],
+        "expected": "DETOUR"
+      },
+      "direct_path_available": false,
+      "planning_time_ms": 12.662638997426257,
+      "rejection": null,
+      "waypoints_cm": [
+        [
+          25,
+          25
+        ],
+        [
+          17.5,
+          72.5
+        ],
+        [
+          42.5,
+          97.5
+        ],
+        [
+          75,
+          105
+        ]
+      ],
+      "collision_free": true,
+      "direct_distance_cm": 94.33981132056604,
+      "path_length_cm": 116.79795937382158,
+      "expanded_nodes": 91,
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "EXP20C",
+        "robot": "Thymio",
+        "radius": 10.707788269017254,
+        "start": [
+          25,
+          25
+        ],
+        "goal": [
+          70,
+          90
+        ],
+        "obstacles": [
+          {
+            "name": "Keyestudio",
+            "center_cm": [
+              70,
+              90
+            ],
+            "radius_cm": 17.2148689758295
+          }
+        ],
+        "expected": "REJECTED"
+      },
+      "direct_path_available": false,
+      "planning_time_ms": 3.1696320002083667,
+      "rejection": "Unsafe physical point: (70, 90)",
+      "passed": true
+    }
+  ],
+  "navigation_authorized": false
+}

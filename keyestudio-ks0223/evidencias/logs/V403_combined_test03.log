@@ -1,0 +1,44 @@
+============================================================
+V403 - COMBINED MOTOR TEST
+============================================================
+Movement: FORWARD
+PWM frequency: 100 Hz
+Duty cycle: 30%
+Duration: 1000 ms
+Power before test: throttled=0x0
+
+All wheels suspended? Type YES to continue: 
+--- SAFE INITIALIZATION ---
+[OK] All motor outputs LOW
+
+--- PWM INITIALIZATION ---
+[OK] M1: PWM initialized at 0%
+[OK] M2: PWM initialized at 0%
+[OK] M3: PWM initialized at 0%
+[OK] M4: PWM initialized at 0%
+
+--- DIRECTION NORMALIZATION ---
+[OK] M1: inverted=False
+[OK] M2: inverted=True
+[OK] M3: inverted=False
+[OK] M4: inverted=True
+
+Movement starts in 3 seconds.
+3
+2
+1
+
+--- MOTOR ACTIVATION ---
+Measured interval: 1000.181 ms
+
+--- FINAL STOP ---
+Final LOW requested.
+GPIO cleanup intentionally omitted.
+
+Power before: throttled=0x0
+Power after:  throttled=0x0
+
+============================================================
+RESULT: SOFTWARE PASS
+Physical validation requires observation.
+============================================================

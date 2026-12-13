@@ -1,0 +1,5222 @@
+{
+  "version": "V417.4.1",
+  "experiment": "EXP45B_KEYESTUDIO_OBJECT_MISSION",
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "initial_perception": "EXP22_HISTORICAL_SNAPSHOT",
+  "subsequent_perception": "VIRTUAL_WORLD",
+  "source_plan": "evidencias/planeamento/metricas/V4174_EXP45_OBJECT_APPROACH_20261207_171851_760715.json",
+  "source_session": "EXP22_HISTORICAL",
+  "source_frame": null,
+  "initial_poses": {
+    "0": {
+      "x_cm": 73.33442398219209,
+      "y_cm": 53.541947417896914,
+      "heading_deg": 178.48694661169128
+    },
+    "1": {
+      "x_cm": 38.331963059317516,
+      "y_cm": 79.13324092635554,
+      "heading_deg": 6.307646097804877
+    }
+  },
+  "goals": {
+    "1": [
+      36.54177596751119,
+      67.38385118313411
+    ]
+  },
+  "execution_order": [
+    "1"
+  ],
+  "stationary_robots": [
+    "0"
+  ],
+  "target_type": "HISTORICAL_OBJECT_APPROACH",
+  "missions": [
+    {
+      "robot_id": "1",
+      "robot": "Keyestudio",
+      "start": {
+        "x_cm": 38.331963059317516,
+        "y_cm": 79.13324092635554,
+        "heading_deg": 6.307646097804877
+      },
+      "goal": [
+        36.54177596751119,
+        67.38385118313411
+      ],
+      "planned_path_cm": [
+        [
+          38.331963059317516,
+          79.13324092635554
+        ],
+        [
+          36.54177596751119,
+          67.38385118313411
+        ]
+      ],
+      "impulses": 87,
+      "actual_path_length_cm": 13.243423365607681,
+      "actions": {
+        "TURN_RIGHT": 81,
+        "FORWARD": 5,
+        "TURN_LEFT": 1
+      },
+      "status": "PASS",
+      "final_pose": {
+        "x_cm": 37.15243993785174,
+        "y_cm": 68.15908009401268,
+        "heading_deg": 245.9203965474908
+      },
+      "goal_error_cm": 0.9868588292831196,
+      "object_alignment_error_deg": 3.5252146050323176,
+      "target_distance_cm": 31.90369869376292,
+      "target": {
+        "object_id": 2,
+        "class_id": 41,
+        "class_name": "cup",
+        "confidence": 0.22861577570438385,
+        "bbox_px": [
+          1193.3438720703125,
+          1108.1480712890625,
+          1411.920654296875,
+          1326.6065673828125
+        ],
+        "contact_point_px": [
+          1302.6322631835938,
+          1326.6065673828125
+        ],
+        "position_cm": [
+          25.95116704233743,
+          38.28639230294463
+        ],
+        "inside_arena": true,
+        "target_candidate": true,
+        "physical_validation_completed": false,
+        "physical_identity": "Cup",
+        "status": "CONFIRMED_TARGET",
+        "include_as_object": true,
+        "assigned_robot_id": 1
+      }
+    }
+  ],
+  "history": [
+    {
+      "step": 1,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1100000000,
+      "before": {
+        "x_cm": 38.331963059317516,
+        "y_cm": 79.13324092635554,
+        "heading_deg": 6.307646097804877
+      },
+      "after": {
+        "x_cm": 38.41157361405949,
+        "y_cm": 79.11911699761629,
+        "heading_deg": 4.791358251318475
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.41157361405949,
+          "y_cm": 79.11911699761629,
+          "heading_deg": 4.791358251318475
+        }
+      },
+      "separation_cm": 43.28737785480545,
+      "stop_confirmed": true
+    },
+    {
+      "step": 2,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1200000000,
+      "before": {
+        "x_cm": 38.41157361405949,
+        "y_cm": 79.11911699761629,
+        "heading_deg": 4.791358251318475
+      },
+      "after": {
+        "x_cm": 38.49078255755228,
+        "y_cm": 79.10289142951798,
+        "heading_deg": 3.275070404832073
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.49078255755228,
+          "y_cm": 79.10289142951798,
+          "heading_deg": 3.275070404832073
+        }
+      },
+      "separation_cm": 43.21390061651577,
+      "stop_confirmed": true
+    },
+    {
+      "step": 3,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1300000000,
+      "before": {
+        "x_cm": 38.49078255755228,
+        "y_cm": 79.10289142951798,
+        "heading_deg": 3.275070404832073
+      },
+      "after": {
+        "x_cm": 38.569534418678145,
+        "y_cm": 79.08457558505019,
+        "heading_deg": 1.7587825583456713
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.569534418678145,
+          "y_cm": 79.08457558505019,
+          "heading_deg": 1.7587825583456713
+        }
+      },
+      "separation_cm": 43.139580434315455,
+      "stop_confirmed": true
+    },
+    {
+      "step": 4,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1400000000,
+      "before": {
+        "x_cm": 38.569534418678145,
+        "y_cm": 79.08457558505019,
+        "heading_deg": 1.7587825583456713
+      },
+      "after": {
+        "x_cm": 38.64777404642045,
+        "y_cm": 79.06418229105189,
+        "heading_deg": 0.24249471185926952
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.64777404642045,
+          "y_cm": 79.06418229105189,
+          "heading_deg": 0.24249471185926952
+        }
+      },
+      "separation_cm": 43.06446512714694,
+      "stop_confirmed": true
+    },
+    {
+      "step": 5,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1500000000,
+      "before": {
+        "x_cm": 38.64777404642045,
+        "y_cm": 79.06418229105189,
+        "heading_deg": 0.24249471185926952
+      },
+      "after": {
+        "x_cm": 38.72544664848668,
+        "y_cm": 79.0417258292287,
+        "heading_deg": 358.7262068653729
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.72544664848668,
+          "y_cm": 79.0417258292287,
+          "heading_deg": 358.7262068653729
+        }
+      },
+      "separation_cm": 42.98860327007563,
+      "stop_confirmed": true
+    },
+    {
+      "step": 6,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1600000000,
+      "before": {
+        "x_cm": 38.72544664848668,
+        "y_cm": 79.0417258292287,
+        "heading_deg": 358.7262068653729
+      },
+      "after": {
+        "x_cm": 38.802497829680235,
+        "y_cm": 79.01722192615115,
+        "heading_deg": 357.20991901888647
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.802497829680235,
+          "y_cm": 79.01722192615115,
+          "heading_deg": 357.20991901888647
+        }
+      },
+      "separation_cm": 42.912044172626416,
+      "stop_confirmed": true
+    },
+    {
+      "step": 7,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1700000000,
+      "before": {
+        "x_cm": 38.802497829680235,
+        "y_cm": 79.01722192615115,
+        "heading_deg": 357.20991901888647
+      },
+      "after": {
+        "x_cm": 38.87887362999414,
+        "y_cm": 78.9906877422412,
+        "heading_deg": 355.69363117240005
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.87887362999414,
+          "y_cm": 78.9906877422412,
+          "heading_deg": 355.69363117240005
+        }
+      },
+      "separation_cm": 42.83483785622114,
+      "stop_confirmed": true
+    },
+    {
+      "step": 8,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1800000000,
+      "before": {
+        "x_cm": 38.87887362999414,
+        "y_cm": 78.9906877422412,
+        "heading_deg": 355.69363117240005
+      },
+      "after": {
+        "x_cm": 38.95452056239997,
+        "y_cm": 78.96214185975452,
+        "heading_deg": 354.1773433259136
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.95452056239997,
+          "y_cm": 78.96214185975452,
+          "heading_deg": 354.1773433259136
+        }
+      },
+      "separation_cm": 42.757035030695036,
+      "stop_confirmed": true
+    },
+    {
+      "step": 9,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 1900000000,
+      "before": {
+        "x_cm": 38.95452056239997,
+        "y_cm": 78.96214185975452,
+        "heading_deg": 354.1773433259136
+      },
+      "after": {
+        "x_cm": 39.02938565030559,
+        "y_cm": 78.9316042697671,
+        "heading_deg": 352.6610554794272
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.02938565030559,
+          "y_cm": 78.9316042697671,
+          "heading_deg": 352.6610554794272
+        }
+      },
+      "separation_cm": 42.67868706987038,
+      "stop_confirmed": true
+    },
+    {
+      "step": 10,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2000000000,
+      "before": {
+        "x_cm": 39.02938565030559,
+        "y_cm": 78.9316042697671,
+        "heading_deg": 352.6610554794272
+      },
+      "after": {
+        "x_cm": 39.10341646465537,
+        "y_cm": 78.89909635817523,
+        "heading_deg": 351.1447676329408
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.10341646465537,
+          "y_cm": 78.89909635817523,
+          "heading_deg": 351.1447676329408
+        }
+      },
+      "separation_cm": 42.599845986166585,
+      "stop_confirmed": true
+    },
+    {
+      "step": 11,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2100000000,
+      "before": {
+        "x_cm": 39.10341646465537,
+        "y_cm": 78.89909635817523,
+        "heading_deg": 351.1447676329408
+      },
+      "after": {
+        "x_cm": 39.176561160646955,
+        "y_cm": 78.8646408907186,
+        "heading_deg": 349.62847978645436
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.176561160646955,
+          "y_cm": 78.8646408907186,
+          "heading_deg": 349.62847978645436
+        }
+      },
+      "separation_cm": 42.5205644042266,
+      "stop_confirmed": true
+    },
+    {
+      "step": 12,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2200000000,
+      "before": {
+        "x_cm": 39.176561160646955,
+        "y_cm": 78.8646408907186,
+        "heading_deg": 349.62847978645436
+      },
+      "after": {
+        "x_cm": 39.24876851403895,
+        "y_cm": 78.82826199703725,
+        "heading_deg": 348.11219193996794
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.24876851403895,
+          "y_cm": 78.82826199703725,
+          "heading_deg": 348.11219193996794
+        }
+      },
+      "separation_cm": 42.44089553354033,
+      "stop_confirmed": true
+    },
+    {
+      "step": 13,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2300000000,
+      "before": {
+        "x_cm": 39.24876851403895,
+        "y_cm": 78.82826199703725,
+        "heading_deg": 348.11219193996794
+      },
+      "after": {
+        "x_cm": 39.31998795702392,
+        "y_cm": 78.78998515377312,
+        "heading_deg": 346.5959040934815
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.31998795702392,
+          "y_cm": 78.78998515377312,
+          "heading_deg": 346.5959040934815
+        }
+      },
+      "separation_cm": 42.360893140047075,
+      "stop_confirmed": true
+    },
+    {
+      "step": 14,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2400000000,
+      "before": {
+        "x_cm": 39.31998795702392,
+        "y_cm": 78.78998515377312,
+        "heading_deg": 346.5959040934815
+      },
+      "after": {
+        "x_cm": 39.390169613641746,
+        "y_cm": 78.74983716672853,
+        "heading_deg": 345.0796162469951
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.390169613641746,
+          "y_cm": 78.74983716672853,
+          "heading_deg": 345.0796162469951
+        }
+      },
+      "separation_cm": 42.280611516699935,
+      "stop_confirmed": true
+    },
+    {
+      "step": 15,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2500000000,
+      "before": {
+        "x_cm": 39.390169613641746,
+        "y_cm": 78.74983716672853,
+        "heading_deg": 345.0796162469951
+      },
+      "after": {
+        "x_cm": 39.45926433470845,
+        "y_cm": 78.70784615209361,
+        "heading_deg": 343.5633284005087
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.45926433470845,
+          "y_cm": 78.70784615209361,
+          "heading_deg": 343.5633284005087
+        }
+      },
+      "separation_cm": 42.200105452976615,
+      "stop_confirmed": true
+    },
+    {
+      "step": 16,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2600000000,
+      "before": {
+        "x_cm": 39.45926433470845,
+        "y_cm": 78.70784615209361,
+        "heading_deg": 343.5633284005087
+      },
+      "after": {
+        "x_cm": 39.52722373223603,
+        "y_cm": 78.66404151675619,
+        "heading_deg": 342.04704055402226
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.52722373223603,
+          "y_cm": 78.66404151675619,
+          "heading_deg": 342.04704055402226
+        }
+      },
+      "separation_cm": 42.11943020332266,
+      "stop_confirmed": true
+    },
+    {
+      "step": 17,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2700000000,
+      "before": {
+        "x_cm": 39.52722373223603,
+        "y_cm": 78.66404151675619,
+        "heading_deg": 342.04704055402226
+      },
+      "after": {
+        "x_cm": 39.594000213319255,
+        "y_cm": 78.61845393770774,
+        "heading_deg": 340.53075270753584
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.594000213319255,
+          "y_cm": 78.61845393770774,
+          "heading_deg": 340.53075270753584
+        }
+      },
+      "separation_cm": 42.03864145451461,
+      "stop_confirmed": true
+    },
+    {
+      "step": 18,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2800000000,
+      "before": {
+        "x_cm": 39.594000213319255,
+        "y_cm": 78.61845393770774,
+        "heading_deg": 340.53075270753584
+      },
+      "after": {
+        "x_cm": 39.65954701346561,
+        "y_cm": 78.57111534055987,
+        "heading_deg": 339.0144648610494
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.65954701346561,
+          "y_cm": 78.57111534055987,
+          "heading_deg": 339.0144648610494
+        }
+      },
+      "separation_cm": 41.95779529193265,
+      "stop_confirmed": true
+    },
+    {
+      "step": 19,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 2900000000,
+      "before": {
+        "x_cm": 39.65954701346561,
+        "y_cm": 78.57111534055987,
+        "heading_deg": 339.0144648610494
+      },
+      "after": {
+        "x_cm": 39.72381822934516,
+        "y_cm": 78.52205887718632,
+        "heading_deg": 337.498177014563
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.72381822934516,
+          "y_cm": 78.52205887718632,
+          "heading_deg": 337.498177014563
+        }
+      },
+      "separation_cm": 41.87694816473413,
+      "stop_confirmed": true
+    },
+    {
+      "step": 20,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3000000000,
+      "before": {
+        "x_cm": 39.72381822934516,
+        "y_cm": 78.52205887718632,
+        "heading_deg": 337.498177014563
+      },
+      "after": {
+        "x_cm": 39.78676885093725,
+        "y_cm": 78.47131890250634,
+        "heading_deg": 335.9818891680766
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.78676885093725,
+          "y_cm": 78.47131890250634,
+          "heading_deg": 335.9818891680766
+        }
+      },
+      "separation_cm": 41.79615684992182,
+      "stop_confirmed": true
+    },
+    {
+      "step": 21,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3100000000,
+      "before": {
+        "x_cm": 39.78676885093725,
+        "y_cm": 78.47131890250634,
+        "heading_deg": 335.9818891680766
+      },
+      "after": {
+        "x_cm": 39.84835479305164,
+        "y_cm": 78.41893095042536,
+        "heading_deg": 334.46560132159016
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.84835479305164,
+          "y_cm": 78.41893095042536,
+          "heading_deg": 334.46560132159016
+        }
+      },
+      "separation_cm": 41.71547841530279,
+      "stop_confirmed": true
+    },
+    {
+      "step": 22,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3200000000,
+      "before": {
+        "x_cm": 39.84835479305164,
+        "y_cm": 78.41893095042536,
+        "heading_deg": 334.46560132159016
+      },
+      "after": {
+        "x_cm": 39.90853292620201,
+        "y_cm": 78.3649317089502,
+        "heading_deg": 332.94931347510374
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.90853292620201,
+          "y_cm": 78.3649317089502,
+          "heading_deg": 332.94931347510374
+        }
+      },
+      "separation_cm": 41.6349701813367,
+      "stop_confirmed": true
+    },
+    {
+      "step": 23,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3300000000,
+      "before": {
+        "x_cm": 39.90853292620201,
+        "y_cm": 78.3649317089502,
+        "heading_deg": 332.94931347510374
+      },
+      "after": {
+        "x_cm": 39.967261106810085,
+        "y_cm": 78.30935899449588,
+        "heading_deg": 331.4330256286173
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.967261106810085,
+          "y_cm": 78.30935899449588,
+          "heading_deg": 331.4330256286173
+        }
+      },
+      "separation_cm": 41.5546896818749,
+      "stop_confirmed": true
+    },
+    {
+      "step": 24,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3400000000,
+      "before": {
+        "x_cm": 39.967261106810085,
+        "y_cm": 78.30935899449588,
+        "heading_deg": 331.4330256286173
+      },
+      "after": {
+        "x_cm": 40.024498206719414,
+        "y_cm": 78.25225172540232,
+        "heading_deg": 329.9167377821309
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.024498206719414,
+          "y_cm": 78.25225172540232,
+          "heading_deg": 329.9167377821309
+        }
+      },
+      "separation_cm": 41.47469462379463,
+      "stop_confirmed": true
+    },
+    {
+      "step": 25,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3500000000,
+      "before": {
+        "x_cm": 40.024498206719414,
+        "y_cm": 78.25225172540232,
+        "heading_deg": 329.9167377821309
+      },
+      "after": {
+        "x_cm": 40.08020414199796,
+        "y_cm": 78.19364989467923,
+        "heading_deg": 328.4004499356445
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.08020414199796,
+          "y_cm": 78.19364989467923,
+          "heading_deg": 328.4004499356445
+        }
+      },
+      "separation_cm": 41.39504284553594,
+      "stop_confirmed": true
+    },
+    {
+      "step": 26,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3600000000,
+      "before": {
+        "x_cm": 40.08020414199796,
+        "y_cm": 78.19364989467923,
+        "heading_deg": 328.4004499356445
+      },
+      "after": {
+        "x_cm": 40.13433990100943,
+        "y_cm": 78.13359454199849,
+        "heading_deg": 326.88416208915805
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.13433990100943,
+          "y_cm": 78.13359454199849,
+          "heading_deg": 326.88416208915805
+        }
+      },
+      "separation_cm": 41.31579227455201,
+      "stop_confirmed": true
+    },
+    {
+      "step": 27,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3700000000,
+      "before": {
+        "x_cm": 40.13433990100943,
+        "y_cm": 78.13359454199849,
+        "heading_deg": 326.88416208915805
+      },
+      "after": {
+        "x_cm": 40.186867571733686,
+        "y_cm": 78.07212772495352,
+        "heading_deg": 325.36787424267163
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.186867571733686,
+          "y_cm": 78.07212772495352,
+          "heading_deg": 325.36787424267163
+        }
+      },
+      "separation_cm": 41.23700088368733,
+      "stop_confirmed": true
+    },
+    {
+      "step": 28,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3800000000,
+      "before": {
+        "x_cm": 40.186867571733686,
+        "y_cm": 78.07212772495352,
+        "heading_deg": 325.36787424267163
+      },
+      "after": {
+        "x_cm": 40.237750368317016,
+        "y_cm": 78.0092924896057,
+        "heading_deg": 323.8515863961852
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.237750368317016,
+          "y_cm": 78.0092924896057,
+          "heading_deg": 323.8515863961852
+        }
+      },
+      "separation_cm": 41.15872664650167,
+      "stop_confirmed": true
+    },
+    {
+      "step": 29,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 3900000000,
+      "before": {
+        "x_cm": 40.237750368317016,
+        "y_cm": 78.0092924896057,
+        "heading_deg": 323.8515863961852
+      },
+      "after": {
+        "x_cm": 40.28695265683382,
+        "y_cm": 77.9451328403387,
+        "heading_deg": 322.3352985496988
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.28695265683382,
+          "y_cm": 77.9451328403387,
+          "heading_deg": 322.3352985496988
+        }
+      },
+      "separation_cm": 41.081027491561755,
+      "stop_confirmed": true
+    },
+    {
+      "step": 30,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4000000000,
+      "before": {
+        "x_cm": 40.28695265683382,
+        "y_cm": 77.9451328403387,
+        "heading_deg": 322.3352985496988
+      },
+      "after": {
+        "x_cm": 40.33443998024151,
+        "y_cm": 77.87969370904152,
+        "heading_deg": 320.81901070321237
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.33443998024151,
+          "y_cm": 77.87969370904152,
+          "heading_deg": 320.81901070321237
+        }
+      },
+      "separation_cm": 41.003961255726466,
+      "stop_confirmed": true
+    },
+    {
+      "step": 31,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4100000000,
+      "before": {
+        "x_cm": 40.33443998024151,
+        "y_cm": 77.87969370904152,
+        "heading_deg": 320.81901070321237
+      },
+      "after": {
+        "x_cm": 40.38017908251127,
+        "y_cm": 77.81302092364213,
+        "heading_deg": 319.30272285672595
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.38017908251127,
+          "y_cm": 77.81302092364213,
+          "heading_deg": 319.30272285672595
+        }
+      },
+      "separation_cm": 40.927585636455845,
+      "stop_confirmed": true
+    },
+    {
+      "step": 32,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4200000000,
+      "before": {
+        "x_cm": 40.38017908251127,
+        "y_cm": 77.81302092364213,
+        "heading_deg": 319.30272285672595
+      },
+      "after": {
+        "x_cm": 40.42413793191769,
+        "y_cm": 77.74516117601351,
+        "heading_deg": 317.78643501023953
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.42413793191769,
+          "y_cm": 77.74516117601351,
+          "heading_deg": 317.78643501023953
+        }
+      },
+      "separation_cm": 40.85195814317804,
+      "stop_confirmed": true
+    },
+    {
+      "step": 33,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4300000000,
+      "before": {
+        "x_cm": 40.42413793191769,
+        "y_cm": 77.74516117601351,
+        "heading_deg": 317.78643501023953
+      },
+      "after": {
+        "x_cm": 40.46628574347107,
+        "y_cm": 77.6761619892747,
+        "heading_deg": 316.2701471637531
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.46628574347107,
+          "y_cm": 77.6761619892747,
+          "heading_deg": 316.2701471637531
+        }
+      },
+      "separation_cm": 40.77713604775327,
+      "stop_confirmed": true
+    },
+    {
+      "step": 34,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4400000000,
+      "before": {
+        "x_cm": 40.46628574347107,
+        "y_cm": 77.6761619892747,
+        "heading_deg": 316.2701471637531
+      },
+      "after": {
+        "x_cm": 40.506593000476514,
+        "y_cm": 77.60607168450969,
+        "heading_deg": 314.7538593172667
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.506593000476514,
+          "y_cm": 77.60607168450969,
+          "heading_deg": 314.7538593172667
+        }
+      },
+      "separation_cm": 40.70317633407824,
+      "stop_confirmed": true
+    },
+    {
+      "step": 35,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4500000000,
+      "before": {
+        "x_cm": 40.506593000476514,
+        "y_cm": 77.60607168450969,
+        "heading_deg": 314.7538593172667
+      },
+      "after": {
+        "x_cm": 40.54503147520494,
+        "y_cm": 77.53493934692749,
+        "heading_deg": 313.23757147078027
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.54503147520494,
+          "y_cm": 77.53493934692749,
+          "heading_deg": 313.23757147078027
+        }
+      },
+      "separation_cm": 40.63013564687905,
+      "stop_confirmed": true
+    },
+    {
+      "step": 36,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4600000000,
+      "before": {
+        "x_cm": 40.54503147520494,
+        "y_cm": 77.53493934692749,
+        "heading_deg": 313.23757147078027
+      },
+      "after": {
+        "x_cm": 40.58157424866129,
+        "y_cm": 77.4628147914871,
+        "heading_deg": 311.72128362429385
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.58157424866129,
+          "y_cm": 77.4628147914871,
+          "heading_deg": 311.72128362429385
+        }
+      },
+      "separation_cm": 40.55807023974563,
+      "stop_confirmed": true
+    },
+    {
+      "step": 37,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4700000000,
+      "before": {
+        "x_cm": 40.58157424866129,
+        "y_cm": 77.4628147914871,
+        "heading_deg": 311.72128362429385
+      },
+      "after": {
+        "x_cm": 40.616195729436335,
+        "y_cm": 77.38974852801141,
+        "heading_deg": 310.2049957778074
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.616195729436335,
+          "y_cm": 77.38974852801141,
+          "heading_deg": 310.2049957778074
+        }
+      },
+      "separation_cm": 40.487035922465395,
+      "stop_confirmed": true
+    },
+    {
+      "step": 38,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4800000000,
+      "before": {
+        "x_cm": 40.616195729436335,
+        "y_cm": 77.38974852801141,
+        "heading_deg": 310.2049957778074
+      },
+      "after": {
+        "x_cm": 40.64887167162864,
+        "y_cm": 77.31579172581445,
+        "heading_deg": 308.688707931321
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.64887167162864,
+          "y_cm": 77.31579172581445,
+          "heading_deg": 308.688707931321
+        }
+      },
+      "separation_cm": 40.41708800771875,
+      "stop_confirmed": true
+    },
+    {
+      "step": 39,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 4900000000,
+      "before": {
+        "x_cm": 40.64887167162864,
+        "y_cm": 77.31579172581445,
+        "heading_deg": 308.688707931321
+      },
+      "after": {
+        "x_cm": 40.67957919182434,
+        "y_cm": 77.24099617786682,
+        "heading_deg": 307.1724200848346
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.67957919182434,
+          "y_cm": 77.24099617786682,
+          "heading_deg": 307.1724200848346
+        }
+      },
+      "separation_cm": 40.34828125720399,
+      "stop_confirmed": true
+    },
+    {
+      "step": 40,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5000000000,
+      "before": {
+        "x_cm": 40.67957919182434,
+        "y_cm": 77.24099617786682,
+        "heading_deg": 307.1724200848346
+      },
+      "after": {
+        "x_cm": 40.70829678512267,
+        "y_cm": 77.16541426452436,
+        "heading_deg": 305.65613223834816
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.70829678512267,
+          "y_cm": 77.16541426452436,
+          "heading_deg": 305.65613223834816
+        }
+      },
+      "separation_cm": 40.280669827264035,
+      "stop_confirmed": true
+    },
+    {
+      "step": 41,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5100000000,
+      "before": {
+        "x_cm": 40.70829678512267,
+        "y_cm": 77.16541426452436,
+        "heading_deg": 305.65613223834816
+      },
+      "after": {
+        "x_cm": 40.735004340196205,
+        "y_cm": 77.08909891684547,
+        "heading_deg": 304.13984439186174
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.735004340196205,
+          "y_cm": 77.08909891684547,
+          "heading_deg": 304.13984439186174
+        }
+      },
+      "separation_cm": 40.21430721409213,
+      "stop_confirmed": true
+    },
+    {
+      "step": 42,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5200000000,
+      "before": {
+        "x_cm": 40.735004340196205,
+        "y_cm": 77.08909891684547,
+        "heading_deg": 304.13984439186174
+      },
+      "after": {
+        "x_cm": 40.75968315337504,
+        "y_cm": 77.01210357952274,
+        "heading_deg": 302.6235565453753
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.75968315337504,
+          "y_cm": 77.01210357952274,
+          "heading_deg": 302.6235565453753
+        }
+      },
+      "separation_cm": 40.14924619859884,
+      "stop_confirmed": true
+    },
+    {
+      "step": 43,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5300000000,
+      "before": {
+        "x_cm": 40.75968315337504,
+        "y_cm": 77.01210357952274,
+        "heading_deg": 302.6235565453753
+      },
+      "after": {
+        "x_cm": 40.782315941745274,
+        "y_cm": 76.93448217345492,
+        "heading_deg": 301.1072686988889
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.782315941745274,
+          "y_cm": 76.93448217345492,
+          "heading_deg": 301.1072686988889
+        }
+      },
+      "separation_cm": 40.08553879102677,
+      "stop_confirmed": true
+    },
+    {
+      "step": 44,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5400000000,
+      "before": {
+        "x_cm": 40.782315941745274,
+        "y_cm": 76.93448217345492,
+        "heading_deg": 301.1072686988889
+      },
+      "after": {
+        "x_cm": 40.80288685525243,
+        "y_cm": 76.85628905798536,
+        "heading_deg": 299.5909808524025
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.80288685525243,
+          "y_cm": 76.85628905798536,
+          "heading_deg": 299.5909808524025
+        }
+      },
+      "separation_cm": 40.023236175404605,
+      "stop_confirmed": true
+    },
+    {
+      "step": 45,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5500000000,
+      "before": {
+        "x_cm": 40.80288685525243,
+        "y_cm": 76.85628905798536,
+        "heading_deg": 299.5909808524025
+      },
+      "after": {
+        "x_cm": 40.82138148780152,
+        "y_cm": 76.77757899283337,
+        "heading_deg": 298.07469300591606
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.82138148780152,
+          "y_cm": 76.77757899283337,
+          "heading_deg": 298.07469300591606
+        }
+      },
+      "separation_cm": 39.96238865393598,
+      "stop_confirmed": true
+    },
+    {
+      "step": 46,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5600000000,
+      "before": {
+        "x_cm": 40.82138148780152,
+        "y_cm": 76.77757899283337,
+        "heading_deg": 298.07469300591606
+      },
+      "after": {
+        "x_cm": 40.83778688734577,
+        "y_cm": 76.6984070997453,
+        "heading_deg": 296.55840515942964
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.83778688734577,
+          "y_cm": 76.6984070997453,
+          "heading_deg": 296.55840515942964
+        }
+      },
+      "separation_cm": 39.903045591423364,
+      "stop_confirmed": true
+    },
+    {
+      "step": 47,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5700000000,
+      "before": {
+        "x_cm": 40.83778688734577,
+        "y_cm": 76.6984070997453,
+        "heading_deg": 296.55840515942964
+      },
+      "after": {
+        "x_cm": 40.85209156495719,
+        "y_cm": 76.61882882389196,
+        "heading_deg": 295.0421173129432
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.85209156495719,
+          "y_cm": 76.61882882389196,
+          "heading_deg": 295.0421173129432
+        }
+      },
+      "separation_cm": 39.8452553598306,
+      "stop_confirmed": true
+    },
+    {
+      "step": 48,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5800000000,
+      "before": {
+        "x_cm": 40.85209156495719,
+        "y_cm": 76.61882882389196,
+        "heading_deg": 295.0421173129432
+      },
+      "after": {
+        "x_cm": 40.864285502872356,
+        "y_cm": 76.53889989503965,
+        "heading_deg": 293.5258294664568
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.864285502872356,
+          "y_cm": 76.53889989503965,
+          "heading_deg": 293.5258294664568
+        }
+      },
+      "separation_cm": 39.78906528309206,
+      "stop_confirmed": true
+    },
+    {
+      "step": 49,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 5900000000,
+      "before": {
+        "x_cm": 40.864285502872356,
+        "y_cm": 76.53889989503965,
+        "heading_deg": 293.5258294664568
+      },
+      "after": {
+        "x_cm": 40.874360161508044,
+        "y_cm": 76.4586762885218,
+        "heading_deg": 292.0095416199704
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.874360161508044,
+          "y_cm": 76.4586762885218,
+          "heading_deg": 292.0095416199704
+        }
+      },
+      "separation_cm": 39.73452158227923,
+      "stop_confirmed": true
+    },
+    {
+      "step": 50,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6000000000,
+      "before": {
+        "x_cm": 40.874360161508044,
+        "y_cm": 76.4586762885218,
+        "heading_deg": 292.0095416199704
+      },
+      "after": {
+        "x_cm": 40.88230848544158,
+        "y_cm": 76.37821418603869,
+        "heading_deg": 290.49325377348396
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.88230848544158,
+          "y_cm": 76.37821418603869,
+          "heading_deg": 290.49325377348396
+        }
+      },
+      "separation_cm": 39.68166932123914,
+      "stop_confirmed": true
+    },
+    {
+      "step": 51,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6100000000,
+      "before": {
+        "x_cm": 40.88230848544158,
+        "y_cm": 76.37821418603869,
+        "heading_deg": 290.49325377348396
+      },
+      "after": {
+        "x_cm": 40.88812490835187,
+        "y_cm": 76.2975699363126,
+        "heading_deg": 288.97696592699754
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.88812490835187,
+          "y_cm": 76.2975699363126,
+          "heading_deg": 288.97696592699754
+        }
+      },
+      "separation_cm": 39.630552352821326,
+      "stop_confirmed": true
+    },
+    {
+      "step": 52,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6200000000,
+      "before": {
+        "x_cm": 40.88812490835187,
+        "y_cm": 76.2975699363126,
+        "heading_deg": 288.97696592699754
+      },
+      "after": {
+        "x_cm": 40.89180535691758,
+        "y_cm": 76.21680001562605,
+        "heading_deg": 287.4606780805111
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.89180535691758,
+          "y_cm": 76.21680001562605,
+          "heading_deg": 287.4606780805111
+        }
+      },
+      "separation_cm": 39.581213265812764,
+      "stop_confirmed": true
+    },
+    {
+      "step": 53,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6300000000,
+      "before": {
+        "x_cm": 40.89180535691758,
+        "y_cm": 76.21680001562605,
+        "heading_deg": 287.4606780805111
+      },
+      "after": {
+        "x_cm": 40.89334725366972,
+        "y_cm": 76.13596098827068,
+        "heading_deg": 285.9443902340247
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.89334725366972,
+          "y_cm": 76.13596098827068,
+          "heading_deg": 285.9443902340247
+        }
+      },
+      "separation_cm": 39.53369333270179,
+      "stop_confirmed": true
+    },
+    {
+      "step": 54,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6400000000,
+      "before": {
+        "x_cm": 40.89334725366972,
+        "y_cm": 76.13596098827068,
+        "heading_deg": 285.9443902340247
+      },
+      "after": {
+        "x_cm": 40.89274951879668,
+        "y_cm": 76.05510946693448,
+        "heading_deg": 284.4281023875383
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.89274951879668,
+          "y_cm": 76.05510946693448,
+          "heading_deg": 284.4281023875383
+        }
+      },
+      "separation_cm": 39.48803245839361,
+      "stop_confirmed": true
+    },
+    {
+      "step": 55,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6500000000,
+      "before": {
+        "x_cm": 40.89274951879668,
+        "y_cm": 76.05510946693448,
+        "heading_deg": 284.4281023875383
+      },
+      "after": {
+        "x_cm": 40.89001257090045,
+        "y_cm": 75.97430207305516,
+        "heading_deg": 282.91181454105185
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.89001257090045,
+          "y_cm": 75.97430207305516,
+          "heading_deg": 282.91181454105185
+        }
+      },
+      "separation_cm": 39.44426913000101,
+      "stop_confirmed": true
+    },
+    {
+      "step": 56,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6600000000,
+      "before": {
+        "x_cm": 40.89001257090045,
+        "y_cm": 75.97430207305516,
+        "heading_deg": 282.91181454105185
+      },
+      "after": {
+        "x_cm": 40.885138326703476,
+        "y_cm": 75.89359539716732,
+        "heading_deg": 281.39552669456543
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.885138326703476,
+          "y_cm": 75.89359539716732,
+          "heading_deg": 281.39552669456543
+        }
+      },
+      "separation_cm": 39.402440367834096,
+      "stop_confirmed": true
+    },
+    {
+      "step": 57,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6700000000,
+      "before": {
+        "x_cm": 40.885138326703476,
+        "y_cm": 75.89359539716732,
+        "heading_deg": 281.39552669456543
+      },
+      "after": {
+        "x_cm": 40.87813019970632,
+        "y_cm": 75.8130459592714,
+        "heading_deg": 279.879238848079
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.87813019970632,
+          "y_cm": 75.8130459592714,
+          "heading_deg": 279.879238848079
+        }
+      },
+      "separation_cm": 39.36258167771313,
+      "stop_confirmed": true
+    },
+    {
+      "step": 58,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6800000000,
+      "before": {
+        "x_cm": 40.87813019970632,
+        "y_cm": 75.8130459592714,
+        "heading_deg": 279.879238848079
+      },
+      "after": {
+        "x_cm": 40.868993097797166,
+        "y_cm": 75.7327101692519,
+        "heading_deg": 278.3629510015926
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.868993097797166,
+          "y_cm": 75.7327101692519,
+          "heading_deg": 278.3629510015926
+        }
+      },
+      "separation_cm": 39.32472700472755,
+      "stop_confirmed": true
+    },
+    {
+      "step": 59,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 6900000000,
+      "before": {
+        "x_cm": 40.868993097797166,
+        "y_cm": 75.7327101692519,
+        "heading_deg": 278.3629510015926
+      },
+      "after": {
+        "x_cm": 40.85773341981475,
+        "y_cm": 75.65264428737274,
+        "heading_deg": 276.84666315510617
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.85773341981475,
+          "y_cm": 75.65264428737274,
+          "heading_deg": 276.84666315510617
+        }
+      },
+      "separation_cm": 39.28890868856321,
+      "stop_confirmed": true
+    },
+    {
+      "step": 60,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7000000000,
+      "before": {
+        "x_cm": 40.85773341981475,
+        "y_cm": 75.65264428737274,
+        "heading_deg": 276.84666315510617
+      },
+      "after": {
+        "x_cm": 40.84435905106716,
+        "y_cm": 75.57290438487745,
+        "heading_deg": 275.33037530861975
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.84435905106716,
+          "y_cm": 75.57290438487745,
+          "heading_deg": 275.33037530861975
+        }
+      },
+      "separation_cm": 39.25515742051817,
+      "stop_confirmed": true
+    },
+    {
+      "step": 61,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7100000000,
+      "before": {
+        "x_cm": 40.84435905106716,
+        "y_cm": 75.57290438487745,
+        "heading_deg": 275.33037530861975
+      },
+      "after": {
+        "x_cm": 40.82887935780965,
+        "y_cm": 75.49354630472168,
+        "heading_deg": 273.81408746213333
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.82887935780965,
+          "y_cm": 75.49354630472168,
+          "heading_deg": 273.81408746213333
+        }
+      },
+      "separation_cm": 39.223502202324624,
+      "stop_confirmed": true
+    },
+    {
+      "step": 62,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7200000000,
+      "before": {
+        "x_cm": 40.82887935780965,
+        "y_cm": 75.49354630472168,
+        "heading_deg": 273.81408746213333
+      },
+      "after": {
+        "x_cm": 40.81130518068533,
+        "y_cm": 75.41462562246564,
+        "heading_deg": 272.2977996156469
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.81130518068533,
+          "y_cm": 75.41462562246564,
+          "heading_deg": 272.2977996156469
+        }
+      },
+      "separation_cm": 39.19397030689208,
+      "stop_confirmed": true
+    },
+    {
+      "step": 63,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7300000000,
+      "before": {
+        "x_cm": 40.81130518068533,
+        "y_cm": 75.41462562246564,
+        "heading_deg": 272.2977996156469
+      },
+      "after": {
+        "x_cm": 40.7916488271333,
+        "y_cm": 75.33619760735372,
+        "heading_deg": 270.7815117691605
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.7916488271333,
+          "y_cm": 75.33619760735372,
+          "heading_deg": 270.7815117691605
+        }
+      },
+      "separation_cm": 39.1665872410828,
+      "stop_confirmed": true
+    },
+    {
+      "step": 64,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7400000000,
+      "before": {
+        "x_cm": 40.7916488271333,
+        "y_cm": 75.33619760735372,
+        "heading_deg": 270.7815117691605
+      },
+      "after": {
+        "x_cm": 40.76992406276959,
+        "y_cm": 75.25831718360875,
+        "heading_deg": 269.26522392267407
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.76992406276959,
+          "y_cm": 75.25831718360875,
+          "heading_deg": 269.26522392267407
+        }
+      },
+      "separation_cm": 39.141376710626716,
+      "stop_confirmed": true
+    },
+    {
+      "step": 65,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7500000000,
+      "before": {
+        "x_cm": 40.76992406276959,
+        "y_cm": 75.25831718360875,
+        "heading_deg": 269.26522392267407
+      },
+      "after": {
+        "x_cm": 40.7461461017469,
+        "y_cm": 75.1810388919677,
+        "heading_deg": 267.74893607618765
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.7461461017469,
+          "y_cm": 75.1810388919677,
+          "heading_deg": 267.74893607618765
+        }
+      },
+      "separation_cm": 39.11836058727815,
+      "stop_confirmed": true
+    },
+    {
+      "step": 66,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7600000000,
+      "before": {
+        "x_cm": 40.7461461017469,
+        "y_cm": 75.1810388919677,
+        "heading_deg": 267.74893607618765
+      },
+      "after": {
+        "x_cm": 40.72033159609993,
+        "y_cm": 75.10441685148614,
+        "heading_deg": 266.2326482297012
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.72033159609993,
+          "y_cm": 75.10441685148614,
+          "heading_deg": 266.2326482297012
+        }
+      },
+      "separation_cm": 39.09755887831137,
+      "stop_confirmed": true
+    },
+    {
+      "step": 67,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7700000000,
+      "before": {
+        "x_cm": 40.72033159609993,
+        "y_cm": 75.10441685148614,
+        "heading_deg": 266.2326482297012
+      },
+      "after": {
+        "x_cm": 40.692498624083726,
+        "y_cm": 75.02850472163786,
+        "heading_deg": 264.7163603832148
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.692498624083726,
+          "y_cm": 75.02850472163786,
+          "heading_deg": 264.7163603832148
+        }
+      },
+      "separation_cm": 39.078989698446165,
+      "stop_confirmed": true
+    },
+    {
+      "step": 68,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7800000000,
+      "before": {
+        "x_cm": 40.692498624083726,
+        "y_cm": 75.02850472163786,
+        "heading_deg": 264.7163603832148
+      },
+      "after": {
+        "x_cm": 40.66266667751321,
+        "y_cm": 74.95335566473646,
+        "heading_deg": 263.2000725367284
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.66266667751321,
+          "y_cm": 74.95335566473646,
+          "heading_deg": 263.2000725367284
+        }
+      },
+      "separation_cm": 39.062669244288294,
+      "stop_confirmed": true
+    },
+    {
+      "step": 69,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 7900000000,
+      "before": {
+        "x_cm": 40.66266667751321,
+        "y_cm": 74.95335566473646,
+        "heading_deg": 263.2000725367284
+      },
+      "after": {
+        "x_cm": 40.630856648112825,
+        "y_cm": 74.87902230870499,
+        "heading_deg": 261.68378469024196
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.630856648112825,
+          "y_cm": 74.87902230870499,
+          "heading_deg": 261.68378469024196
+        }
+      },
+      "separation_cm": 39.048611771362744,
+      "stop_confirmed": true
+    },
+    {
+      "step": 70,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8000000000,
+      "before": {
+        "x_cm": 40.630856648112825,
+        "y_cm": 74.87902230870499,
+        "heading_deg": 261.68378469024196
+      },
+      "after": {
+        "x_cm": 40.59709081288575,
+        "y_cm": 74.80555671021989,
+        "heading_deg": 260.16749684375554
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.59709081288575,
+          "y_cm": 74.80555671021989,
+          "heading_deg": 260.16749684375554
+        }
+      },
+      "separation_cm": 39.036829573810536,
+      "stop_confirmed": true
+    },
+    {
+      "step": 71,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8100000000,
+      "before": {
+        "x_cm": 40.59709081288575,
+        "y_cm": 74.80555671021989,
+        "heading_deg": 260.16749684375554
+      },
+      "after": {
+        "x_cm": 40.56139281851301,
+        "y_cm": 74.73301031825503,
+        "heading_deg": 258.6512089972691
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.56139281851301,
+          "y_cm": 74.73301031825503,
+          "heading_deg": 258.6512089972691
+        }
+      },
+      "separation_cm": 39.02733296681204,
+      "stop_confirmed": true
+    },
+    {
+      "step": 72,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8200000000,
+      "before": {
+        "x_cm": 40.56139281851301,
+        "y_cm": 74.73301031825503,
+        "heading_deg": 258.6512089972691
+      },
+      "after": {
+        "x_cm": 40.52378766479339,
+        "y_cm": 74.66143393805122,
+        "heading_deg": 257.1349211507827
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.52378766479339,
+          "y_cm": 74.66143393805122,
+          "heading_deg": 257.1349211507827
+        }
+      },
+      "separation_cm": 39.02013027179154,
+      "stop_confirmed": true
+    },
+    {
+      "step": 73,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8300000000,
+      "before": {
+        "x_cm": 40.52378766479339,
+        "y_cm": 74.66143393805122,
+        "heading_deg": 257.1349211507827
+      },
+      "after": {
+        "x_cm": 40.484301687135705,
+        "y_cm": 74.59087769553666,
+        "heading_deg": 255.6186333042963
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.484301687135705,
+          "y_cm": 74.59087769553666,
+          "heading_deg": 255.6186333042963
+        }
+      },
+      "separation_cm": 39.01522780444964,
+      "stop_confirmed": true
+    },
+    {
+      "step": 74,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8400000000,
+      "before": {
+        "x_cm": 40.484301687135705,
+        "y_cm": 74.59087769553666,
+        "heading_deg": 255.6186333042963
+      },
+      "after": {
+        "x_cm": 40.44296253811577,
+        "y_cm": 74.52139100222303,
+        "heading_deg": 254.10234545780992
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.44296253811577,
+          "y_cm": 74.52139100222303,
+          "heading_deg": 254.10234545780992
+        }
+      },
+      "separation_cm": 39.01262986566121,
+      "stop_confirmed": true
+    },
+    {
+      "step": 75,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8500000000,
+      "before": {
+        "x_cm": 40.44296253811577,
+        "y_cm": 74.52139100222303,
+        "heading_deg": 254.10234545780992
+      },
+      "after": {
+        "x_cm": 40.39979916811093,
+        "y_cm": 74.45302252060188,
+        "heading_deg": 252.58605761132353
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.39979916811093,
+          "y_cm": 74.45302252060188,
+          "heading_deg": 252.58605761132353
+        }
+      },
+      "separation_cm": 39.01233873526756,
+      "stop_confirmed": true
+    },
+    {
+      "step": 76,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8600000000,
+      "before": {
+        "x_cm": 40.39979916811093,
+        "y_cm": 74.45302252060188,
+        "heading_deg": 252.58605761132353
+      },
+      "after": {
+        "x_cm": 40.35484180502568,
+        "y_cm": 74.3858201300657,
+        "heading_deg": 251.06976976483713
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.35484180502568,
+          "y_cm": 74.3858201300657,
+          "heading_deg": 251.06976976483713
+        }
+      },
+      "separation_cm": 39.01435466878271,
+      "stop_confirmed": true
+    },
+    {
+      "step": 77,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8700000000,
+      "before": {
+        "x_cm": 40.35484180502568,
+        "y_cm": 74.3858201300657,
+        "heading_deg": 251.06976976483713
+      },
+      "after": {
+        "x_cm": 40.308121933122656,
+        "y_cm": 74.31983089337727,
+        "heading_deg": 249.55348191835074
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.308121933122656,
+          "y_cm": 74.31983089337727,
+          "heading_deg": 249.55348191835074
+        }
+      },
+      "separation_cm": 39.01867589702408,
+      "stop_confirmed": true
+    },
+    {
+      "step": 78,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8800000000,
+      "before": {
+        "x_cm": 40.308121933122656,
+        "y_cm": 74.31983089337727,
+        "heading_deg": 249.55348191835074
+      },
+      "after": {
+        "x_cm": 40.259672270973795,
+        "y_cm": 74.25510102371096,
+        "heading_deg": 248.03719407186435
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.259672270973795,
+          "y_cm": 74.25510102371096,
+          "heading_deg": 248.03719407186435
+        }
+      },
+      "separation_cm": 39.02529862866888,
+      "stop_confirmed": true
+    },
+    {
+      "step": 79,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 8900000000,
+      "before": {
+        "x_cm": 40.259672270973795,
+        "y_cm": 74.25510102371096,
+        "heading_deg": 248.03719407186435
+      },
+      "after": {
+        "x_cm": 40.20952674854703,
+        "y_cm": 74.19167585228902,
+        "heading_deg": 246.52090622537796
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 40.20952674854703,
+          "y_cm": 74.19167585228902,
+          "heading_deg": 246.52090622537796
+        }
+      },
+      "separation_cm": 39.03421705572802,
+      "stop_confirmed": true
+    },
+    {
+      "step": 80,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9000000000,
+      "before": {
+        "x_cm": 40.20952674854703,
+        "y_cm": 74.19167585228902,
+        "heading_deg": 246.52090622537796
+      },
+      "after": {
+        "x_cm": 39.64843405861076,
+        "y_cm": 72.98864198386075,
+        "heading_deg": 246.4528373218048
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.64843405861076,
+          "y_cm": 72.98864198386075,
+          "heading_deg": 246.4528373218048
+        }
+      },
+      "separation_cm": 38.896270343999696,
+      "stop_confirmed": true
+    },
+    {
+      "step": 81,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9100000000,
+      "before": {
+        "x_cm": 39.64843405861076,
+        "y_cm": 72.98864198386075,
+        "heading_deg": 246.4528373218048
+      },
+      "after": {
+        "x_cm": 39.59655408208739,
+        "y_cm": 72.92662751921506,
+        "heading_deg": 244.9365494753184
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.59655408208739,
+          "y_cm": 72.92662751921506,
+          "heading_deg": 244.9365494753184
+        }
+      },
+      "separation_cm": 38.91027740876221,
+      "stop_confirmed": true
+    },
+    {
+      "step": 82,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9200000000,
+      "before": {
+        "x_cm": 39.59655408208739,
+        "y_cm": 72.92662751921506,
+        "heading_deg": 244.9365494753184
+      },
+      "after": {
+        "x_cm": 39.00241355318276,
+        "y_cm": 71.73956706279408,
+        "heading_deg": 244.86848057174524
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 39.00241355318276,
+          "y_cm": 71.73956706279408,
+          "heading_deg": 244.86848057174524
+        }
+      },
+      "separation_cm": 38.85666353198577,
+      "stop_confirmed": true
+    },
+    {
+      "step": 83,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9300000000,
+      "before": {
+        "x_cm": 39.00241355318276,
+        "y_cm": 71.73956706279408,
+        "heading_deg": 244.86848057174524
+      },
+      "after": {
+        "x_cm": 38.40686318463466,
+        "y_cm": 70.55321329860413,
+        "heading_deg": 244.80041166817207
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.40686318463466,
+          "y_cm": 70.55321329860413,
+          "heading_deg": 244.80041166817207
+        }
+      },
+      "separation_cm": 38.84993783947645,
+      "stop_confirmed": true
+    },
+    {
+      "step": 84,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "TURN_RIGHT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9400000000,
+      "before": {
+        "x_cm": 38.40686318463466,
+        "y_cm": 70.55321329860413,
+        "heading_deg": 244.80041166817207
+      },
+      "after": {
+        "x_cm": 38.353216516615205,
+        "y_cm": 70.49272064781276,
+        "heading_deg": 243.28412382168568
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 38.353216516615205,
+          "y_cm": 70.49272064781276,
+          "heading_deg": 243.28412382168568
+        }
+      },
+      "separation_cm": 38.87175824222213,
+      "stop_confirmed": true
+    },
+    {
+      "step": 85,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9500000000,
+      "before": {
+        "x_cm": 38.353216516615205,
+        "y_cm": 70.49272064781276,
+        "heading_deg": 243.28412382168568
+      },
+      "after": {
+        "x_cm": 37.72509266572752,
+        "y_cm": 69.32328662948105,
+        "heading_deg": 243.21605491811252
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 37.72509266572752,
+          "y_cm": 69.32328662948105,
+          "heading_deg": 243.21605491811252
+        }
+      },
+      "separation_cm": 38.94964883175235,
+      "stop_confirmed": true
+    },
+    {
+      "step": 86,
+      "robot_id": "1",
+      "waypoint_index": 1,
+      "action": "FORWARD",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9600000000,
+      "before": {
+        "x_cm": 37.72509266572752,
+        "y_cm": 69.32328662948105,
+        "heading_deg": 243.21605491811252
+      },
+      "after": {
+        "x_cm": 37.095579939848875,
+        "y_cm": 68.1545996640184,
+        "heading_deg": 243.14798601453936
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 37.095579939848875,
+          "y_cm": 68.1545996640184,
+          "heading_deg": 243.14798601453936
+        }
+      },
+      "separation_cm": 39.074076101570896,
+      "stop_confirmed": true
+    },
+    {
+      "step": 87,
+      "robot_id": "1",
+      "waypoint_index": 2,
+      "action": "TURN_LEFT",
+      "duration_ms": 100,
+      "virtual_timestamp_ns": 9700000000,
+      "before": {
+        "x_cm": 37.095579939848875,
+        "y_cm": 68.1545996640184,
+        "heading_deg": 243.14798601453936
+      },
+      "after": {
+        "x_cm": 37.15243993785174,
+        "y_cm": 68.15908009401268,
+        "heading_deg": 245.9203965474908
+      },
+      "both_poses": {
+        "0": {
+          "x_cm": 73.33442398219209,
+          "y_cm": 53.541947417896914,
+          "heading_deg": 178.48694661169128
+        },
+        "1": {
+          "x_cm": 37.15243993785174,
+          "y_cm": 68.15908009401268,
+          "heading_deg": 245.9203965474908
+        }
+      },
+      "separation_cm": 39.02302572912653,
+      "stop_confirmed": true
+    }
+  ],
+  "authorized_impulses": 87,
+  "confirmed_stops": 87,
+  "nominal_motor_duration_ms": 8700,
+  "result": "PASS",
+  "thymio_stationary": true,
+  "minimum_robot_separation_cm": 38.84993783947645,
+  "required_separation_cm": 27.922657244846754,
+  "final_supervisor_state": "COMPLETED",
+  "coordinator_events": [
+    {
+      "event": "EXECUTORS_INITIALIZED",
+      "timestamp_ns": 1000000000
+    },
+    {
+      "event": "SUPERVISOR_ARM",
+      "timestamp_ns": 1000000000,
+      "decision": {
+        "state": "READY",
+        "reason": "SIMULATED_ARM_ACCEPTED",
+        "simulated_motion_authorized": false,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": null,
+        "frame_id": 0,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 2,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1000000000,
+      "robot_id": "1",
+      "command_id": "be7054c2be104df3b68eaff643529e43",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 5,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1100000000,
+      "robot_id": "1",
+      "command_id": "e900b9ad39444f8186d214f60ae39e2c",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 8,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1200000000,
+      "robot_id": "1",
+      "command_id": "67c89f5b213841409371d8d94d2e1b09",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 11,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1300000000,
+      "robot_id": "1",
+      "command_id": "36eafcc2c6df4a16970017818166866d",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 14,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1400000000,
+      "robot_id": "1",
+      "command_id": "0ce4dd0eef844165ab7538579fffcb6b",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 17,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1500000000,
+      "robot_id": "1",
+      "command_id": "526271061f2d455f973d006ce7ccc82b",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 20,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1600000000,
+      "robot_id": "1",
+      "command_id": "004731d9becf4f7ab84e78f1ca89cd70",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 23,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1700000000,
+      "robot_id": "1",
+      "command_id": "90c1b0be7dcb4c39b9d4b91f212a1932",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 26,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1800000000,
+      "robot_id": "1",
+      "command_id": "24b343acfaa848c2894cf625d51b0136",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 1900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 1900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 29,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 1900000000,
+      "robot_id": "1",
+      "command_id": "230a8c38446c449fb2721326edf37f77",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 32,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2000000000,
+      "robot_id": "1",
+      "command_id": "b1cb2def5f0745b3bdcbb36548e7a4fd",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 35,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2100000000,
+      "robot_id": "1",
+      "command_id": "e5b097efb32a4911abc0d1b14358595f",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 38,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2200000000,
+      "robot_id": "1",
+      "command_id": "f58c5fe56cf948b2a6b2f332fd7fd548",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 41,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2300000000,
+      "robot_id": "1",
+      "command_id": "84073f6651804ca2850ffd834d8daa85",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 44,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2400000000,
+      "robot_id": "1",
+      "command_id": "5baff09ee9af478081fdbad282856768",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 47,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2500000000,
+      "robot_id": "1",
+      "command_id": "69ee68d17a8c419dbb3e10132dffed0b",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 50,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2600000000,
+      "robot_id": "1",
+      "command_id": "466f5f5dbc404040b24bd468caf81e97",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 53,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2700000000,
+      "robot_id": "1",
+      "command_id": "4b0475adaf6d44cf9da7d49ba3efa5ee",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 56,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2800000000,
+      "robot_id": "1",
+      "command_id": "99b037834fb84ed68ee80b32c68427d8",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 2900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 2900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 59,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 2900000000,
+      "robot_id": "1",
+      "command_id": "f354a25b468d4324a439346b639fe755",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 62,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3000000000,
+      "robot_id": "1",
+      "command_id": "55c0ab08de9a44fbaad344b978c1745b",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 65,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3100000000,
+      "robot_id": "1",
+      "command_id": "ca3285e8697b44bc84f28164e1f00e2d",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 68,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3200000000,
+      "robot_id": "1",
+      "command_id": "92ed0fa8f74445b4a3f1f19fbdfff9b9",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 71,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3300000000,
+      "robot_id": "1",
+      "command_id": "687acb602b2e40558bde71b4e76e1a55",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 74,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3400000000,
+      "robot_id": "1",
+      "command_id": "4f82f9abac8a4f3bae30bce51836be13",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 77,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3500000000,
+      "robot_id": "1",
+      "command_id": "0d2c1d0470dc466a9953275455de4aa2",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 80,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3600000000,
+      "robot_id": "1",
+      "command_id": "550963df708c46a39033fb05b5a38814",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 83,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3700000000,
+      "robot_id": "1",
+      "command_id": "e7864cc66f8e498fac0f4408e78fe161",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 86,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3800000000,
+      "robot_id": "1",
+      "command_id": "3c50e74d382746e4a3fbcdab85db99bc",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 3900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 3900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 89,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 3900000000,
+      "robot_id": "1",
+      "command_id": "41ed7e0567464de7a7a6f8e88aa894db",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 92,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4000000000,
+      "robot_id": "1",
+      "command_id": "5bfd206a6849440498105c0f4a7a27e2",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 95,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4100000000,
+      "robot_id": "1",
+      "command_id": "34ef2aee0de448e3b8fd427d7f0ad7b6",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 98,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4200000000,
+      "robot_id": "1",
+      "command_id": "135da5161182479f9bae8e4972289707",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 101,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4300000000,
+      "robot_id": "1",
+      "command_id": "bfe137c51a054b6d828e3c6e37357ce4",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 104,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4400000000,
+      "robot_id": "1",
+      "command_id": "021840ae0759461ca1358e37e0ea15b2",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 107,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4500000000,
+      "robot_id": "1",
+      "command_id": "2b9e120b18314bf8a507d769bc82ef66",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 110,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4600000000,
+      "robot_id": "1",
+      "command_id": "8cf81889cd15492bb99d7051f2c3c798",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 113,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4700000000,
+      "robot_id": "1",
+      "command_id": "552fdbd5ae98445791d77bd2006f2624",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 116,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4800000000,
+      "robot_id": "1",
+      "command_id": "3487ff74ed2f46698ca60ce3e755b26e",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 4900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 4900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 119,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 4900000000,
+      "robot_id": "1",
+      "command_id": "a7f87918e10c4648a4b0cb72edd68911",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 122,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5000000000,
+      "robot_id": "1",
+      "command_id": "22c95308e2b84da4b803aa96b6900cc1",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 125,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5100000000,
+      "robot_id": "1",
+      "command_id": "670b52a87c2c436e8568655ea6260417",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 128,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5200000000,
+      "robot_id": "1",
+      "command_id": "7f1e23922e9045a8bf56d6270b064a20",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 131,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5300000000,
+      "robot_id": "1",
+      "command_id": "4a9443c70c374b4c8ef1e2e05a6244ef",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 134,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5400000000,
+      "robot_id": "1",
+      "command_id": "ee6cea339451457fabb3eb98c2d9877e",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 137,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5500000000,
+      "robot_id": "1",
+      "command_id": "39836c41463a4a1fb18d4dfc75aabfa1",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 140,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5600000000,
+      "robot_id": "1",
+      "command_id": "b6ba96f4bc9b47f2ac63d005d882da8e",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 143,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5700000000,
+      "robot_id": "1",
+      "command_id": "98ec5bcbabe34dc98ff8e8ae8dc1d650",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 146,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5800000000,
+      "robot_id": "1",
+      "command_id": "8738023c33694ac790c7c35d5f7af075",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 5900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 5900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 149,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 5900000000,
+      "robot_id": "1",
+      "command_id": "e75bcf325118455e8c9ed8f0ccd817db",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 152,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6000000000,
+      "robot_id": "1",
+      "command_id": "898a617552664b909be64e84daeeca1e",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 155,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6100000000,
+      "robot_id": "1",
+      "command_id": "46bd61b67a1f4d3da83a28b3e4baa2cb",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 158,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6200000000,
+      "robot_id": "1",
+      "command_id": "57272e7504264d3a9d4a20a731f639c5",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 161,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6300000000,
+      "robot_id": "1",
+      "command_id": "02d3a76ace4941f581559de0dd1a4f8f",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 164,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6400000000,
+      "robot_id": "1",
+      "command_id": "8a9b77392cd84c98b2f4c97015e821a8",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 167,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6500000000,
+      "robot_id": "1",
+      "command_id": "6ab2f924a9d8483db2758cb8a39b6ac1",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 170,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6600000000,
+      "robot_id": "1",
+      "command_id": "f6c3e8e1feef49d09eaa87391ae937d5",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 173,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6700000000,
+      "robot_id": "1",
+      "command_id": "675d54bb710c47509b747ccb2057f492",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 176,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6800000000,
+      "robot_id": "1",
+      "command_id": "b565e89c1f29497fb6ab6f219a0c51a0",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 6900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 6900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 179,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 6900000000,
+      "robot_id": "1",
+      "command_id": "5c631098dfe645b8a77c48551c726d9e",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 182,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7000000000,
+      "robot_id": "1",
+      "command_id": "ee82d210843749638331a6b4d0683f13",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 185,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7100000000,
+      "robot_id": "1",
+      "command_id": "2b0872f4f6824b61918506c9e33f1a35",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 188,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7200000000,
+      "robot_id": "1",
+      "command_id": "5166271e7b6048ec8eb38f387f2b66d4",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 191,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7300000000,
+      "robot_id": "1",
+      "command_id": "eefd2d080e9b479a9f539147ba893b1f",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 194,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7400000000,
+      "robot_id": "1",
+      "command_id": "74e54010d9f04df5b3b2c50f7950048f",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 197,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7500000000,
+      "robot_id": "1",
+      "command_id": "64ed71ad8c404d24af00c728eeb3100d",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 200,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7600000000,
+      "robot_id": "1",
+      "command_id": "808058f7c4664ae99f5203d649b7b7f8",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 203,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7700000000,
+      "robot_id": "1",
+      "command_id": "b0191f9a094947ffb3cfa10c2a5ed0d9",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 206,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7800000000,
+      "robot_id": "1",
+      "command_id": "6b24346c7b7942e9a7449a0f6a49cdbf",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 7900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 7900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 209,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 7900000000,
+      "robot_id": "1",
+      "command_id": "cad078411cab4dee83693afccb668bf2",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 212,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8000000000,
+      "robot_id": "1",
+      "command_id": "265b01984ae2430b9ec0bb78eebf90b8",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 215,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8100000000,
+      "robot_id": "1",
+      "command_id": "cc67d7b4a8aa443b970bd72ddd80eaa9",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 218,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8200000000,
+      "robot_id": "1",
+      "command_id": "10ec5a84149e49a68139a7f1aceb829b",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 221,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8300000000,
+      "robot_id": "1",
+      "command_id": "b8687f7208ed405cb0a2ac0bc199361a",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 224,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8400000000,
+      "robot_id": "1",
+      "command_id": "abde06088b3a498e919daa68b10a2c1e",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 227,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8500000000,
+      "robot_id": "1",
+      "command_id": "23ad9938528543cb88f1e090e4b5db19",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 230,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8600000000,
+      "robot_id": "1",
+      "command_id": "228138504d2f48c7a22fdc5b603b7cb7",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8700000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 233,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8700000000,
+      "robot_id": "1",
+      "command_id": "60c030cd9d8f41a0a3bdefd9d92aa27e",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8800000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8800000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 236,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8800000000,
+      "robot_id": "1",
+      "command_id": "ac1522618b894c38bb04ca8c8938d637",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 8900000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 8900000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 239,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 8900000000,
+      "robot_id": "1",
+      "command_id": "b946440452d84737bbff59876a82bb9c",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9000000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9000000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 242,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9000000000,
+      "robot_id": "1",
+      "command_id": "e60c844afdb247c199a9df7979fcdd3c",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9100000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9100000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 245,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9100000000,
+      "robot_id": "1",
+      "command_id": "02991ea47114469782bfc3ba0fd1b37d",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9200000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9200000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 248,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9200000000,
+      "robot_id": "1",
+      "command_id": "2156cb36d6604544963c172c5852a003",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9300000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9300000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 251,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9300000000,
+      "robot_id": "1",
+      "command_id": "f1c758d6e27c45e4b6e703a0db6d1a8b",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9400000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9400000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 254,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9400000000,
+      "robot_id": "1",
+      "command_id": "f5fa86c711044f69b1874fe26043a093",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9500000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9500000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 257,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9500000000,
+      "robot_id": "1",
+      "command_id": "70f3c48846a34181b7a8e3c1f6b78251",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9600000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SUPERVISOR_DECISION",
+      "timestamp_ns": 9600000000,
+      "decision": {
+        "state": "EXECUTING_KEYESTUDIO",
+        "reason": "SIMULATED_MOTION_ACCEPTED",
+        "simulated_motion_authorized": true,
+        "navigation_authorized": false,
+        "stop_required": false,
+        "robot_id": "1",
+        "frame_id": 260,
+        "session": "EXP44_KEYESTUDIO_VIRTUAL"
+      }
+    },
+    {
+      "event": "SIMULATED_COMMAND_ACCEPTED",
+      "timestamp_ns": 9600000000,
+      "robot_id": "1",
+      "command_id": "2a87126c6cd7403ca227f89411de3ba3",
+      "duration_ms": 100
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMED",
+      "timestamp_ns": 9700000000,
+      "robot_id": "1"
+    },
+    {
+      "event": "SIMULATION_COMPLETED",
+      "timestamp_ns": 9700000000
+    }
+  ],
+  "final_poses": {
+    "0": {
+      "x_cm": 73.33442398219209,
+      "y_cm": 53.541947417896914,
+      "heading_deg": 178.48694661169128
+    },
+    "1": {
+      "x_cm": 37.15243993785174,
+      "y_cm": 68.15908009401268,
+      "heading_deg": 245.9203965474908
+    }
+  },
+  "final_executor_status": {
+    "0": {
+      "robot_id": "0",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": null,
+      "simulated": true,
+      "physical_motion_authorized": false
+    },
+    "1": {
+      "robot_id": "1",
+      "state": "DISARMED",
+      "connected": true,
+      "stopped": true,
+      "stop_pending": false,
+      "fault_reason": null,
+      "last_command_id": "2a87126c6cd7403ca227f89411de3ba3",
+      "simulated": true,
+      "physical_motion_authorized": false
+    }
+  },
+  "elapsed_computation_seconds": 0.023726408002403332
+}

@@ -1,0 +1,48 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/madrlds/projetos/robotica/keyestudio/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/madrlds/projetos/robotica/keyestudio
+configfile: pyproject.toml
+collecting ... collected 8 items
+
+tests/test_autonomous_safety_boundaries.py::test_exp55b_exact_mission_deadline PASSED [ 12%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[nan] FAILED [ 25%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[inf] PASSED [ 37%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[-inf] FAILED [ 50%]
+tests/test_autonomous_safety_boundaries.py::test_exp55b_clock_regression_rejects_action FAILED [ 62%]
+tests/test_autonomous_safety_boundaries.py::test_exp55e_first_failure_returned FAILED [ 75%]
+tests/test_autonomous_safety_boundaries.py::test_exp55f_reauthorization_rejected PASSED [ 87%]
+tests/test_autonomous_safety_boundaries.py::test_exp55f_action_after_revocation_rejected PASSED [100%]
+
+=================================== FAILURES ===================================
+________________ test_exp55b_invalid_clock_rejects_action[nan] _________________
+tests/test_autonomous_safety_boundaries.py:77: in test_exp55b_invalid_clock_rejects_action
+    assert accepted is False
+E   assert True is False
+________________ test_exp55b_invalid_clock_rejects_action[-inf] ________________
+tests/test_autonomous_safety_boundaries.py:77: in test_exp55b_invalid_clock_rejects_action
+    assert accepted is False
+E   assert True is False
+_________________ test_exp55b_clock_regression_rejects_action __________________
+tests/test_autonomous_safety_boundaries.py:97: in test_exp55b_clock_regression_rejects_action
+    assert accepted is False
+E   assert True is False
+______________________ test_exp55e_first_failure_returned ______________________
+tests/test_autonomous_safety_boundaries.py:109: in test_exp55e_first_failure_returned
+    assert authorization.fail(
+E   AssertionError: assert (False, 'SECOND_FAULT') == (False, 'FIRST_FAULT')
+E
+E     At index 1 diff: 'SECOND_FAULT' != 'FIRST_FAULT'
+E
+E     Full diff: (-: missing in left side, +: extra in left side)
+E       (
+E           False,
+E     -     'FIRST_FAULT',...
+E
+E     ...Full output truncated, use '-vv' to show
+=========================== short test summary info ============================
+FAILED tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[nan]
+FAILED tests/test_autonomous_safety_boundaries.py::test_exp55b_invalid_clock_rejects_action[-inf]
+FAILED tests/test_autonomous_safety_boundaries.py::test_exp55b_clock_regression_rejects_action
+FAILED tests/test_autonomous_safety_boundaries.py::test_exp55e_first_failure_returned
+========================= 4 failed, 4 passed in 0.20s ==========================

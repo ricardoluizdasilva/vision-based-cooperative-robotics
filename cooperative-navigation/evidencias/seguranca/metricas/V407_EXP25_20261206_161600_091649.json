@@ -1,0 +1,116 @@
+{
+  "version": "V407.1.2",
+  "experiment": "EXP25",
+  "mode": "LIVE_PERCEPTION_SIMULATED_EXECUTION",
+  "communication_simulated": true,
+  "stop_confirmation_simulated": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "obstacle_source": "EXP23_STATIC_SCENE",
+  "events": [
+    {
+      "event": "SIMULATED_ARM",
+      "timestamp_monotonic_ns": 1572691170578,
+      "state": "READY",
+      "reason": "SIMULATED_ARM_ACCEPTED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": null,
+      "frame_id": 543,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "REQUEST_ROBOT_0",
+      "timestamp_monotonic_ns": 1572699266512,
+      "state": "EXECUTING_THYMIO",
+      "reason": "SIMULATED_MOTION_ACCEPTED",
+      "simulated_motion_authorized": true,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": "0",
+      "frame_id": 544,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "SIMULATED_STOP_REQUEST",
+      "timestamp_monotonic_ns": 1572803066304,
+      "state": "STOPPING",
+      "reason": "MOVE_DURATION_EXPIRED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": true,
+      "robot_id": "0",
+      "frame_id": 544,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "SIMULATED_STOP_CONFIRMATION",
+      "timestamp_monotonic_ns": 1572803590387,
+      "state": "READY",
+      "reason": "SIMULATED_STOP_CONFIRMED",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": false,
+      "robot_id": null,
+      "frame_id": 544,
+      "session": "20261206_161331"
+    },
+    {
+      "event": "WAIT_NEW_FRAME",
+      "timestamp_monotonic_ns": 1572984508739,
+      "state": "FAULT",
+      "reason": "LOCALIZATION_INVALID",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": true,
+      "robot_id": null,
+      "frame_id": 544,
+      "session": "20261206_161331"
+    },
+    {
+      "state": "FAULT",
+      "reason": "LOCALIZATION_INVALID",
+      "simulated_motion_authorized": false,
+      "navigation_authorized": false,
+      "stop_required": true,
+      "robot_id": null,
+      "frame_id": 544,
+      "session": "20261206_161331"
+    }
+  ],
+  "robots": {
+    "0": {
+      "name": "Thymio",
+      "observed_start_cm": [
+        71.98069858707716,
+        54.026074112256744
+      ],
+      "mission_goal_cm": [
+        82.28673105293214,
+        75.89092990376244
+      ],
+      "planned_waypoints_cm": [
+        [
+          71.98069858707716,
+          54.026074112256744
+        ],
+        [
+          82.28673105293214,
+          75.89092990376244
+        ]
+      ],
+      "simulated_step_cm": 0.5,
+      "simulated_target_cm": [
+        72.19387968135437,
+        54.4783503785396
+      ],
+      "source_frame": 544,
+      "physical_motion_executed": false,
+      "result": "PASS"
+    }
+  },
+  "source_session": "20261206_161331",
+  "result": "FAIL_DRY_RUN",
+  "error": "LOCALIZATION_INVALID"
+}

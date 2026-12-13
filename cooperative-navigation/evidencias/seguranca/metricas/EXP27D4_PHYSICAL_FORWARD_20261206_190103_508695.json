@@ -1,0 +1,81 @@
+{
+  "version": "V407.2",
+  "experiment": "EXP27D4_PHYSICAL_FORWARD",
+  "action": "FORWARD",
+  "mode": "PHYSICAL_CHARACTERIZATION",
+  "physical_commands_sent": 0,
+  "physical_move_acknowledged": false,
+  "physical_movement_confirmed": false,
+  "navigation_authorized": false,
+  "events": [
+    {
+      "command": "PING",
+      "response": {
+        "protocol_version": 1,
+        "command_id": "1f2e5f78147b4a9199f3c4cff2f62355",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "response": "PONG"
+        }
+      },
+      "rtt_ms": 23.008958
+    },
+    {
+      "command": "STATUS",
+      "response": {
+        "protocol_version": 1,
+        "command_id": "15e637046f7a44958a8e8db8f09b71b2",
+        "robot_id": "keyestudio",
+        "status": "ACK",
+        "payload": {
+          "state": "FAULT",
+          "heartbeat_valid": false,
+          "heartbeat_age_ms": null,
+          "stop_requested": false,
+          "stop_pending": false,
+          "fault_reason": "COMMUNICATION_LOST",
+          "executor_ready": true,
+          "hardware_fault": false,
+          "last_error": null,
+          "supervision_valid": true,
+          "supervision_age_ms": 1.943,
+          "watchdog_failed": false,
+          "watchdog_error": null,
+          "safety_enabled": true,
+          "permanent_fault": null,
+          "power_monitor": {
+            "running": true,
+            "healthy": true,
+            "fault": null,
+            "last_flags": "0x0",
+            "samples": 897,
+            "sample_age_ms": 23.227359999964392,
+            "interval_ms": 100.0
+          },
+          "safety_supervisor": {
+            "running": true,
+            "interval_ms": 10.0,
+            "cycles": 8746,
+            "overruns": 0,
+            "max_cycle_ms": 0.16059099971243995,
+            "last_error": null
+          },
+          "uptime_seconds": 89.706,
+          "arena_policy": {
+            "action": "FORWARD",
+            "mode": "PHYSICAL_CHARACTERIZATION",
+            "physical_motion_enabled": true,
+            "navigation_authorized": false,
+            "arm_consumed": true,
+            "pulse_consumed": true,
+            "terminal": true
+          }
+        }
+      },
+      "rtt_ms": 6.88738
+    }
+  ],
+  "result": "FAIL",
+  "error": "SAFETY_STATUS_INVALID"
+}

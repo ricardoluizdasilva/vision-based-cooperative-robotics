@@ -1,0 +1,2869 @@
+{
+  "version": "V421.0-corrected-experimental",
+  "experiment": "EXP60E_CORRECTED_CORNER_CALIBRATION",
+  "source": "evidencias/seguranca/metricas/V421_EXP60E_PLANES_20261209_142147_287405.json",
+  "recovery_source": "evidencias/seguranca/metricas/V421_EXP60E_RECOVERY_ACQUISITION_20261209_143256_041888.json",
+  "previous_calibration": "evidencias/seguranca/metricas/V421_EXP60E_CORNER_CALIBRATION_20261209_143533_458382.json",
+  "alignment_model": "HOMOGRAPHY",
+  "validation_method": "LEAVE_ONE_POSITION_OUT",
+  "corrected_marker_sizes_cm": {
+    "0": 10.0,
+    "1": 10.5
+  },
+  "results": {
+    "CENTERS": {
+      "0": {
+        "robot": "Thymio",
+        "marker_size_cm": 10.0,
+        "homography_image_to_plane": [
+          [
+            0.09943797823205273,
+            0.040095347811200305,
+            -153.2904237682504
+          ],
+          [
+            0.0035503333429296293,
+            -0.10418575942710734,
+            242.723560787903
+          ],
+          [
+            1.115945212456034e-05,
+            0.0007786536099479318,
+            1.0
+          ]
+        ],
+        "fit_metrics": {
+          "position_rmse_cm": 0.009650291857349134,
+          "position_max_cm": 0.023098699452786964,
+          "heading_max_deg": 2.555259260214541,
+          "size_max_error_percent": 18.77885800225647,
+          "no_pole_inside_observed_markers": true
+        },
+        "holdout_metrics": null,
+        "fit_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 0.004517660207003691,
+            "heading_error_deg": 0.5031327631386375,
+            "maximum_size_error_percent": 3.22554678120226,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.99654802386633,
+              30.002914294857852
+            ],
+            "marker_sides_cm": [
+              10.15299914876253,
+              10.322554678120225,
+              10.272596052154537,
+              10.079813196878522
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.000583634241010585,
+            "heading_error_deg": 0.520524394413485,
+            "maximum_size_error_percent": 3.2326244252115277,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.00055608710998,
+              30.00017718931512
+            ],
+            "marker_sides_cm": [
+              10.150188352206118,
+              10.323262442521154,
+              10.27345010428408,
+              10.076064140717472
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.0009195432914393264,
+            "heading_error_deg": 0.5232037418717823,
+            "maximum_size_error_percent": 3.2209811894361673,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.00006414342265,
+              29.999082696622615
+            ],
+            "marker_sides_cm": [
+              10.146645040390302,
+              10.322098118943616,
+              10.272063781298655,
+              10.075992414139213
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.0018088210614089846,
+            "heading_error_deg": 2.555259260214541,
+            "maximum_size_error_percent": 5.01317137210332,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99939298994423,
+              29.998296071473217
+            ],
+            "marker_sides_cm": [
+              9.503475272844595,
+              10.07680040034103,
+              9.498682862789668,
+              9.820901642816306
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.0013969458694761648,
+            "heading_error_deg": 2.4974347996566735,
+            "maximum_size_error_percent": 5.002757024748517,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99909065595982,
+              29.998939551425654
+            ],
+            "marker_sides_cm": [
+              9.50407928237104,
+              10.07035433479818,
+              9.499724297525148,
+              9.823949624714858
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.0027489368651620223,
+            "heading_error_deg": 2.5369072065158775,
+            "maximum_size_error_percent": 4.949085119785401,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.00215833776915,
+              29.998297580556113
+            ],
+            "marker_sides_cm": [
+              9.510770517125678,
+              10.07171235332355,
+              9.50509148802146,
+              9.815935059264705
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.016121610002471358,
+            "heading_error_deg": 0.6522259602946292,
+            "maximum_size_error_percent": 14.109424976503737,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99544469264627,
+              100.01546465272759
+            ],
+            "marker_sides_cm": [
+              10.000631041379599,
+              11.410942497650375,
+              10.050380368936306,
+              11.015654691689056
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.008974019604374895,
+            "heading_error_deg": 0.6565545862831073,
+            "maximum_size_error_percent": 14.074907312125195,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99110019675942,
+              100.0011517509013
+            ],
+            "marker_sides_cm": [
+              9.993551253484243,
+              11.407490731212519,
+              10.048209240474566,
+              11.005660947666241
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.011207112389034251,
+            "heading_error_deg": 0.5958729913137404,
+            "maximum_size_error_percent": 14.198473006842317,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.00038426838542,
+              100.011200522573
+            ],
+            "marker_sides_cm": [
+              10.000517557487074,
+              11.419847300684232,
+              10.044954543391908,
+              11.008874665870785
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.017282127286166616,
+            "heading_error_deg": 0.5587435011875073,
+            "maximum_size_error_percent": 14.717612125022228,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.00933126336237,
+              99.98545354175074
+            ],
+            "marker_sides_cm": [
+              10.000461597200493,
+              11.471761212502223,
+              10.05343840339898,
+              11.002212564336194
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.0017097891880038577,
+            "heading_error_deg": 0.322284778725475,
+            "maximum_size_error_percent": 14.297758960649576,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99915843538868,
+              100.00148833735167
+            ],
+            "marker_sides_cm": [
+              10.01039949421763,
+              11.429775896064957,
+              10.053574144733922,
+              11.00392175368159
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.023098699452786964,
+            "heading_error_deg": 0.6412835909767978,
+            "maximum_size_error_percent": 14.582040253347127,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.01018883896661,
+              99.9792698896066
+            ],
+            "marker_sides_cm": [
+              9.995673888573053,
+              11.458204025334712,
+              10.054578043616065,
+              10.98293176391356
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.0004219969371001184,
+            "heading_error_deg": 1.6919820878707696,
+            "maximum_size_error_percent": 18.726416423487535,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.000327565092444,
+              100.0002660498546
+            ],
+            "marker_sides_cm": [
+              10.600890272929227,
+              11.872641642348754,
+              10.828755656215225,
+              11.311346264374402
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.004472764328175889,
+            "heading_error_deg": 1.6235477309117528,
+            "maximum_size_error_percent": 18.77885800225647,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.00301043352144,
+              99.99669199293405
+            ],
+            "marker_sides_cm": [
+              10.605638747303107,
+              11.877885800225647,
+              10.828263209227678,
+              11.307003563931405
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.006417085005204479,
+            "heading_error_deg": 1.6401774787796057,
+            "maximum_size_error_percent": 18.6086266858962,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.000396842039684,
+              100.00640480260114
+            ],
+            "marker_sides_cm": [
+              10.614429411957154,
+              11.86086266858962,
+              10.82999975082021,
+              11.288115672222876
+            ]
+          }
+        ],
+        "holdout_checks": [],
+        "previous_fit_metrics": {
+          "position_rmse_cm": 0.009650291857349134,
+          "position_max_cm": 0.023098699452786964,
+          "heading_max_deg": 2.555259260214541,
+          "size_max_error_percent": 18.77885800225647,
+          "no_pole_inside_observed_markers": true
+        },
+        "previous_holdout_metrics": null
+      },
+      "1": {
+        "robot": "Keyestudio",
+        "marker_size_cm": 10.5,
+        "homography_image_to_plane": [
+          [
+            0.10042080572787129,
+            0.052459830596266965,
+            -156.1121379101813
+          ],
+          [
+            0.007731009745231145,
+            -0.1008260577757966,
+            214.77181852812006
+          ],
+          [
+            5.002203783661725e-05,
+            0.0009633173651971662,
+            1.0
+          ]
+        ],
+        "fit_metrics": {
+          "position_rmse_cm": 0.8157210690172028,
+          "position_max_cm": 1.2943655196860544,
+          "heading_max_deg": 7.809192481067754,
+          "size_max_error_percent": 33.70046508966358,
+          "no_pole_inside_observed_markers": true
+        },
+        "holdout_metrics": null,
+        "fit_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 1.2902616516532168,
+            "heading_error_deg": 7.787713617440545,
+            "maximum_size_error_percent": 6.412738251281214,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.744028879602293,
+              30.2954854894133
+            ],
+            "marker_sides_cm": [
+              10.942492009479528,
+              10.83255273735426,
+              11.147864405418105,
+              11.173337516384526
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.2943655196860544,
+            "heading_error_deg": 7.788562356709065,
+            "maximum_size_error_percent": 6.416581164569779,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.7402915638221,
+              30.297517653886928
+            ],
+            "marker_sides_cm": [
+              10.944083598810094,
+              10.837691395896654,
+              11.139221624314073,
+              11.173741022279826
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.2938364735653745,
+            "heading_error_deg": 7.809192481067754,
+            "maximum_size_error_percent": 6.4699301709218116,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.739724469266402,
+              30.29277706017076
+            ],
+            "marker_sides_cm": [
+              10.946125061731008,
+              10.83626183511617,
+              11.142256262457384,
+              11.17934266794679
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.284948695794018,
+            "heading_error_deg": 5.284142554994219,
+            "maximum_size_error_percent": 5.923922147105509,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              26.251288023562008,
+              29.707816097443697
+            ],
+            "marker_sides_cm": [
+              10.857575102214755,
+              10.748291650519155,
+              11.082392542300255,
+              11.122011825446078
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.285118328684557,
+            "heading_error_deg": 5.2374157016621155,
+            "maximum_size_error_percent": 5.948037437299725,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              26.25025090491129,
+              29.702675608989964
+            ],
+            "marker_sides_cm": [
+              10.851855132603704,
+              10.739203576900461,
+              11.085837155826283,
+              11.124543930916472
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.289871580578215,
+            "heading_error_deg": 5.282118320923303,
+            "maximum_size_error_percent": 5.939557452423183,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              26.25600747539726,
+              29.706377936575706
+            ],
+            "marker_sides_cm": [
+              10.838114813119796,
+              10.753267103077036,
+              11.074415942375303,
+              11.123653532504434
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.007008368112083387,
+            "heading_error_deg": 0.5372099356496847,
+            "maximum_size_error_percent": 4.723922889376098,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99394363703517,
+              29.99647328889293
+            ],
+            "marker_sides_cm": [
+              10.327253972906066,
+              10.00398809661551,
+              10.457751328618338,
+              10.193268946992227
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.0015366669932153469,
+            "heading_error_deg": 0.5919521055692485,
+            "maximum_size_error_percent": 4.645706613768663,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99963509018326,
+              30.00149271104829
+            ],
+            "marker_sides_cm": [
+              10.302834050799811,
+              10.01220080555429,
+              10.453204088719215,
+              10.191088113484163
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.003503610554522548,
+            "heading_error_deg": 0.5761566488143899,
+            "maximum_size_error_percent": 4.672196811426232,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99801399022753,
+              29.997113643802052
+            ],
+            "marker_sides_cm": [
+              10.305532611182276,
+              10.009419334800246,
+              10.442329932949287,
+              10.189141050919575
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.006528478496085547,
+            "heading_error_deg": 0.5671824152044564,
+            "maximum_size_error_percent": 26.789157774931425,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.00220046295013,
+              99.99385353806821
+            ],
+            "marker_sides_cm": [
+              13.132718668093299,
+              10.999893973760148,
+              13.3128615663678,
+              11.27957209215432
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.004393678688088801,
+            "heading_error_deg": 0.6287433982471384,
+            "maximum_size_error_percent": 26.705391724879934,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.00159778651025,
+              100.00409285849766
+            ],
+            "marker_sides_cm": [
+              13.131443117937325,
+              11.00393456897991,
+              13.304066131112393,
+              11.269127501282208
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.005426194865006035,
+            "heading_error_deg": 0.6465947876262703,
+            "maximum_size_error_percent": 26.62468645880811,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.99588994288503,
+              99.99645725795115
+            ],
+            "marker_sides_cm": [
+              13.115602105981047,
+              11.004005322096141,
+              13.29559207817485,
+              11.269464903747705
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.005966127488361067,
+            "heading_error_deg": 6.119308130766797,
+            "maximum_size_error_percent": 33.70046508966358,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.00473431571292,
+              100.00363055532085
+            ],
+            "marker_sides_cm": [
+              13.54620804187079,
+              11.695207949332614,
+              14.038548834414675,
+              12.15200121041573
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.013591666625677404,
+            "heading_error_deg": 6.129483443205345,
+            "maximum_size_error_percent": 33.46668029827353,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.991786118009216,
+              100.01082892165938
+            ],
+            "marker_sides_cm": [
+              13.555121720029993,
+              11.697297790595469,
+              14.014001431318722,
+              12.152847340610679
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.008744888500612634,
+            "heading_error_deg": 6.085067633690755,
+            "maximum_size_error_percent": 33.454148758013844,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.002728375899242,
+              99.99169162832797
+            ],
+            "marker_sides_cm": [
+              13.520691599498257,
+              11.702989995859252,
+              14.012685619591453,
+              12.162263771784035
+            ]
+          }
+        ],
+        "holdout_checks": [],
+        "previous_fit_metrics": {
+          "position_rmse_cm": 0.8157210690172028,
+          "position_max_cm": 1.2943655196860544,
+          "heading_max_deg": 7.809192481067754,
+          "size_max_error_percent": 16.98790695345562,
+          "no_pole_inside_observed_markers": true
+        },
+        "previous_holdout_metrics": null
+      }
+    },
+    "CORNERS": {
+      "0": {
+        "robot": "Thymio",
+        "marker_size_cm": 10.0,
+        "homography_image_to_plane": [
+          [
+            0.09411821742012376,
+            0.03658580866391729,
+            -142.94677916816235
+          ],
+          [
+            0.0029445328775302747,
+            -0.10041646317288054,
+            233.72414739400324
+          ],
+          [
+            2.206455169652531e-06,
+            0.0007143843076373602,
+            1.0
+          ]
+        ],
+        "fit_metrics": {
+          "position_rmse_cm": 0.19674313467821053,
+          "position_max_cm": 0.37835132000514815,
+          "heading_max_deg": 2.4119035559809845,
+          "size_max_error_percent": 16.678777629521058,
+          "no_pole_inside_observed_markers": true
+        },
+        "holdout_metrics": {
+          "position_rmse_cm": 2.8894533264252362,
+          "position_max_cm": 3.958978518004381,
+          "heading_max_deg": 2.796033141499805,
+          "size_max_error_percent": 13.877732474080528,
+          "no_pole_inside_observed_markers": true
+        },
+        "fit_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 0.15720439939894484,
+            "heading_error_deg": 0.34491544545915076,
+            "maximum_size_error_percent": 4.011627857950972,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.881715392918036,
+              30.103546969621753
+            ],
+            "marker_sides_cm": [
+              10.168715869903489,
+              10.401162785795098,
+              10.268136712266429,
+              10.168425379292174
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.15237710448795921,
+            "heading_error_deg": 0.3624516411590548,
+            "maximum_size_error_percent": 4.01881020635575,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.88570919247673,
+              30.100778932757862
+            ],
+            "marker_sides_cm": [
+              10.165918115951959,
+              10.401881020635575,
+              10.268996768176942,
+              10.164658064255313
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.15202670825627593,
+            "heading_error_deg": 0.36515276414354503,
+            "maximum_size_error_percent": 4.007078542000819,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.885210044804914,
+              30.099676407487173
+            ],
+            "marker_sides_cm": [
+              10.162370745421882,
+              10.400707854200082,
+              10.26761898589305,
+              10.164588629778207
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.15899265479345126,
+            "heading_error_deg": 2.4119035559809845,
+            "maximum_size_error_percent": 4.117695336745775,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.1589093434786,
+              29.994853658243905
+            ],
+            "marker_sides_cm": [
+              9.609188175237342,
+              10.20418163383547,
+              9.588230466325422,
+              9.95429066315567
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.15866575835499244,
+            "heading_error_deg": 2.3538680746663943,
+            "maximum_size_error_percent": 4.107170469092569,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.1586021078273,
+              29.995506196811125
+            ],
+            "marker_sides_cm": [
+              9.609853200496893,
+              10.197657082532963,
+              9.589282953090743,
+              9.95740527768986
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.1617851257049074,
+            "heading_error_deg": 2.3934937841920885,
+            "maximum_size_error_percent": 4.0528026974642195,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.16170311772201,
+              29.994849406021284
+            ],
+            "marker_sides_cm": [
+              9.616583461478454,
+              10.199030149616746,
+              9.594719730253578,
+              9.94928285078896
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.05751114173184549,
+            "heading_error_deg": 0.8932807763095525,
+            "maximum_size_error_percent": 12.671758044217075,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.96225686008569,
+              100.04339339595732
+            ],
+            "marker_sides_cm": [
+              9.986744927739467,
+              11.267175804421708,
+              10.014838950061275,
+              10.888827006197944
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.05120365919020113,
+            "heading_error_deg": 0.8975176786228758,
+            "maximum_size_error_percent": 12.638136601209936,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.95796145779131,
+              100.02923312647383
+            ],
+            "marker_sides_cm": [
+              9.979679272140137,
+              11.263813660120993,
+              10.012676629520168,
+              10.878999364924903
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.051117012765702144,
+            "heading_error_deg": 0.8373804303827228,
+            "maximum_size_error_percent": 12.75982583683497,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.96719642013753,
+              100.03920298639511
+            ],
+            "marker_sides_cm": [
+              9.986624413629247,
+              11.275982583683497,
+              10.00935684170962,
+              10.88218311684931
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.027521193682151595,
+            "heading_error_deg": 0.8003766534953911,
+            "maximum_size_error_percent": 13.27262589676641,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.97619243769415,
+              100.01380637819067
+            ],
+            "marker_sides_cm": [
+              9.986610654257076,
+              11.327262589676641,
+              10.017589880758372,
+              10.875759904411007
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.045081007096903866,
+            "heading_error_deg": 0.5660935657887762,
+            "maximum_size_error_percent": 12.857130148170736,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.96599986363796,
+              100.02960216087102
+            ],
+            "marker_sides_cm": [
+              9.996423348744576,
+              11.285713014817073,
+              10.017722926653333,
+              10.877431495775765
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.02419354272889014,
+            "heading_error_deg": 0.8822231527618669,
+            "maximum_size_error_percent": 13.138816523434249,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.97706482411147,
+              100.00770098803639
+            ],
+            "marker_sides_cm": [
+              9.981856421655108,
+              11.313881652343424,
+              10.018770851775052,
+              10.85668825807473
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.3742683417038238,
+            "heading_error_deg": 1.450388575280158,
+            "maximum_size_error_percent": 16.626357140138737,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.318222369790746,
+              99.80299412453815
+            ],
+            "marker_sides_cm": [
+              10.481136898479905,
+              11.662635714013874,
+              10.676536260918285,
+              11.128165094662178
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.37835132000514815,
+            "heading_error_deg": 1.3821746987597407,
+            "maximum_size_error_percent": 16.678777629521058,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.320852101151917,
+              99.79949152003958
+            ],
+            "marker_sides_cm": [
+              10.48597336012714,
+              11.667877762952106,
+              10.676093923334006,
+              11.123889155096837
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.37121695477419103,
+            "heading_error_deg": 1.3986615896955072,
+            "maximum_size_error_percent": 16.512146613396773,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.318328316369584,
+              99.80903112685799
+            ],
+            "marker_sides_cm": [
+              10.494586813178284,
+              11.651214661339678,
+              10.677739436795818,
+              11.105305874495686
+            ]
+          }
+        ],
+        "holdout_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 3.958978518004381,
+            "heading_error_deg": 1.941157874116925,
+            "maximum_size_error_percent": 6.472007857312878,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              21.70389702598498,
+              32.192992496728955
+            ],
+            "marker_sides_cm": [
+              10.550824506509905,
+              10.647200785731288,
+              10.56278199518594,
+              10.47135493270217
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 3.9539917340263036,
+            "heading_error_deg": 1.9236908411583045,
+            "maximum_size_error_percent": 6.47978811323815,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              21.70789502540076,
+              32.1899989655174
+            ],
+            "marker_sides_cm": [
+              10.547976346844157,
+              10.647978811323815,
+              10.563710662488635,
+              10.467518407117728
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 3.953847438409043,
+            "heading_error_deg": 1.9210030598344474,
+            "maximum_size_error_percent": 6.467910756050155,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              21.707328996849228,
+              32.18888721299747
+            ],
+            "marker_sides_cm": [
+              10.54429680152078,
+              10.646791075605016,
+              10.562317738435928,
+              10.467443111214623
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 2.4541352493893807,
+            "heading_error_deg": 1.8001681748780811,
+            "maximum_size_error_percent": 6.953167725953824,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              77.3925942694853,
+              29.453856718505502
+            ],
+            "marker_sides_cm": [
+              10.118042593337078,
+              10.695316772595383,
+              10.04790374737545,
+              10.452377480371077
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 2.4536472415055637,
+            "heading_error_deg": 1.7420709230137277,
+            "maximum_size_error_percent": 6.885752777418741,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              77.39225051522988,
+              29.45454399065529
+            ],
+            "marker_sides_cm": [
+              10.119169597744895,
+              10.688575277741874,
+              10.049011674573272,
+              10.455809708837604
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 2.457003521824273,
+            "heading_error_deg": 1.781752802808228,
+            "maximum_size_error_percent": 6.899619823102565,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              77.39552856486404,
+              29.453823104500632
+            ],
+            "marker_sides_cm": [
+              10.125962318183412,
+              10.689961982310257,
+              10.05484096259979,
+              10.447266554990119
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.2429626830253593,
+            "heading_error_deg": 2.792041340924584,
+            "maximum_size_error_percent": 13.271496277967575,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.75520790503879,
+              101.8658441086453
+            ],
+            "marker_sides_cm": [
+              10.027791276061201,
+              11.327149627796757,
+              10.019037147016075,
+              11.002128916934963
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.233258927221005,
+            "heading_error_deg": 2.796033141499805,
+            "maximum_size_error_percent": 13.238379504805376,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.75111996518571,
+              101.85141678037512
+            ],
+            "marker_sides_cm": [
+              10.020661090895837,
+              11.323837950480538,
+              10.016744515860236,
+              10.992340096370777
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.2368142742966444,
+            "heading_error_deg": 2.7355803285842057,
+            "maximum_size_error_percent": 13.361959107319477,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.76022433827237,
+              101.86179870187006
+            ],
+            "marker_sides_cm": [
+              10.027499264252421,
+              11.336195910731947,
+              10.013018008134845,
+              10.995532243837527
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.2105711261943095,
+            "heading_error_deg": 2.697335976862945,
+            "maximum_size_error_percent": 13.877732474080528,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.7696342107045,
+              101.83652517774607
+            ],
+            "marker_sides_cm": [
+              10.027405870197587,
+              11.387773247408052,
+              10.019797917134142,
+              10.989349247252662
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.229315519247942,
+            "heading_error_deg": 2.462084954761366,
+            "maximum_size_error_percent": 13.458853425103223,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.75917272226788,
+              101.8520786568598
+            ],
+            "marker_sides_cm": [
+              10.036475706034528,
+              11.345885342510321,
+              10.019950308426647,
+              10.990889934541269
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.204947074989035,
+            "heading_error_deg": 2.779847534983901,
+            "maximum_size_error_percent": 13.740708578360316,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.77060287538644,
+              101.83040277357051
+            ],
+            "marker_sides_cm": [
+              10.022926997972846,
+              11.374070857836031,
+              10.021156611573426,
+              10.969912845422812
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 3.187108680261208,
+            "heading_error_deg": 0.7325907296558398,
+            "maximum_size_error_percent": 9.22859197266499,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              27.25571860547958,
+              97.7484682296957
+            ],
+            "marker_sides_cm": [
+              9.824994337876683,
+              10.922859197266499,
+              9.920008796875058,
+              10.496686565562007
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 3.191048119281944,
+            "heading_error_deg": 0.8013879442559073,
+            "maximum_size_error_percent": 9.281705943215556,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              27.258096785784076,
+              97.74527451657536
+            ],
+            "marker_sides_cm": [
+              9.83030550069721,
+              10.928170594321555,
+              9.919796305025711,
+              10.492604973812718
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 3.1832729858144537,
+            "heading_error_deg": 0.7852442174157659,
+            "maximum_size_error_percent": 9.130620442024506,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              27.2559702953884,
+              97.75415385020673
+            ],
+            "marker_sides_cm": [
+              9.83805372168422,
+              10.913062044202452,
+              9.920964609643748,
+              10.475158978653488
+            ]
+          }
+        ],
+        "previous_fit_metrics": {
+          "position_rmse_cm": 0.19674313467821053,
+          "position_max_cm": 0.37835132000514815,
+          "heading_max_deg": 2.4119035559809845,
+          "size_max_error_percent": 16.678777629521058,
+          "no_pole_inside_observed_markers": true
+        },
+        "previous_holdout_metrics": {
+          "position_rmse_cm": 2.8894533264252362,
+          "position_max_cm": 3.958978518004381,
+          "heading_max_deg": 2.796033141499805,
+          "size_max_error_percent": 13.877732474080528,
+          "no_pole_inside_observed_markers": true
+        }
+      },
+      "1": {
+        "robot": "Keyestudio",
+        "marker_size_cm": 10.5,
+        "homography_image_to_plane": [
+          [
+            0.0915337649152711,
+            0.04458982975390608,
+            -138.4198533745126
+          ],
+          [
+            0.00628448997808229,
+            -0.09582732267019732,
+            203.00156155050146
+          ],
+          [
+            3.7318867590947324e-05,
+            0.0008203622230476745,
+            1.0
+          ]
+        ],
+        "fit_metrics": {
+          "position_rmse_cm": 0.9305893562271949,
+          "position_max_cm": 1.6747326292330869,
+          "heading_max_deg": 7.091455410470871,
+          "size_max_error_percent": 28.55763502543627,
+          "no_pole_inside_observed_markers": true
+        },
+        "holdout_metrics": {
+          "position_rmse_cm": 5.837335672905456,
+          "position_max_cm": 8.297333530877538,
+          "heading_max_deg": 5.302292355543273,
+          "size_max_error_percent": 18.466491336458812,
+          "no_pole_inside_observed_markers": true
+        },
+        "fit_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 1.6705095253163296,
+            "heading_error_deg": 7.070299493840338,
+            "maximum_size_error_percent": 8.39896663566979,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.430018978067046,
+              30.5707553459609
+            ],
+            "marker_sides_cm": [
+              11.187517277692958,
+              10.921790653503173,
+              11.381891496745327,
+              11.208307909264308
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.6747326292330869,
+            "heading_error_deg": 7.07114403947196,
+            "maximum_size_error_percent": 8.315248617849647,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.426290486472155,
+              30.572859272814817
+            ],
+            "marker_sides_cm": [
+              11.189137714730162,
+              10.926900173922872,
+              11.373101104874213,
+              11.208752940962736
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.6736801929476168,
+            "heading_error_deg": 7.091455410470871,
+            "maximum_size_error_percent": 8.343811209592333,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.425654654849843,
+              30.568015952653802
+            ],
+            "marker_sides_cm": [
+              11.191214015196783,
+              10.925508541808695,
+              11.376100177007194,
+              11.21439298041349
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.9447230152906054,
+            "heading_error_deg": 4.666330110267609,
+            "maximum_size_error_percent": 7.889741088439051,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.943505650842212,
+              29.952055631732318
+            ],
+            "marker_sides_cm": [
+              11.114738002316237,
+              10.841846828840536,
+              11.328422814286101,
+              11.163089863801517
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.9438967947490247,
+            "heading_error_deg": 4.620222314839111,
+            "maximum_size_error_percent": 7.922909098613196,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.942396511067674,
+              29.946802490049272
+            ],
+            "marker_sides_cm": [
+              11.108969300494703,
+              10.832663622176065,
+              11.331905455354386,
+              11.165562854057502
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.9495236683245672,
+            "heading_error_deg": 4.664421036878423,
+            "maximum_size_error_percent": 7.812559230615035,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.948235182265332,
+              29.950550674192915
+            ],
+            "marker_sides_cm": [
+              11.094860746930673,
+              10.84686706484442,
+              11.320318719214578,
+              11.164730617925745
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.2767371364274578,
+            "heading_error_deg": 1.1712803794931972,
+            "maximum_size_error_percent": 2.913225349073889,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.25951616655252,
+              29.903902122937307
+            ],
+            "marker_sides_cm": [
+              10.623799801237489,
+              10.194111338347241,
+              10.753440056927342,
+              10.343264365111668
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.28042969683651603,
+            "heading_error_deg": 1.2255716459226846,
+            "maximum_size_error_percent": 2.8356236925279665,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.26526360655231,
+              29.90902729031912
+            ],
+            "marker_sides_cm": [
+              10.598829307139031,
+              10.202259512284563,
+              10.748773603440679,
+              10.34116232301912
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.2804042893741299,
+            "heading_error_deg": 1.2099306704030255,
+            "maximum_size_error_percent": 2.862539585664048,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.2636521898276,
+              29.904532265667797
+            ],
+            "marker_sides_cm": [
+              10.60156078546117,
+              10.199433343505275,
+              10.737626562939173,
+              10.339024321089413
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.3791606276243695,
+            "heading_error_deg": 1.1358238567910917,
+            "maximum_size_error_percent": 22.774621364995706,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.6776118536578,
+              99.80042879807311
+            ],
+            "marker_sides_cm": [
+              12.724901071229567,
+              10.884386999254195,
+              12.89133524332455,
+              11.102002246146958
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.3746193665293561,
+            "heading_error_deg": 1.1986195076785577,
+            "maximum_size_error_percent": 22.692970974132475,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.67693308718776,
+              99.81034916392268
+            ],
+            "marker_sides_cm": [
+              12.723705831307988,
+              10.88838607090023,
+              12.88276195228391,
+              11.091657207310986
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.3831901685707789,
+            "heading_error_deg": 1.2166713039278818,
+            "maximum_size_error_percent": 22.61547149073879,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.67136060814741,
+              99.80294453721842
+            ],
+            "marker_sides_cm": [
+              12.708484175626202,
+              10.888459629458472,
+              12.874624506527573,
+              11.092091338461577
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.6477026355102015,
+            "heading_error_deg": 5.557975360500052,
+            "maximum_size_error_percent": 28.55763502543627,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.599286526548248,
+              99.75428804842947
+            ],
+            "marker_sides_cm": [
+              13.051399030462234,
+              11.451351657468875,
+              13.49855167767081,
+              11.821125852859073
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.6334698286057627,
+            "heading_error_deg": 5.568197438237291,
+            "maximum_size_error_percent": 28.332310078614743,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.58673910821725,
+              99.76120878859925
+            ],
+            "marker_sides_cm": [
+              13.059772957529363,
+              11.453345352690407,
+              13.474892558254547,
+              11.822435939030106
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.6502174775211794,
+            "heading_error_deg": 5.523273024584398,
+            "maximum_size_error_percent": 28.322902833813444,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.597178735481872,
+              99.74278350371277
+            ],
+            "marker_sides_cm": [
+              13.026987453660281,
+              11.459031893350955,
+              13.47390479755041,
+              11.831343284793425
+            ]
+          }
+        ],
+        "holdout_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 8.292866295644819,
+            "heading_error_deg": 2.9808176113908758,
+            "maximum_size_error_percent": 12.388318634392048,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              17.85901947021291,
+              34.21639994196987
+            ],
+            "marker_sides_cm": [
+              11.700366718845855,
+              11.653276496758433,
+              11.800773456611166,
+              11.768087947844323
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 8.297333530877538,
+            "heading_error_deg": 2.9817082745972527,
+            "maximum_size_error_percent": 12.301901949024895,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              17.855259831789276,
+              34.218818750714576
+            ],
+            "marker_sides_cm": [
+              11.702042441467805,
+              11.658542887700378,
+              11.791699704647614,
+              11.768667175181102
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 8.295720192002504,
+            "heading_error_deg": 3.0024246201023743,
+            "maximum_size_error_percent": 12.329751308839331,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              17.85418423039629,
+              34.21382136437711
+            ],
+            "marker_sides_cm": [
+              11.704220073547377,
+              11.657217528821008,
+              11.794623887428129,
+              11.774592601799624
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 5.674787849607785,
+            "heading_error_deg": 0.725341106751813,
+            "maximum_size_error_percent": 12.348304066715166,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              20.467817985823782,
+              33.41504660706611
+            ],
+            "marker_sides_cm": [
+              11.680209906224272,
+              11.613292897342063,
+              11.796571927005091,
+              11.771409419670777
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 5.672808022764189,
+            "heading_error_deg": 0.6778926434179198,
+            "maximum_size_error_percent": 12.381767208017935,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              20.466219906250394,
+              33.40963178725468
+            ],
+            "marker_sides_cm": [
+              11.674367599794817,
+              11.603363578972832,
+              11.800085556841884,
+              11.773774300183126
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 5.669753871054321,
+            "heading_error_deg": 0.7236625976689766,
+            "maximum_size_error_percent": 12.26918257730707,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              20.472713736442923,
+              33.41317858398046
+            ],
+            "marker_sides_cm": [
+              11.65948096854339,
+              11.618656527964028,
+              11.788264170617243,
+              11.773148121434518
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 5.874839449729243,
+            "heading_error_deg": 5.247417168273785,
+            "maximum_size_error_percent": 15.136625090696288,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              80.17569954373181,
+              27.220454570777925
+            ],
+            "marker_sides_cm": [
+              12.015504389211298,
+              11.594007950709923,
+              12.089345634523111,
+              11.625946292963809
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 5.877661272179057,
+            "heading_error_deg": 5.302292355543273,
+            "maximum_size_error_percent": 15.087831254314032,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              80.18184019965554,
+              27.22593544132308
+            ],
+            "marker_sides_cm": [
+              11.988508930505988,
+              11.601493204155084,
+              12.084222281702973,
+              11.62442848322092
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 5.878698271565968,
+            "heading_error_deg": 5.286554610513718,
+            "maximum_size_error_percent": 14.967676004501085,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              80.18034326887008,
+              27.22094674668059
+            ],
+            "marker_sides_cm": [
+              11.991241822739129,
+              11.598298203921031,
+              12.071605980472615,
+              11.620486293045976
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 3.711590777788155,
+            "heading_error_deg": 3.942072945930022,
+            "maximum_size_error_percent": 16.416444586285948,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              71.29855444162797,
+              99.72576127157154
+            ],
+            "marker_sides_cm": [
+              12.04807275690842,
+              10.23162314219033,
+              12.223726681560024,
+              10.345242150230984
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 3.711961147188959,
+            "heading_error_deg": 4.004237938532782,
+            "maximum_size_error_percent": 16.337835227887854,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              71.29749842083312,
+              99.73516492961251
+            ],
+            "marker_sides_cm": [
+              12.04749549088187,
+              10.23544525381891,
+              12.215472698928226,
+              10.33534465773304
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 3.717366911746045,
+            "heading_error_deg": 4.02183979991338,
+            "maximum_size_error_percent": 16.26711631821649,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              71.29258622456689,
+              99.72815472365123
+            ],
+            "marker_sides_cm": [
+              12.033441768833379,
+              10.235561428581406,
+              12.208047213412732,
+              10.33618989724721
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 4.5920428729093326,
+            "heading_error_deg": 2.9545186143544413,
+            "maximum_size_error_percent": 18.466491336458812,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              29.313066947500396,
+              98.42383019537328
+            ],
+            "marker_sides_cm": [
+              12.096257160472545,
+              10.575797345208803,
+              12.438981590328176,
+              10.767418193841287
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 4.579451550007757,
+            "heading_error_deg": 2.964483265546221,
+            "maximum_size_error_percent": 18.255811903264842,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              29.301882610502343,
+              98.42991003304715
+            ],
+            "marker_sides_cm": [
+              12.10352648594148,
+              10.577595293813078,
+              12.416860249842808,
+              10.771020634274027
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 4.593424013553632,
+            "heading_error_deg": 2.9201219650274197,
+            "maximum_size_error_percent": 18.255992888135243,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              29.310604724138994,
+              98.41310646843534
+            ],
+            "marker_sides_cm": [
+              12.074335681864007,
+              10.583297934469439,
+              12.4168792532542,
+              10.777446743334963
+            ]
+          }
+        ],
+        "previous_fit_metrics": {
+          "position_rmse_cm": 0.9231381342068087,
+          "position_max_cm": 1.7797228407289776,
+          "heading_max_deg": 7.131794470830016,
+          "size_max_error_percent": 14.663872635795084,
+          "no_pole_inside_observed_markers": true
+        },
+        "previous_holdout_metrics": {
+          "position_rmse_cm": 6.027427097126075,
+          "position_max_cm": 8.637423058685751,
+          "heading_max_deg": 5.326913959736601,
+          "size_max_error_percent": 14.390455849635241,
+          "no_pole_inside_observed_markers": true
+        }
+      }
+    },
+    "CENTERS_AND_CORNERS": {
+      "0": {
+        "robot": "Thymio",
+        "marker_size_cm": 10.0,
+        "homography_image_to_plane": [
+          [
+            0.09496653962828117,
+            0.037144939693420385,
+            -144.60323382381188
+          ],
+          [
+            0.0030409383413622882,
+            -0.10102678979232972,
+            235.16746614371908
+          ],
+          [
+            3.674300982032642e-06,
+            0.000724504194347703,
+            1.0
+          ]
+        ],
+        "fit_metrics": {
+          "position_rmse_cm": 0.1629353032622447,
+          "position_max_cm": 0.31174977794380393,
+          "heading_max_deg": 2.4350114367679225,
+          "size_max_error_percent": 17.025688600888735,
+          "no_pole_inside_observed_markers": true
+        },
+        "holdout_metrics": {
+          "position_rmse_cm": 2.9183764612114333,
+          "position_max_cm": 3.9763427413450008,
+          "heading_max_deg": 2.812742107084631,
+          "size_max_error_percent": 13.96345195237556,
+          "no_pole_inside_observed_markers": true
+        },
+        "fit_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 0.13217590598680617,
+            "heading_error_deg": 0.37039532182694757,
+            "maximum_size_error_percent": 3.891706350284929,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.89914752660456,
+              30.08543564088514
+            ],
+            "marker_sides_cm": [
+              10.166794241906617,
+              10.389170635028492,
+              10.269525852430027,
+              10.1546977715312
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.1273412645317715,
+            "heading_error_deg": 0.38790818058998866,
+            "maximum_size_error_percent": 3.8988726563922382,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.903144062538107,
+              30.082672395821874
+            ],
+            "marker_sides_cm": [
+              10.1639939455736,
+              10.389887265639224,
+              10.270385027065306,
+              10.150933003667122
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.1270103200245319,
+            "heading_error_deg": 0.3906057936343359,
+            "maximum_size_error_percent": 3.88715494985139,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              24.902646124482562,
+              30.081571099750274
+            ],
+            "marker_sides_cm": [
+              10.16044698787358,
+              10.388715494985139,
+              10.26900564921076,
+              10.150863119714712
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.1327830034394951,
+            "heading_error_deg": 2.4350114367679225,
+            "maximum_size_error_percent": 4.265804500854243,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.13261393182981,
+              29.993301411562744
+            ],
+            "marker_sides_cm": [
+              9.59168567821703,
+              10.183750838356561,
+              9.573419549914576,
+              9.932767786721898
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.1324456066767352,
+            "heading_error_deg": 2.377006858189219,
+            "maximum_size_error_percent": 4.255297907786004,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.13230746915625,
+              29.993952493618224
+            ],
+            "marker_sides_cm": [
+              9.59234116675856,
+              10.177239082036635,
+              9.5744702092214,
+              9.935871734296377
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.1355687600851614,
+            "heading_error_deg": 2.416609875095901,
+            "maximum_size_error_percent": 4.201043355826551,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.13540300210325,
+              29.993298079942548
+            ],
+            "marker_sides_cm": [
+              9.599064542789211,
+              10.178609638621726,
+              9.579895664417345,
+              9.927766641746478
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.05366474770260714,
+            "heading_error_deg": 0.8507694755253397,
+            "maximum_size_error_percent": 12.90893516454965,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.96341491255534,
+              100.03926113246776
+            ],
+            "marker_sides_cm": [
+              9.988838721542416,
+              11.290893516454965,
+              10.02047593391258,
+              10.909726547365496
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.04796448630587299,
+            "heading_error_deg": 0.8550218243674408,
+            "maximum_size_error_percent": 12.875167255302223,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.95911245848346,
+              100.02507590268205
+            ],
+            "marker_sides_cm": [
+              9.98177091737697,
+              11.287516725530223,
+              10.01831297741767,
+              10.89987119133272
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.04722833156250049,
+            "heading_error_deg": 0.7947930759489168,
+            "maximum_size_error_percent": 12.997154551481138,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.96835463869442,
+              100.0350583286826
+            ],
+            "marker_sides_cm": [
+              9.988720473881525,
+              11.299715455148114,
+              10.015006029687598,
+              10.903060257017593
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.024607303022128723,
+            "heading_error_deg": 0.7577682800098273,
+            "maximum_size_error_percent": 13.511000617255897,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.9773440536589,
+              100.00960351276419
+            ],
+            "marker_sides_cm": [
+              9.98870069965711,
+              11.351100061725589,
+              10.023287324756572,
+              10.896597850288503
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.0415453687929448,
+            "heading_error_deg": 0.523119608284901,
+            "maximum_size_error_percent": 13.094780174358656,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.96715392206123,
+              100.0254391987331
+            ],
+            "marker_sides_cm": [
+              9.998538155883239,
+              11.309478017435866,
+              10.023420573762754,
+              10.898276362384266
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.022062627001043535,
+            "heading_error_deg": 0.8397313375419344,
+            "maximum_size_error_percent": 13.376917766817531,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.97821438407493,
+              100.00348517559853
+            ],
+            "marker_sides_cm": [
+              9.983939424660354,
+              11.337691776681753,
+              10.024460627676863,
+              10.877492604816194
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.30765333673009204,
+            "heading_error_deg": 1.4929788262643342,
+            "maximum_size_error_percent": 16.9732654223548,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.26169707450372,
+              99.8382433407944
+            ],
+            "marker_sides_cm": [
+              10.501103546009254,
+              11.69732654223548,
+              10.701756919622943,
+              11.158452410260969
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.31174977794380393,
+            "heading_error_deg": 1.4247282346265138,
+            "maximum_size_error_percent": 17.025688600888735,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.264335695122785,
+              99.83472881578459
+            ],
+            "marker_sides_cm": [
+              10.505924808331283,
+              11.702568860088872,
+              10.70130622132604,
+              11.154165552266246
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.3045996463277611,
+            "heading_error_deg": 1.4412390713247305,
+            "maximum_size_error_percent": 16.858453954187922,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.261796812854946,
+              99.84429716341059
+            ],
+            "marker_sides_cm": [
+              10.514567722158572,
+              11.685845395418792,
+              10.70296711251329,
+              11.135531608180523
+            ]
+          }
+        ],
+        "holdout_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 3.9763427413450008,
+            "heading_error_deg": 1.9620848365552774,
+            "maximum_size_error_percent": 6.475607822367824,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              21.68430351877306,
+              32.19487093949197
+            ],
+            "marker_sides_cm": [
+              10.552659184493704,
+              10.647560782236782,
+              10.564821763176262,
+              10.472005685632311
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 3.9713547932545237,
+            "heading_error_deg": 1.944620667408401,
+            "maximum_size_error_percent": 6.483396166868571,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              21.688302628352343,
+              32.19187577488499
+            ],
+            "marker_sides_cm": [
+              10.54980895567655,
+              10.648339616686858,
+              10.565751406965498,
+              10.468167788031547
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 3.9712133688734563,
+            "heading_error_deg": 1.9419333405314774,
+            "maximum_size_error_percent": 6.471523755736763,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              21.6877367166737,
+              32.190764150484426
+            ],
+            "marker_sides_cm": [
+              10.546128485127168,
+              10.647152375573677,
+              10.564357365982367,
+              10.468091732785528
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 2.511314973705092,
+            "heading_error_deg": 1.75145286058995,
+            "maximum_size_error_percent": 7.025982740252457,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              77.43680028986924,
+              29.392787315309867
+            ],
+            "marker_sides_cm": [
+              10.126200333826244,
+              10.702598274025245,
+              10.056483036490034,
+              10.459658536861301
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 2.5108144130538856,
+            "heading_error_deg": 1.6933666652965371,
+            "maximum_size_error_percent": 6.958576940487293,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              77.43645579104462,
+              29.39347531370582
+            ],
+            "marker_sides_cm": [
+              10.127343985476205,
+              10.69585769404873,
+              10.05759203174741,
+              10.46309797062985
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 2.514173354327535,
+            "heading_error_deg": 1.7330410204975806,
+            "maximum_size_error_percent": 6.972423310604392,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              77.4397369811889,
+              29.392751189190264
+            ],
+            "marker_sides_cm": [
+              10.134131479776546,
+              10.697242331060439,
+              10.063430552525883,
+              10.454548161305416
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.2972611345696223,
+            "heading_error_deg": 2.808747690596846,
+            "maximum_size_error_percent": 13.35677084267819,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.71529659057803,
+              101.90445421846357
+            ],
+            "marker_sides_cm": [
+              10.026889409332377,
+              11.335677084267818,
+              10.018442273399826,
+              11.010533523275672
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.2876020463613704,
+            "heading_error_deg": 2.812742107084631,
+            "maximum_size_error_percent": 13.323621326419621,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.71121486891607,
+              101.89001481698259
+            ],
+            "marker_sides_cm": [
+              10.019759381631957,
+              11.332362132641961,
+              10.016150156113289,
+              11.00073594420024
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.2911008127788084,
+            "heading_error_deg": 2.7522398972774624,
+            "maximum_size_error_percent": 13.447295036918018,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.720314306968,
+              101.90040718304392
+            ],
+            "marker_sides_cm": [
+              10.026598286962122,
+              11.344729503691802,
+              10.012427301194437,
+              11.003930884116011
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.264871028248417,
+            "heading_error_deg": 2.713961785036105,
+            "maximum_size_error_percent": 13.96345195237556,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.72973383340619,
+              101.87511723382995
+            ],
+            "marker_sides_cm": [
+              10.026504651551008,
+              11.396345195237556,
+              10.019216514365569,
+              10.997740561381285
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.2836257534059294,
+            "heading_error_deg": 2.478519401158536,
+            "maximum_size_error_percent": 13.544268353149015,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.71926675292957,
+              101.89067948935488
+            ],
+            "marker_sides_cm": [
+              10.035578831586909,
+              11.354426835314902,
+              10.01936857503332,
+              10.999283172050891
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 2.259255489781093,
+            "heading_error_deg": 2.7965413138462054,
+            "maximum_size_error_percent": 13.826333539433499,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              73.73070493457082,
+              101.86899047749932
+            ],
+            "marker_sides_cm": [
+              10.022024849351759,
+              11.38263335394335,
+              10.020573273372692,
+              10.978289964517048
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 3.1759128180694214,
+            "heading_error_deg": 0.7410190675594777,
+            "maximum_size_error_percent": 9.226699073831291,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              27.239561173932007,
+              97.7481589807018
+            ],
+            "marker_sides_cm": [
+              9.822216702532177,
+              10.92266990738313,
+              9.917115691694777,
+              10.49690883118622
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 3.1798539633369227,
+            "heading_error_deg": 0.8098353080668517,
+            "maximum_size_error_percent": 9.279813456481968,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              27.24193920758604,
+              97.74496567262536
+            ],
+            "marker_sides_cm": [
+              9.827526047626977,
+              10.927981345648197,
+              9.916903360253913,
+              10.49282723471447
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 3.17206098638879,
+            "heading_error_deg": 0.7936902056989084,
+            "maximum_size_error_percent": 9.128727792628588,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              27.23981184056532,
+              97.75384465803604
+            ],
+            "marker_sides_cm": [
+              9.835271595000629,
+              10.912872779262859,
+              9.91807136577688,
+              10.47538075187098
+            ]
+          }
+        ],
+        "previous_fit_metrics": {
+          "position_rmse_cm": 0.1629353032622447,
+          "position_max_cm": 0.31174977794380393,
+          "heading_max_deg": 2.4350114367679225,
+          "size_max_error_percent": 17.025688600888735,
+          "no_pole_inside_observed_markers": true
+        },
+        "previous_holdout_metrics": {
+          "position_rmse_cm": 2.9183764612114333,
+          "position_max_cm": 3.9763427413450008,
+          "heading_max_deg": 2.812742107084631,
+          "size_max_error_percent": 13.96345195237556,
+          "no_pole_inside_observed_markers": true
+        }
+      },
+      "1": {
+        "robot": "Keyestudio",
+        "marker_size_cm": 10.5,
+        "homography_image_to_plane": [
+          [
+            0.09285618192151325,
+            0.04574499893281776,
+            -141.05575962775066
+          ],
+          [
+            0.006514737146669065,
+            -0.09659286287642443,
+            204.72999008059693
+          ],
+          [
+            3.9304052463924564e-05,
+            0.0008410983621825213,
+            1.0
+          ]
+        ],
+        "fit_metrics": {
+          "position_rmse_cm": 0.8986430694525772,
+          "position_max_cm": 1.6146611452727373,
+          "heading_max_deg": 7.207353534200081,
+          "size_max_error_percent": 29.356866568732485,
+          "no_pole_inside_observed_markers": true
+        },
+        "holdout_metrics": {
+          "position_rmse_cm": 5.877376961204505,
+          "position_max_cm": 8.318855729087499,
+          "heading_max_deg": 5.374458825620934,
+          "size_max_error_percent": 18.515899501024368,
+          "no_pole_inside_observed_markers": true
+        },
+        "fit_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 1.6104541071988672,
+            "heading_error_deg": 7.1861472602950585,
+            "maximum_size_error_percent": 8.072789060197616,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.475831804569506,
+              30.520070902312224
+            ],
+            "marker_sides_cm": [
+              11.15137209953054,
+              10.910539411558036,
+              11.34764285132075,
+              11.205594389810445
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.6146611452727373,
+            "heading_error_deg": 7.186992479635734,
+            "maximum_size_error_percent": 7.989278208411221,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.47210081142087,
+              30.522163464436858
+            ],
+            "marker_sides_cm": [
+              11.152988330597985,
+              10.91565434720246,
+              11.338874211883178,
+              11.206033320400657
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 1.6136979317308886,
+            "heading_error_deg": 7.207353534200081,
+            "maximum_size_error_percent": 8.017889076862694,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              23.471476046435626,
+              30.517335034820263
+            ],
+            "marker_sides_cm": [
+              11.155059204784045,
+              10.914256563317187,
+              11.341878353070582,
+              11.21166909208916
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.9934224705919626,
+            "heading_error_deg": 4.766812968092779,
+            "maximum_size_error_percent": 7.545553584713316,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.989012709616595,
+              29.906500987738486
+            ],
+            "marker_sides_cm": [
+              11.07665897596819,
+              10.829784383725812,
+              11.2922831263949,
+              11.159287259922253
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.9928368420997297,
+            "heading_error_deg": 4.720609085830631,
+            "maximum_size_error_percent": 7.578669904390312,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.98791509146831,
+              29.901264155041215
+            ],
+            "marker_sides_cm": [
+              11.070897546515715,
+              10.82061389634099,
+              11.295760339960982,
+              11.161769347726555
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 0.9982718669539252,
+            "heading_error_deg": 4.764886174998708,
+            "maximum_size_error_percent": 7.468548901171879,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.993741937125836,
+              29.90500693315265
+            ],
+            "marker_sides_cm": [
+              11.056843017086466,
+              10.834799055272589,
+              11.284197634623048,
+              11.160927866074928
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.23692384225136903,
+            "heading_error_deg": 1.078942420703413,
+            "maximum_size_error_percent": 3.190925621578178,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.22278446771294,
+              29.919377497105256
+            ],
+            "marker_sides_cm": [
+              10.578271788950502,
+              10.164952809734292,
+              10.7083531055526,
+              10.320466401722689
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.24067595746951137,
+            "heading_error_deg": 1.1333010348701862,
+            "maximum_size_error_percent": 3.1132083662816723,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.2285230797037,
+              29.924487626533132
+            ],
+            "marker_sides_cm": [
+              10.553384663347995,
+              10.173113121540425,
+              10.703704742941417,
+              10.31835137791644
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 0.24059662126575146,
+            "heading_error_deg": 1.1176368509338488,
+            "maximum_size_error_percent": 3.140059384627236,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              75.22691041660669,
+              29.9200100193782
+            ],
+            "marker_sides_cm": [
+              10.556111405948089,
+              10.17029376461414,
+              10.692599093593206,
+              10.31624413114482
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.3192960653291576,
+            "heading_error_deg": 1.0536153583783516,
+            "maximum_size_error_percent": 23.396552274609462,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.7251333155915,
+              99.83752451527396
+            ],
+            "marker_sides_cm": [
+              12.787847097157053,
+              10.902706707241732,
+              12.956637988833993,
+              11.129681368675648
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.31492469292219777,
+            "heading_error_deg": 1.1162171047225797,
+            "maximum_size_error_percent": 23.314569714795574,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.72446496556134,
+              99.84749423942347
+            ],
+            "marker_sides_cm": [
+              12.786639735480051,
+              10.90671229299918,
+              12.948029820053534,
+              11.119320265594983
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 0.3234434127134468,
+            "heading_error_deg": 1.1342370711966794,
+            "maximum_size_error_percent": 23.236580981697365,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              74.71887234951828,
+              99.84005349218458
+            ],
+            "marker_sides_cm": [
+              12.771323507824837,
+              10.906785628429587,
+              12.939841003078223,
+              11.119740644418098
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.5398520333341787,
+            "heading_error_deg": 5.6498036752466305,
+            "maximum_size_error_percent": 29.356866568732485,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.500208159237257,
+              99.79694331991406
+            ],
+            "marker_sides_cm": [
+              13.128349211568372,
+              11.490911551053063,
+              13.58247098971691,
+              11.8737244496278
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.5255505022503053,
+            "heading_error_deg": 5.660018750594105,
+            "maximum_size_error_percent": 29.130227273115715,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.48759683634065,
+              99.80390651309608
+            ],
+            "marker_sides_cm": [
+              13.136805420693658,
+              11.492920252478184,
+              13.55867386367715,
+              11.874965002127583
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 0.5423884461966328,
+            "heading_error_deg": 5.615171671552048,
+            "maximum_size_error_percent": 29.120350346823166,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              25.498116040504726,
+              99.78537093216553
+            ],
+            "marker_sides_cm": [
+              13.103766731796863,
+              11.498609121934038,
+              13.557636786416433,
+              11.883951427256113
+            ]
+          }
+        ],
+        "holdout_checks": [
+          {
+            "point": "P1",
+            "position_error_cm": 8.314389198620017,
+            "heading_error_deg": 2.972676029812561,
+            "maximum_size_error_percent": 12.433223365314872,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              17.795225125874012,
+              34.14973333592558
+            ],
+            "marker_sides_cm": [
+              11.70609455061445,
+              11.662109102739324,
+              11.80548845335806,
+              11.777456608406549
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 8.318855729087499,
+            "heading_error_deg": 2.9735669334210115,
+            "maximum_size_error_percent": 12.346807726509379,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              17.791462852001967,
+              34.15215038592105
+            ],
+            "marker_sides_cm": [
+              11.707771019381044,
+              11.667373814237353,
+              11.796414811283485,
+              11.778040080179915
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 8.31729459380674,
+            "heading_error_deg": 2.9942908840033056,
+            "maximum_size_error_percent": 12.374569881378083,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              17.79038582424111,
+              34.147149960739696
+            ],
+            "marker_sides_cm": [
+              11.70994573877588,
+              11.66605020238075,
+              11.799329837544699,
+              11.783971486164011
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 5.685704884303126,
+            "heading_error_deg": 0.7158234833839856,
+            "maximum_size_error_percent": 12.398179652990704,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              20.405995319232403,
+              33.34997925731994
+            ],
+            "marker_sides_cm": [
+              11.686469690632814,
+              11.622110713572255,
+              11.801808863564023,
+              11.780816469258701
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 5.683807677628261,
+            "heading_error_deg": 0.6683614323927145,
+            "maximum_size_error_percent": 12.431635849010148,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              20.404395249730364,
+              33.34456076272582
+            ],
+            "marker_sides_cm": [
+              11.680632224865885,
+              11.612171058039678,
+              11.805321764146065,
+              11.783171833614924
+            ]
+          },
+          {
+            "point": "P1",
+            "position_error_cm": 5.68064734257496,
+            "heading_error_deg": 0.7141435771544877,
+            "maximum_size_error_percent": 12.319053406202208,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              20.410894796971096,
+              33.34811404618137
+            ],
+            "marker_sides_cm": [
+              11.665729853853511,
+              11.627481679455183,
+              11.793500607651232,
+              11.782548040953118
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 6.017701857703078,
+            "heading_error_deg": 5.319524974308109,
+            "maximum_size_error_percent": 15.234934360462926,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              80.30720697115972,
+              27.163401717994457
+            ],
+            "marker_sides_cm": [
+              12.025996324326096,
+              11.616932684829983,
+              12.099668107848608,
+              11.649617402424505
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 6.020542560428167,
+            "heading_error_deg": 5.374458825620934,
+            "maximum_size_error_percent": 15.186123184261602,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              80.31335302522716,
+              27.168884963263352
+            ],
+            "marker_sides_cm": [
+              11.998996579777018,
+              11.624410275313602,
+              12.094542934347468,
+              11.64810753610339
+            ]
+          },
+          {
+            "point": "P2",
+            "position_error_cm": 6.021574021777576,
+            "heading_error_deg": 5.358703999460886,
+            "maximum_size_error_percent": 15.065805876355487,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              80.31185931846953,
+              27.163892759338076
+            ],
+            "marker_sides_cm": [
+              12.00172638249326,
+              11.621208620249998,
+              12.081909617017326,
+              11.644133597967468
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 3.759305852300482,
+            "heading_error_deg": 3.9866706923078254,
+            "maximum_size_error_percent": 16.54319597800715,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              71.24515490107471,
+              99.81691866775282
+            ],
+            "marker_sides_cm": [
+              12.06019473118565,
+              10.2264284367541,
+              12.237035577690751,
+              10.340018977394651
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 3.7599211113955384,
+            "heading_error_deg": 4.048736187089389,
+            "maximum_size_error_percent": 16.464501048339784,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              71.24409186499918,
+              99.82633121940745
+            ],
+            "marker_sides_cm": [
+              12.05961487065966,
+              10.230247077253306,
+              12.228772610075678,
+              10.33012775120194
+            ]
+          },
+          {
+            "point": "P3",
+            "position_error_cm": 3.7651503741809385,
+            "heading_error_deg": 4.066310129439614,
+            "maximum_size_error_percent": 16.39370242977187,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              71.23918783443469,
+              99.81930911608272
+            ],
+            "marker_sides_cm": [
+              12.045546841234453,
+              10.230363690866612,
+              12.221338755126046,
+              10.330972698744803
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 4.570866660839022,
+            "heading_error_deg": 2.965783682102483,
+            "maximum_size_error_percent": 18.515899501024368,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              29.293460350789477,
+              98.43187365070018
+            ],
+            "marker_sides_cm": [
+              12.101286488940698,
+              10.577972363047973,
+              12.444169447607559,
+              10.769405458152184
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 4.558274164527889,
+            "heading_error_deg": 2.9757457857775194,
+            "maximum_size_error_percent": 18.305117662836025,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              29.282272815082823,
+              98.4379491377663
+            ],
+            "marker_sides_cm": [
+              12.108557799894744,
+              10.579771154747016,
+              12.422037354597782,
+              10.773021678508904
+            ]
+          },
+          {
+            "point": "P4",
+            "position_error_cm": 4.572249487958233,
+            "heading_error_deg": 2.93139548498948,
+            "maximum_size_error_percent": 18.305332675530515,
+            "no_pole_inside_marker": true,
+            "estimated_position_cm": [
+              29.290999750548895,
+              98.42114392013596
+            ],
+            "marker_sides_cm": [
+              12.079359005169007,
+              10.585477252977205,
+              12.422059930930704,
+              10.7794386436848
+            ]
+          }
+        ],
+        "previous_fit_metrics": {
+          "position_rmse_cm": 0.8931622840398734,
+          "position_max_cm": 1.6984398798427442,
+          "heading_max_deg": 7.243720738311595,
+          "size_max_error_percent": 14.993061197273427,
+          "no_pole_inside_observed_markers": true
+        },
+        "previous_holdout_metrics": {
+          "position_rmse_cm": 6.04611081087658,
+          "position_max_cm": 8.617011831243415,
+          "heading_max_deg": 5.378706380812787,
+          "size_max_error_percent": 14.568362343714803,
+          "no_pole_inside_observed_markers": true
+        }
+      }
+    }
+  },
+  "raw_drift_limit_exceeded": true,
+  "independent_physical_validation_completed": false,
+  "geometry_validated": false,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "DIAGNOSTIC_COMPLETE"
+}

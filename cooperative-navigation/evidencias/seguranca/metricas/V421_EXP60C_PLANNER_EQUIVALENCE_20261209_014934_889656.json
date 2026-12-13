@@ -1,0 +1,95 @@
+{
+  "version": "V421.0-experimental",
+  "experiment": "EXP60C_PLANNER_REFACTORING",
+  "scenarios": [
+    {
+      "scenario": "IDEAL",
+      "parameters": {
+        "level": 0.0,
+        "seed": 59,
+        "heading_error": 0.0,
+        "stochastic": false
+      },
+      "original_result": "PASS",
+      "refactored_result": "PASS",
+      "original_actions": 81,
+      "refactored_actions": 81,
+      "true_goals_reached": 2,
+      "authorized_impulses": 81,
+      "confirmed_stops": 81,
+      "margin_violations": 0,
+      "minimum_robot_separation_cm": 43.968936569462024,
+      "original_sha256": "f55940641ff8a14ff8396a61802a93876de04fb960c87a72e25a5c39ecaca147",
+      "refactored_sha256": "f55940641ff8a14ff8396a61802a93876de04fb960c87a72e25a5c39ecaca147",
+      "behaviorally_equivalent": true
+    },
+    {
+      "scenario": "NOMINAL",
+      "parameters": {
+        "level": 1.0,
+        "seed": 59,
+        "heading_error": 5.0,
+        "stochastic": true
+      },
+      "original_result": "FAIL",
+      "refactored_result": "FAIL",
+      "original_actions": 81,
+      "refactored_actions": 81,
+      "true_goals_reached": 1,
+      "authorized_impulses": 81,
+      "confirmed_stops": 81,
+      "margin_violations": 0,
+      "minimum_robot_separation_cm": 41.93482529053578,
+      "original_sha256": "60fd0d55803b3986918c97e4d71aa222bc3a59cedef438291134022eee0f8a75",
+      "refactored_sha256": "60fd0d55803b3986918c97e4d71aa222bc3a59cedef438291134022eee0f8a75",
+      "behaviorally_equivalent": true
+    },
+    {
+      "scenario": "MODERATE",
+      "parameters": {
+        "level": 2.0,
+        "seed": 59,
+        "heading_error": 5.0,
+        "stochastic": true
+      },
+      "original_result": "FAIL",
+      "refactored_result": "FAIL",
+      "original_actions": 81,
+      "refactored_actions": 81,
+      "true_goals_reached": 1,
+      "authorized_impulses": 81,
+      "confirmed_stops": 81,
+      "margin_violations": 0,
+      "minimum_robot_separation_cm": 41.93482529053578,
+      "original_sha256": "723ad6c881c7a6d8c457f980bb7601cc6423bab2fa0a133cee0e9407de718036",
+      "refactored_sha256": "723ad6c881c7a6d8c457f980bb7601cc6423bab2fa0a133cee0e9407de718036",
+      "behaviorally_equivalent": true
+    },
+    {
+      "scenario": "HIGH",
+      "parameters": {
+        "level": 3.0,
+        "seed": 59,
+        "heading_error": 5.0,
+        "stochastic": true
+      },
+      "original_result": "FAIL",
+      "refactored_result": "FAIL",
+      "original_actions": 82,
+      "refactored_actions": 82,
+      "true_goals_reached": 1,
+      "authorized_impulses": 82,
+      "confirmed_stops": 82,
+      "margin_violations": 0,
+      "minimum_robot_separation_cm": 43.9657656428324,
+      "original_sha256": "0a2e45dc56acf52f0d75d002b99dbbd35458f6cf6299e9fc7cffc56e53eab5e9",
+      "refactored_sha256": "0a2e45dc56acf52f0d75d002b99dbbd35458f6cf6299e9fc7cffc56e53eab5e9",
+      "behaviorally_equivalent": true
+    }
+  ],
+  "equivalent_scenarios": 4,
+  "simulation_only": true,
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "result": "PASS"
+}

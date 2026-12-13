@@ -1,0 +1,53 @@
+{
+  "version": "V407.1",
+  "evidence_revision": 1,
+  "experiment": "EXP25",
+  "attempts": 22,
+  "results": {
+    "FAIL_DRY_RUN": 11,
+    "PASS_DRY_RUN": 11
+  },
+  "errors": {
+    "LOCALIZATION_INVALID": 11
+  },
+  "completion_rate": 0.5,
+  "sessions": [
+    {
+      "file": "evidencias/localizacao/continuous/session_20261206_161133.jsonl",
+      "frames": 204,
+      "valid": 96,
+      "invalid": 108,
+      "invalid_reasons": {
+        "INSUFFICIENT_REFERENCES": 99,
+        "HOMOGRAPHY_INITIALIZING": 9
+      },
+      "availability": 0.47058823529411764
+    },
+    {
+      "file": "evidencias/localizacao/continuous/session_20261206_161331.jsonl",
+      "frames": 697,
+      "valid": 198,
+      "invalid": 499,
+      "invalid_reasons": {
+        "HOMOGRAPHY_INITIALIZING": 9,
+        "INSUFFICIENT_REFERENCES": 490
+      },
+      "availability": 0.28407460545193686
+    }
+  ],
+  "aggregate": {
+    "frames": 901,
+    "valid": 294,
+    "invalid": 607,
+    "invalid_reasons": {
+      "INSUFFICIENT_REFERENCES": 589,
+      "HOMOGRAPHY_INITIALIZING": 18
+    },
+    "availability": 0.3263041065482797,
+    "availability_excluding_initialization": 0.332955832389581
+  },
+  "physical_commands_sent": 0,
+  "navigation_authorized": false,
+  "physical_navigation_readiness": "BLOCKED",
+  "blocker": "INTERMITTENT_FIXED_REFERENCES"
+}
